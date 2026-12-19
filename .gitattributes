@@ -1,0 +1,11 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.html text eol=lf
+
+# 大型二进制资产由 .gitignore 排除；如需 LFS 版本化，请显式配置 *.stl / *.zip / *.npz 等模式
