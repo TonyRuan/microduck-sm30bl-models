@@ -1,0 +1,20 @@
+from release import *
+def model(sources,hardware_g=30,savepath=SIM/'trainer.xml'):
+ path=SIM/'balance.xml';tree=ET.parse(path);k=tree.find('.//key')
+ orig=read(SIM/'balance.mass.json');parts=copy.deepcopy(orig)
+ root=tree.find('.//body');asset=tree.find('asset')
+ for u in read(sources/'print_mass.json'):
+  n=u['key'];u.update(name=n,sliced=True,body='torso');parts.append(u)
+  cp(sources/'cad'/(n+'.stl'),SIM/'assets'/(n+'.stl'))
+  ET.SubElement(asset,'mesh',name=n,file='assets/'+n+'.stl',scale='.001 .001 .001',maxhullvert='1600')
+  ET.SubElement(root,'geom',{'class':'art','mesh':n,'name':'vis_'+n,'rgba':'.90 .54 .15 1' if 'yoke' not in n else '.32 .44 .43 1','pos':'0 0 -.18','quat':'1 0 0 0'})
+  ET.SubElement(root,'geom',{'class':'proxy','type':'mesh','mesh':n,'name':'arc_'+n,'pos':'0 0 -.18','quat':'1 0 0 0','priority':'1','solref':'.003 1','solimp':'.96 .995 .001'})
+ for v in read(sources/'mass.json')[6:]:parts.append(dict(v,name=v['key'],body='torso',sliced=False))
+ change(tree,parts,orig)
+ tree.getroot().set('model','MicroDuck_P4_recovery_trainer')
+ ET.indent(tree);tree.write(savepath,encoding='utf-8',xml_declaration=True)
+ m=mj.MjModel.from_xml_path(str(savepath))
+ d=mj.MjData(m);pose(m,d,ref)
+ k.set('ctrl',vec(m.key_ctrl[0]));tree.write(savepath,encoding='utf-8',xml_declaration=True);save(savepath.with_suffix('.mass.json'),parts)
+ print(savepath,m.body_mass.sum())
+if __name__=='__main__':model(D.parent/'rails'/sys.argv[1],float(sys.argv[2])if len(sys.argv)>2 else 30)

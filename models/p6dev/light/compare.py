@@ -1,0 +1,19 @@
+from pathlib import Path
+import base64,json
+H=Path(__file__).parent
+q=json.loads((H.parent/'P6D_FDM/checks/change.json').read_text())
+def g(keys):
+ return ' → '.join(f'{sum(q[k][s] for k in keys.split()):.2f}' for s in ['before_g','mass_g'])+' g'
+def url(k):return 'data:image/png;base64,'+base64.b64encode((H/(k+'.png')).read_bytes()).decode('ascii')
+items=[('头部合装','head_L head_R face lower_bill','头部四件共增加 22 个圆角窗。上喙和下喙的夹持边保留。',1),('左头壳','head_L','保留驱动安装面与前缘。前脸颊窗口较窄，给支撑路径留出材料。',5),('右头壳','head_R','保留顶部承力带，托住面板及接地前缘。两侧内部安装位置不同。',6),('前面板','face','四个安装孔与中央圆环保留，细筋沿面板上下边回接圆环。',4),('下喙','lower_bill','三处底窗，保留双横筋。夹持面还在，兜取小物件时会漏。',3),('躯壳','body_L body_R','两边各五处新窗。保留电池后托连接耳、前固定座和下沿。',2)]
+p='''<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck · 外壳前后对比</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#17393b;font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{width:min(93%,1000px);margin:auto;padding:25px 0 44px}header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px}h1{font-size:clamp(24px,4vw,36px);margin:0}small{letter-spacing:2px;font-weight:650;color:#00756f}nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}button{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #ccd9d3;padding:5px 15px;border-radius:22px}button[aria-selected=true]{color:white;background:#005e5a}article{padding:16px;background:white;border-radius:20px;border:1px solid #dce3df}section{display:none}section.active{display:block}.compare{position:relative;background:#eef2ef;height:min(60vh,62vw);border-radius:10px;overflow:hidden}.compare img{position:absolute;height:100%;width:100%;object-fit:contain;pointer-events:none;inset:0}.before{clip-path:inset(0 calc(100% - var(--x)) 0 0)}.split{position:absolute;background:#00736e;top:0;bottom:0;left:var(--x);width:2px}.tag{font-size:13px;position:absolute;padding:3px 10px;border-radius:7px;top:10px;color:white;background:#174746e0}.l{left:10px}.r{right:10px}.ctrl{display:flex;gap:12px;align-items:center;margin-top:12px}input{flex:1;min-width:10px;accent-color:#00736e;cursor:ew-resize}p{margin:10px 0 0}strong{color:#00736e;font-size:22px}footer{color:#4a6563;font-size:14px;padding-top:12px}</style>
+<main style="--x:40%"><small>MICRODUCK &nbsp; / &nbsp; SM30BL &nbsp; / &nbsp; P6D</small><header><h1>外壳开窗前后对比</h1><b>6 件 &nbsp; · &nbsp; 32 处新窗 &nbsp; · &nbsp; 减重 21.72 g</b></header>
+<nav>'''
+for i,(name,*_) in enumerate(items):p+=f'<button aria-selected="{str(i==0).lower()}" onclick="show({i})">{name}</button>'
+p+='</nav><article>'
+for i,(label,keys,hint,idx) in enumerate(items):
+ p+=f'''<section class="{'active' if i==0 else ''}"><div class="compare"><img src="{url('D'+str(idx))}" alt="{label}开窗后"><img class="before" src="{url('B'+str(idx))}" alt="{label}开窗前"><div class="split"></div><span class="tag l">原版 P6B</span><span class="tag r">开窗 P6D</span></div><p><strong>{g(keys)}</strong>　{hint}</p></section>'''
+p+='''<div class="ctrl"><button onclick="slide(0)">看新版</button><input type="range" min="0" max="100" value="40" aria-label="前后对比滑块" oninput="slide(this.value)"><button onclick="slide(100)">看原版</button></div></article><footer>拖动滑块比较同角度 CAD。净重按 PETG 切片估算，不含支撑与外沿。外观图省略内部件和螺钉。实物强度、疲劳和跌落仍待验证。</footer></main>
+<script>function slide(x){document.querySelector('main').style.setProperty('--x',x+'%');document.querySelector('input').value=x;document.querySelectorAll('.l').forEach(t=>t.hidden=x<18);document.querySelectorAll('.r').forEach(t=>t.hidden=x>82)}function show(n){document.querySelectorAll('section').forEach((t,i)=>t.classList.toggle('active',n==i));document.querySelectorAll('nav button').forEach((t,i)=>t.setAttribute('aria-selected',String(n==i)));slide(40)}</script></html>'''
+(H.parent/'P6D_Skins/compare.html').write_text(p)
