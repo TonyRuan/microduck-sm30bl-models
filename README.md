@@ -1,6 +1,6 @@
 # MicroDuck · SM30BL 模型工作区
 
-GitHub 仓库：<https://github.com/TonyRuan/microduck-sm30bl-models>（私有仓库）
+GitHub 仓库：<https://github.com/TonyRuan/microduck-sm30bl-models>（公开仓库）
 
 本目录把 MicroDuck（Pollen Robotics 开源外形的 SM30BL 十五轴改版）的多轮迭代模型、验证数据、打印包与说明集中管理。
 
@@ -70,12 +70,12 @@ GitHub 仓库：<https://github.com/TonyRuan/microduck-sm30bl-models>（私有�
 
 逐项结论与限制请以各版本 `README.md` 为准。
 
-## Git 与大型资产
+## Git LFS 与大型资产
 
-`models/` 中的大体积二进制资产（约 23 GB：STL/STEP/3MF/GLB、NPZ/NPY、ZIP、视频、图片等）**保留在工作区，但不进入普通 Git 提交**，避免仓库膨胀到不可维护。Git 跟踪文档、源码、配置以及文本型验证数据。
+`models/` 中约 23.5 GB 的二进制资产（STL/STEP/3MF/GLB、NPZ/NPY、ZIP、视频、图片、PDF 等）由 **Git LFS** 管理：Git 仓库中保存 LFS 指针，实际文件存储于 Git LFS 对象库。文档、源码与文本型验证数据由普通 Git 跟踪。
 
-- 提交规范与后续操作见 [docs/GIT_COMMIT.md](docs/GIT_COMMIT.md)。
-- 若要版本化二进制模型，建议使用 Git LFS 或独立的模型发布归档/对象存储，并在提交说明中引用校验值。
+- LFS 规则与提交规范见 [.gitattributes](.gitattributes) 与 [docs/GIT_COMMIT.md](docs/GIT_COMMIT.md)。
+- 克隆仓库时需先安装 Git LFS：`git lfs install && git clone <仓库地址>`。
 - 根级发行包校验值见 [docs/ARCHIVE_SHA256SUMS.txt](docs/ARCHIVE_SHA256SUMS.txt)。
 
 ## 许可

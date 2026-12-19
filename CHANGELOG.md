@@ -1,16 +1,17 @@
 # 变更记录
 
-本文件记录 MicroDuck 模型工作区的版本演进，以及 2026-12-20 的目录与 Git 整理。
+本文件记录 MicroDuck 模型工作区的版本演进，以及 2026-12-20 的目录整理、Git LFS 迁移与公开发布。
 
-## 工作区整理 · 2026-12-20
+## 仓库整理与 Git LFS 迁移 · 2026-12-20
 
 - 新建 `models/` 收纳原有全部模型、源码、验证数据、发行 ZIP 与说明；保留兄弟目录相对位置，原 README 与脚本相对链接不受影响。
 - 原根 `README.md` 保留为 `models/README.md`；根目录新增总入口 `README.md`。
 - 新增 `docs/VERSIONS.md`（版本时间线与各阶段结论）、`docs/MODELS.md`（`models/` 逐项索引）、`docs/INVENTORY.csv`（顶层统计）、`docs/ARCHIVE_SHA256SUMS.txt`（根级发行包校验值）。
-- 新增 `docs/GIT_COMMIT.md`（提交规范与大型资产策略）与 `docs/COMMIT_LOG.md`（实际提交记录）。
-- 新增 `.gitignore` 与 `.gitattributes`：Git 跟踪文本说明、源码与文本数据；约 23 GB 二进制模型/媒体文件保留在工作区但不进入普通 Git。
+- 新增 `docs/GIT_COMMIT.md`（提交规范与 Git LFS 策略）与 `docs/COMMIT_LOG.md`（实际提交记录）。
 - 清理 8 个 `.DS_Store` 文件；移除原根目录空占位目录 `MicroDuck_P2/`（P2 实际内容在 `models/p2study/MicroDuck_P2/`）。
 - 清理 `.git` 中 15 GB 的 Codex 临时 checkpoint 悬空对象，建立干净提交历史。
+- 配置 Git LFS 跟踪约 23.5 GB 二进制资产（STL/STEP/3MF/GLB、NPZ/NPY、ZIP、视频、图片等）；`.gitignore` 仅保留系统/缓存/日志等可再生产物。
+- 仓库设为公开：<https://github.com/TonyRuan/microduck-sm30bl-models>。
 
 ## 模型迭代历史（按原工作区记录）
 
