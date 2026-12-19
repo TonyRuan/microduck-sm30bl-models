@@ -1,0 +1,298 @@
+{
+  "target": "1.80x MicroDuck SM30BL, delivered predecessor; neutral height 476 mm.",
+  "method": "Calls the same compact_small/tools/one_foot.py run() implementation independently on both predecessor support sides. Three differential-evolution seeds, 12000 targeted weight-shift proposals per side, collision-filtered planted-start beam search, shared criteria for contact, ground, both rated motor torques and 1.9 mm support/swing. Uses prior meshes, mass model, neutral electronics 250 g at [-62.8,0,163.15] mm and planted start 7.5 degrees. Finite static posture search, no gait or dynamic test.",
+  "input_sha256": {
+    "compact_small/tools/one_foot.py": "fe5d455863ec7ac240e3d96f08286d5c3e82a71a683ebf9f4e21a7a60513936a",
+    "compact_small/reference/benchmark_previous_support.py": "c708299f007db3fa451bb42c3ad008081b2cbe05f32c6f03f863a5f0f44b8737",
+    "compact/tools/gravity.py": "70fb207a62b0152b1350e3c63bd18df64405c69c3b3ccb76e3e43997d6beca58",
+    "compact/frame/verify.py": "37073bcbb4b38e535e088db24f04ab728dfe33cf867a22a3c5e96105539f126a",
+    "compact/outputs/assembly/parts.json": "6be7509f0b00cb089c1377583c60d32851ccf13376bc79c3f3cbb7b284d78a65",
+    "compact/outputs/frame/placement.json": "dd454012b286796b7d849621dfd32e088b11f2acc85cb265d7d0b57ce7ce65b6",
+    "compact/outputs/frame/motion-check.json": "6403ca14a25893414c14d56662061951f82260574ea37967db39ba8318a827d4",
+    "compact/outputs/validation/stance.json": "42e44e9ab3aad70ebc3ccda3588f1da0aeac8fd6b3a0a3ebeb7bc7259f6ea6bc"
+  },
+  "sides": {
+    "left": {
+      "candidate": {
+        "q_deg": {
+          "left_hip_yaw": -21.0,
+          "left_hip_roll": 21.0,
+          "left_hip_pitch": 3.07138,
+          "left_knee": 17.15856,
+          "left_ankle": 16.49071,
+          "neck_pitch": 5.69784,
+          "head_pitch": -31.13222,
+          "head_yaw": 3.27711,
+          "head_roll": -0.19962,
+          "mouth": 0.0,
+          "right_hip_yaw": 21.0,
+          "right_hip_roll": -6.31839,
+          "right_hip_pitch": -8.73038,
+          "right_knee": 40.22394,
+          "right_ankle": -8.52971
+        },
+        "geometry_hits": [],
+        "floor_min_mm": -0.0057,
+        "by_servo": {
+          "A2": {
+            "mass_kg": 3.32533,
+            "com_mm": [
+              -53.8392,
+              45.4554,
+              230.116
+            ],
+            "sole_margin_mm": -10.886,
+            "swing_min_z_mm": 17.0998,
+            "joint_Nm": {
+              "left_hip_yaw": 0.39518,
+              "left_hip_roll": -0.10917,
+              "left_hip_pitch": -1.17448,
+              "left_knee": -0.68308,
+              "left_ankle": 0.02856,
+              "neck_pitch": -0.6161,
+              "head_pitch": 0.37711,
+              "head_yaw": -0.10642,
+              "head_roll": -0.06195,
+              "mouth": -0.05627,
+              "right_hip_yaw": -0.18938,
+              "right_hip_roll": -0.38513,
+              "right_hip_pitch": -0.30794,
+              "right_knee": 0.08757,
+              "right_ankle": -0.01052
+            },
+            "max_rated_fraction": 1.1976
+          },
+          "A1_limited": {
+            "mass_kg": 3.23533,
+            "com_mm": [
+              -53.856,
+              45.6127,
+              230.4571
+            ],
+            "sole_margin_mm": -10.7286,
+            "swing_min_z_mm": 17.0998,
+            "joint_Nm": {
+              "left_hip_yaw": 0.38495,
+              "left_hip_roll": -0.11299,
+              "left_hip_pitch": -1.14482,
+              "left_knee": -0.66372,
+              "left_ankle": 0.02704,
+              "neck_pitch": -0.59959,
+              "head_pitch": 0.36609,
+              "head_yaw": -0.10585,
+              "head_roll": -0.06028,
+              "mouth": -0.05627,
+              "right_hip_yaw": -0.18368,
+              "right_hip_roll": -0.37328,
+              "right_hip_pitch": -0.29893,
+              "right_knee": 0.08564,
+              "right_ankle": -0.01052
+            },
+            "max_rated_fraction": 1.4592
+          }
+        },
+        "passes": false
+      },
+      "candidate_count": 121,
+      "search_bounds_degrees": {
+        "left_hip_yaw": [
+          -21,
+          19
+        ],
+        "left_hip_roll": [
+          -12,
+          21
+        ],
+        "left_hip_pitch": [
+          -53,
+          75
+        ],
+        "left_knee": [
+          -75,
+          49
+        ],
+        "left_ankle": [
+          -54,
+          73
+        ],
+        "neck_pitch": [
+          -17,
+          16
+        ],
+        "head_pitch": [
+          -45,
+          45
+        ],
+        "head_yaw": [
+          -9,
+          7
+        ],
+        "head_roll": [
+          -7,
+          10
+        ],
+        "right_hip_yaw": [
+          -19,
+          21
+        ],
+        "right_hip_roll": [
+          -12,
+          8
+        ],
+        "right_hip_pitch": [
+          -75,
+          53
+        ],
+        "right_knee": [
+          -49,
+          75
+        ],
+        "right_ankle": [
+          -73,
+          54
+        ]
+      }
+    },
+    "right": {
+      "candidate": {
+        "q_deg": {
+          "left_hip_yaw": -21.0,
+          "left_hip_roll": -12.0,
+          "left_hip_pitch": -13.00557,
+          "left_knee": -16.34638,
+          "left_ankle": 32.83622,
+          "neck_pitch": -16.83688,
+          "head_pitch": 22.74657,
+          "head_yaw": -9.0,
+          "head_roll": -7.0,
+          "mouth": 0.0,
+          "right_hip_yaw": -19.0,
+          "right_hip_roll": -12.0,
+          "right_hip_pitch": -31.87806,
+          "right_knee": -3.71376,
+          "right_ankle": -14.23594
+        },
+        "geometry_hits": [],
+        "floor_min_mm": -0.0053,
+        "by_servo": {
+          "A2": {
+            "mass_kg": 3.32533,
+            "com_mm": [
+              -47.8813,
+              -28.7861,
+              232.0238
+            ],
+            "sole_margin_mm": -27.583,
+            "swing_min_z_mm": 8.4511,
+            "joint_Nm": {
+              "left_hip_yaw": 0.20175,
+              "left_hip_roll": 0.24516,
+              "left_hip_pitch": -0.08019,
+              "left_knee": 0.11068,
+              "left_ankle": -0.01097,
+              "neck_pitch": -0.21868,
+              "head_pitch": -0.10695,
+              "head_yaw": 0.04175,
+              "head_roll": -0.01605,
+              "mouth": -0.05295,
+              "right_hip_yaw": -0.4426,
+              "right_hip_roll": -0.32073,
+              "right_hip_pitch": 0.81268,
+              "right_knee": 0.78976,
+              "right_ankle": -0.22285
+            },
+            "max_rated_fraction": 0.8287
+          },
+          "A1_limited": {
+            "mass_kg": 3.23533,
+            "com_mm": [
+              -47.8517,
+              -28.9023,
+              232.2039
+            ],
+            "sole_margin_mm": -27.467,
+            "swing_min_z_mm": 8.4511,
+            "joint_Nm": {
+              "left_hip_yaw": 0.19495,
+              "left_hip_roll": 0.2372,
+              "left_hip_pitch": -0.07896,
+              "left_knee": 0.10823,
+              "left_ankle": -0.01097,
+              "neck_pitch": -0.20828,
+              "head_pitch": -0.10988,
+              "head_yaw": 0.04291,
+              "head_roll": -0.01425,
+              "mouth": -0.05295,
+              "right_hip_yaw": -0.42709,
+              "right_hip_roll": -0.308,
+              "right_hip_pitch": 0.79123,
+              "right_knee": 0.76899,
+              "right_ankle": -0.21755
+            },
+            "max_rated_fraction": 1.0085
+          }
+        },
+        "passes": false
+      },
+      "candidate_count": 121,
+      "search_bounds_degrees": {
+        "left_hip_yaw": [
+          -21,
+          19
+        ],
+        "left_hip_roll": [
+          -12,
+          21
+        ],
+        "left_hip_pitch": [
+          -53,
+          75
+        ],
+        "left_knee": [
+          -75,
+          49
+        ],
+        "left_ankle": [
+          -54,
+          73
+        ],
+        "neck_pitch": [
+          -17,
+          16
+        ],
+        "head_pitch": [
+          -45,
+          45
+        ],
+        "head_yaw": [
+          -9,
+          7
+        ],
+        "head_roll": [
+          -7,
+          10
+        ],
+        "right_hip_yaw": [
+          -19,
+          21
+        ],
+        "right_hip_roll": [
+          -12,
+          8
+        ],
+        "right_hip_pitch": [
+          -75,
+          53
+        ],
+        "right_knee": [
+          -49,
+          75
+        ],
+        "right_ankle": [
+          -73,
+          54
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "engine": "CuraEngine 5.11.0-alpha.0, @mosaicslicer/curaengine 0.0.3",
+  "definition_tags": [
+    "5.8.1",
+    "5.11.0"
+  ],
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 5,
+    "material_diameter": 1.75,
+    "infill_line_distance": 1.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10
+  },
+  "category": "thigh",
+  "recoveries": [],
+  "parts": [
+    {
+      "name": "left_thigh",
+      "sha256": "ed2c9746c079d5bf0f14af3094618f75ee93551a6e754674bee9cbdd1c89fed7",
+      "layers": 233,
+      "g1_moves_with_e": 112664,
+      "bounds_xy": [
+        [
+          54.731,
+          66.68
+        ],
+        [
+          165.27,
+          153.291
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 220
+    },
+    {
+      "name": "right_thigh",
+      "sha256": "95c3a99a29b69661f45133a3053bcdec40eb9320913d0ee57b1c2372655b5abe",
+      "layers": 233,
+      "g1_moves_with_e": 110646,
+      "bounds_xy": [
+        [
+          54.731,
+          66.68
+        ],
+        [
+          165.225,
+          153.283
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 220
+    }
+  ]
+}

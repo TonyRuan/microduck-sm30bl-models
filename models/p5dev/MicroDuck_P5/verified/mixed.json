@@ -1,0 +1,6617 @@
+[
+ {
+  "case": "back",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.709,
+  "roll": -0.224,
+  "g": 236,
+  "mu": 0.7273,
+  "ratio": 0.9573,
+  "wait": 2.0,
+  "lag": 2,
+  "tag": "back0_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5633.133844147638,
+     "over": 0.4349525160233178,
+     "head": 250.54645726213855,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 156.81428066921163,
+     "over": 0.24057785463931888,
+     "head": 98.31283782054048,
+     "key": "predict_back1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 156.81428066921163,
+    "over": 0.24057785463931888,
+    "head": 98.31283782054048,
+    "key": "predict_back1"
+   },
+   "seconds": 16.532835375051945
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9922146505070873,
+    -1.0310666261875018e-05,
+    -0.12453950061240615
+   ],
+   "height": 0.11450085603180611,
+   "omega": [
+    -1.594436682585187e-09,
+    1.1626342149942164e-07,
+    -1.9390363114156702e-08
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 100,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1925,
+   "neck_ms": 1925,
+   "work_J": 0.22529589704972344,
+   "neck_work_J": 0.10938521028157025,
+   "stop_Nm": 0.600573798975912,
+   "stop_ms": 1934,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 110.96635632144856,
+   "peak5_head": 95.51211038206134,
+   "max_deg": 0.12175805815839255,
+   "axis": "neck_pitch",
+   "max_speed": 3.5870657398674974,
+   "drive_speed": 2.4852673443236726,
+   "nonmouth_max": 0.12175805815839255,
+   "max_head": 225.2650213417914,
+   "rms_torque": 0.927940384262948,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1925,
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 8228,
+   "neck_ms": 7322,
+   "work_J": 17.958147588790833,
+   "neck_work_J": 1.3269393567718581,
+   "stop_Nm": 3.843483446208665,
+   "stop_ms": 7024,
+   "stop_axis": "right_hip_pitch",
+   "peak5_ground": 509.3811987846635,
+   "peak5_head": 497.0944657525424,
+   "max_deg": 0.5857965383994052,
+   "axis": "right_hip_pitch",
+   "max_speed": 15.888214267086402,
+   "drive_speed": 11.05290787463214,
+   "nonmouth_max": 0.5857965383994052,
+   "max_head": 1087.5470122083188,
+   "rms_torque": 0.8896514201100881,
+   "motor_ms": [
+    100,
+    12,
+    1429,
+    697,
+    704,
+    7322,
+    875,
+    2,
+    0,
+    0,
+    101,
+    36,
+    1398,
+    741,
+    659
+   ]
+  },
+  "elapsed": 10.5,
+  "walk_m": null
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.709,
+  "roll": -0.224,
+  "g": 236,
+  "mu": 0.7273,
+  "ratio": 0.9573,
+  "wait": 2.0,
+  "lag": 2,
+  "tag": "back0_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5626.550593271582,
+     "over": 0.6025619454086455,
+     "head": 218.02360908709605,
+     "key": "fixed"
+    },
+    {
+     "stable": false,
+     "score": 5621.341461952405,
+     "over": 0.6583767562814559,
+     "head": 296.59701680462973,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": false,
+    "score": 5621.341461952405,
+    "over": 0.6583767562814559,
+    "head": 296.59701680462973,
+    "key": "predict_back0"
+   },
+   "seconds": 16.34203812479973
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9922146505070873,
+    -1.0310666261875018e-05,
+    -0.12453950061240615
+   ],
+   "height": 0.11450085603180611,
+   "omega": [
+    -1.594436682585187e-09,
+    1.1626342149942164e-07,
+    -1.9390363114156702e-08
+   ]
+  },
+  "branch": null,
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": null,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1925,
+   "neck_ms": 1925,
+   "work_J": 0.22529589704972344,
+   "neck_work_J": 0.10938521028157025,
+   "stop_Nm": 0.600573798975912,
+   "stop_ms": 1934,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 110.96635632144856,
+   "peak5_head": 95.51211038206134,
+   "max_deg": 0.12175805815839255,
+   "axis": "neck_pitch",
+   "max_speed": 3.5870657398674974,
+   "drive_speed": 2.4852673443236726,
+   "nonmouth_max": 0.12175805815839255,
+   "max_head": 225.2650213417914,
+   "rms_torque": 0.927940384262948,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1925,
+    85,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 8500,
+   "neck_ms": 8500,
+   "work_J": 4.870739960918338e-07,
+   "neck_work_J": 3.984337981023495e-09,
+   "stop_Nm": 0.06257736059364356,
+   "stop_ms": 8500,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 33.28875236538477,
+   "peak5_head": 0.0,
+   "max_deg": 0.015971762375622166,
+   "axis": "mouth",
+   "max_speed": 1.3386666365316749e-05,
+   "drive_speed": 0.0,
+   "nonmouth_max": 0.012177168485180872,
+   "max_head": 0.0,
+   "rms_torque": 0.9387906045000384,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8500,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "elapsed": 10.5,
+  "walk_m": null
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.035,
+  "roll": 0.227,
+  "g": 236,
+  "mu": 0.7534,
+  "ratio": 0.9803,
+  "wait": 2.14,
+  "lag": 3,
+  "tag": "back1_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5612.220394824144,
+     "over": 0.5235528274861888,
+     "head": 503.8020826583089,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 185.7939639108053,
+     "over": 0.4199619209631034,
+     "head": 96.26359346446765,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 185.7939639108053,
+    "over": 0.4199619209631034,
+    "head": 96.26359346446765,
+    "key": "predict_back0"
+   },
+   "seconds": 9.036035292316228
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9874701234944833,
+    -1.5870363719351806e-05,
+    -0.15780606754470283
+   ],
+   "height": 0.11468044420936696,
+   "omega": [
+    -6.741007349980594e-05,
+    -0.00011221702761905669,
+    1.0783311448113432e-05
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 107,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 2072,
+   "neck_ms": 2072,
+   "work_J": 0.2782810055520266,
+   "neck_work_J": 0.14481272754141258,
+   "stop_Nm": 2.379425170031668,
+   "stop_ms": 2096,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 111.1022801946207,
+   "peak5_head": 36.793681813182666,
+   "max_deg": 0.4828486493594102,
+   "axis": "neck_pitch",
+   "max_speed": 3.1793062967267076,
+   "drive_speed": 2.3332593868427156,
+   "nonmouth_max": 0.4828486493594102,
+   "max_head": 72.06295194319853,
+   "rms_torque": 0.9517792048902755,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2072,
+    75,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 2013,
+   "neck_ms": 1073,
+   "work_J": 17.43499606156046,
+   "neck_work_J": 1.2806478217851258,
+   "stop_Nm": 3.2300701948693473,
+   "stop_ms": 6977,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 511.1165096670613,
+   "peak5_head": 246.6184166760049,
+   "max_deg": 0.45665185804623354,
+   "axis": "neck_pitch",
+   "max_speed": 11.64852969231606,
+   "drive_speed": 7.643872541778506,
+   "nonmouth_max": 0.45665185804623354,
+   "max_head": 583.4976675972126,
+   "rms_torque": 0.8913021647668301,
+   "motor_ms": [
+    42,
+    16,
+    1501,
+    538,
+    566,
+    1073,
+    901,
+    0,
+    0,
+    0,
+    54,
+    25,
+    1514,
+    529,
+    538
+   ]
+  },
+  "elapsed": 10.64,
+  "walk_m": null
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.035,
+  "roll": 0.227,
+  "g": 236,
+  "mu": 0.7534,
+  "ratio": 0.9803,
+  "wait": 2.14,
+  "lag": 3,
+  "tag": "back1_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5634.686783713163,
+     "over": 0.46567873709986013,
+     "head": 300.3076093128373,
+     "key": "fixed"
+    },
+    {
+     "stable": false,
+     "score": 5683.5074232483685,
+     "over": 0.3334848186489514,
+     "head": 291.8813251613734,
+     "key": "predict_back0"
+    },
+    {
+     "stable": false,
+     "score": 5627.283532652615,
+     "over": 0.37283361821630456,
+     "head": 296.80552749881696,
+     "key": "predict_back1"
+    }
+   ],
+   "best": {
+    "stable": false,
+    "score": 5627.283532652615,
+    "over": 0.37283361821630456,
+    "head": 296.80552749881696,
+    "key": "predict_back1"
+   },
+   "seconds": 17.37515191733837
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9874701234944833,
+    -1.5870363719351806e-05,
+    -0.15780606754470283
+   ],
+   "height": 0.11468044420936696,
+   "omega": [
+    -6.741007349980594e-05,
+    -0.00011221702761905669,
+    1.0783311448113432e-05
+   ]
+  },
+  "branch": null,
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": null,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 2072,
+   "neck_ms": 2072,
+   "work_J": 0.2782810055520266,
+   "neck_work_J": 0.14481272754141258,
+   "stop_Nm": 2.379425170031668,
+   "stop_ms": 2096,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 111.1022801946207,
+   "peak5_head": 36.793681813182666,
+   "max_deg": 0.4828486493594102,
+   "axis": "neck_pitch",
+   "max_speed": 3.1793062967267076,
+   "drive_speed": 2.3332593868427156,
+   "nonmouth_max": 0.4828486493594102,
+   "max_head": 72.06295194319853,
+   "rms_torque": 0.9517792048902755,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2072,
+    75,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 8500,
+   "neck_ms": 8500,
+   "work_J": 0.0015272333855319094,
+   "neck_work_J": 0.001524964257804661,
+   "stop_Nm": 0.02122357906295442,
+   "stop_ms": 8500,
+   "stop_axis": "mouth",
+   "peak5_ground": 33.288755535410516,
+   "peak5_head": 0.9364633366186011,
+   "max_deg": 0.016004088802448493,
+   "axis": "mouth",
+   "max_speed": 0.0001949995780772775,
+   "drive_speed": 0.0,
+   "nonmouth_max": 0.0,
+   "max_head": 0.9364709804346321,
+   "rms_torque": 0.9613458995000498,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8500,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "elapsed": 10.64,
+  "walk_m": null
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.905,
+  "roll": 0.59,
+  "g": 239,
+  "mu": 0.8366,
+  "ratio": 0.9934,
+  "wait": 1.94,
+  "lag": 2,
+  "tag": "back2_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5569.0460297142545,
+     "over": 0.6092706644362456,
+     "head": 404.5220141018294,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": false,
+    "score": 5569.0460297142545,
+    "over": 0.6092706644362456,
+    "head": 404.5220141018294,
+    "key": "fixed"
+   },
+   "seconds": 14.71303049987182
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9865396795091742,
+    -1.6314224034924855e-05,
+    -0.1635220489346325
+   ],
+   "height": 0.11469833099581199,
+   "omega": [
+    -4.6557883288037135e-05,
+    -0.00015542212028889154,
+    7.73178772963941e-06
+   ]
+  },
+  "branch": null,
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": null,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1862,
+   "neck_ms": 1862,
+   "work_J": 0.2254920595357447,
+   "neck_work_J": 0.12663051412347165,
+   "stop_Nm": 0.3448688441637654,
+   "stop_ms": 1894,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 110.68065348602813,
+   "peak5_head": 85.71047512899797,
+   "max_deg": 0.06933619440729295,
+   "axis": "neck_pitch",
+   "max_speed": 3.105650318879456,
+   "drive_speed": 2.2110708626845113,
+   "nonmouth_max": 0.06933619440729295,
+   "max_head": 200.75026570613932,
+   "rms_torque": 0.961805309500637,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1862,
+    39,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 8500,
+   "neck_ms": 8500,
+   "work_J": 0.0024687439085965437,
+   "neck_work_J": 0.0024604239215103305,
+   "stop_Nm": 0.021205531376187005,
+   "stop_ms": 8500,
+   "stop_axis": "mouth",
+   "peak5_ground": 33.318183051934504,
+   "peak5_head": 1.1175159095400222,
+   "max_deg": 0.015992808397927633,
+   "axis": "mouth",
+   "max_speed": 0.00031074074275764526,
+   "drive_speed": 0.0,
+   "nonmouth_max": 0.0,
+   "max_head": 1.1175278123373578,
+   "rms_torque": 0.974192610999949,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8500,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "elapsed": 10.44,
+  "walk_m": null
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.905,
+  "roll": 0.59,
+  "g": 239,
+  "mu": 0.8366,
+  "ratio": 0.9934,
+  "wait": 1.94,
+  "lag": 2,
+  "tag": "back2_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5592.815386524406,
+     "over": 0.424920580702583,
+     "head": 492.6140519298736,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 160.15390776454302,
+     "over": 0.3397726481319505,
+     "head": 95.57787320379393,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 160.15390776454302,
+    "over": 0.3397726481319505,
+    "head": 95.57787320379393,
+    "key": "predict_back0"
+   },
+   "seconds": 8.923061375040561
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9865396795091742,
+    -1.6314224034924855e-05,
+    -0.1635220489346325
+   ],
+   "height": 0.11469833099581199,
+   "omega": [
+    -4.6557883288037135e-05,
+    -0.00015542212028889154,
+    7.73178772963941e-06
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 2.16,
+  "rise_start": 97,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1862,
+   "neck_ms": 1862,
+   "work_J": 0.2254920595357447,
+   "neck_work_J": 0.12663051412347165,
+   "stop_Nm": 0.3448688441637654,
+   "stop_ms": 1894,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 110.68065348602813,
+   "peak5_head": 85.71047512899797,
+   "max_deg": 0.06933619440729295,
+   "axis": "neck_pitch",
+   "max_speed": 3.105650318879456,
+   "drive_speed": 2.2110708626845113,
+   "nonmouth_max": 0.06933619440729295,
+   "max_head": 200.75026570613932,
+   "rms_torque": 0.961805309500637,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1862,
+    39,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 1823,
+   "neck_ms": 1013,
+   "work_J": 17.569566021759762,
+   "neck_work_J": 1.2580371275993862,
+   "stop_Nm": 3.4533002417469048,
+   "stop_ms": 530,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 160.2060427025581,
+   "peak5_head": 95.57787320379393,
+   "max_deg": 0.3397726481319505,
+   "axis": "right_hip_pitch",
+   "max_speed": 9.61397509139513,
+   "drive_speed": 7.642006169400397,
+   "nonmouth_max": 0.3397726481319505,
+   "max_head": 194.43647020467236,
+   "rms_torque": 0.44326028964302194,
+   "motor_ms": [
+    83,
+    7,
+    1348,
+    583,
+    662,
+    1013,
+    836,
+    0,
+    0,
+    0,
+    80,
+    15,
+    1367,
+    579,
+    595
+   ]
+  },
+  "elapsed": 10.44,
+  "walk_m": null
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.286,
+  "roll": 0.332,
+  "g": 236,
+  "mu": 0.8356,
+  "ratio": 0.9967,
+  "wait": 2.02,
+  "lag": 3,
+  "tag": "fb0_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5617.810096420824,
+     "over": 0.47204692322550523,
+     "head": 527.1390738875289,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": false,
+    "score": 5617.810096420824,
+    "over": 0.47204692322550523,
+    "head": 527.1390738875289,
+    "key": "fixed"
+   },
+   "seconds": 15.917711125221103
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9791129816485988,
+    -1.95210874873418e-05,
+    -0.2033169171173832
+   ],
+   "height": 0.11471589110770886,
+   "omega": [
+    0.00017948045634965566,
+    -0.0005228829196007038,
+    -3.721825876007745e-05
+   ]
+  },
+  "branch": null,
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": null,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1576,
+   "neck_ms": 1360,
+   "work_J": 1.4557667074819793,
+   "neck_work_J": 0.5302592969991556,
+   "stop_Nm": 3.4550217825700473,
+   "stop_ms": 1655,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 398.3951862083762,
+   "peak5_head": 270.904440267539,
+   "max_deg": 0.5112454128564193,
+   "axis": "neck_pitch",
+   "max_speed": 12.961425896310693,
+   "drive_speed": 7.389120536801197,
+   "nonmouth_max": 0.5112454128564193,
+   "max_head": 664.5118440311913,
+   "rms_torque": 0.8413454195036112,
+   "motor_ms": [
+    7,
+    0,
+    34,
+    0,
+    0,
+    1360,
+    456,
+    0,
+    0,
+    0,
+    10,
+    0,
+    11,
+    0,
+    4
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 8500,
+   "neck_ms": 8500,
+   "work_J": 0.00624319478982615,
+   "neck_work_J": 0.006146671699900605,
+   "stop_Nm": 0.020885979245685332,
+   "stop_ms": 8500,
+   "stop_axis": "mouth",
+   "peak5_ground": 33.288751909607285,
+   "peak5_head": 2.283438079265413,
+   "max_deg": 0.01579191753559514,
+   "axis": "mouth",
+   "max_speed": 0.0010414314049910609,
+   "drive_speed": 0.0,
+   "nonmouth_max": 0.0,
+   "max_head": 2.283462736872195,
+   "rms_torque": 0.977428805500069,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8500,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "elapsed": 10.52,
+  "walk_m": null
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.286,
+  "roll": 0.332,
+  "g": 236,
+  "mu": 0.8356,
+  "ratio": 0.9967,
+  "wait": 2.02,
+  "lag": 3,
+  "tag": "fb0_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": true,
+     "score": 160.64665723861714,
+     "over": 0.17950060967809658,
+     "head": 111.76304049137475,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 160.64665723861714,
+    "over": 0.17950060967809658,
+    "head": 111.76304049137475,
+    "key": "fixed"
+   },
+   "seconds": 1.1521805836819112
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9791129816485988,
+    -1.95210874873418e-05,
+    -0.2033169171173832
+   ],
+   "height": 0.11471589110770886,
+   "omega": [
+    0.00017948045634965566,
+    -0.0005228829196007038,
+    -3.721825876007745e-05
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 2.04,
+  "rise_start": 101,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1576,
+   "neck_ms": 1360,
+   "work_J": 1.4557667074819793,
+   "neck_work_J": 0.5302592969991556,
+   "stop_Nm": 3.4550217825700473,
+   "stop_ms": 1655,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 398.3951862083762,
+   "peak5_head": 270.904440267539,
+   "max_deg": 0.5112454128564193,
+   "axis": "neck_pitch",
+   "max_speed": 12.961425896310693,
+   "drive_speed": 7.389120536801197,
+   "nonmouth_max": 0.5112454128564193,
+   "max_head": 664.5118440311913,
+   "rms_torque": 0.8413454195036112,
+   "motor_ms": [
+    7,
+    0,
+    34,
+    0,
+    0,
+    1360,
+    456,
+    0,
+    0,
+    0,
+    10,
+    0,
+    11,
+    0,
+    4
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 1793,
+   "neck_ms": 1012,
+   "work_J": 17.3284574703714,
+   "neck_work_J": 1.211959593398433,
+   "stop_Nm": 2.839140008350127,
+   "stop_ms": 381,
+   "stop_axis": "right_hip_pitch",
+   "peak5_ground": 131.81193273345426,
+   "peak5_head": 111.76304049137475,
+   "max_deg": 0.17950060967809658,
+   "axis": "neck_pitch",
+   "max_speed": 9.526247779779773,
+   "drive_speed": 7.643938614038446,
+   "nonmouth_max": 0.17950060967809658,
+   "max_head": 223.44682194999126,
+   "rms_torque": 0.442032480593279,
+   "motor_ms": [
+    80,
+    6,
+    1346,
+    585,
+    605,
+    1012,
+    818,
+    0,
+    0,
+    0,
+    80,
+    19,
+    1354,
+    573,
+    578
+   ]
+  },
+  "elapsed": 10.52,
+  "walk_m": null
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.896,
+  "roll": 0.608,
+  "g": 230,
+  "mu": 0.7767,
+  "ratio": 0.9692,
+  "wait": 2.1,
+  "lag": 4,
+  "tag": "fb1_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5627.721369038686,
+     "over": 0.46543463958156533,
+     "head": 287.8523260222831,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 159.16536315119836,
+     "over": 0.26227875597199335,
+     "head": 94.8990460127167,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 159.16536315119836,
+    "over": 0.26227875597199335,
+    "head": 94.8990460127167,
+    "key": "predict_back0"
+   },
+   "seconds": 9.085842750035226
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9849261426966389,
+    -1.718765573306691e-05,
+    -0.17297541194430877
+   ],
+   "height": 0.11471948627358133,
+   "omega": [
+    -0.00020665186168813046,
+    0.0002561525387636842,
+    3.6284932151999334e-05
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 105,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1654,
+   "neck_ms": 1421,
+   "work_J": 1.4082114172160356,
+   "neck_work_J": 0.4966703195567383,
+   "stop_Nm": 4.3024741046827835,
+   "stop_ms": 1687,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 380.2987052641731,
+   "peak5_head": 281.9833192724308,
+   "max_deg": 0.6985382339976024,
+   "axis": "neck_pitch",
+   "max_speed": 13.64161262950193,
+   "drive_speed": 7.599286657738755,
+   "nonmouth_max": 0.6985382339976024,
+   "max_head": 712.0079049230185,
+   "rms_torque": 0.8214585828520815,
+   "motor_ms": [
+    5,
+    0,
+    35,
+    0,
+    0,
+    1421,
+    486,
+    0,
+    0,
+    0,
+    11,
+    0,
+    16,
+    0,
+    8
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 2407,
+   "neck_ms": 1417,
+   "work_J": 18.557760481889307,
+   "neck_work_J": 1.541985594729099,
+   "stop_Nm": 3.5530249792498205,
+   "stop_ms": 5669,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 436.8209860800165,
+   "peak5_head": 298.6633148323399,
+   "max_deg": 0.5006815834687387,
+   "axis": "right_hip_pitch",
+   "max_speed": 14.637061751941307,
+   "drive_speed": 7.638411116766127,
+   "nonmouth_max": 0.5006815834687387,
+   "max_head": 770.6371632460674,
+   "rms_torque": 0.6447519679931968,
+   "motor_ms": [
+    94,
+    28,
+    1404,
+    544,
+    655,
+    1417,
+    1259,
+    0,
+    0,
+    0,
+    93,
+    32,
+    1399,
+    558,
+    600
+   ]
+  },
+  "elapsed": 10.6,
+  "walk_m": null
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.896,
+  "roll": 0.608,
+  "g": 230,
+  "mu": 0.7767,
+  "ratio": 0.9692,
+  "wait": 2.1,
+  "lag": 4,
+  "tag": "fb1_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5591.712405704897,
+     "over": 0.3954688633587887,
+     "head": 251.27029582763743,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 172.05592782430256,
+     "over": 0.4970903103890355,
+     "head": 92.19761276539614,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 172.05592782430256,
+    "over": 0.4970903103890355,
+    "head": 92.19761276539614,
+    "key": "predict_back0"
+   },
+   "seconds": 8.881705374922603
+  },
+  "route": [
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.9849261426966389,
+    -1.718765573306691e-05,
+    -0.17297541194430877
+   ],
+   "height": 0.11471948627358133,
+   "omega": [
+    -0.00020665186168813046,
+    0.0002561525387636842,
+    3.6284932151999334e-05
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 2.4,
+  "rise_start": 105,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1654,
+   "neck_ms": 1421,
+   "work_J": 1.4082114172160356,
+   "neck_work_J": 0.4966703195567383,
+   "stop_Nm": 4.3024741046827835,
+   "stop_ms": 1687,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 380.2987052641731,
+   "peak5_head": 281.9833192724308,
+   "max_deg": 0.6985382339976024,
+   "axis": "neck_pitch",
+   "max_speed": 13.64161262950193,
+   "drive_speed": 7.599286657738755,
+   "nonmouth_max": 0.6985382339976024,
+   "max_head": 712.0079049230185,
+   "rms_torque": 0.8214585828520815,
+   "motor_ms": [
+    5,
+    0,
+    35,
+    0,
+    0,
+    1421,
+    486,
+    0,
+    0,
+    0,
+    11,
+    0,
+    16,
+    0,
+    8
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 1908,
+   "neck_ms": 1116,
+   "work_J": 17.587688773443848,
+   "neck_work_J": 1.2529234830669942,
+   "stop_Nm": 3.714339614182692,
+   "stop_ms": 488,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 140.3257753518481,
+   "peak5_head": 92.19761276539614,
+   "max_deg": 0.4970903103890355,
+   "axis": "left_hip_pitch",
+   "max_speed": 9.48044145883795,
+   "drive_speed": 7.643719351582184,
+   "nonmouth_max": 0.4970903103890355,
+   "max_head": 207.71008498573542,
+   "rms_torque": 0.4437125225265362,
+   "motor_ms": [
+    80,
+    9,
+    1391,
+    626,
+    572,
+    1116,
+    823,
+    0,
+    0,
+    0,
+    78,
+    31,
+    1384,
+    655,
+    569
+   ]
+  },
+  "elapsed": 10.6,
+  "walk_m": null
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.191,
+  "roll": 0.096,
+  "g": 231,
+  "mu": 0.7791,
+  "ratio": 0.9502,
+  "wait": 1.92,
+  "lag": 3,
+  "tag": "fb2_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5559.585383268168,
+     "over": 0.3560661868422009,
+     "head": 232.49842431355393,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 158.8850067574505,
+     "over": 0.24707727763461704,
+     "head": 93.36946685427131,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 158.8850067574505,
+    "over": 0.24707727763461704,
+    "head": 93.36946685427131,
+    "key": "predict_back0"
+   },
+   "seconds": 9.208062583580613
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7123159337548548,
+    -0.6289500923815124,
+    -0.3114928439181808
+   ],
+   "height": 0.10368610365634348,
+   "omega": [
+    -5.91649940039658e-05,
+    -0.0005571095243665623,
+    0.0025831453481277625
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 221,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 636,
+   "neck_ms": 369,
+   "work_J": 1.3471430189658844,
+   "neck_work_J": 0.4459730493616122,
+   "stop_Nm": 3.503702202294693,
+   "stop_ms": 1550,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 397.24944442523207,
+   "peak5_head": 286.574179029027,
+   "max_deg": 0.5342720850952937,
+   "axis": "neck_pitch",
+   "max_speed": 13.997603183836024,
+   "drive_speed": 7.360361937340615,
+   "nonmouth_max": 0.5342720850952937,
+   "max_head": 749.9670351979302,
+   "rms_torque": 0.6004904879896398,
+   "motor_ms": [
+    9,
+    0,
+    19,
+    0,
+    2,
+    369,
+    435,
+    0,
+    0,
+    0,
+    12,
+    0,
+    8,
+    0,
+    3
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 7875,
+   "neck_ms": 6426,
+   "work_J": 19.465907381666916,
+   "neck_work_J": 1.2568247570563085,
+   "stop_Nm": 3.486269124016753,
+   "stop_ms": 4928,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 473.9256369717829,
+   "peak5_head": 228.1610816817204,
+   "max_deg": 0.30162356150809955,
+   "axis": "left_hip_roll",
+   "max_speed": 11.218431751793421,
+   "drive_speed": 7.641646394200209,
+   "nonmouth_max": 0.30162356150809955,
+   "max_head": 574.0956267345948,
+   "rms_torque": 0.8534257315665172,
+   "motor_ms": [
+    106,
+    317,
+    1812,
+    609,
+    556,
+    6426,
+    1039,
+    13,
+    0,
+    0,
+    100,
+    62,
+    1664,
+    613,
+    564
+   ]
+  },
+  "elapsed": 10.42,
+  "walk_m": null
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.191,
+  "roll": 0.096,
+  "g": 231,
+  "mu": 0.7791,
+  "ratio": 0.9502,
+  "wait": 1.92,
+  "lag": 3,
+  "tag": "fb2_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5564.34517754657,
+     "over": 0.5026284687558049,
+     "head": 244.15368317812354,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 161.90734422642146,
+     "over": 0.47502645949586403,
+     "head": 100.09740061641712,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 161.90734422642146,
+    "over": 0.47502645949586403,
+    "head": 100.09740061641712,
+    "key": "predict_back0"
+   },
+   "seconds": 9.064491999801248
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7123159337548548,
+    -0.6289500923815124,
+    -0.3114928439181808
+   ],
+   "height": 0.10368610365634348,
+   "omega": [
+    -5.91649940039658e-05,
+    -0.0005571095243665623,
+    0.0025831453481277625
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.62,
+  "rise_start": 221,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 636,
+   "neck_ms": 369,
+   "work_J": 1.3471430189658844,
+   "neck_work_J": 0.4459730493616122,
+   "stop_Nm": 3.503702202294693,
+   "stop_ms": 1550,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 397.24944442523207,
+   "peak5_head": 286.574179029027,
+   "max_deg": 0.5342720850952937,
+   "axis": "neck_pitch",
+   "max_speed": 13.997603183836024,
+   "drive_speed": 7.360361937340615,
+   "nonmouth_max": 0.5342720850952937,
+   "max_head": 749.9670351979302,
+   "rms_torque": 0.6004904879896398,
+   "motor_ms": [
+    9,
+    0,
+    19,
+    0,
+    2,
+    369,
+    435,
+    0,
+    0,
+    0,
+    12,
+    0,
+    8,
+    0,
+    3
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 3738,
+   "neck_ms": 2596,
+   "work_J": 19.37173101925472,
+   "neck_work_J": 1.2031063745109933,
+   "stop_Nm": 3.0183381561717124,
+   "stop_ms": 963,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 136.71414607716792,
+   "peak5_head": 100.09740061641712,
+   "max_deg": 0.47502645949586403,
+   "axis": "right_hip_pitch",
+   "max_speed": 10.17725557533623,
+   "drive_speed": 7.642552425893502,
+   "nonmouth_max": 0.47502645949586403,
+   "max_head": 206.74877017665287,
+   "rms_torque": 0.5985504442397677,
+   "motor_ms": [
+    80,
+    317,
+    1571,
+    599,
+    636,
+    2596,
+    844,
+    13,
+    0,
+    0,
+    80,
+    35,
+    1403,
+    583,
+    561
+   ]
+  },
+  "elapsed": 10.42,
+  "walk_m": null
+ },
+ {
+  "case": "ff",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.825,
+  "roll": 0.787,
+  "g": 232,
+  "mu": 0.731,
+  "ratio": 0.9796,
+  "wait": 1.96,
+  "lag": 4,
+  "tag": "ff0_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5607.612637872143,
+     "over": 0.3630057079253332,
+     "head": 330.60927565161217,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 131.30851316227594,
+     "over": 0.1043742928563396,
+     "head": 75.21645007528592,
+     "key": "predict_prone1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 131.30851316227594,
+    "over": 0.1043742928563396,
+    "head": 75.21645007528592,
+    "key": "predict_prone1"
+   },
+   "seconds": 17.46348641673103
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9356602264362522,
+    -0.008468994654325837,
+    0.35280053400583933
+   ],
+   "height": 0.0695418067527144,
+   "omega": [
+    -1.794350329114832e-05,
+    -0.002478118333377005,
+    0.0005977765441654199
+   ]
+  },
+  "branch": "ff",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 1.94,
+  "rise_start": 98,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1699,
+   "neck_ms": 1699,
+   "work_J": 0.20538254676914014,
+   "neck_work_J": 0.05759921519642996,
+   "stop_Nm": 0.7634976478021192,
+   "stop_ms": 1827,
+   "stop_axis": "mouth",
+   "peak5_ground": 448.532414382064,
+   "peak5_head": 438.7956789697093,
+   "max_deg": 0.15418626424511392,
+   "axis": "mouth",
+   "max_speed": 15.136552987647985,
+   "drive_speed": 4.8969220512155145,
+   "nonmouth_max": 0.0,
+   "max_head": 1112.085972033408,
+   "rms_torque": 0.8975023326048327,
+   "motor_ms": [
+    19,
+    0,
+    22,
+    3,
+    0,
+    1699,
+    21,
+    0,
+    0,
+    0,
+    10,
+    0,
+    21,
+    4,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 7.3201593906666425,
+   "limit_ms": 1521,
+   "neck_ms": 1170,
+   "work_J": 13.562972083256346,
+   "neck_work_J": 1.5235044651250451,
+   "stop_Nm": 1.415541304542238,
+   "stop_ms": 329,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 160.03818075658359,
+   "peak5_head": 91.71890608762045,
+   "max_deg": 0.19860906614029242,
+   "axis": "neck_pitch",
+   "max_speed": 8.0495500189192,
+   "drive_speed": 7.606499062606472,
+   "nonmouth_max": 0.19860906614029242,
+   "max_head": 186.05410844392827,
+   "rms_torque": 0.4466129940791671,
+   "motor_ms": [
+    0,
+    0,
+    538,
+    1006,
+    368,
+    1170,
+    856,
+    0,
+    0,
+    0,
+    0,
+    0,
+    536,
+    998,
+    366
+   ]
+  },
+  "elapsed": 10.46,
+  "walk_m": null
+ },
+ {
+  "case": "ff",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.825,
+  "roll": 0.787,
+  "g": 232,
+  "mu": 0.731,
+  "ratio": 0.9796,
+  "wait": 1.96,
+  "lag": 4,
+  "tag": "ff0_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5622.7954265927365,
+     "over": 0.605994915563802,
+     "head": 366.58960065923276,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 137.2161743337843,
+     "over": 0.11874952237809348,
+     "head": 77.77114140765796,
+     "key": "predict_prone1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 137.2161743337843,
+    "over": 0.11874952237809348,
+    "head": 77.77114140765796,
+    "key": "predict_prone1"
+   },
+   "seconds": 17.70928395818919
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9356602264362522,
+    -0.008468994654325837,
+    0.35280053400583933
+   ],
+   "height": 0.0695418067527144,
+   "omega": [
+    -1.794350329114832e-05,
+    -0.002478118333377005,
+    0.0005977765441654199
+   ]
+  },
+  "branch": "ff",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 2.68,
+  "rise_start": 98,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1699,
+   "neck_ms": 1699,
+   "work_J": 0.20538254676914014,
+   "neck_work_J": 0.05759921519642996,
+   "stop_Nm": 0.7634976478021192,
+   "stop_ms": 1827,
+   "stop_axis": "mouth",
+   "peak5_ground": 448.532414382064,
+   "peak5_head": 438.7956789697093,
+   "max_deg": 0.15418626424511392,
+   "axis": "mouth",
+   "max_speed": 15.136552987647985,
+   "drive_speed": 4.8969220512155145,
+   "nonmouth_max": 0.0,
+   "max_head": 1112.085972033408,
+   "rms_torque": 0.8975023326048327,
+   "motor_ms": [
+    19,
+    0,
+    22,
+    3,
+    0,
+    1699,
+    21,
+    0,
+    0,
+    0,
+    10,
+    0,
+    21,
+    4,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 7.28180336731082,
+   "limit_ms": 1510,
+   "neck_ms": 1102,
+   "work_J": 13.60089596644961,
+   "neck_work_J": 1.4344823389475951,
+   "stop_Nm": 1.0942326659331496,
+   "stop_ms": 337,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 148.22920240550118,
+   "peak5_head": 77.77114140765796,
+   "max_deg": 0.11874952237809348,
+   "axis": "neck_pitch",
+   "max_speed": 8.066239347167837,
+   "drive_speed": 7.639883974328017,
+   "nonmouth_max": 0.11874952237809348,
+   "max_head": 204.57665882673248,
+   "rms_torque": 0.44594332930278163,
+   "motor_ms": [
+    0,
+    0,
+    578,
+    997,
+    373,
+    1102,
+    838,
+    0,
+    0,
+    0,
+    0,
+    0,
+    529,
+    1004,
+    348
+   ]
+  },
+  "elapsed": 10.46,
+  "walk_m": null
+ },
+ {
+  "case": "ff",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.438,
+  "roll": -0.569,
+  "g": 234,
+  "mu": 0.8231,
+  "ratio": 0.9546,
+  "wait": 1.9000000000000001,
+  "lag": 1,
+  "tag": "ff1_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5598.118458713447,
+     "over": 0.25017785297908374,
+     "head": 418.63976257812544,
+     "key": "fixed"
+    },
+    {
+     "stable": false,
+     "score": 5224.198580065927,
+     "over": 0.14684823754092405,
+     "head": 33.476453650963414,
+     "key": "predict_ff0"
+    },
+    {
+     "stable": true,
+     "score": 133.35300979641863,
+     "over": 0.14334513022514517,
+     "head": 73.94970377554357,
+     "key": "predict_prone1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 133.35300979641863,
+    "over": 0.14334513022514517,
+    "head": 73.94970377554357,
+    "key": "predict_prone1"
+   },
+   "seconds": 20.0340413749218
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9377034914301053,
+    -0.007300384310605076,
+    0.34735985166496663
+   ],
+   "height": 0.06949387978512005,
+   "omega": [
+    0.0002184614857136149,
+    -0.0029638397890848975,
+    0.0009887627778823213
+   ]
+  },
+  "branch": "ff",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 95,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1637,
+   "neck_ms": 1637,
+   "work_J": 0.2055357694218316,
+   "neck_work_J": 0.055401271184166156,
+   "stop_Nm": 0.5538297216892752,
+   "stop_ms": 1776,
+   "stop_axis": "mouth",
+   "peak5_ground": 452.68662524901316,
+   "peak5_head": 437.0770394832999,
+   "max_deg": 0.10075856621495077,
+   "axis": "mouth",
+   "max_speed": 14.880004860768791,
+   "drive_speed": 5.556523124836431,
+   "nonmouth_max": 0.0,
+   "max_head": 914.1948467936642,
+   "rms_torque": 0.8721933805198776,
+   "motor_ms": [
+    20,
+    1,
+    24,
+    2,
+    0,
+    1637,
+    17,
+    0,
+    0,
+    0,
+    18,
+    0,
+    22,
+    13,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 6.800000000000003,
+   "limit_ms": 6131,
+   "neck_ms": 5195,
+   "work_J": 14.023291277073639,
+   "neck_work_J": 1.7383533925922998,
+   "stop_Nm": 1.4675346402065272,
+   "stop_ms": 6450,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 159.81811810093498,
+   "peak5_head": 90.9422603565689,
+   "max_deg": 0.5939876401479921,
+   "axis": "neck_pitch",
+   "max_speed": 10.886000722989834,
+   "drive_speed": 10.886000722989834,
+   "nonmouth_max": 0.5939876401479921,
+   "max_head": 214.43618621962787,
+   "rms_torque": 0.8774638781284716,
+   "motor_ms": [
+    0,
+    0,
+    693,
+    1158,
+    388,
+    5195,
+    1506,
+    0,
+    64,
+    0,
+    0,
+    0,
+    529,
+    1207,
+    355
+   ]
+  },
+  "elapsed": 10.4,
+  "walk_m": null
+ },
+ {
+  "case": "ff",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.438,
+  "roll": -0.569,
+  "g": 234,
+  "mu": 0.8231,
+  "ratio": 0.9546,
+  "wait": 1.9000000000000001,
+  "lag": 1,
+  "tag": "ff1_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5445.855961744124,
+     "over": 0.8230133268183151,
+     "head": 72.67193034404525,
+     "key": "fixed"
+    },
+    {
+     "stable": false,
+     "score": 5642.703067468835,
+     "over": 0.3820978393407456,
+     "head": 96.80556541494353,
+     "key": "predict_prone1"
+    }
+   ],
+   "best": {
+    "stable": false,
+    "score": 5445.855961744124,
+    "over": 0.8230133268183151,
+    "head": 72.67193034404525,
+    "key": "fixed"
+   },
+   "seconds": 15.887040083296597
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9377034914301053,
+    -0.007300384310605076,
+    0.34735985166496663
+   ],
+   "height": 0.06949387978512005,
+   "omega": [
+    0.0002184614857136149,
+    -0.0029638397890848975,
+    0.0009887627778823213
+   ]
+  },
+  "branch": null,
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": null,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1637,
+   "neck_ms": 1637,
+   "work_J": 0.2055357694218316,
+   "neck_work_J": 0.055401271184166156,
+   "stop_Nm": 0.5538297216892752,
+   "stop_ms": 1776,
+   "stop_axis": "mouth",
+   "peak5_ground": 452.68662524901316,
+   "peak5_head": 437.0770394832999,
+   "max_deg": 0.10075856621495077,
+   "axis": "mouth",
+   "max_speed": 14.880004860768791,
+   "drive_speed": 5.556523124836431,
+   "nonmouth_max": 0.0,
+   "max_head": 914.1948467936642,
+   "rms_torque": 0.8721933805198776,
+   "motor_ms": [
+    20,
+    1,
+    24,
+    2,
+    0,
+    1637,
+    17,
+    0,
+    0,
+    0,
+    18,
+    0,
+    22,
+    13,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 8500,
+   "neck_ms": 8500,
+   "work_J": 0.023053077075857697,
+   "neck_work_J": 0.02116225134796779,
+   "stop_Nm": 0.019918886694486212,
+   "stop_ms": 8500,
+   "stop_axis": "mouth",
+   "peak5_ground": 33.26916151530546,
+   "peak5_head": 13.354320300137186,
+   "max_deg": 0.01517487906576718,
+   "axis": "mouth",
+   "max_speed": 0.005754568475782449,
+   "drive_speed": 0.005754568475782449,
+   "nonmouth_max": 0.0,
+   "max_head": 13.354484658455098,
+   "rms_torque": 0.9361428089999723,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    8500,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "elapsed": 10.4,
+  "walk_m": null
+ },
+ {
+  "case": "ff",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.848,
+  "roll": -1.15,
+  "g": 238,
+  "mu": 0.7583,
+  "ratio": 0.957,
+  "wait": 2.08,
+  "lag": 4,
+  "tag": "ff2_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5597.223751394861,
+     "over": 0.4393500748016505,
+     "head": 308.46706630532606,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 131.73989938917623,
+     "over": 0.06328139165702022,
+     "head": 68.35666995170006,
+     "key": "predict_prone1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 131.73989938917623,
+    "over": 0.06328139165702022,
+    "head": 68.35666995170006,
+    "key": "predict_prone1"
+   },
+   "seconds": 18.130995833780617
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.938331700855047,
+    -0.007003919813178765,
+    0.34566539352055947
+   ],
+   "height": 0.06947925490739115,
+   "omega": [
+    0.00014563353759276015,
+    -0.0033882298907586604,
+    0.001121680359502066
+   ]
+  },
+  "branch": "ff",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 104,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1801,
+   "neck_ms": 1801,
+   "work_J": 0.21326819654973664,
+   "neck_work_J": 0.053507539408484295,
+   "stop_Nm": 0.521800073037016,
+   "stop_ms": 1945,
+   "stop_axis": "mouth",
+   "peak5_ground": 450.89676960906473,
+   "peak5_head": 437.80955895066404,
+   "max_deg": 0.10889336567231118,
+   "axis": "mouth",
+   "max_speed": 14.79440901079415,
+   "drive_speed": 4.954979526832826,
+   "nonmouth_max": 0.0,
+   "max_head": 892.984701179679,
+   "rms_torque": 0.8763035128217644,
+   "motor_ms": [
+    22,
+    1,
+    23,
+    3,
+    0,
+    1801,
+    16,
+    0,
+    0,
+    0,
+    16,
+    0,
+    20,
+    11,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 7.110968412938572,
+   "limit_ms": 2150,
+   "neck_ms": 1584,
+   "work_J": 15.010834787613312,
+   "neck_work_J": 1.978111101653697,
+   "stop_Nm": 3.204200183902399,
+   "stop_ms": 5624,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 442.87112509877284,
+   "peak5_head": 304.6936230849748,
+   "max_deg": 0.4762032874038019,
+   "axis": "neck_pitch",
+   "max_speed": 14.986599052616228,
+   "drive_speed": 7.625838130957801,
+   "nonmouth_max": 0.4762032874038019,
+   "max_head": 800.0791563325367,
+   "rms_torque": 0.6273130855199035,
+   "motor_ms": [
+    12,
+    0,
+    625,
+    995,
+    377,
+    1584,
+    1270,
+    0,
+    0,
+    0,
+    17,
+    0,
+    577,
+    956,
+    364
+   ]
+  },
+  "elapsed": 10.58,
+  "walk_m": null
+ },
+ {
+  "case": "ff",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.848,
+  "roll": -1.15,
+  "g": 238,
+  "mu": 0.7583,
+  "ratio": 0.957,
+  "wait": 2.08,
+  "lag": 4,
+  "tag": "ff2_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5597.443937928026,
+     "over": 0.6038741186823418,
+     "head": 261.57854409334925,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 144.27358157662977,
+     "over": 0.12610337382408612,
+     "head": 89.58569534639797,
+     "key": "predict_prone1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 144.27358157662977,
+    "over": 0.12610337382408612,
+    "head": 89.58569534639797,
+    "key": "predict_prone1"
+   },
+   "seconds": 18.53096487512812
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.938331700855047,
+    -0.007003919813178765,
+    0.34566539352055947
+   ],
+   "height": 0.06947925490739115,
+   "omega": [
+    0.00014563353759276015,
+    -0.0033882298907586604,
+    0.001121680359502066
+   ]
+  },
+  "branch": "ff",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 2.7600000000000002,
+  "rise_start": 104,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1801,
+   "neck_ms": 1801,
+   "work_J": 0.21326819654973664,
+   "neck_work_J": 0.053507539408484295,
+   "stop_Nm": 0.521800073037016,
+   "stop_ms": 1945,
+   "stop_axis": "mouth",
+   "peak5_ground": 450.89676960906473,
+   "peak5_head": 437.80955895066404,
+   "max_deg": 0.10889336567231118,
+   "axis": "mouth",
+   "max_speed": 14.79440901079415,
+   "drive_speed": 4.954979526832826,
+   "nonmouth_max": 0.0,
+   "max_head": 892.984701179679,
+   "rms_torque": 0.8763035128217644,
+   "motor_ms": [
+    22,
+    1,
+    23,
+    3,
+    0,
+    1801,
+    16,
+    0,
+    0,
+    0,
+    16,
+    0,
+    20,
+    11,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 9.357840544300105,
+   "limit_ms": 1593,
+   "neck_ms": 1171,
+   "work_J": 13.71007208177436,
+   "neck_work_J": 1.5285990512565846,
+   "stop_Nm": 1.9950064649547943,
+   "stop_ms": 347,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 130.5075475728772,
+   "peak5_head": 89.58569534639797,
+   "max_deg": 0.12610337382408612,
+   "axis": "neck_pitch",
+   "max_speed": 7.85819789838994,
+   "drive_speed": 7.639635751430615,
+   "nonmouth_max": 0.12610337382408612,
+   "max_head": 219.4796861457143,
+   "rms_torque": 0.4458704412550479,
+   "motor_ms": [
+    0,
+    0,
+    626,
+    1030,
+    419,
+    1171,
+    893,
+    0,
+    0,
+    0,
+    0,
+    0,
+    561,
+    1027,
+    405
+   ]
+  },
+  "elapsed": 10.58,
+  "walk_m": null
+ },
+ {
+  "case": "fl",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.001,
+  "roll": -0.002,
+  "g": 233,
+  "mu": 0.7767,
+  "ratio": 0.9518,
+  "wait": 1.98,
+  "lag": 2,
+  "tag": "fl0_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5629.8261796867255,
+     "over": 0.47010440376700885,
+     "head": 312.9872740781442,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 167.47901274353944,
+     "over": 0.42847271320480834,
+     "head": 89.9225381781023,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 167.47901274353944,
+    "over": 0.42847271320480834,
+    "head": 89.9225381781023,
+    "key": "predict_back0"
+   },
+   "seconds": 9.032217666041106
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.6888414076848199,
+    -0.6456936185140338,
+    -0.32951064636676874
+   ],
+   "height": 0.10213639881462544,
+   "omega": [
+    0.00044523477567946047,
+    -3.465161860278084e-05,
+    0.0012272220389909852
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 224,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 2.665925672727275,
+   "limit_ms": 371,
+   "neck_ms": 0,
+   "work_J": 0.7314489634299208,
+   "neck_work_J": 0.08499633787393843,
+   "stop_Nm": 0.017653651296184625,
+   "stop_ms": 1,
+   "stop_axis": "mouth",
+   "peak5_ground": 458.97704956355363,
+   "peak5_head": 433.77550211906896,
+   "max_deg": 0.002710236756096863,
+   "axis": "mouth",
+   "max_speed": 8.615440830365811,
+   "drive_speed": 4.035986226984211,
+   "nonmouth_max": 0.0,
+   "max_head": 1159.3815683378743,
+   "rms_torque": 0.4247620519014539,
+   "motor_ms": [
+    47,
+    203,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    69,
+    0,
+    14,
+    83,
+    32,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 4604,
+   "neck_ms": 3003,
+   "work_J": 21.38572635451421,
+   "neck_work_J": 1.7527041438210074,
+   "stop_Nm": 3.4299324437873895,
+   "stop_ms": 3545,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 434.5706859973016,
+   "peak5_head": 295.8150426448181,
+   "max_deg": 0.5658291401194623,
+   "axis": "right_hip_pitch",
+   "max_speed": 14.119004371524012,
+   "drive_speed": 10.60380094242959,
+   "nonmouth_max": 0.5658291401194623,
+   "max_head": 740.8024712839009,
+   "rms_torque": 0.6907766779375251,
+   "motor_ms": [
+    96,
+    319,
+    1610,
+    888,
+    641,
+    3003,
+    1258,
+    8,
+    0,
+    0,
+    69,
+    20,
+    1416,
+    884,
+    594
+   ]
+  },
+  "elapsed": 10.48,
+  "walk_m": null
+ },
+ {
+  "case": "fl",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.001,
+  "roll": -0.002,
+  "g": 233,
+  "mu": 0.7767,
+  "ratio": 0.9518,
+  "wait": 1.98,
+  "lag": 2,
+  "tag": "fl0_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5599.657196215097,
+     "over": 0.5862538686595781,
+     "head": 406.8669434109375,
+     "key": "fixed"
+    },
+    {
+     "stable": false,
+     "score": 5258.349210060423,
+     "over": 0.45492847951079746,
+     "head": 97.50940853200447,
+     "key": "predict_back0"
+    },
+    {
+     "stable": true,
+     "score": 160.66282674083678,
+     "over": 0.4546293901630888,
+     "head": 92.6660732268223,
+     "key": "predict_back1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 160.66282674083678,
+    "over": 0.4546293901630888,
+    "head": 92.6660732268223,
+    "key": "predict_back1"
+   },
+   "seconds": 17.074313749559224
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.6888414076848199,
+    -0.6456936185140338,
+    -0.32951064636676874
+   ],
+   "height": 0.10213639881462544,
+   "omega": [
+    0.00044523477567946047,
+    -3.465161860278084e-05,
+    0.0012272220389909852
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.66,
+  "rise_start": 224,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 2.665925672727275,
+   "limit_ms": 371,
+   "neck_ms": 0,
+   "work_J": 0.7314489634299208,
+   "neck_work_J": 0.08499633787393843,
+   "stop_Nm": 0.017653651296184625,
+   "stop_ms": 1,
+   "stop_axis": "mouth",
+   "peak5_ground": 458.97704956355363,
+   "peak5_head": 433.77550211906896,
+   "max_deg": 0.002710236756096863,
+   "axis": "mouth",
+   "max_speed": 8.615440830365811,
+   "drive_speed": 4.035986226984211,
+   "nonmouth_max": 0.0,
+   "max_head": 1159.3815683378743,
+   "rms_torque": 0.4247620519014539,
+   "motor_ms": [
+    47,
+    203,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    69,
+    0,
+    14,
+    83,
+    32,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 3764,
+   "neck_ms": 2715,
+   "work_J": 19.4116189782241,
+   "neck_work_J": 1.2567866371433716,
+   "stop_Nm": 3.687437467230258,
+   "stop_ms": 911,
+   "stop_axis": "right_hip_pitch",
+   "peak5_ground": 130.60253767938087,
+   "peak5_head": 92.6660732268223,
+   "max_deg": 0.4546293901630888,
+   "axis": "right_hip_pitch",
+   "max_speed": 9.465513712684995,
+   "drive_speed": 7.644026387346693,
+   "nonmouth_max": 0.4546293901630888,
+   "max_head": 189.83340536112738,
+   "rms_torque": 0.6062067097935806,
+   "motor_ms": [
+    80,
+    315,
+    1596,
+    577,
+    633,
+    2715,
+    838,
+    8,
+    0,
+    0,
+    80,
+    33,
+    1399,
+    604,
+    591
+   ]
+  },
+  "elapsed": 10.48,
+  "walk_m": null
+ },
+ {
+  "case": "fl",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -1.875,
+  "roll": 0.238,
+  "g": 230,
+  "mu": 0.7615,
+  "ratio": 0.9712,
+  "wait": 1.92,
+  "lag": 3,
+  "tag": "fl1_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5578.816301258717,
+     "over": 0.36651506759097346,
+     "head": 297.48414878251396,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 159.53525640366138,
+     "over": 0.21346689134339422,
+     "head": 93.94572043960679,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 159.53525640366138,
+    "over": 0.21346689134339422,
+    "head": 93.94572043960679,
+    "key": "predict_back0"
+   },
+   "seconds": 9.946548833046108
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.666700579974925,
+    -0.6640280805223131,
+    -0.33849231149162984
+   ],
+   "height": 0.10048262145403594,
+   "omega": [
+    -0.0014138391213525164,
+    0.00022706010022910427,
+    -8.396091585462787e-05
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 221,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 2.665925672727275,
+   "limit_ms": 342,
+   "neck_ms": 0,
+   "work_J": 0.7213712366861481,
+   "neck_work_J": 0.10346969358901997,
+   "stop_Nm": 0.01881767243146759,
+   "stop_ms": 2,
+   "stop_axis": "mouth",
+   "peak5_ground": 457.81739825288,
+   "peak5_head": 430.5077693257992,
+   "max_deg": 0.004001033965949857,
+   "axis": "mouth",
+   "max_speed": 7.573575117856403,
+   "drive_speed": 5.891756397333729,
+   "nonmouth_max": 0.0,
+   "max_head": 1127.756528397525,
+   "rms_torque": 0.6091850469679022,
+   "motor_ms": [
+    16,
+    169,
+    9,
+    0,
+    1,
+    0,
+    0,
+    0,
+    96,
+    0,
+    14,
+    51,
+    49,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 4307,
+   "neck_ms": 3013,
+   "work_J": 19.607118226883184,
+   "neck_work_J": 1.4270531349063127,
+   "stop_Nm": 2.9217794443266576,
+   "stop_ms": 5004,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 511.4588221887059,
+   "peak5_head": 239.62625462720248,
+   "max_deg": 0.3325817400011125,
+   "axis": "neck_pitch",
+   "max_speed": 11.561060075806305,
+   "drive_speed": 11.234607918916026,
+   "nonmouth_max": 0.3325817400011125,
+   "max_head": 587.2263140109734,
+   "rms_torque": 0.7502199875245475,
+   "motor_ms": [
+    85,
+    325,
+    1659,
+    592,
+    571,
+    3013,
+    914,
+    0,
+    0,
+    0,
+    68,
+    38,
+    1511,
+    598,
+    537
+   ]
+  },
+  "elapsed": 10.42,
+  "walk_m": null
+ },
+ {
+  "case": "fl",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -1.875,
+  "roll": 0.238,
+  "g": 230,
+  "mu": 0.7615,
+  "ratio": 0.9712,
+  "wait": 1.92,
+  "lag": 3,
+  "tag": "fl1_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5560.358958177522,
+     "over": 0.48568984485251815,
+     "head": 216.70310554149367,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 157.01941210139816,
+     "over": 0.2004009857248901,
+     "head": 91.85455414780738,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 157.01941210139816,
+    "over": 0.2004009857248901,
+    "head": 91.85455414780738,
+    "key": "predict_back0"
+   },
+   "seconds": 9.001476249657571
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.666700579974925,
+    -0.6640280805223131,
+    -0.33849231149162984
+   ],
+   "height": 0.10048262145403594,
+   "omega": [
+    -0.0014138391213525164,
+    0.00022706010022910427,
+    -8.396091585462787e-05
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.6000000000000005,
+  "rise_start": 221,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 2.665925672727275,
+   "limit_ms": 342,
+   "neck_ms": 0,
+   "work_J": 0.7213712366861481,
+   "neck_work_J": 0.10346969358901997,
+   "stop_Nm": 0.01881767243146759,
+   "stop_ms": 2,
+   "stop_axis": "mouth",
+   "peak5_ground": 457.81739825288,
+   "peak5_head": 430.5077693257992,
+   "max_deg": 0.004001033965949857,
+   "axis": "mouth",
+   "max_speed": 7.573575117856403,
+   "drive_speed": 5.891756397333729,
+   "nonmouth_max": 0.0,
+   "max_head": 1127.756528397525,
+   "rms_torque": 0.6091850469679022,
+   "motor_ms": [
+    16,
+    169,
+    9,
+    0,
+    1,
+    0,
+    0,
+    0,
+    96,
+    0,
+    14,
+    51,
+    49,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 3749,
+   "neck_ms": 2630,
+   "work_J": 19.5155223162383,
+   "neck_work_J": 1.268966968688093,
+   "stop_Nm": 3.3132200501673825,
+   "stop_ms": 955,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 136.22872312709313,
+   "peak5_head": 91.85455414780738,
+   "max_deg": 0.30993390711285274,
+   "axis": "left_hip_roll",
+   "max_speed": 9.665144144133137,
+   "drive_speed": 7.64116300762109,
+   "nonmouth_max": 0.30993390711285274,
+   "max_head": 208.21536596262143,
+   "rms_torque": 0.6116828110327346,
+   "motor_ms": [
+    80,
+    323,
+    1549,
+    589,
+    638,
+    2630,
+    839,
+    0,
+    0,
+    0,
+    80,
+    51,
+    1390,
+    565,
+    605
+   ]
+  },
+  "elapsed": 10.42,
+  "walk_m": null
+ },
+ {
+  "case": "fl",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.16,
+  "roll": -1.341,
+  "g": 233,
+  "mu": 0.7171,
+  "ratio": 0.9709,
+  "wait": 2.0,
+  "lag": 3,
+  "tag": "fl2_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": true,
+     "score": 165.01756455176601,
+     "over": 0.34548992114169114,
+     "head": 130.5379151794552,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 165.01756455176601,
+    "over": 0.34548992114169114,
+    "head": 130.5379151794552,
+    "key": "fixed"
+   },
+   "seconds": 0.38252066588029265
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.6919150424614776,
+    -0.6447099365182621,
+    -0.32496564706157804
+   ],
+   "height": 0.10229931857734913,
+   "omega": [
+    0.00046362808810819094,
+    -0.00018039742749124146,
+    0.0010359072721059116
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 225,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 2.665925672727275,
+   "limit_ms": 335,
+   "neck_ms": 0,
+   "work_J": 0.7203251360801503,
+   "neck_work_J": 0.0878631176074692,
+   "stop_Nm": 0.018817625705310162,
+   "stop_ms": 2,
+   "stop_axis": "mouth",
+   "peak5_ground": 427.4319604987236,
+   "peak5_head": 402.3244766344245,
+   "max_deg": 0.004001024178330417,
+   "axis": "mouth",
+   "max_speed": 7.731385193930123,
+   "drive_speed": 4.232771890265998,
+   "nonmouth_max": 0.0,
+   "max_head": 1005.999527123177,
+   "rms_torque": 0.44639912105701895,
+   "motor_ms": [
+    58,
+    183,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    32,
+    0,
+    9,
+    74,
+    33,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 7850,
+   "neck_ms": 6507,
+   "work_J": 20.561301738674352,
+   "neck_work_J": 1.547449963164288,
+   "stop_Nm": 3.2610346810192086,
+   "stop_ms": 4711,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 491.667811286321,
+   "peak5_head": 241.85110587976698,
+   "max_deg": 0.5376707938864791,
+   "axis": "neck_pitch",
+   "max_speed": 11.153578732891756,
+   "drive_speed": 7.643342363534134,
+   "nonmouth_max": 0.5376707938864791,
+   "max_head": 593.5198215254934,
+   "rms_torque": 0.8677730921177367,
+   "motor_ms": [
+    128,
+    302,
+    1855,
+    586,
+    575,
+    6507,
+    1114,
+    0,
+    0,
+    0,
+    120,
+    31,
+    1727,
+    554,
+    570
+   ]
+  },
+  "elapsed": 10.5,
+  "walk_m": null
+ },
+ {
+  "case": "fl",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.16,
+  "roll": -1.341,
+  "g": 233,
+  "mu": 0.7171,
+  "ratio": 0.9709,
+  "wait": 2.0,
+  "lag": 3,
+  "tag": "fl2_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5612.052291928446,
+     "over": 0.5376707938864791,
+     "head": 241.85110587976698,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": false,
+    "score": 5612.052291928446,
+    "over": 0.5376707938864791,
+    "head": 241.85110587976698,
+    "key": "fixed"
+   },
+   "seconds": 13.958235334139317
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.6919150424614776,
+    -0.6447099365182621,
+    -0.32496564706157804
+   ],
+   "height": 0.10229931857734913,
+   "omega": [
+    0.00046362808810819094,
+    -0.00018039742749124146,
+    0.0010359072721059116
+   ]
+  },
+  "branch": null,
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": null,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 2.665925672727275,
+   "limit_ms": 335,
+   "neck_ms": 0,
+   "work_J": 0.7203251360801503,
+   "neck_work_J": 0.0878631176074692,
+   "stop_Nm": 0.018817625705310162,
+   "stop_ms": 2,
+   "stop_axis": "mouth",
+   "peak5_ground": 427.4319604987236,
+   "peak5_head": 402.3244766344245,
+   "max_deg": 0.004001024178330417,
+   "axis": "mouth",
+   "max_speed": 7.731385193930123,
+   "drive_speed": 4.232771890265998,
+   "nonmouth_max": 0.0,
+   "max_head": 1005.999527123177,
+   "rms_torque": 0.44639912105701895,
+   "motor_ms": [
+    58,
+    183,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    32,
+    0,
+    9,
+    74,
+    33,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 3.9762004875000025,
+   "limit_ms": 7933,
+   "neck_ms": 7577,
+   "work_J": 2.251309140347372,
+   "neck_work_J": 0.13623999206940196,
+   "stop_Nm": 1.5818463250220978,
+   "stop_ms": 6472,
+   "stop_axis": "left_hip_roll",
+   "peak5_ground": 62.20392215660368,
+   "peak5_head": 27.052218327128198,
+   "max_deg": 0.11164259322011048,
+   "axis": "left_hip_roll",
+   "max_speed": 5.981305157324877,
+   "drive_speed": 5.981305157324877,
+   "nonmouth_max": 0.11164259322011048,
+   "max_head": 82.04318084918242,
+   "rms_torque": 0.9142642789335302,
+   "motor_ms": [
+    0,
+    290,
+    162,
+    0,
+    0,
+    7577,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "elapsed": 10.5,
+  "walk_m": null
+ },
+ {
+  "case": "fr",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.342,
+  "roll": 0.129,
+  "g": 234,
+  "mu": 0.8069,
+  "ratio": 0.9635,
+  "wait": 1.96,
+  "lag": 1,
+  "tag": "fr0_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5603.958089745001,
+     "over": 0.49507480059849424,
+     "head": 271.7177761258796,
+     "key": "fixed"
+    },
+    {
+     "stable": false,
+     "score": 5527.59188649384,
+     "over": 0.18681131104562354,
+     "head": 109.52972043831747,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": false,
+    "score": 5527.59188649384,
+    "over": 0.18681131104562354,
+    "head": 109.52972043831747,
+    "key": "predict_back0"
+   },
+   "seconds": 16.890628749970347
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.711097934512652,
+    0.6216752676844776,
+    -0.32841983661354823
+   ],
+   "height": 0.10391214753783183,
+   "omega": [
+    -0.0006014669422759847,
+    0.0005364074183334189,
+    -0.004058318202651814
+   ]
+  },
+  "branch": null,
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": null,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 6.536914700000006,
+   "limit_ms": 481,
+   "neck_ms": 159,
+   "work_J": 2.070559117471188,
+   "neck_work_J": 0.5474633509393684,
+   "stop_Nm": 1.968354240278464,
+   "stop_ms": 2,
+   "stop_axis": "right_hip_roll",
+   "peak5_ground": 338.29252932353154,
+   "peak5_head": 321.75190069697396,
+   "max_deg": 0.25786017396966193,
+   "axis": "right_hip_roll",
+   "max_speed": 7.645235788216751,
+   "drive_speed": 6.785516647089084,
+   "nonmouth_max": 0.25786017396966193,
+   "max_head": 817.8925988397101,
+   "rms_torque": 0.4476838537140884,
+   "motor_ms": [
+    13,
+    71,
+    42,
+    0,
+    0,
+    159,
+    6,
+    1,
+    66,
+    0,
+    34,
+    223,
+    107,
+    27,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 4.361647587500007,
+   "limit_ms": 8216,
+   "neck_ms": 7786,
+   "work_J": 2.5423448739735632,
+   "neck_work_J": 0.18913556847795135,
+   "stop_Nm": 2.6325343275355264,
+   "stop_ms": 6740,
+   "stop_axis": "right_hip_roll",
+   "peak5_ground": 78.8697758663118,
+   "peak5_head": 21.57272318640164,
+   "max_deg": 0.21329961566171787,
+   "axis": "right_hip_roll",
+   "max_speed": 4.779036784702853,
+   "drive_speed": 4.779036784702853,
+   "nonmouth_max": 0.21329961566171787,
+   "max_head": 59.14776106622049,
+   "rms_torque": 0.9140139250903159,
+   "motor_ms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    7786,
+    0,
+    114,
+    0,
+    0,
+    0,
+    267,
+    285,
+    0,
+    0
+   ]
+  },
+  "elapsed": 10.46,
+  "walk_m": null
+ },
+ {
+  "case": "fr",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.342,
+  "roll": 0.129,
+  "g": 234,
+  "mu": 0.8069,
+  "ratio": 0.9635,
+  "wait": 1.96,
+  "lag": 1,
+  "tag": "fr0_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5568.473204005417,
+     "over": 0.45082447601753695,
+     "head": 270.26909370135166,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": false,
+    "score": 5568.473204005417,
+    "over": 0.45082447601753695,
+    "head": 270.26909370135166,
+    "key": "fixed"
+   },
+   "seconds": 15.129768625367433
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.711097934512652,
+    0.6216752676844776,
+    -0.32841983661354823
+   ],
+   "height": 0.10391214753783183,
+   "omega": [
+    -0.0006014669422759847,
+    0.0005364074183334189,
+    -0.004058318202651814
+   ]
+  },
+  "branch": null,
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": null,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 6.536914700000006,
+   "limit_ms": 481,
+   "neck_ms": 159,
+   "work_J": 2.070559117471188,
+   "neck_work_J": 0.5474633509393684,
+   "stop_Nm": 1.968354240278464,
+   "stop_ms": 2,
+   "stop_axis": "right_hip_roll",
+   "peak5_ground": 338.29252932353154,
+   "peak5_head": 321.75190069697396,
+   "max_deg": 0.25786017396966193,
+   "axis": "right_hip_roll",
+   "max_speed": 7.645235788216751,
+   "drive_speed": 6.785516647089084,
+   "nonmouth_max": 0.25786017396966193,
+   "max_head": 817.8925988397101,
+   "rms_torque": 0.4476838537140884,
+   "motor_ms": [
+    13,
+    71,
+    42,
+    0,
+    0,
+    159,
+    6,
+    1,
+    66,
+    0,
+    34,
+    223,
+    107,
+    27,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 4.361647587500007,
+   "limit_ms": 8216,
+   "neck_ms": 7786,
+   "work_J": 2.5423448739735632,
+   "neck_work_J": 0.18913556847795135,
+   "stop_Nm": 2.6325343275355264,
+   "stop_ms": 6740,
+   "stop_axis": "right_hip_roll",
+   "peak5_ground": 78.8697758663118,
+   "peak5_head": 21.57272318640164,
+   "max_deg": 0.21329961566171787,
+   "axis": "right_hip_roll",
+   "max_speed": 4.779036784702853,
+   "drive_speed": 4.779036784702853,
+   "nonmouth_max": 0.21329961566171787,
+   "max_head": 59.14776106622049,
+   "rms_torque": 0.9140139250903159,
+   "motor_ms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    7786,
+    0,
+    114,
+    0,
+    0,
+    0,
+    267,
+    285,
+    0,
+    0
+   ]
+  },
+  "elapsed": 10.46,
+  "walk_m": null
+ },
+ {
+  "case": "fr",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.55,
+  "roll": 0.683,
+  "g": 237,
+  "mu": 0.8355,
+  "ratio": 0.9851,
+  "wait": 2.02,
+  "lag": 3,
+  "tag": "fr1_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5559.478043850078,
+     "over": 0.41545903716802085,
+     "head": 255.44055481075668,
+     "key": "fixed"
+    },
+    {
+     "stable": false,
+     "score": 5584.274695605489,
+     "over": 0.5090415211997437,
+     "head": 292.1424276407852,
+     "key": "predict_back0"
+    },
+    {
+     "stable": true,
+     "score": 159.49355187366402,
+     "over": 0.19237304979724604,
+     "head": 90.83632787800842,
+     "key": "predict_back1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 159.49355187366402,
+    "over": 0.19237304979724604,
+    "head": 90.83632787800842,
+    "key": "predict_back1"
+   },
+   "seconds": 17.489247583784163
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7132522660147639,
+    0.6193895521631689,
+    -0.3280667427459143
+   ],
+   "height": 0.10407710933388205,
+   "omega": [
+    -0.0006781714344257352,
+    0.000636575825153769,
+    -0.00434462936694765
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 213,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 6.536914700000006,
+   "limit_ms": 506,
+   "neck_ms": 139,
+   "work_J": 2.1154987301967467,
+   "neck_work_J": 0.5596972570992608,
+   "stop_Nm": 0.018817559473814787,
+   "stop_ms": 2,
+   "stop_axis": "mouth",
+   "peak5_ground": 326.3168194501396,
+   "peak5_head": 320.6838871321931,
+   "max_deg": 0.004181176607990843,
+   "axis": "mouth",
+   "max_speed": 8.791151838887881,
+   "drive_speed": 6.886373609701458,
+   "nonmouth_max": 0.0,
+   "max_head": 825.7269468887716,
+   "rms_torque": 0.4528620492816667,
+   "motor_ms": [
+    9,
+    71,
+    37,
+    0,
+    0,
+    139,
+    14,
+    0,
+    63,
+    0,
+    62,
+    199,
+    91,
+    29,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 3764,
+   "neck_ms": 2455,
+   "work_J": 19.465272397956436,
+   "neck_work_J": 1.4526080889464643,
+   "stop_Nm": 6.548922191268001,
+   "stop_ms": 5255,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 494.8431237646342,
+   "peak5_head": 240.04472601181934,
+   "max_deg": 0.6031882490373569,
+   "axis": "neck_pitch",
+   "max_speed": 12.506161374008848,
+   "drive_speed": 7.640587940285469,
+   "nonmouth_max": 0.6031882490373569,
+   "max_head": 581.3009167695708,
+   "rms_torque": 0.8499049753754663,
+   "motor_ms": [
+    49,
+    7,
+    1362,
+    558,
+    567,
+    2455,
+    886,
+    105,
+    0,
+    0,
+    52,
+    295,
+    1667,
+    539,
+    552
+   ]
+  },
+  "elapsed": 10.52,
+  "walk_m": null
+ },
+ {
+  "case": "fr",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.55,
+  "roll": 0.683,
+  "g": 237,
+  "mu": 0.8355,
+  "ratio": 0.9851,
+  "wait": 2.02,
+  "lag": 3,
+  "tag": "fr1_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5564.3133897480075,
+     "over": 0.37738582798199927,
+     "head": 232.75395966539466,
+     "key": "fixed"
+    },
+    {
+     "stable": false,
+     "score": 5247.181967604684,
+     "over": 0.4762376125552029,
+     "head": 95.39860756730684,
+     "key": "predict_back0"
+    },
+    {
+     "stable": true,
+     "score": 157.4840625595881,
+     "over": 0.18896896425776158,
+     "head": 112.65571352192954,
+     "key": "predict_back1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 157.4840625595881,
+    "over": 0.18896896425776158,
+    "head": 112.65571352192954,
+    "key": "predict_back1"
+   },
+   "seconds": 17.243794084060937
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7132522660147639,
+    0.6193895521631689,
+    -0.3280667427459143
+   ],
+   "height": 0.10407710933388205,
+   "omega": [
+    -0.0006781714344257352,
+    0.000636575825153769,
+    -0.00434462936694765
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.3,
+  "rise_start": 213,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 6.536914700000006,
+   "limit_ms": 506,
+   "neck_ms": 139,
+   "work_J": 2.1154987301967467,
+   "neck_work_J": 0.5596972570992608,
+   "stop_Nm": 0.018817559473814787,
+   "stop_ms": 2,
+   "stop_axis": "mouth",
+   "peak5_ground": 326.3168194501396,
+   "peak5_head": 320.6838871321931,
+   "max_deg": 0.004181176607990843,
+   "axis": "mouth",
+   "max_speed": 8.791151838887881,
+   "drive_speed": 6.886373609701458,
+   "nonmouth_max": 0.0,
+   "max_head": 825.7269468887716,
+   "rms_torque": 0.4528620492816667,
+   "motor_ms": [
+    9,
+    71,
+    37,
+    0,
+    0,
+    139,
+    14,
+    0,
+    63,
+    0,
+    62,
+    199,
+    91,
+    29,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 3736,
+   "neck_ms": 2532,
+   "work_J": 19.802949776599878,
+   "neck_work_J": 1.4167487390518025,
+   "stop_Nm": 3.394835820011403,
+   "stop_ms": 854,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 168.29855503301783,
+   "peak5_head": 112.65571352192954,
+   "max_deg": 0.18896896425776158,
+   "axis": "neck_pitch",
+   "max_speed": 9.671959622980285,
+   "drive_speed": 7.642632908939881,
+   "nonmouth_max": 0.18896896425776158,
+   "max_head": 226.3594862234047,
+   "rms_torque": 0.6015004915988071,
+   "motor_ms": [
+    80,
+    8,
+    1323,
+    586,
+    572,
+    2532,
+    814,
+    105,
+    0,
+    0,
+    80,
+    303,
+    1625,
+    607,
+    547
+   ]
+  },
+  "elapsed": 10.52,
+  "walk_m": null
+ },
+ {
+  "case": "fr",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.336,
+  "roll": 1.254,
+  "g": 230,
+  "mu": 0.7432,
+  "ratio": 0.999,
+  "wait": 1.8800000000000001,
+  "lag": 4,
+  "tag": "fr2_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5613.901201211951,
+     "over": 0.4289937449373796,
+     "head": 298.4610269442703,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 155.64622950506228,
+     "over": 0.23193616399450193,
+     "head": 90.82450634570161,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 155.64622950506228,
+    "over": 0.23193616399450193,
+    "head": 90.82450634570161,
+    "key": "predict_back0"
+   },
+   "seconds": 8.18897012528032
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7177010342643059,
+    0.6179957672101819,
+    -0.320915031007029
+   ],
+   "height": 0.10429515331119886,
+   "omega": [
+    -0.00027026968400836976,
+    0.0005515164949403832,
+    -0.0027231478062918154
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 206,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 6.536914700000006,
+   "limit_ms": 497,
+   "neck_ms": 137,
+   "work_J": 2.1434070249159003,
+   "neck_work_J": 0.5926245247212443,
+   "stop_Nm": 0.01972830542870727,
+   "stop_ms": 3,
+   "stop_axis": "mouth",
+   "peak5_ground": 317.3035932457883,
+   "peak5_head": 299.03688490075547,
+   "max_deg": 0.005394146525701501,
+   "axis": "mouth",
+   "max_speed": 8.45819087477378,
+   "drive_speed": 7.028774794301784,
+   "nonmouth_max": 0.0,
+   "max_head": 677.4407120558938,
+   "rms_torque": 0.4422869211458917,
+   "motor_ms": [
+    7,
+    66,
+    37,
+    0,
+    0,
+    137,
+    8,
+    0,
+    49,
+    0,
+    70,
+    197,
+    85,
+    29,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 4560,
+   "neck_ms": 3012,
+   "work_J": 21.43872463473134,
+   "neck_work_J": 1.8137279257160754,
+   "stop_Nm": 3.194408228981242,
+   "stop_ms": 4917,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 378.3045122129536,
+   "peak5_head": 303.2086013108833,
+   "max_deg": 0.39003324078850204,
+   "axis": "neck_pitch",
+   "max_speed": 14.566538339253267,
+   "drive_speed": 7.643689386113067,
+   "nonmouth_max": 0.39003324078850204,
+   "max_head": 796.0220230228073,
+   "rms_torque": 0.7297402099557903,
+   "motor_ms": [
+    87,
+    10,
+    1462,
+    548,
+    607,
+    3012,
+    1372,
+    18,
+    0,
+    0,
+    82,
+    257,
+    1705,
+    545,
+    569
+   ]
+  },
+  "elapsed": 10.38,
+  "walk_m": null
+ },
+ {
+  "case": "fr",
+  "brace": true,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.336,
+  "roll": 1.254,
+  "g": 230,
+  "mu": 0.7432,
+  "ratio": 0.999,
+  "wait": 1.8800000000000001,
+  "lag": 4,
+  "tag": "fr2_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5631.438326793768,
+     "over": 0.5220215089297823,
+     "head": 272.93872714975333,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 159.30230358339952,
+     "over": 0.43412044197312744,
+     "head": 85.32013034520091,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 159.30230358339952,
+    "over": 0.43412044197312744,
+    "head": 85.32013034520091,
+    "key": "predict_back0"
+   },
+   "seconds": 8.486090749967843
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7177010342643059,
+    0.6179957672101819,
+    -0.320915031007029
+   ],
+   "height": 0.10429515331119886,
+   "omega": [
+    -0.00027026968400836976,
+    0.0005515164949403832,
+    -0.0027231478062918154
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.38,
+  "rise_start": 206,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 6.536914700000006,
+   "limit_ms": 497,
+   "neck_ms": 137,
+   "work_J": 2.1434070249159003,
+   "neck_work_J": 0.5926245247212443,
+   "stop_Nm": 0.01972830542870727,
+   "stop_ms": 3,
+   "stop_axis": "mouth",
+   "peak5_ground": 317.3035932457883,
+   "peak5_head": 299.03688490075547,
+   "max_deg": 0.005394146525701501,
+   "axis": "mouth",
+   "max_speed": 8.45819087477378,
+   "drive_speed": 7.028774794301784,
+   "nonmouth_max": 0.0,
+   "max_head": 677.4407120558938,
+   "rms_torque": 0.4422869211458917,
+   "motor_ms": [
+    7,
+    66,
+    37,
+    0,
+    0,
+    137,
+    8,
+    0,
+    49,
+    0,
+    70,
+    197,
+    85,
+    29,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 3780,
+   "neck_ms": 2540,
+   "work_J": 19.932070771521705,
+   "neck_work_J": 1.4899816627925349,
+   "stop_Nm": 2.819608525808067,
+   "stop_ms": 954,
+   "stop_axis": "right_hip_pitch",
+   "peak5_ground": 124.67168793661165,
+   "peak5_head": 85.32013034520091,
+   "max_deg": 0.43412044197312744,
+   "axis": "right_hip_pitch",
+   "max_speed": 9.639847447425685,
+   "drive_speed": 7.641247351435155,
+   "nonmouth_max": 0.43412044197312744,
+   "max_head": 193.17610604640745,
+   "rms_torque": 0.6081545978737305,
+   "motor_ms": [
+    61,
+    6,
+    1352,
+    563,
+    583,
+    2540,
+    897,
+    18,
+    0,
+    0,
+    60,
+    241,
+    1590,
+    605,
+    552
+   ]
+  },
+  "elapsed": 10.38,
+  "walk_m": null
+ },
+ {
+  "case": "left",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.624,
+  "roll": 0.389,
+  "g": 239,
+  "mu": 0.7554,
+  "ratio": 0.9509,
+  "wait": 2.08,
+  "lag": 4,
+  "tag": "left0_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": true,
+     "score": 177.33689088857932,
+     "over": 0.2995792846035382,
+     "head": 151.41984447791717,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 177.33689088857932,
+    "over": 0.2995792846035382,
+    "head": 151.41984447791717,
+    "key": "fixed"
+   },
+   "seconds": 0.31519874976947904
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7301752488358272,
+    -0.6198929077432505,
+    -0.2873619475803235
+   ],
+   "height": 0.10463198170713796,
+   "omega": [
+    0.0004869810145494041,
+    -0.0014103841787709143,
+    0.002174272029463317
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 229,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 496,
+   "neck_ms": 239,
+   "work_J": 0.4025079543008344,
+   "neck_work_J": 0.07845592356058538,
+   "stop_Nm": 0.08809752217441892,
+   "stop_ms": 2040,
+   "stop_axis": "mouth",
+   "peak5_ground": 174.4446026440629,
+   "peak5_head": 134.63875016350394,
+   "max_deg": 0.04674282502391729,
+   "axis": "mouth",
+   "max_speed": 3.722637439908779,
+   "drive_speed": 2.822847877544366,
+   "nonmouth_max": 0.0,
+   "max_head": 332.7120116869198,
+   "rms_torque": 0.7489884249710618,
+   "motor_ms": [
+    0,
+    116,
+    0,
+    0,
+    0,
+    239,
+    106,
+    0,
+    0,
+    0,
+    6,
+    0,
+    34,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 4398,
+   "neck_ms": 3080,
+   "work_J": 20.86983755702475,
+   "neck_work_J": 1.670982114789735,
+   "stop_Nm": 3.5668791301725236,
+   "stop_ms": 4576,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 449.8068805589115,
+   "peak5_head": 305.37514340370564,
+   "max_deg": 0.4788463807055094,
+   "axis": "neck_pitch",
+   "max_speed": 14.90726097383792,
+   "drive_speed": 7.6435041455831945,
+   "nonmouth_max": 0.4788463807055094,
+   "max_head": 797.836150919966,
+   "rms_torque": 0.7129265242936602,
+   "motor_ms": [
+    95,
+    253,
+    1663,
+    576,
+    651,
+    3080,
+    1241,
+    0,
+    0,
+    0,
+    95,
+    48,
+    1491,
+    600,
+    574
+   ]
+  },
+  "elapsed": 10.58,
+  "walk_m": null
+ },
+ {
+  "case": "left",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.624,
+  "roll": 0.389,
+  "g": 239,
+  "mu": 0.7554,
+  "ratio": 0.9509,
+  "wait": 2.08,
+  "lag": 4,
+  "tag": "left0_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5620.980997756144,
+     "over": 0.4788463807055094,
+     "head": 305.37514340370564,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 161.98474909688215,
+     "over": 0.32441905974087815,
+     "head": 88.77534632697619,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 161.98474909688215,
+    "over": 0.32441905974087815,
+    "head": 88.77534632697619,
+    "key": "predict_back0"
+   },
+   "seconds": 8.129840749781579
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7301752488358272,
+    -0.6198929077432505,
+    -0.2873619475803235
+   ],
+   "height": 0.10463198170713796,
+   "omega": [
+    0.0004869810145494041,
+    -0.0014103841787709143,
+    0.002174272029463317
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.66,
+  "rise_start": 229,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 496,
+   "neck_ms": 239,
+   "work_J": 0.4025079543008344,
+   "neck_work_J": 0.07845592356058538,
+   "stop_Nm": 0.08809752217441892,
+   "stop_ms": 2040,
+   "stop_axis": "mouth",
+   "peak5_ground": 174.4446026440629,
+   "peak5_head": 134.63875016350394,
+   "max_deg": 0.04674282502391729,
+   "axis": "mouth",
+   "max_speed": 3.722637439908779,
+   "drive_speed": 2.822847877544366,
+   "nonmouth_max": 0.0,
+   "max_head": 332.7120116869198,
+   "rms_torque": 0.7489884249710618,
+   "motor_ms": [
+    0,
+    116,
+    0,
+    0,
+    0,
+    239,
+    106,
+    0,
+    0,
+    0,
+    6,
+    0,
+    34,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 3734,
+   "neck_ms": 2658,
+   "work_J": 19.352125188857958,
+   "neck_work_J": 1.3199895750992168,
+   "stop_Nm": 3.433264083379955,
+   "stop_ms": 1013,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 153.1989709845179,
+   "peak5_head": 88.77534632697619,
+   "max_deg": 0.32441905974087815,
+   "axis": "right_hip_pitch",
+   "max_speed": 9.44548542430724,
+   "drive_speed": 7.643383815330458,
+   "nonmouth_max": 0.32441905974087815,
+   "max_head": 172.87905146820694,
+   "rms_torque": 0.5958942521995416,
+   "motor_ms": [
+    80,
+    252,
+    1579,
+    581,
+    626,
+    2658,
+    846,
+    0,
+    0,
+    0,
+    80,
+    45,
+    1412,
+    598,
+    617
+   ]
+  },
+  "elapsed": 10.58,
+  "walk_m": null
+ },
+ {
+  "case": "left",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.138,
+  "roll": -0.61,
+  "g": 236,
+  "mu": 0.7188,
+  "ratio": 0.9827,
+  "wait": 1.9000000000000001,
+  "lag": 1,
+  "tag": "left1_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5572.129023784577,
+     "over": 0.5017514958323559,
+     "head": 219.72166478700296,
+     "key": "fixed"
+    },
+    {
+     "stable": false,
+     "score": 5598.331698153519,
+     "over": 0.44838992709822206,
+     "head": 506.10849625181044,
+     "key": "predict_back0"
+    },
+    {
+     "stable": true,
+     "score": 159.8605854549446,
+     "over": 0.35560082409260807,
+     "head": 87.05109641275281,
+     "key": "predict_back1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 159.8605854549446,
+    "over": 0.35560082409260807,
+    "head": 87.05109641275281,
+    "key": "predict_back1"
+   },
+   "seconds": 17.60725341597572
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7224302202563524,
+    -0.6265281480672715,
+    -0.29250137869718973
+   ],
+   "height": 0.10412030310666397,
+   "omega": [
+    0.0005079524552361454,
+    -0.0011399491758910631,
+    0.001321167142831105
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 220,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 326,
+   "neck_ms": 114,
+   "work_J": 0.4007466299128647,
+   "neck_work_J": 0.07128012645808715,
+   "stop_Nm": 0.08941792361140612,
+   "stop_ms": 1851,
+   "stop_axis": "mouth",
+   "peak5_ground": 167.79164416713712,
+   "peak5_head": 127.9320642770601,
+   "max_deg": 0.0454693878728302,
+   "axis": "mouth",
+   "max_speed": 3.768169376057886,
+   "drive_speed": 2.7519413477079047,
+   "nonmouth_max": 0.0,
+   "max_head": 317.05632799159423,
+   "rms_torque": 0.6781550599854538,
+   "motor_ms": [
+    0,
+    181,
+    0,
+    0,
+    0,
+    114,
+    1,
+    0,
+    0,
+    0,
+    5,
+    0,
+    28,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 7524,
+   "neck_ms": 6324,
+   "work_J": 21.560433036756624,
+   "neck_work_J": 1.9952275079050283,
+   "stop_Nm": 3.553069247064649,
+   "stop_ms": 4686,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 430.3339196048229,
+   "peak5_head": 276.0863761374083,
+   "max_deg": 0.5303420772565123,
+   "axis": "neck_pitch",
+   "max_speed": 12.74339485599034,
+   "drive_speed": 7.641375500616033,
+   "nonmouth_max": 0.5303420772565123,
+   "max_head": 666.3654004662201,
+   "rms_torque": 0.865699791074462,
+   "motor_ms": [
+    74,
+    188,
+    1656,
+    557,
+    567,
+    6324,
+    1265,
+    0,
+    0,
+    0,
+    84,
+    15,
+    1521,
+    584,
+    573
+   ]
+  },
+  "elapsed": 10.4,
+  "walk_m": null
+ },
+ {
+  "case": "left",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.138,
+  "roll": -0.61,
+  "g": 236,
+  "mu": 0.7188,
+  "ratio": 0.9827,
+  "wait": 1.9000000000000001,
+  "lag": 1,
+  "tag": "left1_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5567.092780851138,
+     "over": 0.39141645592376295,
+     "head": 234.97051446784715,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 159.57433525600348,
+     "over": 0.28726690357236845,
+     "head": 119.00543718298503,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 159.57433525600348,
+    "over": 0.28726690357236845,
+    "head": 119.00543718298503,
+    "key": "predict_back0"
+   },
+   "seconds": 8.948843833059072
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7224302202563524,
+    -0.6265281480672715,
+    -0.29250137869718973
+   ],
+   "height": 0.10412030310666397,
+   "omega": [
+    0.0005079524552361454,
+    -0.0011399491758910631,
+    0.001321167142831105
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.62,
+  "rise_start": 220,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 326,
+   "neck_ms": 114,
+   "work_J": 0.4007466299128647,
+   "neck_work_J": 0.07128012645808715,
+   "stop_Nm": 0.08941792361140612,
+   "stop_ms": 1851,
+   "stop_axis": "mouth",
+   "peak5_ground": 167.79164416713712,
+   "peak5_head": 127.9320642770601,
+   "max_deg": 0.0454693878728302,
+   "axis": "mouth",
+   "max_speed": 3.768169376057886,
+   "drive_speed": 2.7519413477079047,
+   "nonmouth_max": 0.0,
+   "max_head": 317.05632799159423,
+   "rms_torque": 0.6781550599854538,
+   "motor_ms": [
+    0,
+    181,
+    0,
+    0,
+    0,
+    114,
+    1,
+    0,
+    0,
+    0,
+    5,
+    0,
+    28,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 3632,
+   "neck_ms": 2539,
+   "work_J": 19.36164708865503,
+   "neck_work_J": 1.2820855739279373,
+   "stop_Nm": 3.267202634188366,
+   "stop_ms": 1024,
+   "stop_axis": "right_hip_pitch",
+   "peak5_ground": 151.47665842882714,
+   "peak5_head": 119.00543718298503,
+   "max_deg": 0.28726690357236845,
+   "axis": "neck_pitch",
+   "max_speed": 9.687567245056641,
+   "drive_speed": 7.6439074083921446,
+   "nonmouth_max": 0.28726690357236845,
+   "max_head": 238.4776746688696,
+   "rms_torque": 0.6010986275401343,
+   "motor_ms": [
+    81,
+    186,
+    1507,
+    548,
+    579,
+    2539,
+    833,
+    0,
+    0,
+    0,
+    82,
+    15,
+    1369,
+    546,
+    584
+   ]
+  },
+  "elapsed": 10.4,
+  "walk_m": null
+ },
+ {
+  "case": "left",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.633,
+  "roll": -0.454,
+  "g": 232,
+  "mu": 0.7083,
+  "ratio": 0.9823,
+  "wait": 2.08,
+  "lag": 4,
+  "tag": "left2_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5646.570404510013,
+     "over": 0.5486102923484034,
+     "head": 272.5054868175711,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 157.49538156793002,
+     "over": 0.40295205149592206,
+     "head": 98.91958982286523,
+     "key": "predict_back1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 157.49538156793002,
+    "over": 0.40295205149592206,
+    "head": 98.91958982286523,
+    "key": "predict_back1"
+   },
+   "seconds": 16.05934474989772
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7230044453580773,
+    -0.6262141900268388,
+    -0.29175393776518366
+   ],
+   "height": 0.10415108511617892,
+   "omega": [
+    0.0005265530028338892,
+    -0.001235913534581232,
+    0.0013263974085957232
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 229,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 326,
+   "neck_ms": 110,
+   "work_J": 0.4079723891397653,
+   "neck_work_J": 0.06978978916930897,
+   "stop_Nm": 0.08690369688731352,
+   "stop_ms": 2027,
+   "stop_axis": "mouth",
+   "peak5_ground": 172.82647160256195,
+   "peak5_head": 132.00073730996604,
+   "max_deg": 0.04560628896049331,
+   "axis": "mouth",
+   "max_speed": 3.783519242460653,
+   "drive_speed": 2.6795234265288523,
+   "nonmouth_max": 0.0,
+   "max_head": 334.40107146645727,
+   "rms_torque": 0.6918084630141026,
+   "motor_ms": [
+    0,
+    187,
+    0,
+    0,
+    0,
+    110,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    27,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 3871,
+   "neck_ms": 2729,
+   "work_J": 18.866459281543136,
+   "neck_work_J": 1.405212155071553,
+   "stop_Nm": 6.922191091913456,
+   "stop_ms": 5093,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 461.4378381160389,
+   "peak5_head": 238.8196806112274,
+   "max_deg": 0.5152690939531062,
+   "axis": "neck_pitch",
+   "max_speed": 12.59290540921857,
+   "drive_speed": 7.640626217919672,
+   "nonmouth_max": 0.5152690939531062,
+   "max_head": 599.5778583612557,
+   "rms_torque": 0.7158636152863054,
+   "motor_ms": [
+    108,
+    180,
+    1472,
+    556,
+    525,
+    2729,
+    892,
+    0,
+    0,
+    0,
+    70,
+    29,
+    1375,
+    565,
+    516
+   ]
+  },
+  "elapsed": 10.58,
+  "walk_m": null
+ },
+ {
+  "case": "left",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 0.633,
+  "roll": -0.454,
+  "g": 232,
+  "mu": 0.7083,
+  "ratio": 0.9823,
+  "wait": 2.08,
+  "lag": 4,
+  "tag": "left2_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5595.212702336508,
+     "over": 0.5977075999305544,
+     "head": 395.8696426173174,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 158.21360675634475,
+     "over": 0.37737108534732317,
+     "head": 89.86304395360146,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 158.21360675634475,
+    "over": 0.37737108534732317,
+    "head": 89.86304395360146,
+    "key": "predict_back0"
+   },
+   "seconds": 8.9547847090289
+  },
+  "route": [
+   "left",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7230044453580773,
+    -0.6262141900268388,
+    -0.29175393776518366
+   ],
+   "height": 0.10415108511617892,
+   "omega": [
+    0.0005265530028338892,
+    -0.001235913534581232,
+    0.0013263974085957232
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.64,
+  "rise_start": 229,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 326,
+   "neck_ms": 110,
+   "work_J": 0.4079723891397653,
+   "neck_work_J": 0.06978978916930897,
+   "stop_Nm": 0.08690369688731352,
+   "stop_ms": 2027,
+   "stop_axis": "mouth",
+   "peak5_ground": 172.82647160256195,
+   "peak5_head": 132.00073730996604,
+   "max_deg": 0.04560628896049331,
+   "axis": "mouth",
+   "max_speed": 3.783519242460653,
+   "drive_speed": 2.6795234265288523,
+   "nonmouth_max": 0.0,
+   "max_head": 334.40107146645727,
+   "rms_torque": 0.6918084630141026,
+   "motor_ms": [
+    0,
+    187,
+    0,
+    0,
+    0,
+    110,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    27,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 3616,
+   "neck_ms": 2602,
+   "work_J": 19.189901886576987,
+   "neck_work_J": 1.275669875063597,
+   "stop_Nm": 3.3890967213609144,
+   "stop_ms": 995,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 134.10832489568142,
+   "peak5_head": 89.86304395360146,
+   "max_deg": 0.37737108534732317,
+   "axis": "right_hip_pitch",
+   "max_speed": 9.600844305689359,
+   "drive_speed": 7.642633288700985,
+   "nonmouth_max": 0.37737108534732317,
+   "max_head": 197.17837036893974,
+   "rms_torque": 0.6104660762246013,
+   "motor_ms": [
+    80,
+    186,
+    1515,
+    533,
+    631,
+    2602,
+    831,
+    0,
+    0,
+    0,
+    80,
+    46,
+    1373,
+    544,
+    574
+   ]
+  },
+  "elapsed": 10.58,
+  "walk_m": null
+ },
+ {
+  "case": "prone",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.783,
+  "roll": 0.755,
+  "g": 239,
+  "mu": 0.6972,
+  "ratio": 0.9762,
+  "wait": 2.02,
+  "lag": 4,
+  "tag": "prone0_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5603.517744178156,
+     "over": 0.1979358623473432,
+     "head": 303.4832862054873,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 133.84678364558945,
+     "over": 0.11182589925960686,
+     "head": 74.8052212711804,
+     "key": "predict_prone0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 133.84678364558945,
+    "over": 0.11182589925960686,
+    "head": 74.8052212711804,
+    "key": "predict_prone0"
+   },
+   "seconds": 10.214293290860951
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9321625769015176,
+    -9.230778883563898e-05,
+    0.36203994490055036
+   ],
+   "height": 0.06951871136855473,
+   "omega": [
+    -1.0225549578459796e-05,
+    0.0005145277339590477,
+    -2.518910872416851e-05
+   ]
+  },
+  "branch": "prone",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 1.96,
+  "rise_start": 101,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1894,
+   "neck_ms": 1774,
+   "work_J": 0.42291318061817473,
+   "neck_work_J": 0.020315513135207682,
+   "stop_Nm": 0.22939339464703637,
+   "stop_ms": 1908,
+   "stop_axis": "mouth",
+   "peak5_ground": 340.5852392379384,
+   "peak5_head": 61.691833636184484,
+   "max_deg": 0.06019379170479911,
+   "axis": "mouth",
+   "max_speed": 14.163009134596322,
+   "drive_speed": 4.943351410241787,
+   "nonmouth_max": 0.0,
+   "max_head": 128.3383001723663,
+   "rms_torque": 0.9106570247817829,
+   "motor_ms": [
+    5,
+    0,
+    96,
+    0,
+    7,
+    1774,
+    56,
+    0,
+    0,
+    0,
+    4,
+    0,
+    96,
+    0,
+    7
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 7.091212200946576,
+   "limit_ms": 1480,
+   "neck_ms": 1116,
+   "work_J": 13.412348712275126,
+   "neck_work_J": 1.3870950227341228,
+   "stop_Nm": 1.1223940241241133,
+   "stop_ms": 342,
+   "stop_axis": "right_hip_pitch",
+   "peak5_ground": 141.23751900794574,
+   "peak5_head": 54.578493810650855,
+   "max_deg": 0.12352766369107279,
+   "axis": "neck_pitch",
+   "max_speed": 8.031736783597038,
+   "drive_speed": 7.639983519272056,
+   "nonmouth_max": 0.12352766369107279,
+   "max_head": 166.83520495601755,
+   "rms_torque": 0.44732530653506924,
+   "motor_ms": [
+    0,
+    0,
+    554,
+    971,
+    352,
+    1116,
+    822,
+    0,
+    0,
+    0,
+    0,
+    0,
+    535,
+    972,
+    350
+   ]
+  },
+  "elapsed": 10.52,
+  "walk_m": null
+ },
+ {
+  "case": "prone",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.783,
+  "roll": 0.755,
+  "g": 239,
+  "mu": 0.6972,
+  "ratio": 0.9762,
+  "wait": 2.02,
+  "lag": 4,
+  "tag": "prone0_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5676.620013784672,
+     "over": 0.20482825174328897,
+     "head": 287.16878973553116,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 133.3802279656877,
+     "over": 0.12562749373333928,
+     "head": 66.96005851610643,
+     "key": "predict_prone0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 133.3802279656877,
+    "over": 0.12562749373333928,
+    "head": 66.96005851610643,
+    "key": "predict_prone0"
+   },
+   "seconds": 10.24855912476778
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9321625769015176,
+    -9.230778883563898e-05,
+    0.36203994490055036
+   ],
+   "height": 0.06951871136855473,
+   "omega": [
+    -1.0225549578459796e-05,
+    0.0005145277339590477,
+    -2.518910872416851e-05
+   ]
+  },
+  "branch": "prone",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 1.94,
+  "rise_start": 101,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1894,
+   "neck_ms": 1774,
+   "work_J": 0.42291318061817473,
+   "neck_work_J": 0.020315513135207682,
+   "stop_Nm": 0.22939339464703637,
+   "stop_ms": 1908,
+   "stop_axis": "mouth",
+   "peak5_ground": 340.5852392379384,
+   "peak5_head": 61.691833636184484,
+   "max_deg": 0.06019379170479911,
+   "axis": "mouth",
+   "max_speed": 14.163009134596322,
+   "drive_speed": 4.943351410241787,
+   "nonmouth_max": 0.0,
+   "max_head": 128.3383001723663,
+   "rms_torque": 0.9106570247817829,
+   "motor_ms": [
+    5,
+    0,
+    96,
+    0,
+    7,
+    1774,
+    56,
+    0,
+    0,
+    0,
+    4,
+    0,
+    96,
+    0,
+    7
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 6.800000000000003,
+   "limit_ms": 1507,
+   "neck_ms": 1114,
+   "work_J": 13.436665636087499,
+   "neck_work_J": 1.4691594294608679,
+   "stop_Nm": 0.9688325466908108,
+   "stop_ms": 336,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 143.37193627837058,
+   "peak5_head": 66.96005851610643,
+   "max_deg": 0.12562749373333928,
+   "axis": "neck_pitch",
+   "max_speed": 7.879238190780111,
+   "drive_speed": 7.643242134667586,
+   "nonmouth_max": 0.12562749373333928,
+   "max_head": 168.62816125577797,
+   "rms_torque": 0.4422213874465875,
+   "motor_ms": [
+    0,
+    0,
+    572,
+    922,
+    348,
+    1114,
+    835,
+    0,
+    0,
+    0,
+    0,
+    0,
+    532,
+    909,
+    336
+   ]
+  },
+  "elapsed": 10.52,
+  "walk_m": null
+ },
+ {
+  "case": "prone",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -1.49,
+  "roll": 0.922,
+  "g": 233,
+  "mu": 0.7771,
+  "ratio": 0.9841,
+  "wait": 1.92,
+  "lag": 4,
+  "tag": "prone1_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": true,
+     "score": 136.54688648082958,
+     "over": 0.18369517385998377,
+     "head": 90.1414514918894,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 136.54688648082958,
+    "over": 0.18369517385998377,
+    "head": 90.1414514918894,
+    "key": "fixed"
+   },
+   "seconds": 0.3365782080218196
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9308841997006049,
+    -0.0010757931697469632,
+    0.3653128103650626
+   ],
+   "height": 0.06954686897276126,
+   "omega": [
+    -5.525782683815107e-05,
+    0.0012500426361478608,
+    0.0004091349559375286
+   ]
+  },
+  "branch": "prone",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 1.94,
+  "rise_start": 96,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1784,
+   "neck_ms": 1689,
+   "work_J": 0.3807838641305428,
+   "neck_work_J": 0.026742132196594427,
+   "stop_Nm": 0.20225522776611626,
+   "stop_ms": 1825,
+   "stop_axis": "mouth",
+   "peak5_ground": 309.9338582331028,
+   "peak5_head": 58.29090973184375,
+   "max_deg": 0.04109045880534802,
+   "axis": "mouth",
+   "max_speed": 12.569868692295291,
+   "drive_speed": 4.574844002564855,
+   "nonmouth_max": 0.0,
+   "max_head": 128.10621056271205,
+   "rms_torque": 0.9210775144979871,
+   "motor_ms": [
+    1,
+    0,
+    96,
+    0,
+    8,
+    1689,
+    37,
+    0,
+    0,
+    0,
+    4,
+    0,
+    96,
+    0,
+    8
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 6.800000000000003,
+   "limit_ms": 1535,
+   "neck_ms": 1154,
+   "work_J": 13.645400353574137,
+   "neck_work_J": 1.5178999663075365,
+   "stop_Nm": 1.9832481978403764,
+   "stop_ms": 332,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 157.42685497429022,
+   "peak5_head": 92.34290920779344,
+   "max_deg": 0.13516056027984075,
+   "axis": "neck_pitch",
+   "max_speed": 8.00694712565309,
+   "drive_speed": 7.634341989097059,
+   "nonmouth_max": 0.13516056027984075,
+   "max_head": 232.8102043105489,
+   "rms_torque": 0.44851426097377667,
+   "motor_ms": [
+    0,
+    0,
+    536,
+    1001,
+    374,
+    1154,
+    863,
+    0,
+    0,
+    0,
+    0,
+    0,
+    528,
+    996,
+    358
+   ]
+  },
+  "elapsed": 10.42,
+  "walk_m": null
+ },
+ {
+  "case": "prone",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -1.49,
+  "roll": 0.922,
+  "g": 233,
+  "mu": 0.7771,
+  "ratio": 0.9841,
+  "wait": 1.92,
+  "lag": 4,
+  "tag": "prone1_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": true,
+     "score": 139.44652545730355,
+     "over": 0.13516056027984075,
+     "head": 92.34290920779344,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 139.44652545730355,
+    "over": 0.13516056027984075,
+    "head": 92.34290920779344,
+    "key": "fixed"
+   },
+   "seconds": 0.3610604591667652
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9308841997006049,
+    -0.0010757931697469632,
+    0.3653128103650626
+   ],
+   "height": 0.06954686897276126,
+   "omega": [
+    -5.525782683815107e-05,
+    0.0012500426361478608,
+    0.0004091349559375286
+   ]
+  },
+  "branch": "prone",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 1.94,
+  "rise_start": 96,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 1784,
+   "neck_ms": 1689,
+   "work_J": 0.3807838641305428,
+   "neck_work_J": 0.026742132196594427,
+   "stop_Nm": 0.20225522776611626,
+   "stop_ms": 1825,
+   "stop_axis": "mouth",
+   "peak5_ground": 309.9338582331028,
+   "peak5_head": 58.29090973184375,
+   "max_deg": 0.04109045880534802,
+   "axis": "mouth",
+   "max_speed": 12.569868692295291,
+   "drive_speed": 4.574844002564855,
+   "nonmouth_max": 0.0,
+   "max_head": 128.10621056271205,
+   "rms_torque": 0.9210775144979871,
+   "motor_ms": [
+    1,
+    0,
+    96,
+    0,
+    8,
+    1689,
+    37,
+    0,
+    0,
+    0,
+    4,
+    0,
+    96,
+    0,
+    8
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 6.800000000000003,
+   "limit_ms": 1535,
+   "neck_ms": 1154,
+   "work_J": 13.645400353574137,
+   "neck_work_J": 1.5178999663075365,
+   "stop_Nm": 1.9832481978403764,
+   "stop_ms": 332,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 157.42685497429022,
+   "peak5_head": 92.34290920779344,
+   "max_deg": 0.13516056027984075,
+   "axis": "neck_pitch",
+   "max_speed": 8.00694712565309,
+   "drive_speed": 7.634341989097059,
+   "nonmouth_max": 0.13516056027984075,
+   "max_head": 232.8102043105489,
+   "rms_torque": 0.44851426097377667,
+   "motor_ms": [
+    0,
+    0,
+    536,
+    1001,
+    374,
+    1154,
+    863,
+    0,
+    0,
+    0,
+    0,
+    0,
+    528,
+    996,
+    358
+   ]
+  },
+  "elapsed": 10.42,
+  "walk_m": null
+ },
+ {
+  "case": "prone",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.436,
+  "roll": -0.259,
+  "g": 232,
+  "mu": 0.7234,
+  "ratio": 0.9769,
+  "wait": 2.16,
+  "lag": 2,
+  "tag": "prone2_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": true,
+     "score": 135.6440172902368,
+     "over": 0.20026325278013987,
+     "head": 82.19520624964737,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 135.6440172902368,
+    "over": 0.20026325278013987,
+    "head": 82.19520624964737,
+    "key": "fixed"
+   },
+   "seconds": 0.3853649590164423
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9324399583770875,
+    -0.00044456213077983045,
+    0.3613246827802491
+   ],
+   "height": 0.06951790892845773,
+   "omega": [
+    -1.3764860348706602e-05,
+    0.00041997251269849305,
+    0.0003291598094863398
+   ]
+  },
+  "branch": "prone",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 108,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 2023,
+   "neck_ms": 1913,
+   "work_J": 0.415073515695433,
+   "neck_work_J": 0.024064028252935417,
+   "stop_Nm": 0.21091046149012455,
+   "stop_ms": 2046,
+   "stop_axis": "mouth",
+   "peak5_ground": 377.3300829165348,
+   "peak5_head": 75.14768713785767,
+   "max_deg": 0.05087999486573142,
+   "axis": "mouth",
+   "max_speed": 13.045888235736212,
+   "drive_speed": 4.3392986065501855,
+   "nonmouth_max": 0.0,
+   "max_head": 146.42188562342264,
+   "rms_torque": 0.915261860533765,
+   "motor_ms": [
+    5,
+    0,
+    97,
+    0,
+    8,
+    1913,
+    39,
+    0,
+    0,
+    0,
+    3,
+    0,
+    97,
+    0,
+    8
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 6.800000000000003,
+   "limit_ms": 2083,
+   "neck_ms": 1448,
+   "work_J": 14.82965057435901,
+   "neck_work_J": 1.8437142107603748,
+   "stop_Nm": 3.027331348369214,
+   "stop_ms": 5494,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 421.4082556630906,
+   "peak5_head": 286.4506869440425,
+   "max_deg": 0.4226468188948542,
+   "axis": "neck_pitch",
+   "max_speed": 13.751940868214065,
+   "drive_speed": 7.627801721533279,
+   "nonmouth_max": 0.4226468188948542,
+   "max_head": 700.3833972667081,
+   "rms_torque": 0.6237623918969919,
+   "motor_ms": [
+    12,
+    0,
+    581,
+    992,
+    351,
+    1448,
+    1238,
+    0,
+    0,
+    0,
+    13,
+    0,
+    533,
+    997,
+    340
+   ]
+  },
+  "elapsed": 10.66,
+  "walk_m": null
+ },
+ {
+  "case": "prone",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": 1.436,
+  "roll": -0.259,
+  "g": 232,
+  "mu": 0.7234,
+  "ratio": 0.9769,
+  "wait": 2.16,
+  "lag": 2,
+  "tag": "prone2_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5681.736251636891,
+     "over": 0.22671339509653396,
+     "head": 286.4506869440425,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 137.19474025827785,
+     "over": 0.13684875764418866,
+     "head": 73.21350341705896,
+     "key": "predict_prone0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 137.19474025827785,
+    "over": 0.13684875764418866,
+    "head": 73.21350341705896,
+    "key": "predict_prone0"
+   },
+   "seconds": 10.933877374976873
+  },
+  "route": [
+   "front"
+  ],
+  "entry": {
+   "up": [
+    -0.9324399583770875,
+    -0.00044456213077983045,
+    0.3613246827802491
+   ],
+   "height": 0.06951790892845773,
+   "omega": [
+    -1.3764860348706602e-05,
+    0.00041997251269849305,
+    0.0003291598094863398
+   ]
+  },
+  "branch": "prone",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 2.58,
+  "rise_start": 108,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 2023,
+   "neck_ms": 1913,
+   "work_J": 0.415073515695433,
+   "neck_work_J": 0.024064028252935417,
+   "stop_Nm": 0.21091046149012455,
+   "stop_ms": 2046,
+   "stop_axis": "mouth",
+   "peak5_ground": 377.3300829165348,
+   "peak5_head": 75.14768713785767,
+   "max_deg": 0.05087999486573142,
+   "axis": "mouth",
+   "max_speed": 13.045888235736212,
+   "drive_speed": 4.3392986065501855,
+   "nonmouth_max": 0.0,
+   "max_head": 146.42188562342264,
+   "rms_torque": 0.915261860533765,
+   "motor_ms": [
+    5,
+    0,
+    97,
+    0,
+    8,
+    1913,
+    39,
+    0,
+    0,
+    0,
+    3,
+    0,
+    97,
+    0,
+    8
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 9.039609446815286,
+   "limit_ms": 1534,
+   "neck_ms": 1130,
+   "work_J": 13.664341058389542,
+   "neck_work_J": 1.4743235687506295,
+   "stop_Nm": 1.0637831273882268,
+   "stop_ms": 336,
+   "stop_axis": "right_hip_pitch",
+   "peak5_ground": 145.3108034989773,
+   "peak5_head": 73.21350341705896,
+   "max_deg": 0.13684875764418866,
+   "axis": "neck_pitch",
+   "max_speed": 7.916914017584249,
+   "drive_speed": 7.63476200787548,
+   "nonmouth_max": 0.13684875764418866,
+   "max_head": 180.10786901075141,
+   "rms_torque": 0.4434096096773964,
+   "motor_ms": [
+    0,
+    0,
+    546,
+    1024,
+    374,
+    1130,
+    890,
+    0,
+    0,
+    0,
+    0,
+    0,
+    515,
+    1042,
+    346
+   ]
+  },
+  "elapsed": 10.66,
+  "walk_m": null
+ },
+ {
+  "case": "right",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.448,
+  "roll": -0.801,
+  "g": 236,
+  "mu": 0.6743,
+  "ratio": 0.9556,
+  "wait": 2.12,
+  "lag": 3,
+  "tag": "right0_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5647.066309422205,
+     "over": 0.43492384209410484,
+     "head": 250.352123403234,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 159.66104340120145,
+     "over": 0.24061383626828478,
+     "head": 98.31860256375336,
+     "key": "predict_back1"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 159.66104340120145,
+    "over": 0.24061383626828478,
+    "head": 98.31860256375336,
+    "key": "predict_back1"
+   },
+   "seconds": 17.443960249889642
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7237054617770942,
+    0.6266864565036714,
+    -0.2889887365086661
+   ],
+   "height": 0.10415101989451814,
+   "omega": [
+    -0.0004774121259375218,
+    -0.0008521742351303478,
+    -0.0006544130557066147
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 218,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 390,
+   "neck_ms": 188,
+   "work_J": 0.5118620194640462,
+   "neck_work_J": 0.10818901182743731,
+   "stop_Nm": 1.0449077304829333,
+   "stop_ms": 2075,
+   "stop_axis": "head_roll",
+   "peak5_ground": 213.69659925584435,
+   "peak5_head": 165.87937344150572,
+   "max_deg": 0.05850748262912149,
+   "axis": "mouth",
+   "max_speed": 3.169684712450416,
+   "drive_speed": 2.676900367999718,
+   "nonmouth_max": 0.04771262392228623,
+   "max_head": 403.69505204107867,
+   "rms_torque": 0.6928483029765373,
+   "motor_ms": [
+    1,
+    11,
+    0,
+    0,
+    0,
+    188,
+    0,
+    0,
+    18,
+    0,
+    0,
+    172,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 7947,
+   "neck_ms": 6681,
+   "work_J": 20.143614748518868,
+   "neck_work_J": 1.5072051617201532,
+   "stop_Nm": 3.307883884427818,
+   "stop_ms": 5989,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 541.1763810227113,
+   "peak5_head": 528.6850380962208,
+   "max_deg": 0.49800125956315,
+   "axis": "right_hip_pitch",
+   "max_speed": 16.595154514665683,
+   "drive_speed": 10.748002635005482,
+   "nonmouth_max": 0.49800125956315,
+   "max_head": 1077.2576879819867,
+   "rms_torque": 0.8575087581103874,
+   "motor_ms": [
+    104,
+    10,
+    1391,
+    737,
+    642,
+    6681,
+    956,
+    1,
+    0,
+    0,
+    93,
+    171,
+    1640,
+    807,
+    617
+   ]
+  },
+  "elapsed": 10.62,
+  "walk_m": null
+ },
+ {
+  "case": "right",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.448,
+  "roll": -0.801,
+  "g": 236,
+  "mu": 0.6743,
+  "ratio": 0.9556,
+  "wait": 2.12,
+  "lag": 3,
+  "tag": "right0_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5564.0838832420695,
+     "over": 0.6593088211592043,
+     "head": 104.77724619562436,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 162.43857391653745,
+     "over": 0.33768536240894687,
+     "head": 100.59002866102587,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 162.43857391653745,
+    "over": 0.33768536240894687,
+    "head": 100.59002866102587,
+    "key": "predict_back0"
+   },
+   "seconds": 9.464816958177835
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7237054617770942,
+    0.6266864565036714,
+    -0.2889887365086661
+   ],
+   "height": 0.10415101989451814,
+   "omega": [
+    -0.0004774121259375218,
+    -0.0008521742351303478,
+    -0.0006544130557066147
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.36,
+  "rise_start": 218,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 390,
+   "neck_ms": 188,
+   "work_J": 0.5118620194640462,
+   "neck_work_J": 0.10818901182743731,
+   "stop_Nm": 1.0449077304829333,
+   "stop_ms": 2075,
+   "stop_axis": "head_roll",
+   "peak5_ground": 213.69659925584435,
+   "peak5_head": 165.87937344150572,
+   "max_deg": 0.05850748262912149,
+   "axis": "mouth",
+   "max_speed": 3.169684712450416,
+   "drive_speed": 2.676900367999718,
+   "nonmouth_max": 0.04771262392228623,
+   "max_head": 403.69505204107867,
+   "rms_torque": 0.6928483029765373,
+   "motor_ms": [
+    1,
+    11,
+    0,
+    0,
+    0,
+    188,
+    0,
+    0,
+    18,
+    0,
+    0,
+    172,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 3739,
+   "neck_ms": 2567,
+   "work_J": 19.409246705369874,
+   "neck_work_J": 1.2147532540654054,
+   "stop_Nm": 2.7254929999261797,
+   "stop_ms": 1720,
+   "stop_axis": "right_hip_pitch",
+   "peak5_ground": 147.68442831297662,
+   "peak5_head": 100.59002866102587,
+   "max_deg": 0.33768536240894687,
+   "axis": "neck_pitch",
+   "max_speed": 9.780446456385254,
+   "drive_speed": 7.643812447891559,
+   "nonmouth_max": 0.33768536240894687,
+   "max_head": 208.2312677188017,
+   "rms_torque": 0.5863784213473995,
+   "motor_ms": [
+    80,
+    11,
+    1417,
+    582,
+    568,
+    2567,
+    920,
+    1,
+    0,
+    0,
+    80,
+    181,
+    1659,
+    574,
+    587
+   ]
+  },
+  "elapsed": 10.62,
+  "walk_m": null
+ },
+ {
+  "case": "right",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.876,
+  "roll": 0.365,
+  "g": 235,
+  "mu": 0.7564,
+  "ratio": 0.9735,
+  "wait": 1.94,
+  "lag": 2,
+  "tag": "right1_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5617.609531135403,
+     "over": 0.5345214522649303,
+     "head": 254.42124327137998,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 157.97582718271013,
+     "over": 0.19282053257886267,
+     "head": 108.50645242845175,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 157.97582718271013,
+    "over": 0.19282053257886267,
+    "head": 108.50645242845175,
+    "key": "predict_back0"
+   },
+   "seconds": 9.070622624829412
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.723519557445743,
+    0.6268986905651462,
+    -0.28899391301759425
+   ],
+   "height": 0.1041363322622727,
+   "omega": [
+    -0.0002379538503782382,
+    -0.0008540711962152788,
+    -0.0007858279817176929
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": 209,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 400,
+   "neck_ms": 186,
+   "work_J": 0.5606965149966805,
+   "neck_work_J": 0.10288465181819562,
+   "stop_Nm": 6.96799015771813,
+   "stop_ms": 1903,
+   "stop_axis": "right_hip_roll",
+   "peak5_ground": 167.63869007127454,
+   "peak5_head": 124.31267479147898,
+   "max_deg": 0.4752243840223181,
+   "axis": "right_hip_roll",
+   "max_speed": 3.1169746412118897,
+   "drive_speed": 2.8117617564873276,
+   "nonmouth_max": 0.4752243840223181,
+   "max_head": 304.2184670241568,
+   "rms_torque": 0.6853389805274066,
+   "motor_ms": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    186,
+    0,
+    0,
+    0,
+    0,
+    0,
+    213,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.726769386639596,
+   "limit_ms": 4374,
+   "neck_ms": 2927,
+   "work_J": 21.018871730668568,
+   "neck_work_J": 1.6419567209250914,
+   "stop_Nm": 3.2082950654576226,
+   "stop_ms": 4680,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 429.83193592192515,
+   "peak5_head": 298.94607229791546,
+   "max_deg": 0.47326025457607357,
+   "axis": "neck_pitch",
+   "max_speed": 14.553474134666379,
+   "drive_speed": 7.64384033265898,
+   "nonmouth_max": 0.47326025457607357,
+   "max_head": 764.1910321747797,
+   "rms_torque": 0.716435797813959,
+   "motor_ms": [
+    91,
+    42,
+    1467,
+    566,
+    582,
+    2927,
+    1345,
+    0,
+    0,
+    0,
+    93,
+    190,
+    1689,
+    649,
+    595
+   ]
+  },
+  "elapsed": 10.44,
+  "walk_m": null
+ },
+ {
+  "case": "right",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.876,
+  "roll": 0.365,
+  "g": 235,
+  "mu": 0.7564,
+  "ratio": 0.9735,
+  "wait": 1.94,
+  "lag": 2,
+  "tag": "right1_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5615.468912888754,
+     "over": 0.5541211124379526,
+     "head": 508.89140353487403,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 164.21633057251094,
+     "over": 0.49231479194117966,
+     "head": 90.8349333371769,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 164.21633057251094,
+    "over": 0.49231479194117966,
+    "head": 90.8349333371769,
+    "key": "predict_back0"
+   },
+   "seconds": 9.88656562473625
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.723519557445743,
+    0.6268986905651462,
+    -0.28899391301759425
+   ],
+   "height": 0.1041363322622727,
+   "omega": [
+    -0.0002379538503782382,
+    -0.0008540711962152788,
+    -0.0007858279817176929
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.32,
+  "rise_start": 209,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 400,
+   "neck_ms": 186,
+   "work_J": 0.5606965149966805,
+   "neck_work_J": 0.10288465181819562,
+   "stop_Nm": 6.96799015771813,
+   "stop_ms": 1903,
+   "stop_axis": "right_hip_roll",
+   "peak5_ground": 167.63869007127454,
+   "peak5_head": 124.31267479147898,
+   "max_deg": 0.4752243840223181,
+   "axis": "right_hip_roll",
+   "max_speed": 3.1169746412118897,
+   "drive_speed": 2.8117617564873276,
+   "nonmouth_max": 0.4752243840223181,
+   "max_head": 304.2184670241568,
+   "rms_torque": 0.6853389805274066,
+   "motor_ms": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    186,
+    0,
+    0,
+    0,
+    0,
+    0,
+    213,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 3773,
+   "neck_ms": 2592,
+   "work_J": 19.47436524815139,
+   "neck_work_J": 1.260123802832531,
+   "stop_Nm": 2.947028891657129,
+   "stop_ms": 952,
+   "stop_axis": "right_hip_pitch",
+   "peak5_ground": 130.6198871888624,
+   "peak5_head": 90.8349333371769,
+   "max_deg": 0.49231479194117966,
+   "axis": "right_hip_pitch",
+   "max_speed": 9.526606050673308,
+   "drive_speed": 7.64325423725144,
+   "nonmouth_max": 0.49231479194117966,
+   "max_head": 190.88655966822523,
+   "rms_torque": 0.5971866175532924,
+   "motor_ms": [
+    80,
+    8,
+    1394,
+    556,
+    643,
+    2592,
+    907,
+    0,
+    0,
+    0,
+    80,
+    185,
+    1637,
+    561,
+    592
+   ]
+  },
+  "elapsed": 10.44,
+  "walk_m": null
+ },
+ {
+  "case": "right",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.111,
+  "roll": 1.462,
+  "g": 239,
+  "mu": 0.6947,
+  "ratio": 0.9644,
+  "wait": 2.04,
+  "lag": 1,
+  "tag": "right2_blind",
+  "plan": "blind",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5569.223696185531,
+     "over": 0.43137606414533525,
+     "head": 296.34147841671347,
+     "key": "fixed"
+    }
+   ],
+   "best": {
+    "stable": false,
+    "score": 5569.223696185531,
+    "over": 0.43137606414533525,
+    "head": 296.34147841671347,
+    "key": "fixed"
+   },
+   "seconds": 14.012736707925797
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7231072152698296,
+    0.627178388925896,
+    -0.28941876872281447
+   ],
+   "height": 0.104112031127389,
+   "omega": [
+    -0.00037374732145411697,
+    -0.00083460047253849,
+    -0.0006775856799324753
+   ]
+  },
+  "branch": null,
+  "down": true,
+  "stable": false,
+  "getup": false,
+  "settle": null,
+  "rise_start": null,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 375,
+   "neck_ms": 179,
+   "work_J": 0.5375076338656657,
+   "neck_work_J": 0.10091406226757033,
+   "stop_Nm": 7.195888737594699,
+   "stop_ms": 2006,
+   "stop_axis": "right_hip_roll",
+   "peak5_ground": 150.13585249555535,
+   "peak5_head": 105.16586274339264,
+   "max_deg": 0.5248816422064814,
+   "axis": "right_hip_roll",
+   "max_speed": 3.1509036818514007,
+   "drive_speed": 2.870826318389119,
+   "nonmouth_max": 0.5248816422064814,
+   "max_head": 245.8651927670988,
+   "rms_torque": 0.6837720194165241,
+   "motor_ms": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    179,
+    0,
+    0,
+    0,
+    0,
+    0,
+    195,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 4.361647587500007,
+   "limit_ms": 8212,
+   "neck_ms": 7785,
+   "work_J": 2.291414398655443,
+   "neck_work_J": 0.088523725959162,
+   "stop_Nm": 0.0653014148280088,
+   "stop_ms": 7051,
+   "stop_axis": "neck_pitch",
+   "peak5_ground": 66.60296186067677,
+   "peak5_head": 20.7973064970975,
+   "max_deg": 0.018034083857757264,
+   "axis": "mouth",
+   "max_speed": 5.099712458341559,
+   "drive_speed": 4.925158194964589,
+   "nonmouth_max": 0.013783578270732538,
+   "max_head": 57.98602322615988,
+   "rms_torque": 0.9118320697171176,
+   "motor_ms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    7785,
+    81,
+    0,
+    0,
+    0,
+    0,
+    138,
+    259,
+    0,
+    0
+   ]
+  },
+  "elapsed": 10.54,
+  "walk_m": null
+ },
+ {
+  "case": "right",
+  "brace": false,
+  "after": 8.5,
+  "tries": 2,
+  "pitch": -0.111,
+  "roll": 1.462,
+  "g": 239,
+  "mu": 0.6947,
+  "ratio": 0.9644,
+  "wait": 2.04,
+  "lag": 1,
+  "tag": "right2_matched",
+  "plan": "matched",
+  "planner": {
+   "log": [
+    {
+     "stable": false,
+     "score": 5621.27269158946,
+     "over": 0.6189574195119127,
+     "head": 300.15193123696287,
+     "key": "fixed"
+    },
+    {
+     "stable": true,
+     "score": 162.01804421479977,
+     "over": 0.20960365319305413,
+     "head": 94.26305841046968,
+     "key": "predict_back0"
+    }
+   ],
+   "best": {
+    "stable": true,
+    "score": 162.01804421479977,
+    "over": 0.20960365319305413,
+    "head": 94.26305841046968,
+    "key": "predict_back0"
+   },
+   "seconds": 8.82058558287099
+  },
+  "route": [
+   "right",
+   "back"
+  ],
+  "entry": {
+   "up": [
+    0.7231072152698296,
+    0.627178388925896,
+    -0.28941876872281447
+   ],
+   "height": 0.104112031127389,
+   "omega": [
+    -0.00037374732145411697,
+    -0.00083460047253849,
+    -0.0006775856799324753
+   ]
+  },
+  "branch": "back",
+  "down": true,
+  "stable": true,
+  "getup": true,
+  "settle": 4.4,
+  "rise_start": 214,
+  "within": false,
+  "fall": {
+   "max_ctrl_step_deg": 0.0,
+   "limit_ms": 375,
+   "neck_ms": 179,
+   "work_J": 0.5375076338656657,
+   "neck_work_J": 0.10091406226757033,
+   "stop_Nm": 7.195888737594699,
+   "stop_ms": 2006,
+   "stop_axis": "right_hip_roll",
+   "peak5_ground": 150.13585249555535,
+   "peak5_head": 105.16586274339264,
+   "max_deg": 0.5248816422064814,
+   "axis": "right_hip_roll",
+   "max_speed": 3.1509036818514007,
+   "drive_speed": 2.870826318389119,
+   "nonmouth_max": 0.5248816422064814,
+   "max_head": 245.8651927670988,
+   "rms_torque": 0.6837720194165241,
+   "motor_ms": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    179,
+    0,
+    0,
+    0,
+    0,
+    0,
+    195,
+    0,
+    0,
+    0
+   ]
+  },
+  "rise": {
+   "max_ctrl_step_deg": 38.72676938663959,
+   "limit_ms": 3799,
+   "neck_ms": 2611,
+   "work_J": 19.88244896199903,
+   "neck_work_J": 1.3259107220532875,
+   "stop_Nm": 2.9982724212102347,
+   "stop_ms": 1217,
+   "stop_axis": "left_hip_pitch",
+   "peak5_ground": 163.97768517809027,
+   "peak5_head": 94.26305841046968,
+   "max_deg": 0.20960365319305413,
+   "axis": "neck_pitch",
+   "max_speed": 9.865547901964694,
+   "drive_speed": 7.643413413539078,
+   "nonmouth_max": 0.20960365319305413,
+   "max_head": 199.25661574913363,
+   "rms_torque": 0.588265172364293,
+   "motor_ms": [
+    81,
+    10,
+    1405,
+    616,
+    635,
+    2611,
+    886,
+    0,
+    0,
+    0,
+    80,
+    168,
+    1625,
+    651,
+    590
+   ]
+  },
+  "elapsed": 10.54,
+  "walk_m": null
+ }
+]

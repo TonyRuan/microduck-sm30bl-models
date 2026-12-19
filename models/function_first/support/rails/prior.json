@@ -1,0 +1,51 @@
+{
+  "left_leg": {
+    "samples_with_hits": 9,
+    "same_as_prior": true,
+    "new_hits": [],
+    "by_name": {
+      "left_hip_roll/rear_plugs": [
+        -21.5,
+        -20.5,
+        -19.5,
+        -18.5,
+        -17.5,
+        -16.5,
+        -15.5,
+        -14.5
+      ],
+      "left_hip_roll/F03_drive_cheek": [
+        20.0
+      ]
+    }
+  },
+  "right_leg": {
+    "samples_with_hits": 9,
+    "same_as_prior": true,
+    "new_hits": [],
+    "by_name": {
+      "right_hip_roll/F03_drive_cheek": [
+        -20.0
+      ],
+      "right_hip_roll/REF_SM30BL_horn": [
+        -20.0
+      ],
+      "right_hip_roll/rear_plugs": [
+        14.5,
+        15.5,
+        16.5,
+        17.5,
+        18.5,
+        19.5,
+        20.5,
+        21.5
+      ]
+    }
+  },
+  "neck": {
+    "samples_with_hits": 0,
+    "same_as_prior": true,
+    "new_hits": [],
+    "by_name": {}
+  }
+}

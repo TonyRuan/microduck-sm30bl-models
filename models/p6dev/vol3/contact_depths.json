@@ -1,0 +1,1062 @@
+{
+ "axes": {
+  "left_hip_yaw/F01_fixed_saddle <> left_knee/REF_SM30BL_case": [
+   [
+    89,
+    {
+     "left_hip_pitch": 72.0
+    },
+    0.0,
+    0.0
+   ],
+   [
+    90,
+    {
+     "left_hip_pitch": 76.66667
+    },
+    0.0,
+    0.0
+   ],
+   [
+    91,
+    {
+     "left_hip_pitch": 81.33333
+    },
+    0.0,
+    0.0
+   ],
+   [
+    92,
+    {
+     "left_hip_pitch": 86.0
+    },
+    0.0,
+    0.0
+   ]
+  ],
+  "left_thigh <> left_shin": [
+   [
+    122,
+    {
+     "left_knee": 45.46667
+    },
+    12.886352708691023,
+    12.886352777814565
+   ],
+   [
+    123,
+    {
+     "left_knee": 50.0
+    },
+    102.87106921572128,
+    102.87106943568863
+   ]
+  ],
+  "right_hip_yaw/F01_fixed_saddle <> right_knee/REF_SM30BL_case": [
+   [
+    372,
+    {
+     "right_hip_pitch": -86.0
+    },
+    0.0,
+    0.0
+   ],
+   [
+    373,
+    {
+     "right_hip_pitch": -81.33333
+    },
+    0.0,
+    0.0
+   ],
+   [
+    374,
+    {
+     "right_hip_pitch": -76.66667
+    },
+    0.0,
+    0.0
+   ],
+   [
+    375,
+    {
+     "right_hip_pitch": -72.0
+    },
+    0.0,
+    0.0
+   ]
+  ],
+  "right_thigh <> right_shin": [
+   [
+    403,
+    {
+     "right_knee": -50.0
+    },
+    102.87106162973106,
+    102.87106184969667
+   ],
+   [
+    404,
+    {
+     "right_knee": -45.46667
+    },
+    12.886352708691128,
+    12.886352777814412
+   ]
+  ]
+ },
+ "poses": {
+  "right_hip_pitch/F02_moving_fork <> right_thigh": [
+   [
+    "back/8500",
+    {
+     "left_hip_yaw": -0.70572,
+     "left_hip_roll": -0.64139,
+     "left_hip_pitch": -53.72674,
+     "left_knee": 36.34383,
+     "left_ankle": 54.97141,
+     "neck_pitch": -53.81006,
+     "head_pitch": 32.09623,
+     "head_yaw": -0.63238,
+     "head_roll": -1.01415,
+     "mouth": 5.60967,
+     "right_hip_yaw": 0.38345,
+     "right_hip_roll": 0.37523,
+     "right_hip_pitch": 54.08091,
+     "right_knee": -36.29155,
+     "right_ankle": -55.21039
+    },
+    0.7901312957755582,
+    0.790146521900954
+   ],
+   [
+    "back/8600",
+    {
+     "left_hip_yaw": -0.46877,
+     "left_hip_roll": -0.02637,
+     "left_hip_pitch": -54.09135,
+     "left_knee": 35.07484,
+     "left_ankle": 59.8439,
+     "neck_pitch": -55.14054,
+     "head_pitch": 50.88122,
+     "head_yaw": -1.11714,
+     "head_roll": -1.03646,
+     "mouth": 2.13008,
+     "right_hip_yaw": 0.37262,
+     "right_hip_roll": 0.44109,
+     "right_hip_pitch": 54.06116,
+     "right_knee": -35.04936,
+     "right_ankle": -60.07137
+    },
+    0.5005202903425956,
+    0.5005352190076877
+   ],
+   [
+    "fb/8500",
+    {
+     "left_hip_yaw": -0.74166,
+     "left_hip_roll": -0.68909,
+     "left_hip_pitch": -53.57893,
+     "left_knee": 36.35669,
+     "left_ankle": 54.83896,
+     "neck_pitch": -53.93278,
+     "head_pitch": 32.09022,
+     "head_yaw": -0.6757,
+     "head_roll": -1.07262,
+     "mouth": 5.60557,
+     "right_hip_yaw": 0.4295,
+     "right_hip_roll": 0.32022,
+     "right_hip_pitch": 54.13725,
+     "right_knee": -36.28832,
+     "right_ankle": -55.19683
+    },
+    1.635410714068045,
+    1.6354267283394957
+   ],
+   [
+    "fb/8600",
+    {
+     "left_hip_yaw": -0.50023,
+     "left_hip_roll": -0.02501,
+     "left_hip_pitch": -54.05825,
+     "left_knee": 35.02798,
+     "left_ankle": 60.33503,
+     "neck_pitch": -55.11771,
+     "head_pitch": 50.73893,
+     "head_yaw": -1.12519,
+     "head_roll": -0.99366,
+     "mouth": 2.13687,
+     "right_hip_yaw": 0.43258,
+     "right_hip_roll": 0.47372,
+     "right_hip_pitch": 54.05589,
+     "right_knee": -34.96974,
+     "right_ankle": -60.55115
+    },
+    0.4237731110598284,
+    0.42378795840555983
+   ],
+   [
+    "ff/3200",
+    {
+     "left_hip_yaw": -0.66287,
+     "left_hip_roll": -0.71687,
+     "left_hip_pitch": -53.63584,
+     "left_knee": 36.33543,
+     "left_ankle": 54.98371,
+     "neck_pitch": -53.86326,
+     "head_pitch": 32.14394,
+     "head_yaw": -0.60861,
+     "head_roll": -1.01923,
+     "mouth": 5.60799,
+     "right_hip_yaw": 0.24561,
+     "right_hip_roll": 0.23181,
+     "right_hip_pitch": 54.11783,
+     "right_knee": -36.28301,
+     "right_ankle": -55.29209
+    },
+    1.340950945112602,
+    1.3409666978065726
+   ],
+   [
+    "ff/3300",
+    {
+     "left_hip_yaw": -0.37857,
+     "left_hip_roll": 0.07221,
+     "left_hip_pitch": -54.07648,
+     "left_knee": 35.08999,
+     "left_ankle": 59.65487,
+     "neck_pitch": -55.14491,
+     "head_pitch": 50.87992,
+     "head_yaw": -1.15178,
+     "head_roll": -1.03048,
+     "mouth": 2.12732,
+     "right_hip_yaw": 0.26598,
+     "right_hip_roll": 0.45051,
+     "right_hip_pitch": 54.08547,
+     "right_knee": -35.06121,
+     "right_ankle": -59.95964
+    },
+    0.8575412288817663,
+    0.8575565221570643
+   ],
+   [
+    "fl/8600",
+    {
+     "left_hip_yaw": -0.49946,
+     "left_hip_roll": -0.18623,
+     "left_hip_pitch": -54.06839,
+     "left_knee": 35.03331,
+     "left_ankle": 60.19393,
+     "neck_pitch": -55.12937,
+     "head_pitch": 50.8638,
+     "head_yaw": -1.04832,
+     "head_roll": -1.01892,
+     "mouth": 2.13501,
+     "right_hip_yaw": 0.38041,
+     "right_hip_roll": 0.33785,
+     "right_hip_pitch": 54.06306,
+     "right_knee": -35.01251,
+     "right_ankle": -60.27314
+    },
+    0.5281915081958597,
+    0.5282064659199094
+   ],
+   [
+    "left/8500",
+    {
+     "left_hip_yaw": -0.79195,
+     "left_hip_roll": -0.61578,
+     "left_hip_pitch": -53.85548,
+     "left_knee": 36.34071,
+     "left_ankle": 54.94448,
+     "neck_pitch": -53.8609,
+     "head_pitch": 32.10586,
+     "head_yaw": -0.7024,
+     "head_roll": -1.04792,
+     "mouth": 5.60956,
+     "right_hip_yaw": 0.46437,
+     "right_hip_roll": 0.48909,
+     "right_hip_pitch": 54.05448,
+     "right_knee": -36.29856,
+     "right_ankle": -55.15376
+    },
+    0.40335398059403893,
+    0.40336880612487347
+   ],
+   [
+    "left/8600",
+    {
+     "left_hip_yaw": -0.55953,
+     "left_hip_roll": -0.18433,
+     "left_hip_pitch": -54.05831,
+     "left_knee": 35.00891,
+     "left_ankle": 60.44153,
+     "neck_pitch": -55.11247,
+     "head_pitch": 50.69669,
+     "head_yaw": -1.04,
+     "head_roll": -0.98883,
+     "mouth": 2.13647,
+     "right_hip_yaw": 0.45693,
+     "right_hip_roll": 0.39789,
+     "right_hip_pitch": 54.04997,
+     "right_knee": -34.98122,
+     "right_ankle": -60.54535
+    },
+    0.3378959155280607,
+    0.3379106706138604
+   ],
+   [
+    "prone/3200",
+    {
+     "left_hip_yaw": -0.75583,
+     "left_hip_roll": -0.67766,
+     "left_hip_pitch": -53.59068,
+     "left_knee": 36.35649,
+     "left_ankle": 54.81938,
+     "neck_pitch": -53.98508,
+     "head_pitch": 32.12146,
+     "head_yaw": -0.61454,
+     "head_roll": -1.02127,
+     "mouth": 5.6055,
+     "right_hip_yaw": 0.54334,
+     "right_hip_roll": 0.36922,
+     "right_hip_pitch": 54.13721,
+     "right_knee": -36.2985,
+     "right_ankle": -55.15165
+    },
+    1.6347175676261407,
+    1.6347335812963022
+   ],
+   [
+    "prone/3300",
+    {
+     "left_hip_yaw": -0.59233,
+     "left_hip_roll": -0.05923,
+     "left_hip_pitch": -54.06726,
+     "left_knee": 35.01595,
+     "left_ankle": 60.30258,
+     "neck_pitch": -55.11594,
+     "head_pitch": 50.71743,
+     "head_yaw": -1.11804,
+     "head_roll": -1.00338,
+     "mouth": 2.13735,
+     "right_hip_yaw": 0.44323,
+     "right_hip_roll": 0.48365,
+     "right_hip_pitch": 54.04497,
+     "right_knee": -34.96752,
+     "right_ankle": -60.55229
+    },
+    0.2656680850812868,
+    0.26568276152264314
+   ],
+   [
+    "right/8300",
+    {
+     "left_hip_yaw": -0.61047,
+     "left_hip_roll": -0.28559,
+     "left_hip_pitch": -54.05347,
+     "left_knee": 35.50419,
+     "left_ankle": 56.12266,
+     "neck_pitch": -55.07622,
+     "head_pitch": 42.87846,
+     "head_yaw": -0.89486,
+     "head_roll": -1.06005,
+     "mouth": 3.96417,
+     "right_hip_yaw": 0.48295,
+     "right_hip_roll": 0.43792,
+     "right_hip_pitch": 54.02521,
+     "right_knee": -35.41568,
+     "right_ankle": -56.01494
+    },
+    0.0002243202899500959,
+    0.00022434390688369342
+   ]
+  ],
+  "neck_pitch/F02_moving_fork <> neck_front": [
+   [
+    "back/8600",
+    {
+     "left_hip_yaw": -0.46877,
+     "left_hip_roll": -0.02637,
+     "left_hip_pitch": -54.09135,
+     "left_knee": 35.07484,
+     "left_ankle": 59.8439,
+     "neck_pitch": -55.14054,
+     "head_pitch": 50.88122,
+     "head_yaw": -1.11714,
+     "head_roll": -1.03646,
+     "mouth": 2.13008,
+     "right_hip_yaw": 0.37262,
+     "right_hip_roll": 0.44109,
+     "right_hip_pitch": 54.06116,
+     "right_knee": -35.04936,
+     "right_ankle": -60.07137
+    },
+    1.7299427867940607,
+    1.7299427867940607
+   ],
+   [
+    "back/8700",
+    {
+     "left_hip_yaw": -0.43733,
+     "left_hip_roll": -0.0756,
+     "left_hip_pitch": -53.13075,
+     "left_knee": 34.7488,
+     "left_ankle": 69.17622,
+     "neck_pitch": -55.07511,
+     "head_pitch": 52.37945,
+     "head_yaw": -0.76247,
+     "head_roll": -1.03126,
+     "mouth": 2.24099,
+     "right_hip_yaw": 0.29397,
+     "right_hip_roll": 0.17091,
+     "right_hip_pitch": 53.03983,
+     "right_knee": -34.73852,
+     "right_ankle": -69.07677
+    },
+    0.712753356426117,
+    0.712753356426117
+   ],
+   [
+    "back/8800",
+    {
+     "left_hip_yaw": -0.44504,
+     "left_hip_roll": -0.02923,
+     "left_hip_pitch": -42.58098,
+     "left_knee": 34.05017,
+     "left_ankle": 72.97424,
+     "neck_pitch": -55.12503,
+     "head_pitch": 46.61141,
+     "head_yaw": -1.35093,
+     "head_roll": -0.76953,
+     "mouth": 5.1956,
+     "right_hip_yaw": 0.16056,
+     "right_hip_roll": -0.0093,
+     "right_hip_pitch": 42.58256,
+     "right_knee": -34.06713,
+     "right_ankle": -72.9629
+    },
+    1.483172295629533,
+    1.483172295629533
+   ],
+   [
+    "fb/8600",
+    {
+     "left_hip_yaw": -0.50023,
+     "left_hip_roll": -0.02501,
+     "left_hip_pitch": -54.05825,
+     "left_knee": 35.02798,
+     "left_ankle": 60.33503,
+     "neck_pitch": -55.11771,
+     "head_pitch": 50.73893,
+     "head_yaw": -1.12519,
+     "head_roll": -0.99366,
+     "mouth": 2.13687,
+     "right_hip_yaw": 0.43258,
+     "right_hip_roll": 0.47372,
+     "right_hip_pitch": 54.05589,
+     "right_knee": -34.96974,
+     "right_ankle": -60.55115
+    },
+    1.3677851696248606,
+    1.3677851696248606
+   ],
+   [
+    "fb/8700",
+    {
+     "left_hip_yaw": -0.47546,
+     "left_hip_roll": -0.10455,
+     "left_hip_pitch": -52.44423,
+     "left_knee": 34.72079,
+     "left_ankle": 69.22848,
+     "neck_pitch": -55.07727,
+     "head_pitch": 52.63489,
+     "head_yaw": -0.81309,
+     "head_roll": -1.00557,
+     "mouth": 2.25539,
+     "right_hip_yaw": 0.33448,
+     "right_hip_roll": 0.1619,
+     "right_hip_pitch": 52.41921,
+     "right_knee": -34.68801,
+     "right_ankle": -69.17124
+    },
+    0.7453085634120562,
+    0.7453085634120562
+   ],
+   [
+    "fb/8800",
+    {
+     "left_hip_yaw": -0.49239,
+     "left_hip_roll": -0.01363,
+     "left_hip_pitch": -42.39738,
+     "left_knee": 34.00081,
+     "left_ankle": 72.92161,
+     "neck_pitch": -55.12761,
+     "head_pitch": 46.57848,
+     "head_yaw": -1.35201,
+     "head_roll": -0.76756,
+     "mouth": 5.18995,
+     "right_hip_yaw": 0.1426,
+     "right_hip_roll": 0.00774,
+     "right_hip_pitch": 42.36366,
+     "right_knee": -34.01202,
+     "right_ankle": -72.90882
+    },
+    1.524045484103691,
+    1.524045484103691
+   ],
+   [
+    "ff/3300",
+    {
+     "left_hip_yaw": -0.37857,
+     "left_hip_roll": 0.07221,
+     "left_hip_pitch": -54.07648,
+     "left_knee": 35.08999,
+     "left_ankle": 59.65487,
+     "neck_pitch": -55.14491,
+     "head_pitch": 50.87992,
+     "head_yaw": -1.15178,
+     "head_roll": -1.03048,
+     "mouth": 2.12732,
+     "right_hip_yaw": 0.26598,
+     "right_hip_roll": 0.45051,
+     "right_hip_pitch": 54.08547,
+     "right_knee": -35.06121,
+     "right_ankle": -59.95964
+    },
+    1.7997025640613,
+    1.7997025640613
+   ],
+   [
+    "ff/3400",
+    {
+     "left_hip_yaw": -0.35831,
+     "left_hip_roll": -0.03626,
+     "left_hip_pitch": -52.85194,
+     "left_knee": 34.69242,
+     "left_ankle": 69.17023,
+     "neck_pitch": -55.07595,
+     "head_pitch": 52.42032,
+     "head_yaw": -0.74079,
+     "head_roll": -0.99854,
+     "mouth": 2.24515,
+     "right_hip_yaw": 0.18198,
+     "right_hip_roll": 0.14584,
+     "right_hip_pitch": 52.7616,
+     "right_knee": -34.66309,
+     "right_ankle": -69.05351
+    },
+    0.7254518184173143,
+    0.7254518184173143
+   ],
+   [
+    "ff/3500",
+    {
+     "left_hip_yaw": -0.3823,
+     "left_hip_roll": 0.00414,
+     "left_hip_pitch": -42.40607,
+     "left_knee": 34.00455,
+     "left_ankle": 72.93045,
+     "neck_pitch": -55.12625,
+     "head_pitch": 46.59435,
+     "head_yaw": -1.35218,
+     "head_roll": -0.76723,
+     "mouth": 5.19483,
+     "right_hip_yaw": 0.04753,
+     "right_hip_roll": 0.01473,
+     "right_hip_pitch": 42.35496,
+     "right_knee": -34.00635,
+     "right_ankle": -72.92454
+    },
+    1.5024882025964112,
+    1.5024882025964112
+   ],
+   [
+    "fl/8600",
+    {
+     "left_hip_yaw": -0.49946,
+     "left_hip_roll": -0.18623,
+     "left_hip_pitch": -54.06839,
+     "left_knee": 35.03331,
+     "left_ankle": 60.19393,
+     "neck_pitch": -55.12937,
+     "head_pitch": 50.8638,
+     "head_yaw": -1.04832,
+     "head_roll": -1.01892,
+     "mouth": 2.13501,
+     "right_hip_yaw": 0.38041,
+     "right_hip_roll": 0.33785,
+     "right_hip_pitch": 54.06306,
+     "right_knee": -35.01251,
+     "right_ankle": -60.27314
+    },
+    1.5520066270286197,
+    1.5520066270286197
+   ],
+   [
+    "fl/8700",
+    {
+     "left_hip_yaw": -0.39847,
+     "left_hip_roll": -0.06501,
+     "left_hip_pitch": -52.53578,
+     "left_knee": 34.72152,
+     "left_ankle": 69.24518,
+     "neck_pitch": -55.07715,
+     "head_pitch": 52.5716,
+     "head_yaw": -0.827,
+     "head_roll": -1.02035,
+     "mouth": 2.25102,
+     "right_hip_yaw": 0.32447,
+     "right_hip_roll": 0.17231,
+     "right_hip_pitch": 52.46139,
+     "right_knee": -34.69781,
+     "right_ankle": -69.14531
+    },
+    0.7434036256140959,
+    0.7434036256140959
+   ],
+   [
+    "fl/8800",
+    {
+     "left_hip_yaw": -0.43921,
+     "left_hip_roll": -0.017,
+     "left_hip_pitch": -42.12442,
+     "left_knee": 34.04185,
+     "left_ankle": 72.97137,
+     "neck_pitch": -55.12805,
+     "head_pitch": 46.65672,
+     "head_yaw": -1.35077,
+     "head_roll": -0.75932,
+     "mouth": 5.19228,
+     "right_hip_yaw": 0.15266,
+     "right_hip_roll": 0.0027,
+     "right_hip_pitch": 42.09277,
+     "right_knee": -34.06873,
+     "right_ankle": -72.93292
+    },
+    1.5310028592911982,
+    1.5310028592911982
+   ],
+   [
+    "fr/8300",
+    {
+     "left_hip_yaw": -0.5669,
+     "left_hip_roll": -0.24354,
+     "left_hip_pitch": -53.9453,
+     "left_knee": 35.52563,
+     "left_ankle": 56.52457,
+     "neck_pitch": -55.07321,
+     "head_pitch": 43.24544,
+     "head_yaw": -0.93703,
+     "head_roll": -1.03412,
+     "mouth": 3.96978,
+     "right_hip_yaw": 0.5686,
+     "right_hip_roll": 0.49645,
+     "right_hip_pitch": 53.81066,
+     "right_knee": -35.45486,
+     "right_ankle": -56.32687
+    },
+    0.6842861891025187,
+    0.6842861891025187
+   ],
+   [
+    "fr/8400",
+    {
+     "left_hip_yaw": -0.49848,
+     "left_hip_roll": -0.13147,
+     "left_hip_pitch": -53.71657,
+     "left_knee": 34.77254,
+     "left_ankle": 65.75405,
+     "neck_pitch": -55.07674,
+     "head_pitch": 52.38243,
+     "head_yaw": -0.93404,
+     "head_roll": -1.01057,
+     "mouth": 1.10863,
+     "right_hip_yaw": 0.45269,
+     "right_hip_roll": 0.26083,
+     "right_hip_pitch": 53.60144,
+     "right_knee": -34.75626,
+     "right_ankle": -65.6236
+    },
+    0.7373046074307104,
+    0.7373046074307104
+   ],
+   [
+    "fr/8500",
+    {
+     "left_hip_yaw": -0.57259,
+     "left_hip_roll": -0.10309,
+     "left_hip_pitch": -48.09754,
+     "left_knee": 34.36572,
+     "left_ankle": 73.48465,
+     "neck_pitch": -55.07643,
+     "head_pitch": 51.6577,
+     "head_yaw": -0.90399,
+     "head_roll": -0.91795,
+     "mouth": 5.13116,
+     "right_hip_yaw": 0.26879,
+     "right_hip_roll": 0.03045,
+     "right_hip_pitch": 47.98667,
+     "right_knee": -34.43753,
+     "right_ankle": -73.44063
+    },
+    0.732661108979906,
+    0.732661108979906
+   ],
+   [
+    "left/8600",
+    {
+     "left_hip_yaw": -0.55953,
+     "left_hip_roll": -0.18433,
+     "left_hip_pitch": -54.05831,
+     "left_knee": 35.00891,
+     "left_ankle": 60.44153,
+     "neck_pitch": -55.11247,
+     "head_pitch": 50.69669,
+     "head_yaw": -1.04,
+     "head_roll": -0.98883,
+     "mouth": 2.13647,
+     "right_hip_yaw": 0.45693,
+     "right_hip_roll": 0.39789,
+     "right_hip_pitch": 54.04997,
+     "right_knee": -34.98122,
+     "right_ankle": -60.54535
+    },
+    1.285571165126658,
+    1.285571165126658
+   ],
+   [
+    "left/8700",
+    {
+     "left_hip_yaw": -0.5131,
+     "left_hip_roll": -0.03164,
+     "left_hip_pitch": -52.38941,
+     "left_knee": 34.66771,
+     "left_ankle": 69.23215,
+     "neck_pitch": -55.07609,
+     "head_pitch": 52.64918,
+     "head_yaw": -0.84111,
+     "head_roll": -0.988,
+     "mouth": 2.25828,
+     "right_hip_yaw": 0.33514,
+     "right_hip_roll": 0.24184,
+     "right_hip_pitch": 52.28439,
+     "right_knee": -34.60286,
+     "right_ankle": -69.06175
+    },
+    0.7275224623562189,
+    0.7275224623562189
+   ],
+   [
+    "left/8800",
+    {
+     "left_hip_yaw": -0.50144,
+     "left_hip_roll": 0.00247,
+     "left_hip_pitch": -42.29898,
+     "left_knee": 34.0312,
+     "left_ankle": 72.93811,
+     "neck_pitch": -55.12877,
+     "head_pitch": 46.62471,
+     "head_yaw": -1.34867,
+     "head_roll": -0.76605,
+     "mouth": 5.19168,
+     "right_hip_yaw": 0.18076,
+     "right_hip_roll": 0.02145,
+     "right_hip_pitch": 42.2725,
+     "right_knee": -34.02894,
+     "right_ankle": -72.90641
+    },
+    1.5424358774117102,
+    1.5424358774117102
+   ],
+   [
+    "prone/3300",
+    {
+     "left_hip_yaw": -0.59233,
+     "left_hip_roll": -0.05923,
+     "left_hip_pitch": -54.06726,
+     "left_knee": 35.01595,
+     "left_ankle": 60.30258,
+     "neck_pitch": -55.11594,
+     "head_pitch": 50.71743,
+     "head_yaw": -1.11804,
+     "head_roll": -1.00338,
+     "mouth": 2.13735,
+     "right_hip_yaw": 0.44323,
+     "right_hip_roll": 0.48365,
+     "right_hip_pitch": 54.04497,
+     "right_knee": -34.96752,
+     "right_ankle": -60.55229
+    },
+    1.3399557517308667,
+    1.3399557517308667
+   ],
+   [
+    "prone/3400",
+    {
+     "left_hip_yaw": -0.51329,
+     "left_hip_roll": -0.11271,
+     "left_hip_pitch": -52.55866,
+     "left_knee": 34.71684,
+     "left_ankle": 69.25999,
+     "neck_pitch": -55.07663,
+     "head_pitch": 52.6219,
+     "head_yaw": -0.81135,
+     "head_roll": -1.00233,
+     "mouth": 2.25429,
+     "right_hip_yaw": 0.39357,
+     "right_hip_roll": 0.18287,
+     "right_hip_pitch": 52.49857,
+     "right_knee": -34.68937,
+     "right_ankle": -69.16973
+    },
+    0.7356712036504617,
+    0.7356712036504617
+   ],
+   [
+    "prone/3500",
+    {
+     "left_hip_yaw": -0.51905,
+     "left_hip_roll": -0.03215,
+     "left_hip_pitch": -42.39764,
+     "left_knee": 33.9711,
+     "left_ankle": 72.92515,
+     "neck_pitch": -55.12695,
+     "head_pitch": 46.57208,
+     "head_yaw": -1.34208,
+     "head_roll": -0.76578,
+     "mouth": 5.19336,
+     "right_hip_yaw": 0.20413,
+     "right_hip_roll": -0.01046,
+     "right_hip_pitch": 42.41391,
+     "right_knee": -33.99162,
+     "right_ankle": -72.8928
+    },
+    1.513519636557043,
+    1.513519636557043
+   ],
+   [
+    "right/8300",
+    {
+     "left_hip_yaw": -0.61047,
+     "left_hip_roll": -0.28559,
+     "left_hip_pitch": -54.05347,
+     "left_knee": 35.50419,
+     "left_ankle": 56.12266,
+     "neck_pitch": -55.07622,
+     "head_pitch": 42.87846,
+     "head_yaw": -0.89486,
+     "head_roll": -1.06005,
+     "mouth": 3.96417,
+     "right_hip_yaw": 0.48295,
+     "right_hip_roll": 0.43792,
+     "right_hip_pitch": 54.02521,
+     "right_knee": -35.41568,
+     "right_ankle": -56.01494
+    },
+    0.729487103589894,
+    0.729487103589894
+   ],
+   [
+    "right/8400",
+    {
+     "left_hip_yaw": -0.49732,
+     "left_hip_roll": -0.08481,
+     "left_hip_pitch": -53.65881,
+     "left_knee": 34.8037,
+     "left_ankle": 65.16027,
+     "neck_pitch": -55.06246,
+     "head_pitch": 52.19342,
+     "head_yaw": -0.89573,
+     "head_roll": -1.0102,
+     "mouth": 1.11401,
+     "right_hip_yaw": 0.42293,
+     "right_hip_roll": 0.323,
+     "right_hip_pitch": 53.54492,
+     "right_knee": -34.71937,
+     "right_ankle": -64.96293
+    },
+    0.5237628741290267,
+    0.5237628741290267
+   ],
+   [
+    "right/8500",
+    {
+     "left_hip_yaw": -0.51989,
+     "left_hip_roll": -0.08676,
+     "left_hip_pitch": -48.44643,
+     "left_knee": 34.36457,
+     "left_ankle": 73.59788,
+     "neck_pitch": -55.09362,
+     "head_pitch": 51.96131,
+     "head_yaw": -0.95137,
+     "head_roll": -0.90658,
+     "mouth": 5.14969,
+     "right_hip_yaw": 0.24905,
+     "right_hip_roll": 0.03452,
+     "right_hip_pitch": 48.32331,
+     "right_knee": -34.44384,
+     "right_ankle": -73.57351
+    },
+    0.9939182700498224,
+    0.9939182700498224
+   ]
+  ],
+  "left_hip_pitch/F02_moving_fork <> left_thigh": [
+   [
+    "back/8600",
+    {
+     "left_hip_yaw": -0.46877,
+     "left_hip_roll": -0.02637,
+     "left_hip_pitch": -54.09135,
+     "left_knee": 35.07484,
+     "left_ankle": 59.8439,
+     "neck_pitch": -55.14054,
+     "head_pitch": 50.88122,
+     "head_yaw": -1.11714,
+     "head_roll": -1.03646,
+     "mouth": 2.13008,
+     "right_hip_yaw": 0.37262,
+     "right_hip_roll": 0.44109,
+     "right_hip_pitch": 54.06116,
+     "right_knee": -35.04936,
+     "right_ankle": -60.07137
+    },
+    0.9447258031827188,
+    0.9447413640444771
+   ],
+   [
+    "fb/8600",
+    {
+     "left_hip_yaw": -0.50023,
+     "left_hip_roll": -0.02501,
+     "left_hip_pitch": -54.05825,
+     "left_knee": 35.02798,
+     "left_ankle": 60.33503,
+     "neck_pitch": -55.11771,
+     "head_pitch": 50.73893,
+     "head_yaw": -1.12519,
+     "head_roll": -0.99366,
+     "mouth": 2.13687,
+     "right_hip_yaw": 0.43258,
+     "right_hip_roll": 0.47372,
+     "right_hip_pitch": 54.05589,
+     "right_knee": -34.96974,
+     "right_ankle": -60.55115
+    },
+    0.45819896742438704,
+    0.45821402945449385
+   ],
+   [
+    "ff/3300",
+    {
+     "left_hip_yaw": -0.37857,
+     "left_hip_roll": 0.07221,
+     "left_hip_pitch": -54.07648,
+     "left_knee": 35.08999,
+     "left_ankle": 59.65487,
+     "neck_pitch": -55.14491,
+     "head_pitch": 50.87992,
+     "head_yaw": -1.15178,
+     "head_roll": -1.03048,
+     "mouth": 2.12732,
+     "right_hip_yaw": 0.26598,
+     "right_hip_roll": 0.45051,
+     "right_hip_pitch": 54.08547,
+     "right_knee": -35.06121,
+     "right_ankle": -59.95964
+    },
+    0.7249728996894371,
+    0.7249882403304808
+   ],
+   [
+    "fl/8600",
+    {
+     "left_hip_yaw": -0.49946,
+     "left_hip_roll": -0.18623,
+     "left_hip_pitch": -54.06839,
+     "left_knee": 35.03331,
+     "left_ankle": 60.19393,
+     "neck_pitch": -55.12937,
+     "head_pitch": 50.8638,
+     "head_yaw": -1.04832,
+     "head_roll": -1.01892,
+     "mouth": 2.13501,
+     "right_hip_yaw": 0.38041,
+     "right_hip_roll": 0.33785,
+     "right_hip_pitch": 54.06306,
+     "right_knee": -35.01251,
+     "right_ankle": -60.27314
+    },
+    0.6062018826583808,
+    0.6062171008107577
+   ],
+   [
+    "left/8600",
+    {
+     "left_hip_yaw": -0.55953,
+     "left_hip_roll": -0.18433,
+     "left_hip_pitch": -54.05831,
+     "left_knee": 35.00891,
+     "left_ankle": 60.44153,
+     "neck_pitch": -55.11247,
+     "head_pitch": 50.69669,
+     "head_yaw": -1.04,
+     "head_roll": -0.98883,
+     "mouth": 2.13647,
+     "right_hip_yaw": 0.45693,
+     "right_hip_roll": 0.39789,
+     "right_hip_pitch": 54.04997,
+     "right_knee": -34.98122,
+     "right_ankle": -60.54535
+    },
+    0.4590619990745149,
+    0.45907706202619675
+   ],
+   [
+    "prone/3300",
+    {
+     "left_hip_yaw": -0.59233,
+     "left_hip_roll": -0.05923,
+     "left_hip_pitch": -54.06726,
+     "left_knee": 35.01595,
+     "left_ankle": 60.30258,
+     "neck_pitch": -55.11594,
+     "head_pitch": 50.71743,
+     "head_yaw": -1.11804,
+     "head_roll": -1.00338,
+     "mouth": 2.13735,
+     "right_hip_yaw": 0.44323,
+     "right_hip_roll": 0.48365,
+     "right_hip_pitch": 54.04497,
+     "right_knee": -34.96752,
+     "right_ankle": -60.55229
+    },
+    0.5895518169956976,
+    0.5895670177800493
+   ],
+   [
+    "right/8300",
+    {
+     "left_hip_yaw": -0.61047,
+     "left_hip_roll": -0.28559,
+     "left_hip_pitch": -54.05347,
+     "left_knee": 35.50419,
+     "left_ankle": 56.12266,
+     "neck_pitch": -55.07622,
+     "head_pitch": 42.87846,
+     "head_yaw": -0.89486,
+     "head_roll": -1.06005,
+     "mouth": 3.96417,
+     "right_hip_yaw": 0.48295,
+     "right_hip_roll": 0.43792,
+     "right_hip_pitch": 54.02521,
+     "right_knee": -35.41568,
+     "right_ankle": -56.01494
+    },
+    0.38866024388862314,
+    0.38867523120558145
+   ]
+  ]
+ }
+}

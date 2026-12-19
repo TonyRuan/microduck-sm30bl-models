@@ -1,0 +1,452 @@
+{
+ "left_roll_pitch_0.3400": {
+  "selected": false,
+  "threshold": 0.34,
+  "volume": 21570.37043108637,
+  "min_ratio": 0.9921636405499273,
+  "meshes": 1,
+  "print_sha256": "714944f0c77a654ffa6f2a31cf825522ee1aed3935f727ea4e5175b1a0d17377",
+  "cad_sha256": "9f8889f381012c5fb5210e45d12c83b11c5f91377bd1b719db41cb4b3f6fc0c0"
+ },
+ "left_roll_pitch_0.4900": {
+  "selected": true,
+  "threshold": 0.49,
+  "volume": 19788.234890802025,
+  "min_ratio": 0.962967941448323,
+  "meshes": 3,
+  "print_sha256": "e7e7f98d4a61f099d0e0a1579d6753cec2baf46cff1752ac4db057095a361d6b",
+  "cad_sha256": "339e3a8b2d9786f05f812286ed5e59f77bc346425383717ad6a57da19c53b5c9"
+ },
+ "left_roll_pitch_0.5300": {
+  "selected": false,
+  "threshold": 0.53,
+  "volume": 19286.9108313207,
+  "min_ratio": 0.9638685496363705,
+  "meshes": 1,
+  "print_sha256": "33d6b0b029e75dc9db4510af6209614f7075fd3a0437731e213cfb8f930c6848",
+  "cad_sha256": "f0ad2c9f474f787113e295bc8fe85c53c95a9ab155e38ab74593b51265045c20"
+ },
+ "left_yaw_roll_0.0450": {
+  "selected": false,
+  "threshold": 0.045,
+  "volume": 47059.33000565394,
+  "min_ratio": 0.996144900298045,
+  "meshes": 1,
+  "print_sha256": "edc215e94ea7415b20d589de1eb6eabbf8fc7101ad41ec2f31bd0605bf93ed96",
+  "cad_sha256": "4e61651dc8b375ad70f6ff005c355f471edf0329af8a184a72b19d98aa04e24b"
+ },
+ "left_yaw_roll_0.1050": {
+  "selected": false,
+  "threshold": 0.105,
+  "volume": 45298.67168044029,
+  "min_ratio": 0.9867317334603182,
+  "meshes": 1,
+  "print_sha256": "f69a2aedd9b6a219e09e2b6b0a26ca53d1ada61c9c9a07394b9e19da7d36f18d",
+  "cad_sha256": "d9f16d275ce6a5f629004248df4f5336c6d616688617ff0c84ff5efddd1641c0"
+ },
+ "left_yaw_roll_0.1800": {
+  "selected": false,
+  "threshold": 0.18,
+  "volume": 43535.5400755359,
+  "min_ratio": 0.9764179208086657,
+  "meshes": 1,
+  "print_sha256": "c5ceeac837e1ad0dd9db7a022446b2613268930646039727fb9238f8dfb3a373",
+  "cad_sha256": "95cb5c1e6b0cccc898f4cfe64bd73f29dc6d03bf4aadf0f7be285987ba2e1ea4"
+ },
+ "left_yaw_roll_0.2150": {
+  "selected": true,
+  "threshold": 0.215,
+  "volume": 42785.678407357125,
+  "min_ratio": 0.959450787934283,
+  "meshes": 3,
+  "print_sha256": "8d85c0e371fc4bd717e30a8865e660e0ed4381d03345216201d0775558675ae9",
+  "cad_sha256": "2ca375ef4c114454bc1d76e123bfb4bf286198924839d8b3e72e7abee7deb887"
+ },
+ "left_yaw_roll_0.2300": {
+  "selected": false,
+  "threshold": 0.23,
+  "volume": 42469.813526290825,
+  "min_ratio": 0.9698898414265307,
+  "meshes": 1,
+  "print_sha256": "c6a7f0ee1750925683ab832ee34d9ec6eb58666393cc9217dc6611368bae8354",
+  "cad_sha256": "f2817a87b3adfe0fcb74b50da0af97d96833fa7429dd0735104c784ffb55735e"
+ },
+ "rear_tray_0.4200": {
+  "selected": false,
+  "threshold": 0.42,
+  "volume": 41879.75590216324,
+  "min_ratio": 1.0638548853180612,
+  "meshes": 1,
+  "print_sha256": "fe49f3f95aa91bfdfa511c9132901ff7ef337a2fc139b2797be4a53f0bd4ef12",
+  "cad_sha256": "d402c23ca0b1fdf39fa8c0461708006aff72abd5592596188f9650da55d78a3e"
+ },
+ "rear_tray_0.4600": {
+  "selected": false,
+  "threshold": 0.46,
+  "volume": 41249.37081987448,
+  "min_ratio": 1.028655700031223,
+  "meshes": 1,
+  "print_sha256": "d38304d9c12dc715ac8f554671debc4084ddf6302dd66f68e05243e0bdabd730",
+  "cad_sha256": "69d028c8c9c09c9621dde887f2f895364120d9b0c3ecf0a342f42e014787c6a2"
+ },
+ "rear_tray_0.4800": {
+  "selected": false,
+  "threshold": 0.48,
+  "volume": 40929.735372533665,
+  "min_ratio": 1.0139082876881784,
+  "meshes": 1,
+  "print_sha256": "815c18e45fb4ed2c0ad71806b21a8ad3bef0f9284b5fd2f4cc65b8ebfa1efaf7",
+  "cad_sha256": "bec5dbd7b30da9517eb99a6bb5fc85f8aee123fa058707d84ed7a92d2416c267"
+ },
+ "rear_tray_0.5000": {
+  "selected": false,
+  "threshold": 0.5,
+  "volume": 40605.18023810414,
+  "min_ratio": 0.9833359733552997,
+  "meshes": 3,
+  "print_sha256": "1fafc636611250b4919e750a78c02fd9a3024eabae7c58cfadf7601414de8117",
+  "cad_sha256": "70fb721d686c56641a63c6dd21324f962b56f0c338995b66b13611982ae7bdde"
+ },
+ "rear_tray_0.5200": {
+  "selected": true,
+  "threshold": 0.52,
+  "volume": 40277.38730874624,
+  "min_ratio": 0.9698429354975313,
+  "meshes": 3,
+  "print_sha256": "d3f23ebdd0f8101dc2a1c040f88bd22c9d9fe181a05cc38aad056f87eccf4d28",
+  "cad_sha256": "f43ab0cdf7751cec26606206e392bdbfb4a53cc37c4c0a974d18a75c0bf9bdda"
+ },
+ "rear_tray_0.5880": {
+  "selected": false,
+  "threshold": 0.588,
+  "volume": 39125.059616515246,
+  "min_ratio": 0.912667415919657,
+  "meshes": 1,
+  "print_sha256": "7fcb5b6e6da8c4081708cb46e7f3cab06f94024eba70c4cc6552e2dab8bceacb",
+  "cad_sha256": "e8917240625d8f81c25ff8323e1ebf6ae40c9e0c45afa516a7efbeb2315bde0b"
+ },
+ "rear_tray_0.6380": {
+  "selected": false,
+  "threshold": 0.638,
+  "volume": 38228.84890433228,
+  "min_ratio": 0.8779874279773279,
+  "meshes": 1,
+  "print_sha256": "0d4a2440517efc9f1953081d29ddd01b175f03aae987647d28ba1b01eda1019c",
+  "cad_sha256": "1e0c0e8e5065e5d135591ee269712210306e87856eafb037eb3c6411da145e4a"
+ },
+ "rear_tray_0.6600": {
+  "selected": false,
+  "threshold": 0.66,
+  "volume": 42398.41519280673,
+  "min_ratio": 1.027813220564162,
+  "meshes": 1,
+  "print_sha256": "9959bfe88a82304e9212708c6a018ce2ae65f0bd1828a7e9afa1755952aa829f",
+  "cad_sha256": "7b415ce7d7f954693085e73d24829d55f82d9076f576d6bfffe932846bc1045b"
+ },
+ "rear_tray_0.6880": {
+  "selected": false,
+  "threshold": 0.688,
+  "volume": 37282.191052592076,
+  "min_ratio": 0.8304043388742731,
+  "meshes": 1,
+  "print_sha256": "bd42b3cc3b9ad93bdecde91bbc6b0c9d3979689703f0e36d956384048a7ee70d",
+  "cad_sha256": "32746fd28f3eb071f8b99816be000574b7089046d0e24aa773bfad8a5972e31a"
+ },
+ "rear_tray_0.7130": {
+  "selected": false,
+  "threshold": 0.713,
+  "volume": 41787.183650518804,
+  "min_ratio": 0.9969750877889009,
+  "meshes": 1,
+  "print_sha256": "40a8463ab3b35cf1dfefe5f76c633ff07aab3167da35eb555eff9a7c84f6ad47",
+  "cad_sha256": "64f4323828c66e68ddebe20856b6c1b20f77e24a2945e4a37338f5f4ad3103c5"
+ },
+ "rear_tray_0.7380": {
+  "selected": false,
+  "threshold": 0.738,
+  "volume": 36254.23542580646,
+  "min_ratio": 0.7670181435950437,
+  "meshes": 1,
+  "print_sha256": "ac501c9f6c1ddc23815f328dc4357cce410fdd1adf8a54ee1f4c987e3e445a5c",
+  "cad_sha256": "4e1771aa0212d0ccd9a3d539cfddbe09f95d0f0723d4bde8ba105b79587b9388"
+ },
+ "rear_tray_0.7430": {
+  "selected": false,
+  "threshold": 0.743,
+  "volume": 41421.00000146666,
+  "min_ratio": 0.9794630274522209,
+  "meshes": 3,
+  "print_sha256": "30ec9a4159be26e3c0de8edc3b12c737ae96e5861187cb58489189d853d4fff9",
+  "cad_sha256": "62c5b04e5d87fd1733af25eb7052b2fe4db9afca652b5c6cc36ad96ce0a969ff"
+ },
+ "rear_tray_0.7700": {
+  "selected": false,
+  "threshold": 0.77,
+  "volume": 35551.62791797855,
+  "min_ratio": 0.717879503972751,
+  "meshes": 1,
+  "print_sha256": "a9efc635f0137b106c6b60c17b8bbeae64374beed927f3621dd8522a61aaa6b6",
+  "cad_sha256": "2072e6ed412f9c5b424cc5854d6f4955c3244e981e16f7abaa2287b79a965bc4"
+ },
+ "rear_tray_0.7800": {
+  "selected": false,
+  "threshold": 0.78,
+  "volume": 40937.38590472831,
+  "min_ratio": 0.9558642924979285,
+  "meshes": 1,
+  "print_sha256": "ab24448f67eb9a1a4ff7fd48aae79d2c842ab34a28a25b5021380a79d429430a",
+  "cad_sha256": "44d14e728a0190dec3549ea20d0936912134fa62645cf9fd0c1722f7e3ce9d63"
+ },
+ "right_roll_pitch_0.0450": {
+  "selected": false,
+  "threshold": 0.045,
+  "volume": 27475.546875955373,
+  "min_ratio": 1.0131582931441103,
+  "meshes": 1,
+  "print_sha256": "b8735a6830eef612eed2976172c108d20371e7ab1cc1bd4cc4934f28e12db168",
+  "cad_sha256": "d31b48f880767c0c7f792fd401bebb6cecb94aba9e11676e032472697fb91d92"
+ },
+ "right_roll_pitch_0.1050": {
+  "selected": false,
+  "threshold": 0.105,
+  "volume": 27239.342748694733,
+  "min_ratio": 1.0130167192757722,
+  "meshes": 1,
+  "print_sha256": "88e31c6a129c8e722e9789e87b872eda9c7b19dfe0a36ec98ae377b57b4eda4e",
+  "cad_sha256": "6905599adb81b922c118135ea84136aaaca3a7450c92806fe946e34c13632e96"
+ },
+ "right_roll_pitch_0.2300": {
+  "selected": false,
+  "threshold": 0.23,
+  "volume": 26836.734516622502,
+  "min_ratio": 1.012801962450963,
+  "meshes": 1,
+  "print_sha256": "eb899e2d176f483c8ff4cf56af2fbf41312e79f6b7709bcc1538361addf863b9",
+  "cad_sha256": "bb025010aff3a0ef3c768871d89067cbcca6e38fc72269580d4931f8c6248a18"
+ },
+ "right_roll_pitch_0.3400": {
+  "selected": false,
+  "threshold": 0.34,
+  "volume": 26451.344412999195,
+  "min_ratio": 1.0125084135833151,
+  "meshes": 1,
+  "print_sha256": "a9306dc089886460b7fb067223757add199d51da41584fdb4bc79ebfb75f66d7",
+  "cad_sha256": "50915c20106a5c103ce739ff5ac419a3d68f30b8d7c51fce5c3426dd3fa007e8"
+ },
+ "right_roll_pitch_0.4900": {
+  "selected": false,
+  "threshold": 0.49,
+  "volume": 25873.237719438435,
+  "min_ratio": 1.011957637343836,
+  "meshes": 1,
+  "print_sha256": "f9711576923a8fa5e2b5c11a99b7cdaa96ff3c790425a8d258298ae6d8dd33dc",
+  "cad_sha256": "846e95e511e8b4103344d624277781e166e86f1b36b292b516f01ab8c3863e34"
+ },
+ "right_roll_pitch_0.5300": {
+  "selected": true,
+  "threshold": 0.53,
+  "volume": 25713.68570985082,
+  "min_ratio": 1.0096186795541697,
+  "meshes": 3,
+  "print_sha256": "97317f946d897f5e7a28b0cd342e1a797c840e7b206b97ee0898efddc34ddac8",
+  "cad_sha256": "e9a8f9659a0c0d4938102c75ad9f0c68a0a56c10f695c9cfb749ddd01392322e"
+ },
+ "right_roll_pitch_0.6200": {
+  "selected": false,
+  "threshold": 0.62,
+  "volume": 19282.315377567236,
+  "min_ratio": 0.9095491709927952,
+  "meshes": 1,
+  "print_sha256": "9b189c287e3af323997ca93de70a8120d06f392e75bc7ac049ea7b9804dd38cf",
+  "cad_sha256": "4d28736c8c22238696b81af1751fa467e906865cfad09a4f1cf4a9d4e1711f0d"
+ },
+ "right_roll_pitch_0.6600": {
+  "selected": false,
+  "threshold": 0.66,
+  "volume": 18555.466193108095,
+  "min_ratio": 0.8808920269412788,
+  "meshes": 1,
+  "print_sha256": "c70398ed335578f34dce8c31a4efa5a421b1f7b9845afb4326cf38ef23bfa212",
+  "cad_sha256": "8fdf5afcca30606b24b26b58d572d9c846a204408e0a6493d5a4fc24ab40b33b"
+ },
+ "right_roll_pitch_0.7000": {
+  "selected": false,
+  "threshold": 0.7,
+  "volume": 17726.799478133857,
+  "min_ratio": 0.8221556561342453,
+  "meshes": 1,
+  "print_sha256": "579ccbf50cb5197cd67de8284443bf55ac73ab172340534cc6335dd2b8994c2d",
+  "cad_sha256": "7ed0584259cbe74c9e562290fc4076af13e75ebe533663a88236c83230550bfc"
+ },
+ "right_roll_pitch_0.7400": {
+  "selected": false,
+  "threshold": 0.74,
+  "volume": 16873.68708344117,
+  "min_ratio": 0.7527341836368429,
+  "meshes": 1,
+  "print_sha256": "161b60270b9eeff38dc9034b2a05bdb73070b8290d6f090cbeb69e6a1d06c1d8",
+  "cad_sha256": "33683d25cdb4f9a39978b510e42b9d61857b18ad26e9a5f5279bc10f516154a9"
+ },
+ "right_yaw_roll_0.0450": {
+  "selected": false,
+  "threshold": 0.045,
+  "volume": 48206.703140892736,
+  "min_ratio": 0.9852939629725465,
+  "meshes": 1,
+  "print_sha256": "0a982e79a8cda0418cc8ca9a69fc4e7a06c1ce12bc89743be9dcad49cc6ece37",
+  "cad_sha256": "79c724d5f2e4ea5e80af740042264e96da557de934b0a880fc1d93991fde15b9"
+ },
+ "right_yaw_roll_0.1050": {
+  "selected": false,
+  "threshold": 0.105,
+  "volume": 46127.46187872787,
+  "min_ratio": 0.969216461991123,
+  "meshes": 1,
+  "print_sha256": "d2947f350072c4cad854b3279b837d6f8e3a834d42eac9b5e38b89ee1edd9c4d",
+  "cad_sha256": "f18d031140e70c994cf51112bec2688bdc668c5a1c8949f887172324a8c00051"
+ },
+ "right_yaw_roll_0.1450": {
+  "selected": true,
+  "threshold": 0.145,
+  "volume": 45033.13254487759,
+  "min_ratio": 0.9502578037769767,
+  "meshes": 3,
+  "print_sha256": "d135a120ad9bdd4f27c6b793657f57f845b089485e756b3d1e65d9954823475c",
+  "cad_sha256": "a7fca955eb142ed08a0b23b3db50de5e458b988e58b4349e44be2216d4202265"
+ },
+ "right_yaw_roll_0.1850": {
+  "selected": false,
+  "threshold": 0.185,
+  "volume": 44050.693341072765,
+  "min_ratio": 0.952105216267235,
+  "meshes": 1,
+  "print_sha256": "6e80ee33438a8b020889a81d65adf62ae8f71ec79dac66d1cae3ba0e5c33e231",
+  "cad_sha256": "2a2d81949b7454cf0a070bb8689a58f46915e920946634ea4bdec5f5ac0b78cf"
+ },
+ "right_yaw_roll_0.2300": {
+  "selected": false,
+  "threshold": 0.23,
+  "volume": 42963.17114862096,
+  "min_ratio": 0.9414998615973387,
+  "meshes": 1,
+  "print_sha256": "a7b6eb5aea109605872248a30ede2c73915dd68a4840f036096e0839015f42d6",
+  "cad_sha256": "56d7bbbdb50670d477ec5068386b4f0236bb7badef1f2da8222b2440ea546b9a"
+ },
+ "trunk_0.3220": {
+  "selected": false,
+  "threshold": 0.322,
+  "volume": 100879.44668816387,
+  "min_ratio": 1.3432789317065643,
+  "meshes": 1,
+  "print_sha256": "086c2a64f844513e78dd3961adcd98ee3f7d53f0bbd391a447006f091d3567e1",
+  "cad_sha256": "073d9daca8b5cef328d1294c11ca4b7ed5098af24499db0c8cc940a4efa075b6"
+ },
+ "trunk_0.3450": {
+  "selected": false,
+  "threshold": 0.345,
+  "volume": 98817.49186060845,
+  "min_ratio": 1.3189600829920263,
+  "meshes": 1,
+  "print_sha256": "81dff964cb689c36c9700f29aefb89d4762aaefdec276d6814e24bba3116c52c",
+  "cad_sha256": "ff144a688fc4021da2e866a9cccb658e2fdf0da986d3283622b29e1442af4494"
+ },
+ "trunk_0.3600": {
+  "selected": false,
+  "threshold": 0.36,
+  "volume": 97467.28281514416,
+  "min_ratio": 1.3027317363995183,
+  "meshes": 1,
+  "print_sha256": "4dbccf719f6694c06c700322da4377e0af68e3c151910a3cfc096c29e5263670",
+  "cad_sha256": "57d1d51894acfc7f6459dc56528eb5eededf404a62cb34ea1e39c36f37db9194"
+ },
+ "trunk_0.3900": {
+  "selected": false,
+  "threshold": 0.39,
+  "volume": 94712.15443424438,
+  "min_ratio": 1.2683549764822157,
+  "meshes": 1,
+  "print_sha256": "3b32c55c64ea5cbeea2c3ad9b98f4461ecf9c6ea2304379d1a3215c94b252881",
+  "cad_sha256": "156a9c32ecb6f96bc3461c582cab1db22299dea2c1c826718ab3a1d37ac926f4"
+ },
+ "trunk_0.4900": {
+  "selected": false,
+  "threshold": 0.49,
+  "volume": 83999.8930284246,
+  "min_ratio": 1.0812486935214651,
+  "meshes": 3,
+  "print_sha256": "be01470d19b7fd99681eac5f9318bd5cd7f63ec92ede15cff5d670dc487a98df",
+  "cad_sha256": "5e6788c899dc150733b96a406a7f7643382464f8db58022511b0fd6a154c527e"
+ },
+ "trunk_0.5050": {
+  "selected": false,
+  "threshold": 0.505,
+  "volume": 82110.50598955453,
+  "min_ratio": 1.0432564161718167,
+  "meshes": 1,
+  "print_sha256": "f504a706f288ab6b6f880669d3da95fc2d38407ec9b676f9616a544db52ec152",
+  "cad_sha256": "cc7b5e3948ebf845c5f93719e74093367efdb30558c563b57aa52f557ceb48b8"
+ },
+ "trunk_0.5170": {
+  "selected": false,
+  "threshold": 0.517,
+  "volume": 80583.78860257934,
+  "min_ratio": 1.0058965828986537,
+  "meshes": 1,
+  "print_sha256": "fa03476c088601fb11c2992ecbc6c57a77bb4883d582e099e564110ccbed758f",
+  "cad_sha256": "b652be6f23a70d344d0d0bbcc4d5370eb82df926d3824cb6c299898618823c2d"
+ },
+ "trunk_0.5205": {
+  "selected": false,
+  "threshold": 0.5205,
+  "volume": 80127.16539583799,
+  "min_ratio": 0.9953686002454929,
+  "meshes": 1,
+  "print_sha256": "20051aafa85b868fdc4d31814a9efb78d9589af7cd7da943b6590b1d72d49311",
+  "cad_sha256": "54c589747b4e2c35884f96a4cc3017c1372ea8fa7063c6ebc6ee129230f4412a"
+ },
+ "trunk_0.5240": {
+  "selected": false,
+  "threshold": 0.524,
+  "volume": 79650.47105383707,
+  "min_ratio": 0.9831085671093536,
+  "meshes": 3,
+  "print_sha256": "d9d9bc03dd1829d0131dd81b3134904c3dd6be25dabf8d894528e6a62f4cd928",
+  "cad_sha256": "3bf4c281399afdfa289ea627656dd0660f87690ba1fb0e1bfc9cb1f3410c5315"
+ },
+ "trunk_0.5250": {
+  "selected": false,
+  "threshold": 0.525,
+  "volume": 79517.31455634756,
+  "min_ratio": 0.9785485789262931,
+  "meshes": 1,
+  "print_sha256": "e592462054507f533364af87f9ee9ebf47c77377a5f6da6e72eba40f333783c6",
+  "cad_sha256": "e240baa1c41a1dd2f462d025a7947898964f35bd4acc58b6ea459bb9b6649dcb"
+ },
+ "trunk_0.5320": {
+  "selected": true,
+  "threshold": 0.532,
+  "volume": 78543.96312012954,
+  "min_ratio": 0.9555486675687789,
+  "meshes": 3,
+  "print_sha256": "62c3b7c255b8b44d1be536f97150bc9f6c38f52b81ebb1a0f76b0170aeb497bc",
+  "cad_sha256": "ba06df61f962d8c8bdeac94cc18ee6c187fce0a31a629876b85095b5cb06af87"
+ },
+ "trunk_0.5340": {
+  "selected": false,
+  "threshold": 0.534,
+  "volume": 78271.68028159293,
+  "min_ratio": null,
+  "meshes": 0,
+  "print_sha256": "3e92c579889c20f9fe2541e78a9be17e6e4848b7523e7b2730a5515f1dcac687",
+  "cad_sha256": "5e3c2913497e357a7062ee8cda9fedea968cdac45f420f3832ddbb4c673a8c5a"
+ },
+ "trunk_0.5500": {
+  "selected": false,
+  "threshold": 0.55,
+  "volume": 76024.4871799315,
+  "min_ratio": 0.8913558023075876,
+  "meshes": 1,
+  "print_sha256": "161864e60bee4e66336c7e860dcbab1765843645fcc165655d5e678d2e906be5",
+  "cad_sha256": "faee39d19da49a543bdc2f087e63b144aeadbd4c1e8ac2ef03afd81d3c06dbb5"
+ }
+}

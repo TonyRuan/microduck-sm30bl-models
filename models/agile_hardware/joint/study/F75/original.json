@@ -1,0 +1,29 @@
+{
+  "name": "F02_moving_fork",
+  "sha256": "893b16a118ec901fdd463f9f43582de98500345618590a09e6235ad9e919d5a6",
+  "layers": 159,
+  "lengths": {
+    "SKIRT": 61.61064,
+    "WALL-INNER": 1604.5465400000016,
+    "WALL-OUTER": 487.0455799999982,
+    "SKIN": 339.5175299999998,
+    "SUPPORT": 200.71881000000042,
+    "FILL": 339.70105999999987
+  },
+  "mass": 8.464017591794036,
+  "g1_moves_with_e": 44327,
+  "bounds_xy": [
+    [
+      93.3,
+      75.05
+    ],
+    [
+      126.7,
+      144.95
+    ]
+  ],
+  "supports_enabled": true,
+  "adhesion": "brim",
+  "support_paths": 133,
+  "support_g": 0.6131373509971632
+}

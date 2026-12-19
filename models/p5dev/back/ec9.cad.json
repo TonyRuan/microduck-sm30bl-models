@@ -1,0 +1,292 @@
+{
+  "count": 844,
+  "clashes": 34,
+  "hits": {
+    "left_knee/F01_fixed_saddle <> left_knee/F02_moving_fork": [
+      119
+    ],
+    "body_R <> neck_pitch/rear_plugs": [
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "body_R <> neck_pitch/F01_fixed_saddle": [
+      149
+    ],
+    "left_hip_yaw/F01_fixed_saddle <> left_knee/F03_drive_cheek": [
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      257,
+      258,
+      259
+    ],
+    "left_hip_pitch/F02_moving_fork <> left_hip_pitch/F01_fixed_saddle": [
+      212,
+      213,
+      214,
+      215,
+      216,
+      217
+    ],
+    "left_roll_pitch <> left_hip_pitch/F01_fixed_saddle": [
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      256,
+      257,
+      258,
+      259
+    ],
+    "left_roll_pitch <> left_hip_pitch/REF_SM30BL_case": [
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      257,
+      258,
+      259
+    ],
+    "left_hip_yaw/F01_fixed_saddle <> left_knee/REF_SM30BL_horn": [
+      213
+    ],
+    "right_hip_yaw/F01_fixed_saddle <> right_knee/F03_drive_cheek": [
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      257,
+      258,
+      259
+    ],
+    "right_roll_pitch <> right_hip_pitch/F01_fixed_saddle": [
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      257,
+      258,
+      259,
+      260
+    ],
+    "right_roll_pitch <> right_hip_pitch/REF_SM30BL_case": [
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262
+    ],
+    "right_hip_pitch/F02_moving_fork <> right_hip_pitch/F01_fixed_saddle": [
+      215,
+      216,
+      217,
+      257,
+      258,
+      259
+    ]
+  },
+  "geometry_sha256": "08bc111453acdc881cda0089c841f42085fbd16d8b6d9fd2be3a8e55560a1196",
+  "interval_cache": true,
+  "joint_order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "mouth",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "range_observed_deg": [
+    [
+      -2.2904302391241065,
+      2.4733596965470133
+    ],
+    [
+      -4.625309703813514,
+      0.9729015795345088
+    ],
+    [
+      -29.331605860098975,
+      86.89168569879156
+    ],
+    [
+      -86.36364340187055,
+      28.18056732825336
+    ],
+    [
+      -52.16750726101525,
+      70.68046738706072
+    ],
+    [
+      -21.813541900430415,
+      17.967355018847933
+    ],
+    [
+      -35.47835229750791,
+      54.86174281339959
+    ],
+    [
+      -0.85147605679536,
+      2.6898271076366465
+    ],
+    [
+      -3.266717435112428,
+      0.11364130100432467
+    ],
+    [
+      -0.011979285295167811,
+      3.3672063251550135
+    ],
+    [
+      -1.8328177215428307,
+      1.9447652324377767
+    ],
+    [
+      -1.2434462065506267,
+      4.5346674482099205
+    ],
+    [
+      -86.5735098132697,
+      29.475949055924765
+    ],
+    [
+      -29.2787620396662,
+      86.2999978102594
+    ],
+    [
+      -70.92984954085777,
+      52.224068261031995
+    ]
+  ],
+  "over_limit_deg": [
+    0.0,
+    0.0,
+    0.8916856996580669,
+    0.3636434027370555,
+    0.0,
+    0.9673550187927011,
+    0.0,
+    0.0,
+    0.0,
+    0.011979285295167811,
+    0.0,
+    0.0,
+    0.5735098141361972,
+    0.2999978111259015,
+    0.0
+  ],
+  "outside_xml": 292,
+  "max_joint_step_deg": 2.8461655912864146,
+  "min_ground_mm": -0.6144270984820261,
+  "ground_near": {
+    "rear_tray": {
+      "min_z_mm": -0.35753021861098944,
+      "frame": 250,
+      "below": 22,
+      "below_2mm": 0
+    },
+    "left_foot": {
+      "min_z_mm": -0.3772700855243656,
+      "frame": 70,
+      "below": 625,
+      "below_2mm": 0
+    },
+    "head_roll/F02_moving_fork": {
+      "min_z_mm": -0.0234777066714571,
+      "frame": 96,
+      "below": 2,
+      "below_2mm": 0
+    },
+    "head_roll/F01_fixed_saddle": {
+      "min_z_mm": 1.585463985790227,
+      "frame": 190,
+      "below": 0,
+      "below_2mm": 0
+    },
+    "head_R": {
+      "min_z_mm": -0.24562693476894992,
+      "frame": 51,
+      "below": 24,
+      "below_2mm": 0
+    },
+    "right_foot": {
+      "min_z_mm": -0.6144270984820261,
+      "frame": 72,
+      "below": 602,
+      "below_2mm": 0
+    },
+    "head_roll/moving_hardware": {
+      "min_z_mm": 0.008451724889873447,
+      "frame": 106,
+      "below": 0,
+      "below_2mm": 0
+    },
+    "head_roll/rear_plugs": {
+      "min_z_mm": -0.5293085902472967,
+      "frame": 162,
+      "below": 78,
+      "below_2mm": 0
+    }
+  }
+}

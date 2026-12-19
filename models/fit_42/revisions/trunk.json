@@ -1,0 +1,183 @@
+{
+  "name": "trunk",
+  "sweeps": [
+    [
+      [
+        "left_hip_roll/REF_SM30BL_case"
+      ],
+      "left_hip_yaw",
+      [
+        -22,
+        20
+      ],
+      0.97,
+      0.29
+    ],
+    [
+      [
+        "right_hip_roll/REF_SM30BL_case"
+      ],
+      "right_hip_yaw",
+      [
+        -20,
+        22
+      ],
+      0.97,
+      0.29
+    ]
+  ],
+  "stock_volume_mm3": 106406.38036819918,
+  "new_volume_mm3": 102917.06444867233,
+  "reduction_percent": 3.2792356129893063,
+  "removed_islands_mm3": [],
+  "local_to_print": [
+    [
+      0.99999968,
+      9.992e-05,
+      -0.00080001,
+      41.15798788
+    ],
+    [
+      -0.0001,
+      0.99999999,
+      -9.992e-05,
+      51.52023993980209
+    ],
+    [
+      0.0008,
+      0.0001,
+      0.99999968,
+      -127.99078026302719
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "access_check": {
+    "name": "trunk",
+    "original_volume_mm3": 106233.76328792253,
+    "updated_volume_mm3": 102917.06444867233,
+    "removed_percent": 3.1220760110521883,
+    "cut_away_islands_mm3": [],
+    "bolt_lands_loss_mm3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bolt_land_conflicts": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "entries": [
+      {
+        "name": "trunk",
+        "joint": "left_hip_yaw",
+        "port": "fixed-",
+        "hole": 1,
+        "mm3": 0.0
+      },
+      {
+        "name": "trunk",
+        "joint": "left_hip_yaw",
+        "port": "fixed-",
+        "hole": 2,
+        "mm3": 0.0
+      },
+      {
+        "name": "trunk",
+        "joint": "left_hip_yaw",
+        "port": "fixed-",
+        "hole": 3,
+        "mm3": 12.3227
+      },
+      {
+        "name": "trunk",
+        "joint": "left_hip_yaw",
+        "port": "fixed-",
+        "hole": 4,
+        "mm3": 12.3202
+      },
+      {
+        "name": "trunk",
+        "joint": "right_hip_yaw",
+        "port": "fixed+",
+        "hole": 1,
+        "mm3": 0.0
+      },
+      {
+        "name": "trunk",
+        "joint": "right_hip_yaw",
+        "port": "fixed+",
+        "hole": 2,
+        "mm3": 0.0
+      },
+      {
+        "name": "trunk",
+        "joint": "right_hip_yaw",
+        "port": "fixed+",
+        "hole": 3,
+        "mm3": 12.3227
+      },
+      {
+        "name": "trunk",
+        "joint": "right_hip_yaw",
+        "port": "fixed+",
+        "hole": 4,
+        "mm3": 12.3202
+      },
+      {
+        "name": "trunk",
+        "joint": "neck_pitch",
+        "port": "moving",
+        "hole": 1,
+        "mm3": 555.5474
+      },
+      {
+        "name": "trunk",
+        "joint": "neck_pitch",
+        "port": "moving",
+        "hole": 2,
+        "mm3": 555.5512
+      },
+      {
+        "name": "trunk",
+        "joint": "neck_pitch",
+        "port": "moving",
+        "hole": 3,
+        "mm3": 868.1038
+      },
+      {
+        "name": "trunk",
+        "joint": "neck_pitch",
+        "port": "moving",
+        "hole": 4,
+        "mm3": 868.1042
+      }
+    ],
+    "mesh_ok": true
+  },
+  "initial_relief_volume_mm3": 106233.76328792254,
+  "sha256": "759ff4391f63d7c6f7276dcec0d0c28c6ebb78fbde569239805d7939cb60f09c"
+}

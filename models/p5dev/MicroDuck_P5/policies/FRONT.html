@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>无护杠的两条前向起身参考轨迹</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="../index.html">MICRODUCK　/　P5</a><span>SM30BL　·　仿真验证</span></header><main><h1>无护杠的两条前向起身参考轨迹</h1>
+<p>这两条轨迹能在指定的裸机仿真里从地面回到双脚站立。<strong>两条都依赖关节止挡承力，未通过 0.01° 机械限位检查。</strong> 保留它们用于训练和诊断。不要将目标角数组直接发往实机。</p>
+<p>两条轨迹都使用 P4 的 balance.xml，电池 235 g，整机 3.394 kg，重力加速度 9.80665 m/s²。第一次从俯卧 90° 放下，第二次从前倾 28° 释放，最低点离地 2 mm。前 2 秒维持站姿指令，自由倒地和静置。随后按机身俯仰角选择一条已训练轨迹。小于 69° 使用 prone.npy，否则使用 ff.npy。这两个名义起始读数仅相差约 0.79°，对初态、噪声和摩擦都很敏感。</p>
+<p>训练先搜索双腿、踝、颈根和头部的分段同步目标，保留能抬高躯干、让脚接近质心投影的状态，再搜索回正时的刹停和站姿接管。最后用 CMA-ES 对局部目标序列做两轮优化，降低角度超限和关节止挡反力。离线筛选时可从候选轨迹中间的仿真状态继续分支。验收均从初态连续重放，途中无外力、无重置。控制器启动后按表播放，结束后维持原站姿指令。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>恢复阶段</th>
+<th style="text-align:right">俯卧</th>
+<th style="text-align:right">前倒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>50 Hz 指令帧数</td>
+<td style="text-align:right">116</td>
+<td style="text-align:right">112</td>
+</tr>
+<tr>
+<td>末 1 秒双足稳定</td>
+<td style="text-align:right">通过</td>
+<td style="text-align:right">通过</td>
+</tr>
+<tr>
+<td>主动轴速峰值，rad/s</td>
+<td style="text-align:right">7.603</td>
+<td style="text-align:right">7.604</td>
+</tr>
+<tr>
+<td>全部轴速绝对峰值，rad/s</td>
+<td style="text-align:right">7.775</td>
+<td style="text-align:right">8.104</td>
+</tr>
+<tr>
+<td>最大轴角超限，度</td>
+<td style="text-align:right">0.0764</td>
+<td style="text-align:right">0.1254</td>
+</tr>
+<tr>
+<td>颈根止挡反力峰值，N·m</td>
+<td style="text-align:right">1.204</td>
+<td style="text-align:right">0.684</td>
+</tr>
+<tr>
+<td>颈根止挡反力超过 0.01 N·m 的时长，ms</td>
+<td style="text-align:right">315</td>
+<td style="text-align:right">373</td>
+</tr>
+<tr>
+<td>双髋俯仰止挡反力的较大峰值，N·m</td>
+<td style="text-align:right">0.540</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>头颈地面反力 5 ms 滑动均值峰值，N</td>
+<td style="text-align:right">83.25</td>
+<td style="text-align:right">45.24</td>
+</tr>
+</tbody>
+</table></div>
+<p>每 1 ms 依据轴速和力矩方向刷新 0.980665 N·m 上限，空载速度基准 73 rpm。目标角更新速度上限 340°/s。将轴功率超过 0.001 W 的样本作为主动驱动区间，其他样本可能受到落地冲击或外部反拖。止挡反力从 MuJoCo 关节限位约束读取，独立于电机输出，不能当作舵机额外出力。头颈地面反力只统计接触法向力。待机前 2 秒另计，前倒时头颈 5 ms 平均地面反力峰值约 451 N，必须与恢复阶段分开解读。</p>
+<h2>复验</h2>
+<p>将路径指向同一份 balance.xml 和这一目录即可。脚本需要 Python、NumPy 和 MuJoCo 4.1.0。每次从初始姿态连续计算 6 秒，最后 1 秒逐帧检查倾角、躯干高度、线速度、角速度和双脚接触。复验不包含机械强度测试，真实件公差、线束、摩擦和通信延迟仍待验证。</p>
+<pre><code class="language-text">python recheck_front.py --xml /path/to/simulation/balance.xml --folder .
+</code></pre>
+<p><a href="full_check.json">完整复验数据</a>含输入哈希和自由跌倒阶段。输入不匹配时需重新测试。</p>
+</main></html>

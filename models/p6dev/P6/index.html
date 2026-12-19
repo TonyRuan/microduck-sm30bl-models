@@ -1,0 +1,110 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck P6B · 无护架跌倒起身</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="index.html">MICRODUCK　/　P6B</a><span>SM30BL　·　FDM</span></header><main><h1>MicroDuck P6B · 无护架跌倒起身</h1>
+<p><strong>建议先打量规和左踝做断电试配，暂缓整机。</strong> 15 个 SM30BL 和全部头颈关节保留。采用 235 g 电池、100 g 电控与 10 g 固定材料的估重，整机约 3.394 kg。视频使用 P6B 承力面试制模型，未装外护架、外加弹片或辅助弹簧。没有操作实物。计划抓取与支撑的关节均在，未做抓取载荷验证。</p>
+<div class="numbers"><div>指定入口站稳<b>8 / 8</b></div><div>新扰动站稳<b>11 / 40</b></div><div>60 秒平地行走<b>4.491 m</b></div></div><h2>八种姿势的完整过程</h2>
+<video preload="metadata" poster="media/ff.png" controls playsinline src="media/getup.mp4"></video>
+<p><a href="media/getup.mp4">打开 74 秒合集</a> · <a href="media/walk.mp4">仰卧起身接行走</a> · <a href="media/limit.mp4">扰动失败片段</a> · <a href="probe/trials.csv">数据表</a> · <a href="RUN.html">复算说明</a></p>
+<p>动作按仿真原速 25 帧每秒播放。每段从指定初始姿态离地约 2 mm 释放，先给 2 秒缓冲与落稳时间。控制器用释放时重力方向选取最接近的指令序列，在翻身和起立前检查姿态。它能在落地前主动调整。已经躺倒且四肢随机缠绕、行走途中意外绊倒等状态未被这八个入口覆盖。</p>
+<p>翻身时双腿错峰摆动，侧卧先转仰卧，仰卧再转俯卧。最后屈髋收脚，头颈仍接触地面，随后双脚接住重量。<strong>8 次都站住了，8 次都依赖三个承力面。</strong> 站稳按最后连续 1 秒、50 Hz 检查，双脚均有支撑，其他部位卸载，姿态、高度与速度达标。下表时间从 2 秒缓冲结束后算，头颈触地力取 5 ms 滑动平均峰值。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>入口</th>
+<th style="text-align:right">站稳用时 s</th>
+<th style="text-align:right">初始落地 N</th>
+<th style="text-align:right">起身阶段 N</th>
+<th style="text-align:right">承力面峰值 N·m</th>
+<th style="text-align:right">新扰动站稳次数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前跌</td>
+<td style="text-align:right">2.06</td>
+<td style="text-align:right">149</td>
+<td style="text-align:right">78</td>
+<td style="text-align:right">0.962</td>
+<td style="text-align:right">2 / 5</td>
+</tr>
+<tr>
+<td>后跌</td>
+<td style="text-align:right">7.94</td>
+<td style="text-align:right">259</td>
+<td style="text-align:right">100</td>
+<td style="text-align:right">0.959</td>
+<td style="text-align:right">1 / 5</td>
+</tr>
+<tr>
+<td>左倾倒</td>
+<td style="text-align:right">7.88</td>
+<td style="text-align:right">303</td>
+<td style="text-align:right">78</td>
+<td style="text-align:right">0.944</td>
+<td style="text-align:right">1 / 5</td>
+</tr>
+<tr>
+<td>右倾倒</td>
+<td style="text-align:right">7.26</td>
+<td style="text-align:right">299</td>
+<td style="text-align:right">95</td>
+<td style="text-align:right">1.086</td>
+<td style="text-align:right">0 / 5</td>
+</tr>
+<tr>
+<td>俯卧</td>
+<td style="text-align:right">2.16</td>
+<td style="text-align:right">55</td>
+<td style="text-align:right">67</td>
+<td style="text-align:right">1.009</td>
+<td style="text-align:right">3 / 5</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td style="text-align:right">4.88</td>
+<td style="text-align:right">50</td>
+<td style="text-align:right">97</td>
+<td style="text-align:right">0.960</td>
+<td style="text-align:right">1 / 5</td>
+</tr>
+<tr>
+<td>左侧卧</td>
+<td style="text-align:right">7.36</td>
+<td style="text-align:right">139</td>
+<td style="text-align:right">89</td>
+<td style="text-align:right">1.077</td>
+<td style="text-align:right">2 / 5</td>
+</tr>
+<tr>
+<td>右侧卧</td>
+<td style="text-align:right">7.28</td>
+<td style="text-align:right">93</td>
+<td style="text-align:right">89</td>
+<td style="text-align:right">0.956</td>
+<td style="text-align:right">1 / 5</td>
+</tr>
+</tbody>
+</table></div>
+<h2>为什么整机还要等</h2>
+<p><img src="media/fr.png" alt="右侧倾倒的转接阶段" /></p>
+<p>两批开发复测分别站稳 <a href="probe/runs/stress.json">14/40</a> 和 <a href="probe/runs/blind.json">19/40</a>。固定最终动作后，新种子抽取的 <a href="probe/runs/holdout.json">40 次留出测试</a> 有 <strong>11 次站稳</strong>，22 次触发姿态检查回退，其余 7 次未站稳。右侧倾倒三批合计 0/15。各次同时改变电池质量 230–240 g、摩擦系数 0.66–0.84、可用力矩 95%–100%、指令延迟 1–4 ms、初始俯仰 ±2° 和横滚 ±1.5°。未覆盖实物全部可能条件。扰动只统计动力学，没有对所有样本逐帧验 CAD。不能把 11/40 解释成实机概率。</p>
+<video preload="metadata" poster="media/challenge.png" controls playsinline src="media/limit.mp4"></video>
+<p>失败片段保留了第二批复测中的仰卧例子。电池 230 g、延迟 4 ms，姿态不满足转接条件后回到站姿目标，仍在发送指令。该段 <a href="failed/challenge_cad.json">71 个毫秒采样点有额外实体相交</a>，涉及左髋邻近件。动力学采用对地碰撞代理，跨连杆网格相交由回放另查，穿越后的运动无法作为实机预测。</p>
+<h2>三处承力面的由来</h2>
+<p>早期 P6 双髋桥和右躯壳已局部让位。低头与屈髋时，原叉架窄棱要到髋约 54.58°、颈约 56.95° 才碰到端板，晚于数值限位。基线撤去某一组限位反力后，8 个入口均超过原边界 2°，诊断在这里截断。<a href="verified/stop_dependence.json">撤除对照</a> · <a href="hips/index.html">髋部让位</a> · <a href="neck/index.html">颈根插头</a></p>
+<p><img src="probe/report/stop.png" alt="宽面止挡位置与载荷" /></p>
+<p>P6B 在左右大腿和颈前杆各加一体承力面，三件净增约 0.842 g。原 F02、舵机和孔位沿用，名义承力面约 14 × 2.7 mm。首次接触角约髋 54.025°、颈 55.025°，左右按各自符号。更新三件的网格、切片质量、质心和惯量后直接沿用旧动作只站稳 <a href="probe/unretuned.json">5/8</a>。重新选取翻身节拍和前向起立段后获得视频中的 8/8。</p>
+<p><a href="probe/report/index.html">接触面剖面与局部有限元</a> · <a href="probe/change.json">更新质量</a> · <a href="probe/assembly/%E5%90%88%E6%8B%A2%E6%A3%80%E6%9F%A5.csv">装入检查</a> · <a href="probe/summary.json">全程 CAD 摘要</a> · <a href="probe/replay.json">独立重放</a></p>
+<ul>
+<li>8 段各 12.5 秒，共 100,000 个 1 ms 样本。三处预期接触都保留了原始相交记录。按刚体表面估算，最大等效压缩约 0.061 mm。未发现其他跨连杆相交。落地时 CAD 网格最低约进入地面 1.73 mm，反映接触代理和柔顺求解的误差。没有连续扫掠、线束或实物公差保证。</li>
+<li>试验把这三个方向的数值限位移开，改用单向弹性与阻尼力矩。视频假设 355 N·m/rad 和 0.43 N·m·s/rad。局部简化有限元的满面静态估计约为髋 268、颈 251 N·m/rad。实际材料、装配偏载和动态响应未定。1.2 N·m 满面均压约 1.47 MPa，2.4 N·m 偏载可能使髋部第二次碰撞，不能声称有两倍余量。</li>
+<li><a href="probe/robust.json">160 组接触敏感性</a>只改变承力面角度与刚度阻尼，复用相同的名义落地条件。160 组末态均达姿态阈值，其中最软档 1 组跨过原窄棱接触角，单接触模型不再适用。该筛选未检查末尾持续站稳或全程 CAD，单独列出。</li>
+<li>起身前段包括换侧与翻身，没有止挡受力。最后撑起时颈根承力超过 0.01 N·m 的累计时间为 304–334 ms，依然需要头颈和双髋分担。相对原 XML 角度边界，8 段均有约 0.17°–0.19° 的弹性超程，原严格限位判据为 0/8。物理触地和被动回驱仍可能让实际转速超过 73 rpm，落地最快约 14.02 rad/s。没有实测齿隙、回驱强度、温升和供电压降。</li>
+<li>依据 <a href="https://ftservo.github.io/ftservo-wiki/products/models/sm-30bl-c001/main/">Feetech SM-30BL-C001 参数</a> 选取 12 V 下 10 kgf·cm 作为仿真驱动上限，约 0.981 N·m。接近 73 rpm 时按假设的速度包络继续降额。止挡反力来自结构，需和驱动力矩分开评估。实际舵机版本、可持续输出和带载速度仍需标定。单次起身有至少一个轴限幅的时间累计 1.46–6.65 秒，余量有限。</li>
+</ul>
+<h2>走路与强化学习</h2>
+<video preload="metadata" poster="media/afterwalk.png" controls playsinline src="media/walk.mp4"></video>
+<p>起身后从同一状态切入步态，7 秒含过渡，水平质心净位移约 0.324 m。单独连续行走 <a href="probe/walk.json">60 秒</a> 前进 4.491 m，316 次交替，约 1 ms 出现限幅，最吃力的为右踝。共 <a href="probe/walking.json">14 组平地行走</a> 通过脚本判据，长段 <a href="probe/walk_cad.json">60,000 个采样点</a> 未发现跨连杆相交。</p>
+<p><a href="rl/index.html">强化学习接口</a> 提供 Gymnasium 随机化、参考动作残差和直接控制。控制指令来自轨迹搜索与分段组合。PPO 仅验证了 256 步采集、更新及推理，尚无收敛权重。仿真代码不接实机。训练时会惩罚止挡、冲击与超速，仍需独立检查几何。</p>
+<h2>试制版本与许可</h2>
+<p>优先用独立的 <strong>P6_First_Print.zip</strong> 做量规与左踝，合计约 94.89 g。另有 <strong>P6B_FDM.zip</strong> 单独存放与视频对应的 83 件试制图纸及新版装配图。研究目录顶层 print、plates、guide 和 verified 是 P6 对照组。若从研究包手动拼装 P6B，使用 <a href="probe/plates/07_legs_seat.3mf">替换 07 盘</a> 和 <a href="probe/plates/08_neck_seat.3mf">替换 08 盘</a>，其他盘沿用。两套文件不得重复打印。</p>
+<p>改制自 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics MicroDuck</a>。保留<a href="licenses/UPSTREAM_MODELS.md">模型许可</a>和<a href="licenses/UPSTREAM_APACHE_2_0.txt">软件许可</a>。主要变动为 SM30BL 双侧支承、紧凑机身、脚踝、髋桥、颈前杆、后托、动态模型与控制程序。</p>
+</main></html>

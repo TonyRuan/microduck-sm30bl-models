@@ -1,0 +1,110 @@
+[
+  {
+    "moving": [
+      "skin/face"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "travel": 145.0,
+    "step_mm": 0.05,
+    "checked": [
+      "skin/face \u2192 skin/head_R",
+      "skin/face \u2192 skin/head_L",
+      "skin/face \u2192 skin/lower_bill"
+    ],
+    "contacts": {
+      "skin/face \u2192 skin/head_R": {
+        "n": 1,
+        "enter": 0.0,
+        "exit": 0.0,
+        "peak_sample_mm3": 0.0,
+        "samples": [
+          {
+            "step": 0.0,
+            "vol_mm3": 0.0,
+            "bbox_mm": null
+          }
+        ]
+      },
+      "skin/face \u2192 skin/head_L": {
+        "n": 1,
+        "enter": 0.0,
+        "exit": 0.0,
+        "peak_sample_mm3": 4.281439648764086e-06,
+        "samples": [
+          {
+            "step": 0.0,
+            "vol_mm3": 4.281439648764086e-06,
+            "bbox_mm": [
+              129.9998564446452,
+              48.08123016357422,
+              390.5563049316406,
+              130.0,
+              48.58282831716269,
+              391.2429300800594
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "moving": [
+      "skin/eye_ring"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "travel": 145.0,
+    "step_mm": 0.05,
+    "checked": [
+      "skin/eye_ring \u2192 skin/head_R",
+      "skin/eye_ring \u2192 skin/head_L",
+      "skin/eye_ring \u2192 skin/face",
+      "skin/eye_ring \u2192 skin/lower_bill"
+    ],
+    "contacts": {}
+  },
+  {
+    "moving": [
+      "skin/camera_blank"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "travel": 145.0,
+    "step_mm": 0.05,
+    "checked": [
+      "skin/camera_blank \u2192 skin/head_R",
+      "skin/camera_blank \u2192 skin/head_L",
+      "skin/camera_blank \u2192 skin/face",
+      "skin/camera_blank \u2192 skin/eye_ring",
+      "skin/camera_blank \u2192 skin/lower_bill"
+    ],
+    "contacts": {}
+  },
+  {
+    "moving": [
+      "skin/lamp_blank"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "travel": 145.0,
+    "step_mm": 0.05,
+    "checked": [
+      "skin/lamp_blank \u2192 skin/head_R",
+      "skin/lamp_blank \u2192 skin/face"
+    ],
+    "contacts": {}
+  }
+]

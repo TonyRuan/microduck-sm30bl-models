@@ -1,0 +1,223 @@
+{
+  "axes": {
+    "left_hip_yaw": {
+      "range_deg": [
+        0.0,
+        1.421549916034842
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.4483760572590784,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 1.4099295035248238,
+      "longest_at_cap_ms": 80.0,
+      "abs_peak_rad_s": 0.07726174960861931,
+      "motoring_peak_rad_s": 0.04228922462727505
+    },
+    "left_hip_roll": {
+      "range_deg": [
+        -8.20422330769973,
+        7.06289693768142
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.34589597043233794,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 0.10499475026248686,
+      "longest_at_cap_ms": 5.0,
+      "abs_peak_rad_s": 3.169663143158049,
+      "motoring_peak_rad_s": 3.169663143158049
+    },
+    "left_hip_pitch": {
+      "range_deg": [
+        -0.1031158971344387,
+        10.260769564961597
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.49235273099465116,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 5.974701264936753,
+      "longest_at_cap_ms": 115.0,
+      "abs_peak_rad_s": 3.1397193671790307,
+      "motoring_peak_rad_s": 2.9156865384168587
+    },
+    "left_knee": {
+      "range_deg": [
+        -5.89639847677103,
+        8.362637075270712
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.6506800646117228,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 30.863456827158643,
+      "longest_at_cap_ms": 141.0,
+      "abs_peak_rad_s": 5.943876535247847,
+      "motoring_peak_rad_s": 4.618035394257648
+    },
+    "left_ankle": {
+      "range_deg": [
+        9.526440613590628,
+        21.44102066823393
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.43989286976063074,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 3.009849507524624,
+      "longest_at_cap_ms": 13.0,
+      "abs_peak_rad_s": 6.721949117488501,
+      "motoring_peak_rad_s": 4.401037985336391
+    },
+    "neck_pitch": {
+      "range_deg": [
+        -2.1347739210566745,
+        2.8550838695620286
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.5152114632707715,
+      "peak_Nm": 0.881643522264309,
+      "at_cap_percent": 0.0,
+      "longest_at_cap_ms": 0.0,
+      "abs_peak_rad_s": 1.8885076475495708,
+      "motoring_peak_rad_s": 1.4840159010884253
+    },
+    "head_pitch": {
+      "range_deg": [
+        -1.466799607082332,
+        1.4188395000321417
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.1987286404747607,
+      "peak_Nm": 0.39601954900999736,
+      "at_cap_percent": 0.0,
+      "longest_at_cap_ms": 0.0,
+      "abs_peak_rad_s": 0.9167342775581793,
+      "motoring_peak_rad_s": 0.8936863954991474
+    },
+    "head_yaw": {
+      "range_deg": [
+        -1.2395397574660412,
+        1.185015381126913
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.08223210759628903,
+      "peak_Nm": 0.22091480223393692,
+      "at_cap_percent": 0.0,
+      "longest_at_cap_ms": 0.0,
+      "abs_peak_rad_s": 1.050608612383609,
+      "motoring_peak_rad_s": 0.7182049274920206
+    },
+    "head_roll": {
+      "range_deg": [
+        -0.5248816009726232,
+        0.526934138558819
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.07442051241902149,
+      "peak_Nm": 0.15841481670528818,
+      "at_cap_percent": 0.0,
+      "longest_at_cap_ms": 0.0,
+      "abs_peak_rad_s": 0.3590685011743908,
+      "motoring_peak_rad_s": 0.32337990669346905
+    },
+    "mouth": {
+      "range_deg": [
+        -0.014811715712615355,
+        0.23723913484307357
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.04236641891701513,
+      "peak_Nm": 0.07511498970972029,
+      "at_cap_percent": 0.0,
+      "longest_at_cap_ms": 0.0,
+      "abs_peak_rad_s": 0.24364750948107966,
+      "motoring_peak_rad_s": 0.11246956029113372
+    },
+    "right_hip_yaw": {
+      "range_deg": [
+        -2.5552247943186055,
+        0.0
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.5193826696576676,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 1.8549072546372682,
+      "longest_at_cap_ms": 100.0,
+      "abs_peak_rad_s": 0.19656436899696608,
+      "motoring_peak_rad_s": 0.09497196380462525
+    },
+    "right_hip_roll": {
+      "range_deg": [
+        -7.061336457135824,
+        9.068557936121126
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.37388584082759757,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 0.10499475026248686,
+      "longest_at_cap_ms": 2.0,
+      "abs_peak_rad_s": 3.058271785604414,
+      "motoring_peak_rad_s": 3.058271785604414
+    },
+    "right_hip_pitch": {
+      "range_deg": [
+        -11.235398053603028,
+        0.02528794883033134
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.4738313676372263,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 2.2198890055497222,
+      "longest_at_cap_ms": 114.0,
+      "abs_peak_rad_s": 3.689730648706597,
+      "motoring_peak_rad_s": 3.0361310915344584
+    },
+    "right_knee": {
+      "range_deg": [
+        -11.796144383168262,
+        5.775014968408108
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.6525466928152774,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 25.86870656467177,
+      "longest_at_cap_ms": 197.0,
+      "abs_peak_rad_s": 6.383050225462862,
+      "motoring_peak_rad_s": 4.0873954047985945
+    },
+    "right_ankle": {
+      "range_deg": [
+        -21.391812670062365,
+        -9.257890261240806
+      ],
+      "inside_envelope": true,
+      "RMS_Nm": 0.45550855458448225,
+      "peak_Nm": 0.980665,
+      "at_cap_percent": 1.9299035048247588,
+      "longest_at_cap_ms": 10.0,
+      "abs_peak_rad_s": 6.662265440423231,
+      "motoring_peak_rad_s": 3.973603231358579
+    }
+  },
+  "total_samples": 20001,
+  "p99_vertical_load_N": [
+    49.21369615026052,
+    46.59622935167897
+  ],
+  "peak_N": [
+    221.00215731652702,
+    212.33663872606013
+  ],
+  "forward_mm_min_median_max": [
+    11.306,
+    29.277,
+    38.29
+  ],
+  "ground_clearance_peak_mm_min_median_max": [
+    3.744,
+    14.241,
+    16.217
+  ],
+  "ahead_at_landing_mm_min_median_max": [
+    -31.88,
+    16.14,
+    60.3
+  ]
+}

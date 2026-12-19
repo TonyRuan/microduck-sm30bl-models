@@ -1,0 +1,385 @@
+{
+  "method": "Midpoint voxelized actual STL split into linear tets; both variants share 1.40/1.05 mm grid with same phase relative to first port, isotropic E=1500 MPa, nu=0.34. First port (four annular lands) fully held, second port assigned a pure distributed vertical 20 N or lateral 10 N. Intended only for direct stiffness comparison, no proof of absolute strength, infill or real tightening.",
+  "trials": [
+    {
+      "name": "left_yaw_roll",
+      "edition": "compact",
+      "pitch_mm": 1.4,
+      "file_sha256": "6e9c62e8c63442655644e14ce0a022551f14e5851f4ba2c87ef59a20855563b0",
+      "clamped_ports": [
+        "left_hip_yaw"
+      ],
+      "loaded_port": "left_hip_roll",
+      "occupied_cells": 3131,
+      "detached_voxel_cells": 0,
+      "omitted_detached_mm3": 0.0,
+      "tetrahedra": 18786,
+      "computed_volume_mm3": 8591.5,
+      "solid_volume_mm3": 8238.9,
+      "clamped_nodes": 204,
+      "loaded_nodes": 139,
+      "cases": [
+        {
+          "case": "vertical",
+          "force_xyz_N": [
+            0.0,
+            0.0,
+            20.0
+          ],
+          "force_direction_port_displacement_mm": 17.0968,
+          "peak_displacement_mm": 29.6091
+        },
+        {
+          "case": "lateral",
+          "force_xyz_N": [
+            0.0,
+            10.0,
+            0.0
+          ],
+          "force_direction_port_displacement_mm": 20.0325,
+          "peak_displacement_mm": 27.0275
+        }
+      ],
+      "rigid_patch_origin_neutral_xyz_mm": [
+        10.038947999999996,
+        48.56697185355931,
+        146.50137163433035
+      ],
+      "common_carriage_stiffness_N_mm_rad": [
+        [
+          2.3241757598589174,
+          -0.3134207396724378,
+          0.41725840300205164,
+          1.9354202745171278,
+          106.86925185983273,
+          42.95398869874771
+        ],
+        [
+          -0.31342073964333395,
+          5.652474998496473,
+          -3.474460459612601,
+          -156.2598813075747,
+          -60.41209901527054,
+          -76.54214768318343
+        ],
+        [
+          0.41725840293293004,
+          -3.4744604595180135,
+          4.399448093114188,
+          59.06907958186639,
+          90.3088186116729,
+          48.14715190989452
+        ],
+        [
+          1.9354202740641995,
+          -156.25988130748738,
+          59.06907958215743,
+          5962.58710773848,
+          514.1906313142972,
+          1907.109282087651
+        ],
+        [
+          106.8692518594471,
+          -60.41209901525508,
+          90.30881861192438,
+          514.1906313174404,
+          8110.401019025594,
+          2514.126628275815
+        ],
+        [
+          42.95398869884957,
+          -76.542147682012,
+          48.14715190959038,
+          1907.1092820819176,
+          2514.1266282750294,
+          2937.421815250069
+        ]
+      ]
+    },
+    {
+      "name": "left_yaw_roll",
+      "edition": "compact_small",
+      "pitch_mm": 1.4,
+      "file_sha256": "964b2ddc44ef8c9e175848429243f454b5d439cc9d9c1a348ac8ebb5edcb6dd4",
+      "clamped_ports": [
+        "left_hip_yaw"
+      ],
+      "loaded_port": "left_hip_roll",
+      "occupied_cells": 21975,
+      "detached_voxel_cells": 13,
+      "omitted_detached_mm3": 35.67,
+      "tetrahedra": 131850,
+      "computed_volume_mm3": 60299.4,
+      "solid_volume_mm3": 59393.4,
+      "clamped_nodes": 204,
+      "loaded_nodes": 139,
+      "cases": [
+        {
+          "case": "vertical",
+          "force_xyz_N": [
+            0.0,
+            0.0,
+            20.0
+          ],
+          "force_direction_port_displacement_mm": 0.483,
+          "peak_displacement_mm": 0.897
+        },
+        {
+          "case": "lateral",
+          "force_xyz_N": [
+            0.0,
+            10.0,
+            0.0
+          ],
+          "force_direction_port_displacement_mm": 0.4457,
+          "peak_displacement_mm": 0.6588
+        }
+      ],
+      "rigid_patch_origin_neutral_xyz_mm": [
+        8.038947999999996,
+        48.56697185355931,
+        127.50137163433034
+      ],
+      "common_carriage_stiffness_N_mm_rad": [
+        [
+          102.85818923657644,
+          16.413155715334142,
+          -25.134259478418244,
+          -423.09994152126455,
+          2152.439336336667,
+          1196.2593697005286
+        ],
+        [
+          16.413155715305038,
+          185.53571742150234,
+          -189.30837131464068,
+          -2762.627897006052,
+          -2915.436118316624,
+          -958.3870459045997
+        ],
+        [
+          -25.13425947881842,
+          -189.30837131458247,
+          296.7915926131245,
+          1835.6789409488701,
+          5507.915082451291,
+          1140.602200903244
+        ],
+        [
+          -423.0999415216211,
+          -2762.627897005761,
+          1835.678940949656,
+          78292.94099200517,
+          22932.340550969704,
+          7806.006291728569
+        ],
+        [
+          2152.439336333082,
+          -2915.436118315985,
+          5507.915082456057,
+          22932.340550967376,
+          269530.2094361633,
+          75102.95403761015
+        ],
+        [
+          1196.2593697015764,
+          -958.3870459040811,
+          1140.6022009024864,
+          7806.006291727099,
+          75102.95403761149,
+          81396.80228840746
+        ]
+      ]
+    },
+    {
+      "name": "left_yaw_roll",
+      "edition": "compact",
+      "pitch_mm": 1.05,
+      "file_sha256": "6e9c62e8c63442655644e14ce0a022551f14e5851f4ba2c87ef59a20855563b0",
+      "clamped_ports": [
+        "left_hip_yaw"
+      ],
+      "loaded_port": "left_hip_roll",
+      "occupied_cells": 7371,
+      "detached_voxel_cells": 0,
+      "omitted_detached_mm3": 0.0,
+      "tetrahedra": 44226,
+      "computed_volume_mm3": 8532.9,
+      "solid_volume_mm3": 8238.9,
+      "clamped_nodes": 364,
+      "loaded_nodes": 242,
+      "cases": [
+        {
+          "case": "vertical",
+          "force_xyz_N": [
+            0.0,
+            0.0,
+            20.0
+          ],
+          "force_direction_port_displacement_mm": 19.623,
+          "peak_displacement_mm": 33.8377
+        },
+        {
+          "case": "lateral",
+          "force_xyz_N": [
+            0.0,
+            10.0,
+            0.0
+          ],
+          "force_direction_port_displacement_mm": 21.806,
+          "peak_displacement_mm": 29.95
+        }
+      ],
+      "rigid_patch_origin_neutral_xyz_mm": [
+        10.038947999999996,
+        48.56697185355931,
+        146.50137163433035
+      ],
+      "common_carriage_stiffness_N_mm_rad": [
+        [
+          1.3997730013506953,
+          0.31162684861556045,
+          -0.225273703737912,
+          -9.23740426389918,
+          50.014474225768936,
+          15.028094286011765
+        ],
+        [
+          0.31162684876835556,
+          3.7005959497764707,
+          -2.545994982952834,
+          -94.95675671385834,
+          -21.00499570287502,
+          -30.42014856179594
+        ],
+        [
+          -0.2252737038215855,
+          -2.54599498299649,
+          3.454317249415908,
+          40.50658462618594,
+          40.640897996898275,
+          20.97342885634862
+        ],
+        [
+          -9.237404264795032,
+          -94.95675671369827,
+          40.50658462688443,
+          3683.3654896561056,
+          40.93603693653131,
+          616.150432085291
+        ],
+        [
+          50.01447422555066,
+          -21.00499570291504,
+          40.640897997276625,
+          40.936036942119244,
+          4043.2851012162864,
+          830.4985814549727
+        ],
+        [
+          15.028094286302803,
+          -30.42014856246533,
+          20.973428855526436,
+          616.1504320778404,
+          830.4985814500833,
+          1441.469476306811
+        ]
+      ]
+    },
+    {
+      "name": "left_yaw_roll",
+      "edition": "compact_small",
+      "pitch_mm": 1.05,
+      "file_sha256": "964b2ddc44ef8c9e175848429243f454b5d439cc9d9c1a348ac8ebb5edcb6dd4",
+      "clamped_ports": [
+        "left_hip_yaw"
+      ],
+      "loaded_port": "left_hip_roll",
+      "occupied_cells": 51762,
+      "detached_voxel_cells": 51,
+      "omitted_detached_mm3": 59.04,
+      "tetrahedra": 310572,
+      "computed_volume_mm3": 59921.0,
+      "solid_volume_mm3": 59393.4,
+      "clamped_nodes": 361,
+      "loaded_nodes": 235,
+      "cases": [
+        {
+          "case": "vertical",
+          "force_xyz_N": [
+            0.0,
+            0.0,
+            20.0
+          ],
+          "force_direction_port_displacement_mm": 0.5203,
+          "peak_displacement_mm": 0.9705
+        },
+        {
+          "case": "lateral",
+          "force_xyz_N": [
+            0.0,
+            10.0,
+            0.0
+          ],
+          "force_direction_port_displacement_mm": 0.4587,
+          "peak_displacement_mm": 0.6955
+        }
+      ],
+      "rigid_patch_origin_neutral_xyz_mm": [
+        8.038947999999996,
+        48.56697185355931,
+        127.50137163433034
+      ],
+      "common_carriage_stiffness_N_mm_rad": [
+        [
+          91.58665423176717,
+          20.42713461947278,
+          -28.46403505976923,
+          -446.44657458612505,
+          1830.852011360359,
+          1132.5877174909692
+        ],
+        [
+          20.427134620236757,
+          180.69210971263237,
+          -183.38963789097033,
+          -2660.669107017049,
+          -2593.8376225358443,
+          -724.7717383412819
+        ],
+        [
+          -28.464035060154856,
+          -183.38963789075206,
+          281.8174280883395,
+          1791.0049803948496,
+          4940.306903383345,
+          886.8814802364632
+        ],
+        [
+          -446.44657459588916,
+          -2660.6691070171655,
+          1791.004980397236,
+          73236.44078609347,
+          20636.77569232456,
+          5180.308369476406
+        ],
+        [
+          1830.8520113661943,
+          -2593.837622541807,
+          4940.306903383913,
+          20636.775692432828,
+          244055.78287905082,
+          67870.73731575522
+        ],
+        [
+          1132.5877174863563,
+          -724.7717383409035,
+          886.8814802362922,
+          5180.308369437058,
+          67870.73731576256,
+          72952.09511383623
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "baseline": [
+    {
+      "seed": 93,
+      "sim_seconds": 2.839999999999909,
+      "reason": "cad_contact",
+      "pairs": [
+        [
+          "left_hip_roll/F01_fixed_saddle",
+          "trunk"
+        ]
+      ],
+      "terminal_yaw_deg": {
+        "left": 7.158972030944899e-05,
+        "right": -0.8239174059378817
+      },
+      "old_guard_flags_on_new_path": 0
+    }
+  ],
+  "revised": [
+    {
+      "seed": 91,
+      "sim_seconds": 7.999999999999341,
+      "reason": "time_limit",
+      "pairs": [],
+      "terminal_yaw_deg": {
+        "left": 0.07749484124434584,
+        "right": -0.701561858444104
+      },
+      "old_guard_flags_on_new_path": 0
+    },
+    {
+      "seed": 92,
+      "sim_seconds": 7.999999999999341,
+      "reason": "time_limit",
+      "pairs": [],
+      "terminal_yaw_deg": {
+        "left": -0.3501677655942388,
+        "right": -0.9976219576349742
+      },
+      "old_guard_flags_on_new_path": 0
+    },
+    {
+      "seed": 93,
+      "sim_seconds": 7.999999999999341,
+      "reason": "time_limit",
+      "pairs": [],
+      "terminal_yaw_deg": {
+        "left": -0.17575632029908358,
+        "right": -0.9075296065689132
+      },
+      "old_guard_flags_on_new_path": 0
+    }
+  ]
+}

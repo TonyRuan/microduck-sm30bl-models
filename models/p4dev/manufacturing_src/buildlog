@@ -1,0 +1,28 @@
+made 00_fit 3 44.70000076293945 13.0
+made 01_ankle 5 19.700000762939453 12.200000762939453
+made 02_feet 3 20.1865234375 20.3272705078125
+made 03_hips 4 21.95648956298828 13.91265869140625
+made 04_core 2 11.111099243164062 12.997611999511719
+made 05_joints4 16 12.5 12.999999762939453
+made 06_joints2 8 19.674999237060547 12.999999762939453
+made 07_legs 3 11.749534606933594 13.499069213867188
+made 08_neck 5 17.329389953613287 12.726345733642574
+made 09_body 2 33.75480651855469 13.490921020507812
+made 10_bill 1 36.91350555419922 None
+made 11_head_L 1 8.122047424316406 None
+made 12_head_R 1 8.175918579101562 None
+Traceback (most recent call last):
+  File "/Users/lufather/Documents/ChatGPT/microduck model/p4dev/manufacturing_src/arrange.py", line 92, in <module>
+    for k in plates:verify(k)
+                    ^^^^^^^^^
+  File "/Users/lufather/Documents/ChatGPT/microduck model/p4dev/manufacturing_src/arrange.py", line 73, in verify
+    g=tm.load_scene(fn);allparts=list(g.dump());assert len(allparts)==len(p['objects'])
+      ^^^^^^^^^^^^^^^^^
+  File "/private/tmp/microduck-cad-env/lib/python3.12/site-packages/trimesh/exchange/load.py", line 222, in load_scene
+    mesh_loaders[arg.file_type](
+  File "/private/tmp/microduck-cad-env/lib/python3.12/site-packages/trimesh/exceptions.py", line 40, in __call__
+    self.__getattribute__("exception")
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/microduck-cad-env/lib/python3.12/site-packages/trimesh/exceptions.py", line 35, in __getattribute__
+    raise exc_type(*exc_args)
+ModuleNotFoundError: No module named 'lxml'

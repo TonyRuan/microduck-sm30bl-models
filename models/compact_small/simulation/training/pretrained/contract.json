@@ -1,0 +1,59 @@
+{
+  "task": "balance",
+  "episode_seconds": 8.0,
+  "perturbations": true,
+  "cad_guard": false,
+  "action_order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "mouth",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "obs_size": 62,
+  "physics_timestep_s": 0.002,
+  "policy_timestep_s": 0.02,
+  "model_xml_sha256": {
+    "robot.xml": "e92410a8769f502b5f988a5b88022ef748b2ce616c7cb3a22b13d47bed1697bd",
+    "scene.xml": "375d542b329c9ad12ce7997382cc4c5472a14dd26f49765af19865b5fce3db42"
+  },
+  "versions": {
+    "mujoco": "4.1.0",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "gymnasium_env_check": true,
+  "sb3_env_check": true,
+  "repeated_seed_max_abs_error": 0.0,
+  "actuator_torque_and_slew_steps": 32,
+  "guard_positive_termination_after_step": [
+    [
+      "mouth/F03_drive_cheek",
+      "head_pitch_yaw"
+    ],
+    [
+      "mouth/REF_SM30BL_case",
+      "head_pitch_yaw"
+    ],
+    [
+      "mouth/REF_SM30BL_horn",
+      "head_pitch_yaw"
+    ],
+    [
+      "head_pitch_yaw",
+      "head_yaw_roll"
+    ]
+  ],
+  "policy_reload_first_step": true
+}

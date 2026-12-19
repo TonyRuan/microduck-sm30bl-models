@@ -1,0 +1,141 @@
+{
+ "e21.npy": {
+  "file": "e21.npy",
+  "controls": 116,
+  "max_slew_deg_s": 340.0,
+  "stable": true,
+  "settled_s": 1.923,
+  "max_error_deg": 0.07870851489959105,
+  "peak_abs_speed": 8.17128199235855,
+  "max_motoring_speed": 7.6335236664851776,
+  "peak_ground_N": 232.60392332468166,
+  "peak_head_N": 215.54418703777907,
+  "peak_5ms_head_N": 83.24508913093682,
+  "peak_reaction_Nm": 1.3099692161870162,
+  "reaction_by_axis": {
+   "left_hip_pitch": {
+    "peak_Nm": 1.1812996335893946,
+    "ms": 71,
+    "over_deg": 0.06023350515208864
+   },
+   "neck_pitch": {
+    "peak_Nm": 1.3099692161870162,
+    "ms": 338,
+    "over_deg": 0.07870851489959105
+   },
+   "mouth": {
+    "peak_Nm": 0.02800073155769587,
+    "ms": 80,
+    "over_deg": 0.029177639623894063
+   },
+   "right_hip_pitch": {
+    "peak_Nm": 0.9842874107301838,
+    "ms": 53,
+    "over_deg": 0.0636547016391201
+   }
+  }
+ },
+ "e22.npy": {
+  "file": "e22.npy",
+  "controls": 112,
+  "max_slew_deg_s": 340.0,
+  "stable": true,
+  "settled_s": 2.0100000000000002,
+  "max_error_deg": 0.14044252098919713,
+  "peak_abs_speed": 7.5555199668524375,
+  "max_motoring_speed": 7.5555199668524375,
+  "peak_ground_N": 246.6915040635879,
+  "peak_head_N": 126.92551971176219,
+  "peak_5ms_head_N": 45.2386795650218,
+  "peak_reaction_Nm": 1.1688913811612125,
+  "reaction_by_axis": {
+   "neck_pitch": {
+    "peak_Nm": 1.1688913811612125,
+    "ms": 338,
+    "over_deg": 0.14044252098919713
+   },
+   "head_pitch": {
+    "peak_Nm": 0.08537047908119141,
+    "ms": 5,
+    "over_deg": 0.040882128265942584
+   },
+   "mouth": {
+    "peak_Nm": 0.06874639612201475,
+    "ms": 95,
+    "over_deg": 0.05373707626387089
+   }
+  }
+ },
+ "cap1.npy": {
+  "file": "cap1.npy",
+  "controls": 116,
+  "max_slew_deg_s": 328.5998118663583,
+  "stable": true,
+  "settled_s": 1.922,
+  "max_error_deg": 0.46716352146400036,
+  "peak_abs_speed": 7.602527771752102,
+  "max_motoring_speed": 7.602527771752102,
+  "peak_ground_N": 224.3523727562867,
+  "peak_head_N": 215.54418703777907,
+  "peak_5ms_head_N": 83.24508913093682,
+  "peak_reaction_Nm": 2.2906439470225513,
+  "reaction_by_axis": {
+   "left_hip_pitch": {
+    "peak_Nm": 2.2906439470225513,
+    "ms": 87,
+    "over_deg": 0.2341728842872074
+   },
+   "neck_pitch": {
+    "peak_Nm": 1.3697634415649662,
+    "ms": 325,
+    "over_deg": 0.46716352146400036
+   },
+   "mouth": {
+    "peak_Nm": 0.04178220340830717,
+    "ms": 121,
+    "over_deg": 0.0459565234497632
+   },
+   "right_hip_pitch": {
+    "peak_Nm": 1.5152914249086562,
+    "ms": 70,
+    "over_deg": 0.09427270507264242
+   }
+  }
+ },
+ "cap2.npy": {
+  "file": "cap2.npy",
+  "controls": 112,
+  "max_slew_deg_s": 299.3062019274903,
+  "stable": true,
+  "settled_s": 2.017,
+  "max_error_deg": 0.41550287069572367,
+  "peak_abs_speed": 7.5555199668524375,
+  "max_motoring_speed": 7.5555199668524375,
+  "peak_ground_N": 186.0557992321318,
+  "peak_head_N": 126.92551971176219,
+  "peak_5ms_head_N": 45.2386795650218,
+  "peak_reaction_Nm": 2.0719222957301207,
+  "reaction_by_axis": {
+   "left_hip_pitch": {
+    "peak_Nm": 1.5625627632712122,
+    "ms": 127,
+    "over_deg": 0.27112917438102296
+   },
+   "neck_pitch": {
+    "peak_Nm": 1.6242954053063139,
+    "ms": 272,
+    "over_deg": 0.2196846670884284
+   },
+   "mouth": {
+    "peak_Nm": 0.0311469805426702,
+    "ms": 50,
+    "over_deg": 0.03753692669304401
+   },
+   "right_hip_pitch": {
+    "peak_Nm": 2.0719222957301207,
+    "ms": 123,
+    "over_deg": 0.41550287069572367
+   }
+  }
+ }
+}

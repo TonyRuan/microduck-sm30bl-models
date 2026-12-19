@@ -1,0 +1,10 @@
+Using cpu device
+Wrapping the env in a DummyVecEnv.
+----------------------------
+| time/              |     |
+|    fps             | 272 |
+|    iterations      | 1   |
+|    time_elapsed    | 0   |
+|    total_timesteps | 256 |
+----------------------------
+PPO pipeline OK 256 simulation control steps

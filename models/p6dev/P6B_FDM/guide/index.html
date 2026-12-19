@@ -1,0 +1,178 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck P6B · SM30BL 装配手册</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="../index.html">MICRODUCK　/　P6B</a><span>SM30BL　·　FDM</span></header><main><h1>MicroDuck P6B · SM30BL 装配手册</h1>
+<p><a href="../index.html">返回 P6B 总览</a> · <a href="../hips/index.html">双髋净距</a> · <a href="../neck/index.html">头颈行程</a></p>
+<p><strong>先打量规，再试左踝。</strong> 确认轴承、舵盘与耳孔吻合，再做双髋、颈根和电池空样。每组都要断电试装、缓慢转动、检查插头并完整拆装一次。首件通过后留作整机用。</p>
+<p><a href="../stop/index.html">三处承力面</a>已经合入 07、08 盘，两侧大腿和颈前杆应带有一体凸台。仅建议分阶段试配，整套尚未通过动力验收。</p>
+<p>只用本包 <a href="../print/">P6B 打印件</a> 或 <a href="../plates/">P6B 分盘</a>。两块俯仰桥 left_roll_pitch、right_roll_pitch 和右躯壳 body_R 做过局部让位，左右件不可互换。分步图已用 P6B 网格重绘。单轴与后托沿用的旧图仅示意装入次序和走线，零件外形以本包为准。</p>
+<p><a href="../%E5%88%86%E7%9B%98%E5%9B%BE.png">主机分盘图</a> · <a href="pictures.html">逐步图解</a> · <a href="%E8%A3%85%E9%85%8D%E9%A1%BA%E5%BA%8F.csv">装配顺序</a> · <a href="%E4%BA%94%E9%87%91%E6%B8%85%E5%8D%95.csv">五金清单</a> · <a href="%E9%A2%84%E8%A3%85%E8%9E%BA%E6%AF%8D.csv">螺母预装</a> · <a href="%E8%88%B5%E6%9C%BA%E6%A0%87%E5%AE%9A%E8%AE%B0%E5%BD%95.csv">舵机标定</a> · <a href="%E5%AE%9E%E7%A7%B0%E8%AE%B0%E5%BD%95.csv">实称记录</a></p>
+<h2>打印与备料</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>组件</th>
+<th>如何取件</th>
+<th style="text-align:right">预计质量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主机</td>
+<td><a href="../%E5%88%86%E7%9B%98%E6%B8%85%E5%8D%95.csv">13 份摆盘</a> 共 15 次，05 打 3 次，其余各 1 次。也可按 <a href="../%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">STL 清单</a> 单件打印</td>
+<td style="text-align:right">83 件净 1,116.99 g</td>
+</tr>
+<tr>
+<td>电池后托</td>
+<td>04 盘已含 1 件。<a href="../battery/index.html">电池与电控空样块</a> 从单独目录取用，先量后装</td>
+<td style="text-align:right">托架 51.96 g，两个样块约 35.65 g</td>
+</tr>
+</tbody>
+</table></div>
+<p>主机分盘按可用 220 × 220 mm 热床、PETG、0.4 mm 喷嘴和线宽、0.20 mm 层高核对。3MF 含模型和摆放位置，切片参数按分盘图设置。保持毫米、100% 和给定朝向，选择按层打印，先看支撑与外沿是否进入机器禁印区。主机含量规与支撑共耗料约 1,625.94 g，另加两个空样块。量规、空样块均不装机。</p>
+<p><a href="../simulation/seat.mass.json">整机质量模型</a>按 235 g 电池、100 g 电控、10 g 绑带及垫片计，装配约 <strong>3,393.94 g</strong>。后托已计入打印件。切片预测值与实物会有差异，请按<a href="%E5%AE%9E%E7%A7%B0%E8%AE%B0%E5%BD%95.csv">实称记录</a>回填。</p>
+<h2>首件从哪里开始</h2>
+<p>先印 <a href="../plates/00_fit.3mf">00 量规</a>。合格后印 <a href="../plates/01_ankle.3mf">01 单轴与左小腿</a>，另按<a href="../%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">清单</a>单印左脚掌。若先打了单独的左脚掌，后续 <a href="../plates/02_feet.3mf">02 盘</a> 只保留右脚掌和面板。</p>
+<ol>
+<li><a href="../gauges/FIT_coupon.stl">FIT_coupon</a> 先打 1 件。按 1、2、3 道缺口区分 Ø10.00、10.15、10.30 轴承试孔。F01 用中间值。顺手试 M3、M2 防转槽和铜嵌件。另有 <a href="../gauges/G1_ear_spacing.stl">G1 耳孔量规</a> 和 <a href="../gauges/G2_horn_PCD.stl">G2 舵盘量规</a>，三件均不装机。确认实物 SM30BL 的耳距、盘外径、孔距和螺纹与 <a href="module.html">单轴实测项目</a> 一致。</li>
+<li>左踝试装共 <strong>6 件</strong>。<a href="../print/F01_fixed_saddle.stl">F01 固定座</a>、<a href="../print/F02_moving_fork.stl">F02 活动叉</a>、<a href="../print/F03_drive_cheek.stl">F03 驱动板</a>、<a href="../print/F04_bearing_cover.stl">F04 压盖</a>、<a href="../print/left_shin.stl">left_shin 小腿</a>、<a href="../print/left_foot.stl">left_foot 脚掌</a> 各一。首件合格后可直接用于整机。尺寸用 mm，100% 导入，保持文件朝向，切片器按需居中。使用本目录的版本，其他目录下的装配坐标件不直接摆盘。</li>
+<li><strong>先独立装好一轴。</strong> 左踝 F01 用 fixed+，F02 用 moving。两处各预放 4 枚 M3 螺母，先别装小腿或脚掌。按 <a href="module.html">单轴装入图解</a> 预装铜嵌件、压盖、轴承和从动轴，裸叉转开约 84°，放入舵机、锁耳，回正后安装舵盘和 F03。84° 只用于空叉装配。右侧对应 fixed− 与 moving。</li>
+<li><strong>小腿从上往下，脚掌从下往上。</strong> 机体坐标 X 朝喙、Y 朝左、Z 朝上。踝关节保持零位，左小腿先在最终位置的上方，每升高 100 mm 沿 X 多移 1 mm，方向保持不变，向下并略向后平移至固定面贴合。用 4 颗 M3×8 低圆头锁入预置螺母。直接沿螺钉轴横推会碰耳部五金。试装平底脚掌，朝地的一面有四个大沉台。斜跟朝后，脚掌向上滑至 F02，用 4 颗 M3×8 低圆头固定。</li>
+<li><strong>确认四个头部埋入底面。</strong> 检查孔座贴合、轴承同轴、叉架自由转动、舵盘贴合与线束余量，再在承托下试动。脚掌应与舵机及固定座留有间距。</li>
+</ol>
+<h3>左踝试装五金</h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>物料</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>舵机与盘</td>
+<td>SM30BL、原配 Ø23 金属盘、原配中心 M3×6 各 1。外围 Ø16.5 节圆 4-M3</td>
+</tr>
+<tr>
+<td>从动侧</td>
+<td>MR105ZZ 5×10×4 轴承、Ø5×8 光面隔套（内孔 3.1–3.3）、M3×14 低圆头、Ø3.2×6×0.5 小平垫各 1</td>
+</tr>
+<tr>
+<td>压盖及安装耳</td>
+<td>M2×8 沉头和 M2 普通螺母各 2，M3×12 沉头 4</td>
+</tr>
+<tr>
+<td>驱动侧</td>
+<td>M3×6 沉头 4，M3×8 沉头 2，RX-M3×5.7 热熔铜螺母 2</td>
+</tr>
+<tr>
+<td>小腿与脚掌</td>
+<td>M3×8 低圆头 8。M3 普通六角螺母总共 13 枚，含 8 个端口、4 个耳部、1 个从动轴。对边 5.5，厚 2.4 mm</td>
+</tr>
+</tbody>
+</table></div>
+<p>试装后先拆下脚掌与小腿，保留单轴模组。第 12 步要先装小腿与膝，脚掌在第 20 步归位。右侧同理。首件检查完成后记录实际间隙和零位。</p>
+<h2>双髋与后托首件</h2>
+<p>试装<a href="hips.html">双髋与腰梁</a>先取 <a href="../plates/03_hips.3mf">03 四块桥</a>、<a href="../plates/04_core.3mf">04 的腰梁</a> 和一盘 <a href="../plates/05_joints4.3mf">05 的四套单轴</a>，共 21 件。此时可核对偏航与横滚的装入方向。<strong>要复核俯仰桥活动间隙，再加 <a href="../plates/06_joints2.3mf">06 的两套单轴</a>，共 29 件。</strong> 按<a href="../hips/index.html">双髋说明</a>检查螺钉头、螺母及两侧接近极限时的间隙。</p>
+<p>颈根试装用 <a href="../plates/09_body.3mf">09 盘</a> 的右壳 body_R，按<a href="../neck/index.html">头颈行程</a>检查后出插头与固定座。先接上实际线束，手动试转。有卡阻先排查尺寸、毛刺和支撑残留。</p>
+<p>04 的空后托先做独立试配。前面只走单层 9 mm 宽绑带。按 0.7 mm 带厚计算，与腰梁仅余 0.21 mm。建议选约 0.5 mm 薄带，重叠段留在后部。按<a href="../battery/index.html">电池托说明</a>复核出线与绝缘。电控仅为外形和质量预留，实际板卡、插头和布线仍需核实。</p>
+<p><img src="../battery/installation.png" alt="新后托的装配位置" /></p>
+<h2>工具、方向与预装</h2>
+<p>准备卡尺、去毛刺工具、带深度控制的热熔头、小开口扳手、尖嘴钳、细杆内六角工具和支撑架。按<a href="module.html">单轴图解</a>逐个装轴。正视舵盘、短耳朝上时，右侧是 fixed+、左侧是 fixed−，上方是 moving。每个有连接件的端口都先放四枚普通 M3 螺母。按<a href="%E9%A2%84%E8%A3%85%E8%9E%BA%E6%AF%8D.csv">预装表</a>准备，十五轴共 219 枚普通 M3，后托架另 4 枚。切勿把 M3×8 沉头与低圆头混用。</p>
+<p>整机方向取鸭子自己的 +X 前、+Y 左、+Z 上。装配按模型零位，躯干和腿需外部承托。<strong><a href="%E8%A3%85%E9%85%8D%E9%A1%BA%E5%BA%8F.csv">顺序表</a>列的是装入方向</strong>，随动组整体朝该方向移动，固定组不动。图中橙色是本步接口件，绿色与它同动。图中省略螺钉、样块和柔性线缆，部分镜头放大了接口。接合面先用手贴平，每步对角均匀拧入四颗螺钉，再做下一步。第 11 步只补锁。31A、33A、38 无新增模组螺钉，33 和 37 另有额外紧固件。</p>
+<h2>装配顺序</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>操作重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–4</td>
+<td>俯仰桥先接 head_pitch 的 moving，再接 head_yaw 的 moving。装 head_yaw_roll 后从左侧向右对接 head_roll，每移 20 同时向后 1，避开 F03</td>
+</tr>
+<tr>
+<td>5–7</td>
+<td>空的 head_carrier 先从下方推到位，检查后插头。固定载架，让 mouth 从前向后装入，或像图中那样固定 mouth、载架组前移。随后安装下喙</td>
+</tr>
+<tr>
+<td>8–11</td>
+<td>后颈梁先接头再接颈，前颈梁从前方装入。第 11 步保持第 10 步的姿态补锁另一端四颗，两个安装面贴合后再交替锁紧</td>
+</tr>
+<tr>
+<td>12–15、21–24</td>
+<td>两侧依次装小腿、踝、大腿和髋俯仰。小腿从下向上接膝，再由上向下略向后接踝。膝部有四颗要从侧方送入，见下节</td>
+</tr>
+<tr>
+<td>16–19、25–28</td>
+<td>先装俯仰桥、偏航桥，再把整组从下方倾斜 11° 接偏航，最后对接大腿组。按<a href="hips.html">双髋图解</a>操作</td>
+</tr>
+<tr>
+<td>20、29</td>
+<td>脚掌从下向上滑到踝的 F02，检查沉台与螺钉头的地面间隙</td>
+</tr>
+<tr>
+<td>30–31</td>
+<td>左腿先接腰梁，再把整个左侧组件连腰梁接到右腿。保持平行，按<a href="hips.html">三个分段动作</a>移动</td>
+</tr>
+<tr>
+<td>31A</td>
+<td>四耳预置 M3 螺母，先穿两条绑带，<strong>从背后平推空托架</strong>，临时托住。见<a href="shell.html">后托与躯壳</a></td>
+</tr>
+<tr>
+<td>32、33</td>
+<td>先左壳再右壳。各 4 颗 M3×8 接髋偏航固定座，第 33 步另锁四颗托架 M3×14</td>
+</tr>
+<tr>
+<td>33A</td>
+<td>两个空样块依次从后侧装入，试配软垫、出线和绑带后取下</td>
+</tr>
+<tr>
+<td>34–36</td>
+<td>躯干与颈部前后合入。检查头壳四枚短嵌件已齐平。把下喙打开 20°，先右后左装头壳，合完闭喙</td>
+</tr>
+<tr>
+<td>37</td>
+<td>面板由前向后推入，另用四颗 M3×8 低圆头接两半头壳，复查开合</td>
+</tr>
+<tr>
+<td>38</td>
+<td>按<a href="../battery/index.html">电池页</a>核对实物，断电试装和称重</td>
+</tr>
+</tbody>
+</table></div>
+<h2>膝部侧送与紧固件</h2>
+<p><img src="step_14.png" alt="左膝大腿接头" /></p>
+<p>14、23 各有两颗低圆头螺钉不能从远处沿孔轴送入。先处理第 3、4 孔，再装 1、2 孔。<strong>3 是下面靠外的孔，4 是下面靠内的孔。</strong> 保持螺尖朝后，平行于孔轴，从侧方送到孔口正前方约 2 mm，随后向后对孔拧入。以下是螺钉从远处移到孔口的方向，具体向量见<a href="%E8%86%9D%E9%83%A8%E4%BE%A7%E5%90%91%E9%80%81%E9%92%89.csv">膝部侧向送钉</a>。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>第 3 孔</th>
+<th>第 4 孔</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14 左</td>
+<td>向内、向上</td>
+<td>向外、向下</td>
+</tr>
+<tr>
+<td>23 右</td>
+<td>向内、向下</td>
+<td>向外、向上，沿 (0, −0.86603, +0.50000)</td>
+</tr>
+</tbody>
+</table></div>
+<p>端口 36 组共 144 颗 M3×8 低圆头，面板另 4 颗，共 148 颗。头径最多 5.7、高最多 1.65。典型端口叠层为外接片 3.5、座壁约 2 和螺母 2.4，螺钉名义余长仅约 0.1。逐一确认螺纹充分啮合、末端不刮蹭，不统一改长钉。M3×14 低圆头共 19 颗，含 15 颗从动轴和 4 颗托架螺钉。所有数量均为装机净数。</p>
+<h2>走线与验收</h2>
+<ol>
+<li>舵机逐个定中，记录关节名、总线 ID、零偏、正方向，再断开输出扭矩装盘。以单轴图中叉与耳位为准，合拢时维持机械零位。实际舵盘装配角、总线地址和正负方向都要单独确认。</li>
+<li>合桥或合壳前插好实际插头，固定段贴固定座走，活动段在轴旁留可弯的余长。避开舵盘、轴承盖、叉边、螺钉头、膝内侧及喙铰链。先临时固定，逐轴缓慢检查目标行程两端及组合姿态，既不拉线也不把线折进转动间隙。束带扣留在有空间的一面。</li>
+<li>逐轴称量打印件、舵机与五金，单独称电控、线束和电池。先在支架上断电检查空行程，再小角度空载测试。若轴承偏磨、螺母空转、喙尖刮碰、髋桥发白或电流异常，先停机排查。记录实物零位和质量，实机动作范围以实测无干涉区为准。</li>
+</ol>
+<h2>计算验证范围</h2>
+<p><a href="%E5%90%88%E6%8B%A2%E6%A3%80%E6%9F%A5.csv">合拢检查</a>使用 P6B 主机可视网格。装配路径复核程序按<a href="paths.json">装入路径</a>检查 37 段装入运动，以路径参数 q 每隔 0.10 mm 采样，共 44,830 个姿态。对每步随动组与固定组逐对筛查，未检出可视三角面相交。第 11 步仅补锁，最终贴合点和各组内部均不在这项统计内。实际操作时，q 为位置参数，不能当作关节角或螺钉长度。</p>
+<p>图解省略螺钉、柔性线缆和载荷。这项装入检查没有覆盖紧固件、工具、线束、打印公差和连续运动。31A 检查空托本体。33A、38 见<a href="../battery/index.html">电池的独立装入记录</a>。验收前需核对实际间隙、锁固和零位，不能用本表推定整机抗摔或直接执行仿真动作。</p>
+<p>图中按新版几何装入。复核脚本位于完整研究包的 probe/assembly 目录。</p>
+</main></html>

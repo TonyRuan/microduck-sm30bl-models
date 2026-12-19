@@ -1,0 +1,183 @@
+{
+  "duration_s": 12.0,
+  "source": "Independent pure-Python MuJoCo walking policy. Rated torque and stall-line torque both scale by the indicated fraction. Motoring torque tapers with measured shaft speed each 1 ms step; braking retains rated magnitude. Whole-foot flight detection and every 20 ms detailed CAD checks if enabled.",
+  "model_sha256": "703b3f75dcbdf38807c4134f3435bdc165b1419c40ce0e08453e3f7270d31715",
+  "parameter_sha256": "97ec3a6f1685210475ac0123c03323ef656b17fcfb6d4cbbfa88d78b378676ae",
+  "results": [
+    {
+      "case": "motor_1.0_floor_None",
+      "friction": null,
+      "torque_scale": 1.0,
+      "speed_curve": true,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.2076961292731365,
+        0.1182923987432472,
+        0.005522102188855071
+      ],
+      "feet_lift_counts": [
+        34,
+        35
+      ],
+      "alternating_transitions": 68,
+      "eligible_transitions": 68,
+      "positive_swing_advances": 69,
+      "total_swings": 69,
+      "max_lateral_error_m": 0.12627539541995825,
+      "max_abs_heading_deg": 8.146255339350565,
+      "max_tilt_from_stand_deg": 7.880216890986745,
+      "mean_loaded_contact_slip_mm_s": 2.679626606635094,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.980665,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    },
+    {
+      "case": "motor_0.95_floor_None",
+      "friction": null,
+      "torque_scale": 0.95,
+      "speed_curve": true,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.2304015383416473,
+        0.08704106964848751,
+        0.0060698829726064385
+      ],
+      "feet_lift_counts": [
+        33,
+        35
+      ],
+      "alternating_transitions": 66,
+      "eligible_transitions": 67,
+      "positive_swing_advances": 68,
+      "total_swings": 68,
+      "max_lateral_error_m": 0.09726209828860635,
+      "max_abs_heading_deg": 8.469288616907015,
+      "max_tilt_from_stand_deg": 7.684230736676615,
+      "mean_loaded_contact_slip_mm_s": 7.305509179087622,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.93163175,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    },
+    {
+      "case": "motor_0.9_floor_None",
+      "friction": null,
+      "torque_scale": 0.9,
+      "speed_curve": true,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.194796232307748,
+        0.03286669590511735,
+        0.002847404523297181
+      ],
+      "feet_lift_counts": [
+        34,
+        35
+      ],
+      "alternating_transitions": 68,
+      "eligible_transitions": 68,
+      "positive_swing_advances": 69,
+      "total_swings": 69,
+      "max_lateral_error_m": 0.04319474330727533,
+      "max_abs_heading_deg": 7.025311873786554,
+      "max_tilt_from_stand_deg": 7.597624909093543,
+      "mean_loaded_contact_slip_mm_s": 5.176351076483692,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.8825985000000001,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    },
+    {
+      "case": "motor_1.0_floor_0.5",
+      "friction": 0.5,
+      "torque_scale": 1.0,
+      "speed_curve": true,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.1296011640699708,
+        0.02826943702220612,
+        0.005072226019961185
+      ],
+      "feet_lift_counts": [
+        32,
+        35
+      ],
+      "alternating_transitions": 64,
+      "eligible_transitions": 66,
+      "positive_swing_advances": 67,
+      "total_swings": 67,
+      "max_lateral_error_m": 0.038716940034415864,
+      "max_abs_heading_deg": 4.96490633914819,
+      "max_tilt_from_stand_deg": 7.981031604662506,
+      "mean_loaded_contact_slip_mm_s": 6.583510743759395,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.980665,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    },
+    {
+      "case": "motor_0.9_floor_0.5",
+      "friction": 0.5,
+      "torque_scale": 0.9,
+      "speed_curve": true,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.0249650393844727,
+        -0.14012045451715338,
+        0.004353970773074534
+      ],
+      "feet_lift_counts": [
+        23,
+        33
+      ],
+      "alternating_transitions": 46,
+      "eligible_transitions": 55,
+      "positive_swing_advances": 56,
+      "total_swings": 56,
+      "max_lateral_error_m": 0.14464826997018537,
+      "max_abs_heading_deg": 12.033835541370204,
+      "max_tilt_from_stand_deg": 8.703990276165953,
+      "mean_loaded_contact_slip_mm_s": 15.17766158104938,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.8825985000000001,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": false
+    }
+  ]
+}

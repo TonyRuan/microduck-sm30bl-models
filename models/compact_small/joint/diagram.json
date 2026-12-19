@@ -1,0 +1,17 @@
+{
+  "source": "compact_small/outputs/joint/joint_parts.json",
+  "camera_direction": [1.45, -2.0, 0.94],
+  "units": "mm",
+  "offsets_are_exploded_display_only": true,
+  "parts": [
+    {"id":"F03_drive_cheek","offset":[0,0,69],"anchor":[9,2,50],"label":"驱动臂 F03","detail":"连接舵盘与活动叉架","type":"打印"},
+    {"id":"REF_SM30BL_horn","offset":[0,0,49],"anchor":[8,-4,46],"label":"金属舵盘","detail":"装在舵机输出轴上","type":"成品"},
+    {"id":"REF_SM30BL_case","offset":[0,0,36],"anchor":[12,-6,20],"label":"SM30BL 舵机","detail":"单边输出轴","type":"成品"},
+    {"id":"REF_SM30BL_shaft","offset":[0,0,36]},
+    {"id":"F01_fixed_saddle","offset":[0,0,0],"anchor":[19,-10,20],"label":"固定座 F01","detail":"夹持舵机，托住轴承外圈","type":"打印"},
+    {"id":"REF_MR105ZZ","offset":[0,0,-13],"anchor":[4,0,-4.95],"label":"从动侧轴承","detail":"MR105ZZ · 5 × 10 × 4 mm","type":"成品"},
+    {"id":"F04_bearing_cover","offset":[0,0,-28],"anchor":[11,0,-8],"label":"轴承压盖 F04","detail":"将轴承外圈留在固定座内","type":"打印"},
+    {"id":"REF_5x3p2x8_sleeve","offset":[0,0,-45],"anchor":[2,0,-6],"label":"金属隔套","detail":"外径 5、内径 3.2、长 8 mm","type":"成品"},
+    {"id":"F02_moving_fork","offset":[-27,-26,-99],"anchor":[7,23,-12],"label":"活动叉架 F02","detail":"从动端与隔套固定在一起","type":"打印"}
+  ]
+}

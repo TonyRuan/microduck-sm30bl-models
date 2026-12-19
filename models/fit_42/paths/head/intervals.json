@@ -1,0 +1,246 @@
+[
+  {
+    "seq": 1,
+    "start_mm": 0.005,
+    "end_mm": 5.231036013671883,
+    "filtered_pairs": 3,
+    "distance_calls": 9,
+    "bounded_intervals": 6,
+    "unresolved": [],
+    "neutral_intersections_mm3": [],
+    "observations": []
+  },
+  {
+    "seq": 2,
+    "start_mm": 0.005,
+    "end_mm": 55.28390998837154,
+    "filtered_pairs": 9,
+    "distance_calls": 67,
+    "bounded_intervals": 38,
+    "unresolved": [],
+    "neutral_intersections_mm3": [
+      [
+        "head_pitch_yaw",
+        "head_yaw/F02_moving_fork",
+        0.0
+      ]
+    ],
+    "observations": [
+      {
+        "a": "head_pitch_yaw",
+        "b": "head_yaw/F02_moving_fork",
+        "min_seen_mm": 0.194934815627842,
+        "at_mm": 0.19493585907544414
+      }
+    ]
+  },
+  {
+    "seq": 3,
+    "start_mm": 0.005,
+    "end_mm": 47.166689457001716,
+    "filtered_pairs": 12,
+    "distance_calls": 84,
+    "bounded_intervals": 48,
+    "unresolved": [],
+    "neutral_intersections_mm3": [],
+    "observations": [
+      {
+        "a": "head_yaw_roll",
+        "b": "head_yaw/F01_fixed_saddle",
+        "min_seen_mm": 0.4098354085891708,
+        "at_mm": 0.4098354041338303
+      }
+    ]
+  },
+  {
+    "seq": 4,
+    "start_mm": 0.005,
+    "end_mm": 68.3138368538345,
+    "filtered_pairs": 13,
+    "distance_calls": 159,
+    "bounded_intervals": 86,
+    "unresolved": [],
+    "neutral_intersections_mm3": [
+      [
+        "head_yaw_roll",
+        "head_roll/F02_moving_fork",
+        0.0
+      ]
+    ],
+    "observations": [
+      {
+        "a": "head_yaw_roll",
+        "b": "head_roll/F02_moving_fork",
+        "min_seen_mm": 0.42448335156245776,
+        "at_mm": 1.2899084169432649
+      },
+      {
+        "a": "head_yaw_roll",
+        "b": "head_roll/F03_drive_cheek",
+        "min_seen_mm": 0.15646301540931604,
+        "at_mm": 0.13349084169432646
+      }
+    ]
+  },
+  {
+    "seq": 6,
+    "start_mm": 0.005,
+    "end_mm": 103.8919688996582,
+    "filtered_pairs": 35,
+    "distance_calls": 399,
+    "bounded_intervals": 217,
+    "unresolved": [],
+    "neutral_intersections_mm3": [
+      [
+        "head_carrier",
+        "head_roll/F01_fixed_saddle",
+        0.0
+      ]
+    ],
+    "observations": [
+      {
+        "a": "head_carrier",
+        "b": "head_roll/F01_fixed_saddle",
+        "min_seen_mm": 0.39185303221438517,
+        "at_mm": 0.3918654396362298
+      },
+      {
+        "a": "head_carrier",
+        "b": "head_roll/moving_hardware",
+        "min_seen_mm": 0.46022144259099207,
+        "at_mm": 3.257347034179677
+      },
+      {
+        "a": "head_carrier",
+        "b": "head_roll/rear_plugs",
+        "min_seen_mm": 0.3900007381469237,
+        "at_mm": 1.4705771981811488
+      },
+      {
+        "a": "head_carrier",
+        "b": "head_yaw_roll",
+        "min_seen_mm": 0.36142296509362504,
+        "at_mm": 7.914069375991821
+      }
+    ]
+  },
+  {
+    "seq": 5,
+    "start_mm": 0.005,
+    "end_mm": 85.50336999161772,
+    "filtered_pairs": 21,
+    "distance_calls": 481,
+    "bounded_intervals": 251,
+    "unresolved": [],
+    "neutral_intersections_mm3": [
+      [
+        "head_carrier",
+        "mouth/F01_fixed_saddle",
+        -1.460539428066454e-06
+      ]
+    ],
+    "observations": [
+      {
+        "a": "head_yaw_roll",
+        "b": "mouth/F02_moving_fork",
+        "min_seen_mm": 0.3997428824842546,
+        "at_mm": 5.072428940855267
+      },
+      {
+        "a": "head_yaw_roll",
+        "b": "mouth/F03_drive_cheek",
+        "min_seen_mm": 0.376702215450409,
+        "at_mm": 13.467048048775325
+      },
+      {
+        "a": "head_yaw_roll",
+        "b": "mouth/REF_SM30BL_horn",
+        "min_seen_mm": 0.37668974122397025,
+        "at_mm": 11.730522259078718
+      },
+      {
+        "a": "head_carrier",
+        "b": "mouth/F01_fixed_saddle",
+        "min_seen_mm": 0.0014490320026487806,
+        "at_mm": 0.006290464178583043
+      }
+    ]
+  },
+  {
+    "seq": 7,
+    "start_mm": 0.005,
+    "end_mm": 115.56583600723071,
+    "filtered_pairs": 39,
+    "distance_calls": 283,
+    "bounded_intervals": 161,
+    "unresolved": [],
+    "neutral_intersections_mm3": [
+      [
+        "skin/lower_bill",
+        "mouth/F02_moving_fork",
+        0.0
+      ]
+    ],
+    "observations": [
+      {
+        "a": "skin/lower_bill",
+        "b": "mouth/F02_moving_fork",
+        "min_seen_mm": 0.00044758520268015604,
+        "at_mm": 0.005419706275383603
+      }
+    ]
+  },
+  {
+    "seq": 8,
+    "start_mm": 0.005,
+    "end_mm": 86.68627263315429,
+    "filtered_pairs": 4,
+    "distance_calls": 8,
+    "bounded_intervals": 6,
+    "unresolved": [],
+    "neutral_intersections_mm3": [],
+    "observations": []
+  },
+  {
+    "seq": 9,
+    "start_mm": 0.005,
+    "end_mm": 106.56349586914062,
+    "filtered_pairs": 1,
+    "distance_calls": 1,
+    "bounded_intervals": 1,
+    "unresolved": [],
+    "neutral_intersections_mm3": [],
+    "observations": [
+      {
+        "a": "neck_rear",
+        "b": "neck_pitch/F01_fixed_saddle",
+        "min_seen_mm": 0.25250246528168674,
+        "at_mm": 0.25250011657714794
+      }
+    ]
+  },
+  {
+    "seq": 10,
+    "start_mm": 0.005,
+    "end_mm": 75.5500259399414,
+    "filtered_pairs": 5,
+    "distance_calls": 9,
+    "bounded_intervals": 7,
+    "unresolved": [],
+    "neutral_intersections_mm3": [
+      [
+        "neck_front",
+        "neck_pitch/F01_fixed_saddle",
+        0.0
+      ]
+    ],
+    "observations": [
+      {
+        "a": "neck_front",
+        "b": "head_pitch/F01_fixed_saddle",
+        "min_seen_mm": 0.25250374428198086,
+        "at_mm": 0.25249883540039036
+      }
+    ]
+  }
+]

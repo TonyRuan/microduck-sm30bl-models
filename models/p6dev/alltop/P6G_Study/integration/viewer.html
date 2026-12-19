@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck P6G · 零件取舍</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f2;color:#142f31;font:15px/1.55 system-ui,-apple-system,"PingFang SC",sans-serif}header{background:#103c3e;color:white}main,.wrap{max-width:1280px;padding:25px 4%;margin:auto}.wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px}h1{font-size:clamp(25px,3vw,36px);margin:4px 0}small,.num,.tag{font-variant-numeric:tabular-nums}header small{color:#95dacf;letter-spacing:2px}header strong{font-size:24px;display:block}header p{margin:0;color:#d3efeb}button,input{font:inherit;padding:8px 13px;border-radius:8px;border:1px solid #d5e0dc;color:inherit;background:white}button{cursor:pointer}button:hover{border-color:#128b80}button.on{background:#136b64;color:white}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:17px}.stage{display:grid;grid-template-columns:minmax(222px,26%) 1fr;gap:17px}.items,article{background:white;border-radius:14px;box-shadow:0 2px 12px #0d373908}.items{padding:10px;max-height:708px;overflow:auto}.items button{width:100%;display:flex;align-items:center;text-align:left;justify-content:space-between;margin:3px 0;border:0;gap:4px}.items button:not(.on):hover{background:#f0f5f3}.items small{font-size:11px;display:block;opacity:.81}article{padding:20px 24px}h2{font-size:24px;margin:4px 0}p{margin:8px 0}.num{white-space:nowrap}.top{display:flex;align-items:center;justify-content:space-between;gap:10px}.tag{padding:5px 11px;background:#d6efe7;border-radius:20px;color:#134c49}.skip{background:#fbe9d6;color:#93410a}.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:19px 0 16px}.pic{position:relative;overflow:hidden;border-radius:12px;background:#edf2ef}.pic span{position:absolute;top:8px;left:13px;font-weight:600;font-size:13px;color:#315350}.pic img{display:block;width:100%;margin-top:16px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.cell{padding:9px 12px;border-left:2px solid #b8dad1;color:#57716d;font-size:13px}.cell strong{display:block;font:600 clamp(16px,1.6vw,21px)/1.6 system-ui;color:#092e2f}#why{padding:14px 16px;background:#f5f7f5;border-radius:10px;line-height:1.8;margin-top:15px}.dim{font-size:13px;color:#4b6664}#code{color:#5a7471;font-size:13px}footer{margin-top:20px}a{color:#06776e} @media(max-width:800px){.stage{display:flex;flex-direction:column}.items{max-height:174px}.grid{grid-template-columns:1fr 1fr}.pic span{font-size:12px;left:7px;top:4px}article{padding:13px}.wrap{padding:14px 5%}nav{gap:4px}nav button{font-size:14px;padding:6px 8px}.pics{gap:5px}h2{font-size:20px}}
+</style><header><div class="wrap"><div><small>MICRODUCK　/　SM30BL　/　P6G</small><h1>哪些零件值得重打？</h1><p>27 种装机件，83 个打印实体。下图由实际 STL 渲染。</p></div><div><strong>14 种更新　·　__SAVE__ g</strong><p>相对 P6F 的整机净减重估计</p></div></div></header>
+<main><nav id="filters"></nav><div class="stage"><div class="items" id="list"></div><article><div class="top"><h2 id="name"></h2><span id="mode"></span></div><div id="code"></div><div class="pics"><div class="pic"><span id="old"></span><img id="a" alt="基准几何"></div><div class="pic"><span id="trial"></span><img id="b" alt="求解候选"></div></div><div class="grid" id="facts"></div><div id="why"></div><p id="foot" class="dim"></p></article></div><footer class="dim">比较采用同一切片参数下的单件净重估计，统计不含支撑。暖色标签表示候选未纳入打印包。刚度取各件所测静力工况最低比值，不能据此推算冲击强度。图像按各自包围盒适配，不能用来量尺寸。</footer></main>
+<script>
+const rows=/*ROWS*/[], el=id=>document.getElementById(id), set=(id,x)=>el(id).textContent=x
+function btn(t,run){const z=document.createElement('button');z.textContent=t;z.onclick=run;return z}
+function show(x,z){
+ document.querySelectorAll('.items button').forEach(b=>b.classList.toggle('on',z===b))
+ set('name',x.name);set('mode',x.mode);el('mode').className='tag'+(x.mode==='保留原件'?' skip':'')
+ set('code',x.id+'.stl　·　'+x.group+'　·　每台 '+x.n+' 件　·　'+x.it+' 帧求解记录')
+ set('old',x.base+' 基准');set('trial',x.mode==='保留原件'?'候选 · 未采用':x.base==='P6F'?'P6G · 采用':'P6F · 沿用')
+ el('a').src=x.img[0];el('b').src=x.img[1]
+ el('facts').replaceChildren()
+ for(let [t,v] of [['基准单件',x.old.toFixed(3)+' g'],['候选单件',x.trial.toFixed(3)+' g'],['最低相对刚度',x.ratio?(100*x.ratio).toFixed(1)+'%':'见壳体报告'],[x.base==='P6F'?'本轮合计节重':'此前合计节重',x.delta.toFixed(3)+' g']]){
+ let d=document.createElement('div');d.className='cell';d.textContent=t;let s=document.createElement('strong');s.textContent=v;d.append(s);el('facts').append(d)}
+ set('why',x.note);set('foot','装机采用 '+x.chosen.toFixed(3)+' g / 件。'+(x.base==='P6F'?'对照 P6F，保留原件时本轮节重计零。':'外壳比较以 P6B 为基准。'))
+}
+function filter(g,b){
+ document.querySelectorAll('nav button').forEach(z=>z.classList.toggle('on',z===b));let list=el('list');list.replaceChildren()
+ for(const x of rows.filter(x=>g==='全部'||x.group===g||x.mode===g)){
+  let z=btn('',()=>show(x,z)),t=document.createElement('span');t.textContent=x.name;let sub=document.createElement('small');sub.textContent=x.mode+' × '+x.n;t.append(sub)
+  let d=document.createElement('span');d.className='num';d.textContent=x.delta?((x.delta<0?'+':'−')+Math.abs(x.delta).toFixed(2)+' g'):'—';z.append(t,d);list.append(z)
+ }
+ list.scrollTop=0;list.firstChild.click()
+}
+for(const g of ['全部',...new Set(rows.map(q=>q.group)),'采用新版','保留原件']){let b=btn(g,()=>filter(g,b));el('filters').append(b)}
+el('filters').firstChild.click()
+</script></html>

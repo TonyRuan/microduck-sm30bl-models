@@ -1,0 +1,201 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck P3 · 运动训练 | R1</title>
+ <style>body{background:#f5f6f0;color:#183238;font:16px/1.8 system-ui,"PingFang SC",sans-serif;margin:0}main{width:min(1140px,92%);margin:auto;padding-bottom:96px}header{display:flex;justify-content:space-between;align-items:center;height:74px;border-bottom:2px solid #19383f;letter-spacing:.06em;font-size:14px;font-weight:700;color:#176a62}nav{padding-top:20px}h1{font-size:clamp(32px,4.3vw,52px);line-height:1.24;letter-spacing:-.035em;margin:42px 0 26px}h2{border-top:1px solid #bacac4;padding:21px 0 0;margin:42px 0 13px;font-size:27px}p{margin:13px 0}strong{color:#943923}a{color:#007268;text-decoration-thickness:1px;text-underline-offset:4px}section{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}figure{margin:0;background:#fff;padding-bottom:14px}video{display:block;width:100%;background:#143e45;aspect-ratio:1120/624}figcaption{padding:14px 18px 0;font-size:20px;font-weight:650}figure p{padding:0 18px;margin:6px 0;color:#536460;font-size:15px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;min-width:660px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c5d0c9;padding:11px 15px;text-align:left;vertical-align:top}th{background:#123e45;color:white}tr:nth-child(2n){background:#eaf0eb}td:first-child{font-weight:600;min-width:120px}li{margin-bottom:12px}code,pre{background:#e5ede9;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{padding:18px;background:#153b43;color:#eff9f2}pre code{background:none;padding:0}img{max-width:100%}p,li{overflow-wrap:anywhere}@media(max-width:800px){section{grid-template-columns:1fr}header{font-size:11px}body{font-size:15px}}</style><main><header><span>MICRODUCK &nbsp; / &nbsp; P3 &nbsp; · &nbsp; SM30BL</span><span>训练记录 &nbsp; R1</span></header><nav><a href="../index.html">← 返回动作总览</a></nav><h1>P3 平地步行残差 PPO</h1>
+<p>本包提供可直接载入的 <a href="policy.py">模拟策略</a>、<a href="weights.npz">网络权重</a>、<a href="train.py">训练脚本</a>和 <a href="trajectories/nominal.npz">50 Hz 步行轨迹</a>。保留相邻的 <code>simulation/</code> 目录。入口为 <code>walk.policy.Walk(m)</code>。从稳定站位调用 <code>reset(d)</code> 锁定当前朝向，随后每 20 ms 调用一次 <code>act(d)</code>，得到 15 个绝对角度目标，单位为弧度。详见<a href="HOWTO.html">接入、随机化与复现</a>。</p>
+<p>完成 180 次更新，共 400,264 个控制帧。验证选中第 95 轮，已训练 187,302 帧、37,478 次策略决策。策略每 100 ms 更新两路偏置，基础参考与输出仍以 50 Hz 刷新。零残差对照使用完全相同的 340 ms 反馈步态和额定限幅。此对照只检验这两路学习修正的贡献。</p>
+<h2>标称 60 秒与专项测试</h2>
+<p>标称终点横移绝对值由 338.0 mm 变为 49.8 mm。前进距离从 5.055 m 变为 4.994 m，限幅时间占比从 0.080% 变为 0.228%。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th style="text-align:right">用时 s</th>
+<th style="text-align:right">零残差前进 m</th>
+<th style="text-align:right">PPO 前进 m</th>
+<th style="text-align:right">零残差横移 mm</th>
+<th style="text-align:right">PPO 横移 mm</th>
+<th style="text-align:right">PPO 交替次数</th>
+<th style="text-align:right">PPO 限幅时间占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标称</td>
+<td style="text-align:right">60.00</td>
+<td style="text-align:right">5.055</td>
+<td style="text-align:right">4.994</td>
+<td style="text-align:right">-338.0</td>
+<td style="text-align:right">-49.8</td>
+<td style="text-align:right">341</td>
+<td style="text-align:right">0.228%</td>
+</tr>
+<tr>
+<td>静置 1.5 s 后接管</td>
+<td style="text-align:right">20.00</td>
+<td style="text-align:right">1.613</td>
+<td style="text-align:right">1.596</td>
+<td style="text-align:right">-79.6</td>
+<td style="text-align:right">-37.4</td>
+<td style="text-align:right">109</td>
+<td style="text-align:right">0.425%</td>
+</tr>
+<tr>
+<td>固定延迟 5 ms</td>
+<td style="text-align:right">20.00</td>
+<td style="text-align:right">1.625</td>
+<td style="text-align:right">1.618</td>
+<td style="text-align:right">+16.6</td>
+<td style="text-align:right">-0.3</td>
+<td style="text-align:right">103</td>
+<td style="text-align:right">0.390%</td>
+</tr>
+<tr>
+<td>固定延迟 10 ms</td>
+<td style="text-align:right">20.00</td>
+<td style="text-align:right">1.622</td>
+<td style="text-align:right">1.632</td>
+<td style="text-align:right">+74.3</td>
+<td style="text-align:right">+25.2</td>
+<td style="text-align:right">107</td>
+<td style="text-align:right">0.410%</td>
+</tr>
+<tr>
+<td>85% 力矩上限</td>
+<td style="text-align:right">20.00</td>
+<td style="text-align:right">1.615</td>
+<td style="text-align:right">1.597</td>
+<td style="text-align:right">-74.4</td>
+<td style="text-align:right">-38.1</td>
+<td style="text-align:right">106</td>
+<td style="text-align:right">3.135%</td>
+</tr>
+<tr>
+<td>90% 力矩上限和 5 ms</td>
+<td style="text-align:right">20.00</td>
+<td style="text-align:right">1.623</td>
+<td style="text-align:right">1.616</td>
+<td style="text-align:right">+11.1</td>
+<td style="text-align:right">-5.1</td>
+<td style="text-align:right">104</td>
+<td style="text-align:right">1.530%</td>
+</tr>
+<tr>
+<td>每帧 0–10 ms 延迟</td>
+<td style="text-align:right">20.00</td>
+<td style="text-align:right">1.615</td>
+<td style="text-align:right">1.586</td>
+<td style="text-align:right">+3.5</td>
+<td style="text-align:right">-17.2</td>
+<td style="text-align:right">105</td>
+<td style="text-align:right">0.440%</td>
+</tr>
+</tbody>
+</table></div>
+<h2>未见域配对复验</h2>
+<p>同一种子下两种策略使用相同的随机化参数和延迟序列。下表中的前进均值包括所有提前停止的测试。有效步行需走满、达到最低前进量且有足够左右交替。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>策略</th>
+<th style="text-align:right">走满</th>
+<th style="text-align:right">有效步行</th>
+<th style="text-align:right">全部测试平均前进 m</th>
+<th style="text-align:right">平均存活 s</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>同分布 20 s</td>
+<td>零残差</td>
+<td style="text-align:right">28/32</td>
+<td style="text-align:right">28/32</td>
+<td style="text-align:right">1.469</td>
+<td style="text-align:right">18.69</td>
+</tr>
+<tr>
+<td>同分布 20 s</td>
+<td>PPO</td>
+<td style="text-align:right">25/32</td>
+<td style="text-align:right">25/32</td>
+<td style="text-align:right">1.318</td>
+<td style="text-align:right">17.42</td>
+</tr>
+<tr>
+<td>加严 12 s</td>
+<td>零残差</td>
+<td style="text-align:right">9/12</td>
+<td style="text-align:right">9/12</td>
+<td style="text-align:right">0.752</td>
+<td style="text-align:right">10.35</td>
+</tr>
+<tr>
+<td>加严 12 s</td>
+<td>PPO</td>
+<td style="text-align:right">7/12</td>
+<td style="text-align:right">7/12</td>
+<td style="text-align:right">0.653</td>
+<td style="text-align:right">9.27</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>同分布 20 s 有 1 组仅 PPO 有效，4 组仅零残差有效。两者同时有效的 24 组中，终点横移绝对均值为 84.3 / 42.0 mm，限幅时间占比均值为 2.68% / 4.18%（零残差 / PPO）。</li>
+<li>加严 12 s 有 0 组仅 PPO 有效，2 组仅零残差有效。两者同时有效的 7 组中，终点横移绝对均值为 39.8 / 16.6 mm，限幅时间占比均值为 5.28% / 6.26%（零残差 / PPO）。</li>
+</ul>
+<p>具体失败原因、距离及负载可在<a href="comparison.csv">逐次对照表</a>中查看。角度越过行走框会终止该场景，不能直接等同于实体摔倒。</p>
+<h2>估计器依赖与噪声</h2>
+<p>策略读取躯干姿态、机体角速度及水平质心位置。横向跟踪和前速估计依赖稳定的局部坐标和位移估计。训练采用模拟真值。以下是选模后单独给读数加误差的测试，物理模型保持标称，接管前静置 1.5 s。一级误差包含 0.035° 姿态白噪声、0.008 rad/s 陀螺仪白噪声、0.25 mm 质心位置白噪声以及零偏和漂移。四倍误差将这些幅度一起放大。完整定义见 <a href="HOWTO.html">HOWTO.md</a>。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>误差</th>
+<th>策略</th>
+<th style="text-align:right">10 秒走满</th>
+<th style="text-align:right">平均前进 m</th>
+<th style="text-align:right">最大绝对横移 mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>初始航向 +90°、−120°、+179°</td>
+<td>PPO</td>
+<td style="text-align:right">3/3</td>
+<td style="text-align:right">0.745</td>
+<td style="text-align:right">29.2</td>
+</tr>
+<tr>
+<td>一级</td>
+<td>零残差</td>
+<td style="text-align:right">6/6</td>
+<td style="text-align:right">0.752</td>
+<td style="text-align:right">33.5</td>
+</tr>
+<tr>
+<td>一级</td>
+<td>PPO</td>
+<td style="text-align:right">6/6</td>
+<td style="text-align:right">0.746</td>
+<td style="text-align:right">36.5</td>
+</tr>
+<tr>
+<td>四倍</td>
+<td>零残差</td>
+<td style="text-align:right">4/6</td>
+<td style="text-align:right">0.661</td>
+<td style="text-align:right">117.8</td>
+</tr>
+<tr>
+<td>四倍</td>
+<td>PPO</td>
+<td style="text-align:right">1/6</td>
+<td style="text-align:right">0.444</td>
+<td style="text-align:right">23.8</td>
+</tr>
+</tbody>
+</table></div>
+<p>传感器误差检验只统计时间、姿态及角度边界。误差幅度尚未用实际硬件辨识。该包不含实机控制、状态估计器或设备通信代码。</p>
+<p>可核验 <a href="selection.json">入选权重和模型哈希</a>、<a href="verification.json">回放误差和种子隔离</a>、<a href="standards.json">单场景结果</a>、<a href="held.json">随机域</a>、<a href="hard.json">加严域</a>及<a href="estimates.json">传感器测试</a>。</p>
+<h2>失败案例排查</h2>
+<p>同分布试验中，PPO 有 7 组未满足步行条件，其中 7 组踝关节越出行走姿态框。固定已选权重，在这些场景中每次只将一组物理参数恢复为标称值。恢复电机位置增益与速度阻尼后有 7 组满足步行条件。只恢复接触参数或时序，分别有 4 组和 4 组满足条件。完整结果见<a href="diagnose.json">事后排查</a>。</p>
+<p>以上特意选取失败场景，不能作为新的成功率估计，也不能单独归因于某个增益。下一步优先核对实际舵机的响应和估计器误差。建议保留零残差反馈步态作为仿真对照。</p>
+</main></html>

@@ -1,0 +1,1911 @@
+{
+  "algorithm": "FCL triangle mesh BVH; 0.0002 mm broadphase overlap threshold and per-mesh 1 ppm shrink to suppress coplanar attachment contacts. Intra-module pairs are evaluated by module test, independently. Includes modeled module fasteners and paired rear plug allowances. External skin hardware separately checked; flexible cable routing, compliance, and floor contacts omitted. Rigid coplanar interfaces producing numerical contact require >0.005 mm\u00b3 manifold mesh overlap. Discrete samples do not certify the continuous range.",
+  "parts": 198,
+  "neutral_pairs": [],
+  "neutral_positive_volume_test": {
+    "tested_positive_aabb_pairs": 115,
+    "positive_overlap_threshold_mm3": 0.005,
+    "overlaps_mm3": {}
+  },
+  "single_joint_contiguous": {
+    "left_hip_yaw": {
+      "-1": {
+        "last_clear_deg": -25,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -25
+      },
+      "1": {
+        "last_clear_deg": 10,
+        "first_collision_deg": 11,
+        "first_pairs": [
+          [
+            "left_yaw_to_roll",
+            "torso"
+          ]
+        ],
+        "max_angle_considered_deg": 30
+      }
+    },
+    "left_hip_roll": {
+      "-1": {
+        "last_clear_deg": -10,
+        "first_collision_deg": -11,
+        "first_pairs": [
+          [
+            "left_ankle/J02_moving_spine",
+            "right_ankle/J02_moving_spine"
+          ]
+        ],
+        "max_angle_considered_deg": -22
+      },
+      "1": {
+        "last_clear_deg": 22,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 22
+      }
+    },
+    "left_hip_pitch": {
+      "-1": {
+        "last_clear_deg": -90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -90
+      },
+      "1": {
+        "last_clear_deg": 90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 90
+      }
+    },
+    "left_knee": {
+      "-1": {
+        "last_clear_deg": -90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -90
+      },
+      "1": {
+        "last_clear_deg": 90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 90
+      }
+    },
+    "left_ankle": {
+      "-1": {
+        "last_clear_deg": -90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -90
+      },
+      "1": {
+        "last_clear_deg": 90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 90
+      }
+    },
+    "right_hip_yaw": {
+      "-1": {
+        "last_clear_deg": -10,
+        "first_collision_deg": -11,
+        "first_pairs": [
+          [
+            "right_yaw_to_roll",
+            "torso"
+          ]
+        ],
+        "max_angle_considered_deg": -30
+      },
+      "1": {
+        "last_clear_deg": 25,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 25
+      }
+    },
+    "right_hip_roll": {
+      "-1": {
+        "last_clear_deg": -22,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -22
+      },
+      "1": {
+        "last_clear_deg": 10,
+        "first_collision_deg": 11,
+        "first_pairs": [
+          [
+            "left_ankle/J02_moving_spine",
+            "right_ankle/J02_moving_spine"
+          ]
+        ],
+        "max_angle_considered_deg": 22
+      }
+    },
+    "right_hip_pitch": {
+      "-1": {
+        "last_clear_deg": -90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -90
+      },
+      "1": {
+        "last_clear_deg": 90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 90
+      }
+    },
+    "right_knee": {
+      "-1": {
+        "last_clear_deg": -90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -90
+      },
+      "1": {
+        "last_clear_deg": 90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 90
+      }
+    },
+    "right_ankle": {
+      "-1": {
+        "last_clear_deg": -90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -90
+      },
+      "1": {
+        "last_clear_deg": 90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 90
+      }
+    },
+    "neck_pitch": {
+      "-1": {
+        "last_clear_deg": -90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -90
+      },
+      "1": {
+        "last_clear_deg": 60,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 60
+      }
+    },
+    "head_pitch": {
+      "-1": {
+        "last_clear_deg": -90,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -90
+      },
+      "1": {
+        "last_clear_deg": 25,
+        "first_collision_deg": 26,
+        "first_pairs": [
+          [
+            "head_pitch/fixed_hardware",
+            "head_yaw/J01_fixed_cradle"
+          ]
+        ],
+        "max_angle_considered_deg": 90
+      }
+    },
+    "head_yaw": {
+      "-1": {
+        "last_clear_deg": -94,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -94
+      },
+      "1": {
+        "last_clear_deg": 54,
+        "first_collision_deg": 55,
+        "first_pairs": [
+          [
+            "head_pitch/J01_fixed_cradle",
+            "yaw_to_head_roll"
+          ]
+        ],
+        "max_angle_considered_deg": 94
+      }
+    },
+    "head_roll": {
+      "-1": {
+        "last_clear_deg": -25,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -25
+      },
+      "1": {
+        "last_clear_deg": 25,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 25
+      }
+    },
+    "mouth": {
+      "-1": {
+        "last_clear_deg": -5,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": -5
+      },
+      "1": {
+        "last_clear_deg": 30,
+        "first_collision_deg": null,
+        "first_pairs": [],
+        "max_angle_considered_deg": 30
+      }
+    }
+  },
+  "coupled_limits_deg": {
+    "left_hip_yaw": [
+      -2,
+      2
+    ],
+    "left_hip_roll": [
+      -2,
+      2
+    ],
+    "left_hip_pitch": [
+      -10,
+      10
+    ],
+    "left_knee": [
+      -10,
+      10
+    ],
+    "left_ankle": [
+      -10,
+      10
+    ],
+    "right_hip_yaw": [
+      -2,
+      2
+    ],
+    "right_hip_roll": [
+      -2,
+      2
+    ],
+    "right_hip_pitch": [
+      -10,
+      10
+    ],
+    "right_knee": [
+      -10,
+      10
+    ],
+    "right_ankle": [
+      -10,
+      10
+    ],
+    "neck_pitch": [
+      -10,
+      10
+    ],
+    "head_pitch": [
+      -10,
+      10
+    ],
+    "head_yaw": [
+      -10,
+      10
+    ],
+    "head_roll": [
+      -10,
+      10
+    ],
+    "mouth": [
+      -5.0,
+      10
+    ]
+  },
+  "coupled_poses": 512,
+  "coupled_collisions": [],
+  "directional_limits_deg": {
+    "left_hip_yaw": [
+      -10,
+      2
+    ],
+    "left_hip_roll": [
+      -2,
+      10
+    ],
+    "left_hip_pitch": [
+      -10,
+      10
+    ],
+    "left_knee": [
+      -10,
+      10
+    ],
+    "left_ankle": [
+      -10,
+      10
+    ],
+    "right_hip_yaw": [
+      -2,
+      10
+    ],
+    "right_hip_roll": [
+      -10,
+      2
+    ],
+    "right_hip_pitch": [
+      -10,
+      10
+    ],
+    "right_knee": [
+      -10,
+      10
+    ],
+    "right_ankle": [
+      -10,
+      10
+    ],
+    "neck_pitch": [
+      -10,
+      10
+    ],
+    "head_pitch": [
+      -10,
+      10
+    ],
+    "head_yaw": [
+      -10,
+      10
+    ],
+    "head_roll": [
+      -10,
+      10
+    ],
+    "mouth": [
+      -5.0,
+      10
+    ]
+  },
+  "directional_poses": 512,
+  "directional_collisions": [],
+  "single_joint_symmetric_limit_deg": 10,
+  "single_joint_step_deg": 1,
+  "single_joint_collision": {
+    "left_hip_yaw": {},
+    "left_hip_roll": {},
+    "left_hip_pitch": {},
+    "left_knee": {},
+    "left_ankle": {},
+    "right_hip_yaw": {},
+    "right_hip_roll": {},
+    "right_hip_pitch": {},
+    "right_knee": {},
+    "right_ankle": {},
+    "neck_pitch": {},
+    "head_pitch": {},
+    "head_yaw": {},
+    "head_roll": {},
+    "mouth": {}
+  },
+  "combined_seed": 314159,
+  "combined_count": 128,
+  "combined_collisions": [
+    {
+      "index": 14,
+      "pairs": [
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": -1.1284858300124423,
+        "left_hip_roll": -3.56830349799377,
+        "left_hip_pitch": -1.4122378651347667,
+        "left_knee": 2.1779126297956064,
+        "left_ankle": -1.8571825638950168,
+        "right_hip_yaw": 5.416902118668099,
+        "right_hip_roll": 9.280772421955003,
+        "right_hip_pitch": -0.008027508770165337,
+        "right_knee": 0.5907851492942395,
+        "right_ankle": -4.323020596250393,
+        "neck_pitch": 5.068750896555101,
+        "head_pitch": -6.756892382188385,
+        "head_yaw": 2.638618374196795,
+        "head_roll": 9.892138952162332,
+        "mouth": 1.5378995987838135
+      }
+    },
+    {
+      "index": 17,
+      "pairs": [
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 3.4647005966317357,
+        "left_hip_roll": -5.913912957161873,
+        "left_hip_pitch": 8.64916593124375,
+        "left_knee": 1.5226722749724186,
+        "left_ankle": -8.213862242534788,
+        "right_hip_yaw": -7.637036300380078,
+        "right_hip_roll": 2.1279701199408274,
+        "right_hip_pitch": 8.678607253702701,
+        "right_knee": 0.3007539083041899,
+        "right_ankle": 2.02558161528253,
+        "neck_pitch": -9.116958330971842,
+        "head_pitch": 8.59507708458376,
+        "head_yaw": 0.8191103204363848,
+        "head_roll": -0.30961057852717966,
+        "mouth": 7.159537949382059
+      }
+    },
+    {
+      "index": 31,
+      "pairs": [
+        [
+          "left_hip_pitch/J02_moving_spine",
+          "right_hip_pitch/J02_moving_spine"
+        ],
+        [
+          "left_knee/J02_moving_spine",
+          "right_knee/J02_moving_spine"
+        ],
+        [
+          "left_knee/J02_moving_spine",
+          "right_knee/J03_drive_arm"
+        ],
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/J02_moving_spine"
+        ],
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/J03_drive_arm"
+        ],
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/REF_SM30BL"
+        ],
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/REF_factory_horn"
+        ],
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/fixed_hardware"
+        ],
+        [
+          "left_knee/REF_SM30BL",
+          "right_knee/J03_drive_arm"
+        ],
+        [
+          "left_knee/REF_SM30BL",
+          "right_knee/REF_SM30BL"
+        ],
+        [
+          "left_knee/REF_SM30BL",
+          "right_knee/REF_factory_horn"
+        ],
+        [
+          "left_knee/REF_SM30BL",
+          "right_knee/moving_hardware"
+        ],
+        [
+          "left_knee/REF_factory_horn",
+          "right_knee/J03_drive_arm"
+        ],
+        [
+          "left_knee/REF_factory_horn",
+          "right_knee/REF_SM30BL"
+        ],
+        [
+          "left_knee/REF_factory_horn",
+          "right_knee/REF_factory_horn"
+        ],
+        [
+          "left_knee/REF_factory_horn",
+          "right_knee/moving_hardware"
+        ],
+        [
+          "left_knee/fixed_hardware",
+          "right_knee/J03_drive_arm"
+        ],
+        [
+          "left_knee/moving_hardware",
+          "right_knee/J02_moving_spine"
+        ],
+        [
+          "left_knee/moving_hardware",
+          "right_knee/REF_SM30BL"
+        ],
+        [
+          "left_knee/moving_hardware",
+          "right_knee/REF_factory_horn"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/fixed_hardware"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_foot"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "right_ankle/J02_moving_spine",
+          "left_foot"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 6.819195871008697,
+        "left_hip_roll": -8.689596781177265,
+        "left_hip_pitch": 2.8353446673660865,
+        "left_knee": 4.717296179725297,
+        "left_ankle": 9.473744034037841,
+        "right_hip_yaw": -5.799184987623187,
+        "right_hip_roll": 8.74954774264907,
+        "right_hip_pitch": -5.001631198561444,
+        "right_knee": -5.680552843605062,
+        "right_ankle": -4.9199168707424885,
+        "neck_pitch": 8.191953585316977,
+        "head_pitch": 7.90092958642683,
+        "head_yaw": -8.013836893543848,
+        "head_roll": -6.552185318045938,
+        "mouth": 8.789612198441134
+      }
+    },
+    {
+      "index": 34,
+      "pairs": [
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 7.525690686315906,
+        "left_hip_roll": 3.4875877951423173,
+        "left_hip_pitch": -6.428228888943557,
+        "left_knee": 6.344049808652841,
+        "left_ankle": -9.163186197058067,
+        "right_hip_yaw": -1.8804462506862385,
+        "right_hip_roll": 9.061754797659079,
+        "right_hip_pitch": -3.7641253181791234,
+        "right_knee": -6.078973997970511,
+        "right_ankle": 1.0471267761956038,
+        "neck_pitch": -0.07232380997817422,
+        "head_pitch": -9.005594348800571,
+        "head_yaw": 4.440874138643518,
+        "head_roll": 4.419272647333572,
+        "mouth": 0.608046236977372
+      }
+    },
+    {
+      "index": 41,
+      "pairs": [
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 1.419181627401438,
+        "left_hip_roll": -4.067265409595196,
+        "left_hip_pitch": -9.86396729564553,
+        "left_knee": 5.649790889284009,
+        "left_ankle": -9.194595361969963,
+        "right_hip_yaw": -5.13112720239951,
+        "right_hip_roll": 7.369853529136239,
+        "right_hip_pitch": -2.0135293654971287,
+        "right_knee": 7.868876163071681,
+        "right_ankle": -3.4859988741756065,
+        "neck_pitch": -3.1024687161366815,
+        "head_pitch": -7.621192016601837,
+        "head_yaw": 1.9547467382663286,
+        "head_roll": 7.157309435433737,
+        "mouth": 0.010371867221858344
+      }
+    },
+    {
+      "index": 55,
+      "pairs": [
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": -3.132795059749265,
+        "left_hip_roll": -6.376315587952064,
+        "left_hip_pitch": -5.480506671961669,
+        "left_knee": -8.063696554440176,
+        "left_ankle": -1.0616072409907096,
+        "right_hip_yaw": -7.003030936624515,
+        "right_hip_roll": 7.0895600444276745,
+        "right_hip_pitch": -8.447047027709225,
+        "right_knee": 1.5215228278190684,
+        "right_ankle": 5.03391084767145,
+        "neck_pitch": 1.0733111807311713,
+        "head_pitch": -9.604330672108555,
+        "head_yaw": -4.187939599084631,
+        "head_roll": -3.80203731958642,
+        "mouth": 9.172218865004764
+      }
+    },
+    {
+      "index": 58,
+      "pairs": [
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": -6.960483064558673,
+        "left_hip_roll": -5.486959512712977,
+        "left_hip_pitch": 0.5009085747332054,
+        "left_knee": -7.438399337635047,
+        "left_ankle": -6.816838079262428,
+        "right_hip_yaw": -3.7473926355664844,
+        "right_hip_roll": 7.319934987005849,
+        "right_hip_pitch": -6.051641176384104,
+        "right_knee": 1.2688944892669451,
+        "right_ankle": -2.573945353305598,
+        "neck_pitch": -7.980575733818047,
+        "head_pitch": -0.039020421706164043,
+        "head_yaw": 4.356485421520304,
+        "head_roll": -7.122037217482919,
+        "mouth": 3.9273758736090953
+      }
+    },
+    {
+      "index": 60,
+      "pairs": [
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/moving_hardware"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 4.457196980505249,
+        "left_hip_roll": -2.2848467428629538,
+        "left_hip_pitch": -0.3795125187163717,
+        "left_knee": -8.52129901940626,
+        "left_ankle": -4.957113994596916,
+        "right_hip_yaw": -5.496886419598217,
+        "right_hip_roll": 9.217354829079241,
+        "right_hip_pitch": 3.459513672784982,
+        "right_knee": 2.955626276074208,
+        "right_ankle": -1.7579394141301674,
+        "neck_pitch": -9.910846198045917,
+        "head_pitch": 5.385777252705724,
+        "head_yaw": -1.9831606394551171,
+        "head_roll": -2.778437100466682,
+        "mouth": 9.70212156382932
+      }
+    },
+    {
+      "index": 61,
+      "pairs": [
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": -1.444017373620492,
+        "left_hip_roll": -8.911966076253693,
+        "left_hip_pitch": -2.671349443490929,
+        "left_knee": -9.343903981828701,
+        "left_ankle": 6.6450186373799935,
+        "right_hip_yaw": -1.5699312418524713,
+        "right_hip_roll": 5.4398063272136294,
+        "right_hip_pitch": -9.40186063602847,
+        "right_knee": -9.839287219947526,
+        "right_ankle": 1.8730742328135408,
+        "neck_pitch": -6.951000645851185,
+        "head_pitch": -6.409461429610901,
+        "head_yaw": -6.8094529813602005,
+        "head_roll": -3.6353538792230355,
+        "mouth": 8.895519962483903
+      }
+    },
+    {
+      "index": 62,
+      "pairs": [
+        [
+          "left_knee/J02_moving_spine",
+          "right_knee/J03_drive_arm"
+        ],
+        [
+          "left_knee/J02_moving_spine",
+          "right_knee/moving_hardware"
+        ],
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/J02_moving_spine"
+        ],
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/J03_drive_arm"
+        ],
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/moving_hardware"
+        ],
+        [
+          "left_knee/moving_hardware",
+          "right_knee/J02_moving_spine"
+        ],
+        [
+          "left_knee/moving_hardware",
+          "right_knee/J03_drive_arm"
+        ],
+        [
+          "left_knee/moving_hardware",
+          "right_knee/moving_hardware"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "right_ankle/J02_moving_spine",
+          "left_foot"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 6.335251324941447,
+        "left_hip_roll": -9.104167899729397,
+        "left_hip_pitch": 9.415495094110128,
+        "left_knee": 8.106045171532497,
+        "left_ankle": -5.541493560311038,
+        "right_hip_yaw": -9.259549856483149,
+        "right_hip_roll": 3.2954074566733182,
+        "right_hip_pitch": -0.07870017148241759,
+        "right_knee": -1.6493904196692077,
+        "right_ankle": -2.8608566501948096,
+        "neck_pitch": -1.188387953094523,
+        "head_pitch": -1.5165382795099758,
+        "head_yaw": 2.158966086960754,
+        "head_roll": -2.7084032214098364,
+        "mouth": 6.673950905052075
+      }
+    },
+    {
+      "index": 64,
+      "pairs": [
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 4.908514293156405,
+        "left_hip_roll": -1.1593054968029182,
+        "left_hip_pitch": 0.8630317692804557,
+        "left_knee": 2.395514468688549,
+        "left_ankle": -3.2110251626972475,
+        "right_hip_yaw": -1.354808192070489,
+        "right_hip_roll": 9.366157739206349,
+        "right_hip_pitch": -7.013471822194219,
+        "right_knee": 6.807664321100053,
+        "right_ankle": -7.653057339682075,
+        "neck_pitch": 1.989887977600231,
+        "head_pitch": -2.5104191083580774,
+        "head_yaw": 6.157110657213387,
+        "head_roll": -1.6393429477680588,
+        "mouth": 0.34462680930308576
+      }
+    },
+    {
+      "index": 66,
+      "pairs": [
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": -7.679203488651076,
+        "left_hip_roll": -2.6654739014860573,
+        "left_hip_pitch": -9.095638374292172,
+        "left_knee": -0.8378484124047159,
+        "left_ankle": -0.7867116947487918,
+        "right_hip_yaw": -9.799064409199328,
+        "right_hip_roll": 8.526985215667551,
+        "right_hip_pitch": 9.629886659705143,
+        "right_knee": 5.468335024787921,
+        "right_ankle": -7.16616899296973,
+        "neck_pitch": 8.229973573022384,
+        "head_pitch": 0.2885355717125426,
+        "head_yaw": 3.0814169739811947,
+        "head_roll": 5.330764627119424,
+        "mouth": 2.1824068674908452
+      }
+    },
+    {
+      "index": 77,
+      "pairs": [
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": -3.1014851291092294,
+        "left_hip_roll": -1.7200448782524425,
+        "left_hip_pitch": 2.8921485565926397,
+        "left_knee": 1.3012118702889475,
+        "left_ankle": -5.986388126128852,
+        "right_hip_yaw": -8.852181263589324,
+        "right_hip_roll": 8.429384445177064,
+        "right_hip_pitch": -2.195163097013375,
+        "right_knee": -2.5660923539815483,
+        "right_ankle": -6.272247255260146,
+        "neck_pitch": -9.493603693434087,
+        "head_pitch": -2.6537166420291913,
+        "head_yaw": -7.570685512874274,
+        "head_roll": -8.1992113698381,
+        "mouth": 7.614903186142164
+      }
+    },
+    {
+      "index": 85,
+      "pairs": [
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 2.915153210145549,
+        "left_hip_roll": -5.390261943539365,
+        "left_hip_pitch": 2.012467199883403,
+        "left_knee": -7.88330866371274,
+        "left_ankle": -9.726477315489229,
+        "right_hip_yaw": -8.598197640415181,
+        "right_hip_roll": 3.29846285541894,
+        "right_hip_pitch": -2.4750515680647855,
+        "right_knee": 7.091529127468172,
+        "right_ankle": -6.457432670518171,
+        "neck_pitch": 7.450049814559232,
+        "head_pitch": -5.881985590305789,
+        "head_yaw": 9.137885510435575,
+        "head_roll": 3.603317328520139,
+        "mouth": -1.747625118498557
+      }
+    },
+    {
+      "index": 92,
+      "pairs": [
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": -6.752404764210491,
+        "left_hip_roll": -8.96378302101372,
+        "left_hip_pitch": 9.001107545577034,
+        "left_knee": -2.746173060206658,
+        "left_ankle": -6.666070172943954,
+        "right_hip_yaw": -5.064422219714886,
+        "right_hip_roll": 3.5039720547658804,
+        "right_hip_pitch": 2.22290668450716,
+        "right_knee": -3.2278298538325068,
+        "right_ankle": 4.8862206289089105,
+        "neck_pitch": 1.074124997142658,
+        "head_pitch": 1.7995147574117065,
+        "head_yaw": 0.8977217331167897,
+        "head_roll": 7.072331455191891,
+        "mouth": 5.752119761115741
+      }
+    },
+    {
+      "index": 98,
+      "pairs": [
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 6.324798120342312,
+        "left_hip_roll": -4.980350182802466,
+        "left_hip_pitch": 6.814796788429076,
+        "left_knee": 0.8129624909527977,
+        "left_ankle": -8.62889967163646,
+        "right_hip_yaw": -9.482792042506961,
+        "right_hip_roll": -1.2686416824020053,
+        "right_hip_pitch": -9.151109422739541,
+        "right_knee": -4.8705188190162545,
+        "right_ankle": 7.253421597604779,
+        "neck_pitch": 4.43062557926257,
+        "head_pitch": -9.802855241170882,
+        "head_yaw": 5.785991650935296,
+        "head_roll": 1.5202515352447366,
+        "mouth": 2.221155584654109
+      }
+    },
+    {
+      "index": 103,
+      "pairs": [
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 5.446403336747383,
+        "left_hip_roll": -2.6987485222535312,
+        "left_hip_pitch": 5.282689776629437,
+        "left_knee": -8.213584571627253,
+        "left_ankle": 7.432284270755218,
+        "right_hip_yaw": -3.8230909308118344,
+        "right_hip_roll": 9.435495400840523,
+        "right_hip_pitch": -4.7251815293962895,
+        "right_knee": 0.16960950748138082,
+        "right_ankle": 9.053217543109573,
+        "neck_pitch": -7.165646284220624,
+        "head_pitch": 1.1121720398518997,
+        "head_yaw": 4.436542035446478,
+        "head_roll": -1.8933957629915277,
+        "mouth": -1.9580989095796903
+      }
+    },
+    {
+      "index": 104,
+      "pairs": [
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 8.580574725128535,
+        "left_hip_roll": -6.660767745420877,
+        "left_hip_pitch": 5.39095043495692,
+        "left_knee": -1.6861338393704206,
+        "left_ankle": 3.270704246144178,
+        "right_hip_yaw": -4.789275163928508,
+        "right_hip_roll": 2.1942369248342475,
+        "right_hip_pitch": -1.3634283075962705,
+        "right_knee": -6.867840324970864,
+        "right_ankle": -0.35396564481637416,
+        "neck_pitch": 7.152186527241904,
+        "head_pitch": -3.7338503117089017,
+        "head_yaw": -5.162411343085267,
+        "head_roll": -2.060290901771178,
+        "mouth": -3.2442463992352004
+      }
+    },
+    {
+      "index": 110,
+      "pairs": [
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 8.236996447646428,
+        "left_hip_roll": -0.26099080517433704,
+        "left_hip_pitch": 2.069989427583685,
+        "left_knee": -4.704480802990627,
+        "left_ankle": -9.12535695683596,
+        "right_hip_yaw": 3.0993970610896615,
+        "right_hip_roll": 7.906923767477294,
+        "right_hip_pitch": -8.187977794823208,
+        "right_knee": 5.53393619242279,
+        "right_ankle": 8.007123396594256,
+        "neck_pitch": -7.167657668503313,
+        "head_pitch": 6.091636515721886,
+        "head_yaw": 5.020229720736806,
+        "head_roll": -4.357830970614074,
+        "mouth": 3.2586927616459866
+      }
+    },
+    {
+      "index": 116,
+      "pairs": [
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/J03_drive_arm"
+        ],
+        [
+          "left_knee/J03_drive_arm",
+          "right_knee/moving_hardware"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_foot"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/REF_SM30BL",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/REF_625_2RS"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/REF_SM30BL"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 7.7701030861017255,
+        "left_hip_roll": 2.082599246646337,
+        "left_hip_pitch": -9.271543370053925,
+        "left_knee": -1.4758452647228482,
+        "left_ankle": -8.429840167436282,
+        "right_hip_yaw": -9.935883180274022,
+        "right_hip_roll": 9.466965797424539,
+        "right_hip_pitch": 7.384929766750423,
+        "right_knee": -2.505298508584315,
+        "right_ankle": 5.57568752851682,
+        "neck_pitch": -2.2153563837343637,
+        "head_pitch": 5.323993326750969,
+        "head_yaw": -9.944014542610326,
+        "head_roll": -2.3042758328571145,
+        "mouth": 5.0419711899173585
+      }
+    },
+    {
+      "index": 123,
+      "pairs": [
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": 5.250332285137378,
+        "left_hip_roll": -4.324398962120847,
+        "left_hip_pitch": 4.715108475622114,
+        "left_knee": -3.341710124851791,
+        "left_ankle": 4.321185139612527,
+        "right_hip_yaw": 4.5224778241323005,
+        "right_hip_roll": 8.58709357672705,
+        "right_hip_pitch": 8.559440995559326,
+        "right_knee": -7.115921211849665,
+        "right_ankle": 6.91297016486887,
+        "neck_pitch": 0.6662911431383978,
+        "head_pitch": -7.164354768626784,
+        "head_yaw": -2.7941172757216215,
+        "head_roll": -1.2744675639439995,
+        "mouth": 6.101098299425504
+      }
+    },
+    {
+      "index": 124,
+      "pairs": [
+        [
+          "left_ankle/J01_fixed_cradle",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J01_fixed_cradle"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J02_moving_spine",
+          "right_ankle/J06_bearing_retainer"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/J04_steel_pin",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/J06_bearing_retainer",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/REF_625_2RS",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J02_moving_spine"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/J04_steel_pin"
+        ],
+        [
+          "left_ankle/rear_plug_allowance",
+          "right_ankle/rear_plug_allowance"
+        ],
+        [
+          "left_foot",
+          "right_foot"
+        ]
+      ],
+      "pose": {
+        "left_hip_yaw": -6.118241795831761,
+        "left_hip_roll": -5.983022321947404,
+        "left_hip_pitch": 5.01770418222012,
+        "left_knee": -6.397902358522407,
+        "left_ankle": -9.869760003095543,
+        "right_hip_yaw": 2.744292161352515,
+        "right_hip_roll": 9.323927149778218,
+        "right_hip_pitch": -7.199866199738834,
+        "right_knee": -5.183788778289518,
+        "right_ankle": 3.8144912752220983,
+        "neck_pitch": -4.817582820395625,
+        "head_pitch": -7.076658211415758,
+        "head_yaw": 5.903599209267649,
+        "head_roll": -7.5763893969862295,
+        "mouth": 5.975510151065765
+      }
+    }
+  ],
+  "combined_scope": "independent uniform samples for all 15 joints within symmetric limit clipped to official limits",
+  "tested_poses": 3166,
+  "narrowphase_tests": 460530,
+  "pairs_per_pose": 18513
+}

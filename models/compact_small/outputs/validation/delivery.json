@@ -1,0 +1,216 @@
+{
+  "configuration_sha256": "711d4833fa7b3ddb6d0ff735efbeef62658be292d805a69e96cb0288bab0e92d",
+  "component_count": 161,
+  "step_solids_after_import": 161,
+  "step_dimensions_mm": [
+    230.3201370239258,
+    257.2,
+    422.91079296171665
+  ],
+  "step_sha256": "0d0882ee30f4151ea875ee8cb240635d7af63c471b482ad0e094c1eb22c2962a",
+  "max_center_error_mm": 7.413021196579577e-10,
+  "max_relative_volume_error": 2.5374578605330128e-11,
+  "production_print_types": 30,
+  "printed_parts_installed": 86,
+  "checked_production_and_fit_stls": 33,
+  "verified_print_hashes": [
+    {
+      "group": "joint",
+      "name": "F01_fixed_saddle",
+      "sha256": "6c4ba20e2f07e7a30db9aa3e86c95cbc91e1d892c6f0fd7ed2463ddf121b7140",
+      "layers": 181
+    },
+    {
+      "group": "joint",
+      "name": "F02_moving_fork",
+      "sha256": "161147e8b51ce3cd0b006a8c6f86df1e03bf0b8fd2d07776cad2530235876f6c",
+      "layers": 159
+    },
+    {
+      "group": "joint",
+      "name": "F03_drive_cheek",
+      "sha256": "b2259eba95ae9af5e703a09b894bfe52658e49adb653e08171607191d16a98b0",
+      "layers": 21
+    },
+    {
+      "group": "joint",
+      "name": "F04_bearing_cover",
+      "sha256": "2f13a30cdcdc52a74fb0b6224af3af8c9d21d5ef0fbff22cbd480353b09dadab",
+      "layers": 8
+    },
+    {
+      "group": "joint",
+      "name": "FIT_coupon",
+      "sha256": "f5b9b19ffa0c03946b06c19c2d0d4bfbcbd193ba323c178fedf1aaf49ef171d7",
+      "layers": 35
+    },
+    {
+      "group": "frame",
+      "name": "head_carrier",
+      "sha256": "134419277101a83506fe0540506582250d9459d8296f03c244b14a3cc2468ebc",
+      "layers": 185
+    },
+    {
+      "group": "frame",
+      "name": "head_pitch_yaw",
+      "sha256": "04206d98b8d4d144aa9d8ed759a6ae4caa4238891ad61f4fb71ff34ab16699b9",
+      "layers": 269
+    },
+    {
+      "group": "frame",
+      "name": "head_yaw_roll",
+      "sha256": "1bdad21672758cbf294fafb20a708a9a92fe36f29c56d2a87f37e9f06e48ad2f",
+      "layers": 350
+    },
+    {
+      "group": "frame",
+      "name": "left_roll_pitch",
+      "sha256": "b8aa92ae1d8f4637c6a796684cc781ba115991e8e0a423bb2a6f5d289d24d450",
+      "layers": 198
+    },
+    {
+      "group": "frame",
+      "name": "left_shin",
+      "sha256": "1bacd0a09c519ec61da4b91718b2498f0c94d25a5c5fc89e71f4a5d2f2ae894a",
+      "layers": 231
+    },
+    {
+      "group": "frame",
+      "name": "left_yaw_roll",
+      "sha256": "7bc9c6ea5247ea31db2105b80554cdab6fe650be83abb9101c37689c9e08fd51",
+      "layers": 181
+    },
+    {
+      "group": "frame",
+      "name": "neck_front",
+      "sha256": "4ed128b53b3f516758fdffe0b62752781a4feb2cf585c0fbb015d7484f011eea",
+      "layers": 65
+    },
+    {
+      "group": "frame",
+      "name": "neck_rear",
+      "sha256": "e7bba85bec7fe20bbf8c55b95cca8ee9fe076d724c116b4e20107bdfb641f478",
+      "layers": 65
+    },
+    {
+      "group": "frame",
+      "name": "right_roll_pitch",
+      "sha256": "72ba42c4ecd53bf7d4562bfe56cfe01b83db56ba2ad4397e8c039c411e72cbf9",
+      "layers": 197
+    },
+    {
+      "group": "frame",
+      "name": "right_shin",
+      "sha256": "3e72b01da8e0b1015dbe3482336a9d87d018e16412c8e197a9f2dd66499b7a5c",
+      "layers": 231
+    },
+    {
+      "group": "frame",
+      "name": "right_yaw_roll",
+      "sha256": "1db82894bad4ea822ef595061269e31f6ed1ffcc877e82f48d1c494499482602",
+      "layers": 181
+    },
+    {
+      "group": "frame",
+      "name": "trunk",
+      "sha256": "378a3022e325d7f37a12a10ddce55a0984af9a838fbd4e0dcbdc9aaba223bb5b",
+      "layers": 465
+    },
+    {
+      "group": "thigh",
+      "name": "left_thigh",
+      "sha256": "ce92fe64b9a7908a23c37585ff650319a850184da152a1a47f40fcee1eb355cb",
+      "layers": 233
+    },
+    {
+      "group": "thigh",
+      "name": "right_thigh",
+      "sha256": "16442299a575613b4cd177a496145bea98dee365a63b46757558e9a61c41d27d",
+      "layers": 233
+    },
+    {
+      "group": "skin",
+      "name": "body_L",
+      "sha256": "a79ca1f96da2735f7e42a4f4ed66cecd70baebc62b7c808d3a19a1c947e13069",
+      "layers": 260
+    },
+    {
+      "group": "skin",
+      "name": "body_R",
+      "sha256": "2de0a30b8a9441217ab34548a0599eb2a7c103bb0dda387ce8ebd15c1c8a7bd4",
+      "layers": 260
+    },
+    {
+      "group": "skin",
+      "name": "camera_blank",
+      "sha256": "90f79f1a4b590d8ad4feae96cebf0818f4a0f986bbb322bc369e9fa45074c442",
+      "layers": 44
+    },
+    {
+      "group": "skin",
+      "name": "eye_ring",
+      "sha256": "c53b05b424e18f22778e13c7d25bd8902887f7ae780a829b85949a20eb2d7638",
+      "layers": 70
+    },
+    {
+      "group": "skin",
+      "name": "face",
+      "sha256": "55d4eeff1af390f88ffd60fdc1ac20ba4e2093afcf00ce88df3b91efc048875b",
+      "layers": 57
+    },
+    {
+      "group": "skin",
+      "name": "head_L",
+      "sha256": "22f03413e239df75b72ad7a25d34b56cda8dfb37d7aa8ed5e9d7a34b970530b6",
+      "layers": 366
+    },
+    {
+      "group": "skin",
+      "name": "head_R",
+      "sha256": "d760422fef6e674ea44658445aca00d98e1917dcefa7484d9332a18c0cb7ef77",
+      "layers": 366
+    },
+    {
+      "group": "skin",
+      "name": "lamp_blank",
+      "sha256": "9a2fc87171b9dbee9f5a18c706fc782937a0a92686102dc135c54eafbcd1cdb0",
+      "layers": 50
+    },
+    {
+      "group": "skin",
+      "name": "left_foot",
+      "sha256": "e12665306110c78e54819c84255e723799bd61be9b11ffd95ea6b7aea4499c4e",
+      "layers": 211
+    },
+    {
+      "group": "skin",
+      "name": "lower_bill",
+      "sha256": "2ba3f2ff5ea7ce65d35bf8127bf2b1e205442516b6aad7548e417223de67ced1",
+      "layers": 230
+    },
+    {
+      "group": "skin",
+      "name": "right_foot",
+      "sha256": "2b0fff8fc549b289030f98cf88bacde58a267ebd4beba746eabc037e144f37de",
+      "layers": 211
+    },
+    {
+      "group": "tray",
+      "name": "rear_tray",
+      "sha256": "d77af5bbd08d851351a337339b47d32229e8cb0068ed4f96ef5bd1380cc7b23a",
+      "layers": 227
+    },
+    {
+      "group": "fit",
+      "name": "G1_ear_spacing",
+      "sha256": "5b2aa529ae9181b35670af11e612d660af6c38a8fae554d1fb8feef9c34cedd0",
+      "layers": 12
+    },
+    {
+      "group": "fit",
+      "name": "G2_horn_PCD",
+      "sha256": "fc399c4ba01bfc1c10dac0d2983eb203ac4c5ced6e045bac323368545d14e286",
+      "layers": 10
+    }
+  ]
+}

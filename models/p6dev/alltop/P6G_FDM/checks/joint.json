@@ -1,0 +1,140 @@
+{
+ "F01_fixed_saddle": {
+  "tag": "m24",
+  "method": "grouped FE SIMP, generalized compliance",
+  "restored": true,
+  "min_ratio": 0.9913858037564574,
+  "grids_mm": [
+   0.76,
+   0.64,
+   0.56
+  ],
+  "ratios": [
+   0.9913858037564574,
+   0.992195350579828,
+   0.9934594686261566
+  ],
+  "cases": [
+   "ears_x",
+   "ears_y",
+   "ears_z",
+   "across_x",
+   "across_y",
+   "across_z",
+   "longitudinal_x",
+   "longitudinal_y",
+   "longitudinal_z",
+   "bearing_x",
+   "bearing_y",
+   "bearing_z"
+  ],
+  "iterations": 42,
+  "variables": 280,
+  "fd_error": 4.006696816063707e-08,
+  "windows": 2,
+  "stock_mm3": 9905.75320455288,
+  "old_mm3": 9451.107720961072,
+  "new_mm3": 9351.78469383315,
+  "backfilled_mm3": 454.64550487711455,
+  "restored_mm3": 5.229374957646583e-08,
+  "removed_mm3": 99.32302718021728
+ },
+ "F02_moving_fork": {
+  "tag": "m24",
+  "method": "grouped FE SIMP, generalized compliance",
+  "restored": true,
+  "min_ratio": 0.9541704756610327,
+  "grids_mm": [
+   0.72,
+   0.62,
+   0.54
+  ],
+  "ratios": [
+   0.9541704756610327,
+   0.9547056453512749,
+   0.9618274621117335
+  ],
+  "cases": [
+   "port_x",
+   "port_y",
+   "port_z",
+   "across_x",
+   "across_y",
+   "across_z",
+   "longitudinal_x",
+   "longitudinal_y",
+   "longitudinal_z"
+  ],
+  "iterations": 42,
+  "variables": 676,
+  "fd_error": 2.2492855582719488e-08,
+  "windows": 5,
+  "stock_mm3": 8060.47767532157,
+  "old_mm3": 7235.3975190032215,
+  "new_mm3": 7138.359048732925,
+  "backfilled_mm3": 825.0801563183497,
+  "restored_mm3": 353.39698113462487,
+  "removed_mm3": 450.4354514049223
+ },
+ "F03_drive_cheek": {
+  "tag": "34",
+  "method": "grouped FE SIMP",
+  "restored": false,
+  "min_ratio": 0.9994546338717217,
+  "grids_mm": [
+   0.52,
+   0.45,
+   0.4
+  ],
+  "ratios": [
+   0.9996356604526511,
+   0.9994546338717217,
+   0.9994725843834004
+  ],
+  "cases": [
+   "inserts_x",
+   "inserts_y",
+   "inserts_z",
+   "across_x",
+   "across_y",
+   "across_z"
+  ],
+  "iterations": 46,
+  "variables": 253,
+  "fd_error": 1.0022509424867546e-08,
+  "windows": 2,
+  "stock_mm3": 2246.557294348429,
+  "old_mm3": 2246.5572943484294,
+  "new_mm3": 2181.579588971819,
+  "backfilled_mm3": 0.0,
+  "restored_mm3": 0.0,
+  "removed_mm3": 64.97770537661029
+ },
+ "F04_bearing_cover": {
+  "tag": "34",
+  "method": "grouped FE SIMP",
+  "restored": false,
+  "min_ratio": 0.9999999999999999,
+  "grids_mm": [
+   0.36
+  ],
+  "ratios": [
+   0.9999999999999999
+  ],
+  "cases": [
+   "race_z",
+   "offset_z",
+   "side_z"
+  ],
+  "iterations": 46,
+  "variables": 173,
+  "fd_error": 8.058406569107637e-09,
+  "windows": 0,
+  "stock_mm3": 301.8360229477894,
+  "old_mm3": 301.83602294778933,
+  "new_mm3": 301.83602294778933,
+  "backfilled_mm3": 0.0,
+  "restored_mm3": 0.0,
+  "removed_mm3": 0.0
+ }
+}

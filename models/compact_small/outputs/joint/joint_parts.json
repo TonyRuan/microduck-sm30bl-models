@@ -1,0 +1,285 @@
+{
+  "units": "mm",
+  "joint_axis": [
+    0,
+    0,
+    1
+  ],
+  "joint_axis_point": [
+    0,
+    0,
+    20
+  ],
+  "parts": {
+    "F01_fixed_saddle": {
+      "group": "fixed",
+      "material": "PETG or PA",
+      "process": "FDM",
+      "color": [
+        0.15,
+        0.46,
+        0.49
+      ],
+      "volume_mm3": 9906.893,
+      "mesh": "parts/F01_fixed_saddle.stl",
+      "centroid_mm": [
+        2.381172197968877e-16,
+        -7.865418252985706,
+        14.99349845543079
+      ]
+    },
+    "F02_moving_fork": {
+      "group": "moving",
+      "material": "PETG or PA",
+      "process": "FDM",
+      "color": [
+        0.8,
+        0.5,
+        0.17
+      ],
+      "volume_mm3": 7769.405,
+      "mesh": "parts/F02_moving_fork.stl",
+      "centroid_mm": [
+        9.013701063788241e-15,
+        16.90607794517842,
+        9.451606194643094
+      ]
+    },
+    "F03_drive_cheek": {
+      "group": "moving",
+      "material": "PETG or PA",
+      "process": "FDM",
+      "color": [
+        0.89,
+        0.62,
+        0.24
+      ],
+      "volume_mm3": 2246.794,
+      "mesh": "parts/F03_drive_cheek.stl",
+      "centroid_mm": [
+        4.490712861440053e-16,
+        7.4251747101248124,
+        48.729124542264145
+      ]
+    },
+    "F04_bearing_cover": {
+      "group": "fixed",
+      "material": "PETG or PA",
+      "process": "FDM",
+      "color": [
+        0.45,
+        0.58,
+        0.59
+      ],
+      "volume_mm3": 301.855,
+      "mesh": "parts/F04_bearing_cover.stl",
+      "centroid_mm": [
+        -1.6186167997120832e-14,
+        7.409870303287949e-16,
+        -7.982976460975467
+      ]
+    },
+    "REF_5x3p2x8_sleeve": {
+      "group": "moving",
+      "material": "metal",
+      "process": "purchased journal + M3 retaining screw",
+      "color": [
+        0.65,
+        0.69,
+        0.71
+      ],
+      "volume_mm3": 91.799,
+      "mesh": "parts/REF_5x3p2x8_sleeve.stl",
+      "centroid_mm": [
+        -5.03114446480242e-16,
+        1.345243768511664e-16,
+        -6.750000000000002
+      ]
+    },
+    "REF_MR105ZZ": {
+      "group": "fixed",
+      "material": "steel",
+      "process": "purchased 5x10x4",
+      "color": [
+        0.36,
+        0.4,
+        0.43
+      ],
+      "volume_mm3": 235.619,
+      "mesh": "parts/REF_MR105ZZ.stl",
+      "centroid_mm": [
+        -9.04691109394067e-17,
+        2.70818025550958e-16,
+        -4.95
+      ]
+    },
+    "REF_SM30BL_case": {
+      "group": "fixed",
+      "material": "servo",
+      "process": "purchased + reference envelope",
+      "color": [
+        0.15,
+        0.17,
+        0.18
+      ],
+      "volume_mm3": 44649.557,
+      "mesh": "parts/REF_SM30BL_case.stl",
+      "centroid_mm": [
+        3.2129899346970904e-16,
+        -9.976582413599248,
+        19.72921433063651
+      ]
+    },
+    "REF_SM30BL_shaft": {
+      "group": "moving",
+      "material": "servo",
+      "process": "internal to purchased servo",
+      "color": [
+        0.31,
+        0.34,
+        0.36
+      ],
+      "volume_mm3": 72.332,
+      "mesh": "parts/REF_SM30BL_shaft.stl",
+      "centroid_mm": [
+        7.674444804479273e-17,
+        -2.3114305896186973e-16,
+        43.0
+      ]
+    },
+    "REF_SM30BL_horn": {
+      "group": "moving",
+      "material": "aluminium",
+      "process": "purchased 4xM3 horn",
+      "color": [
+        0.68,
+        0.74,
+        0.75
+      ],
+      "volume_mm3": 1136.774,
+      "mesh": "parts/REF_SM30BL_horn.stl",
+      "centroid_mm": [
+        -2.81273317680133e-16,
+        7.352041880883603e-16,
+        45.15894808830725
+      ]
+    }
+  },
+  "fixed_ports": [
+    {
+      "plane_x": -19.5,
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "center": [
+        -19.5,
+        -10,
+        17
+      ],
+      "holes": [
+        [
+          -19.5,
+          -16,
+          11
+        ],
+        [
+          -19.5,
+          -16,
+          23
+        ],
+        [
+          -19.5,
+          -4,
+          11
+        ],
+        [
+          -19.5,
+          -4,
+          23
+        ]
+      ]
+    },
+    {
+      "plane_x": 19.5,
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "center": [
+        19.5,
+        -10,
+        17
+      ],
+      "holes": [
+        [
+          19.5,
+          -16,
+          11
+        ],
+        [
+          19.5,
+          -16,
+          23
+        ],
+        [
+          19.5,
+          -4,
+          11
+        ],
+        [
+          19.5,
+          -4,
+          23
+        ]
+      ]
+    }
+  ],
+  "moving_port": {
+    "plane_y": 24.0,
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "center": [
+      0,
+      24.0,
+      17
+    ],
+    "holes": [
+      [
+        -5,
+        24.0,
+        11
+      ],
+      [
+        -5,
+        24.0,
+        23
+      ],
+      [
+        5,
+        24.0,
+        11
+      ],
+      [
+        5,
+        24.0,
+        23
+      ]
+    ]
+  },
+  "external_mount": "M3x8 button head through 3.5mm nominal link cheek into M3 hex nut captive in printed pocket.",
+  "grouped_positive_geometry": [
+    "fixed.stl",
+    "moving.stl",
+    "fixed_hardware.stl",
+    "moving_hardware.stl"
+  ],
+  "accessories": [
+    "rear_plugs.stl"
+  ]
+}

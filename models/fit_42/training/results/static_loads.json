@@ -1,0 +1,40 @@
+{
+  "mass_kg": 3.5176,
+  "com_mm": [
+    -40.644,
+    1.828,
+    209.069
+  ],
+  "margin_mm": 36.836,
+  "forces_N": [
+    17.777,
+    16.718
+  ],
+  "cop_mm": [
+    [
+      -40.644,
+      78.204
+    ],
+    [
+      -40.644,
+      -79.386
+    ]
+  ],
+  "hold_Nm": {
+    "left_hip_yaw": -0.12793,
+    "left_hip_roll": -0.50599,
+    "left_hip_pitch": -0.2274,
+    "left_knee": -0.54801,
+    "left_ankle": 0.14352,
+    "neck_pitch": -0.44359,
+    "head_pitch": 0.16608,
+    "head_yaw": -0.03047,
+    "head_roll": -0.06985,
+    "mouth": -0.03753,
+    "right_hip_yaw": 0.12066,
+    "right_hip_roll": 0.47679,
+    "right_hip_pitch": 0.20419,
+    "right_knee": 0.51188,
+    "right_ankle": -0.13472
+  }
+}

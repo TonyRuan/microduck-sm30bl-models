@@ -1,0 +1,254 @@
+{
+  "method": "Original 1.60x connector before integral strengthening, using identical ideal material, force and mounting lands. Force-normalized comparison uses the same local tetrahedral model.",
+  "parts": {
+    "head_yaw_roll": {
+      "reference_stl_sha256": "b2c6908e48c39c404798d8bea4eb7bf1843f7098e9def8282886330ce4af2053",
+      "trials": [
+        {
+          "name": "head_yaw_roll",
+          "edition": "compact_small",
+          "pitch_mm": 1.4,
+          "file_sha256": "b2c6908e48c39c404798d8bea4eb7bf1843f7098e9def8282886330ce4af2053",
+          "clamped_ports": [
+            "head_yaw"
+          ],
+          "loaded_port": "head_roll",
+          "occupied_cells": 2843,
+          "tetrahedra": 17058,
+          "computed_volume_mm3": 7801.2,
+          "solid_volume_mm3": 7753.9,
+          "clamped_nodes": 142,
+          "loaded_nodes": 208,
+          "cases": [
+            {
+              "case": "vertical",
+              "force_xyz_N": [
+                0.0,
+                0.0,
+                20.0
+              ],
+              "force_direction_port_displacement_mm": 30.5183,
+              "peak_displacement_mm": 35.91
+            },
+            {
+              "case": "lateral",
+              "force_xyz_N": [
+                0.0,
+                10.0,
+                0.0
+              ],
+              "force_direction_port_displacement_mm": 52.6478,
+              "peak_displacement_mm": 61.3322
+            }
+          ],
+          "common_carriage_stiffness_N_mm_rad": null
+        },
+        {
+          "name": "head_yaw_roll",
+          "edition": "compact_small",
+          "pitch_mm": 1.0,
+          "file_sha256": "b2c6908e48c39c404798d8bea4eb7bf1843f7098e9def8282886330ce4af2053",
+          "clamped_ports": [
+            "head_yaw"
+          ],
+          "loaded_port": "head_roll",
+          "occupied_cells": 7565,
+          "tetrahedra": 45390,
+          "computed_volume_mm3": 7565.0,
+          "solid_volume_mm3": 7753.9,
+          "clamped_nodes": 266,
+          "loaded_nodes": 194,
+          "cases": [
+            {
+              "case": "vertical",
+              "force_xyz_N": [
+                0.0,
+                0.0,
+                20.0
+              ],
+              "force_direction_port_displacement_mm": 31.9322,
+              "peak_displacement_mm": 37.5779
+            },
+            {
+              "case": "lateral",
+              "force_xyz_N": [
+                0.0,
+                10.0,
+                0.0
+              ],
+              "force_direction_port_displacement_mm": 53.8809,
+              "peak_displacement_mm": 62.8187
+            }
+          ],
+          "common_carriage_stiffness_N_mm_rad": null
+        }
+      ]
+    },
+    "head_pitch_yaw": {
+      "reference_stl_sha256": "e3f789306ee77ab49d3605f62f43695f52c1cf5ef0599ddaac3a065e1cbef5cd",
+      "trials": [
+        {
+          "name": "head_pitch_yaw",
+          "edition": "compact_small",
+          "pitch_mm": 1.4,
+          "file_sha256": "e3f789306ee77ab49d3605f62f43695f52c1cf5ef0599ddaac3a065e1cbef5cd",
+          "clamped_ports": [
+            "head_pitch"
+          ],
+          "loaded_port": "head_yaw",
+          "occupied_cells": 1998,
+          "tetrahedra": 11988,
+          "computed_volume_mm3": 5482.5,
+          "solid_volume_mm3": 5711.5,
+          "clamped_nodes": 103,
+          "loaded_nodes": 148,
+          "cases": [
+            {
+              "case": "vertical",
+              "force_xyz_N": [
+                0.0,
+                0.0,
+                20.0
+              ],
+              "force_direction_port_displacement_mm": 2.8529,
+              "peak_displacement_mm": 4.9653
+            },
+            {
+              "case": "lateral",
+              "force_xyz_N": [
+                0.0,
+                10.0,
+                0.0
+              ],
+              "force_direction_port_displacement_mm": 5.1733,
+              "peak_displacement_mm": 6.9424
+            }
+          ],
+          "common_carriage_stiffness_N_mm_rad": null
+        },
+        {
+          "name": "head_pitch_yaw",
+          "edition": "compact_small",
+          "pitch_mm": 1.0,
+          "file_sha256": "e3f789306ee77ab49d3605f62f43695f52c1cf5ef0599ddaac3a065e1cbef5cd",
+          "clamped_ports": [
+            "head_pitch"
+          ],
+          "loaded_port": "head_yaw",
+          "occupied_cells": 5549,
+          "tetrahedra": 33294,
+          "computed_volume_mm3": 5549.0,
+          "solid_volume_mm3": 5711.5,
+          "clamped_nodes": 200,
+          "loaded_nodes": 292,
+          "cases": [
+            {
+              "case": "vertical",
+              "force_xyz_N": [
+                0.0,
+                0.0,
+                20.0
+              ],
+              "force_direction_port_displacement_mm": 3.1866,
+              "peak_displacement_mm": 5.6837
+            },
+            {
+              "case": "lateral",
+              "force_xyz_N": [
+                0.0,
+                10.0,
+                0.0
+              ],
+              "force_direction_port_displacement_mm": 5.4338,
+              "peak_displacement_mm": 7.2595
+            }
+          ],
+          "common_carriage_stiffness_N_mm_rad": null
+        }
+      ]
+    },
+    "head_carrier": {
+      "reference_stl_sha256": "57cb06506e77cbcbd6900fe303d10d37ef87f713fe46f150a39470f129219c41",
+      "trials": [
+        {
+          "name": "head_carrier",
+          "edition": "compact_small",
+          "pitch_mm": 1.4,
+          "file_sha256": "57cb06506e77cbcbd6900fe303d10d37ef87f713fe46f150a39470f129219c41",
+          "clamped_ports": [
+            "head_roll"
+          ],
+          "loaded_port": "mouth",
+          "occupied_cells": 2227,
+          "tetrahedra": 13362,
+          "computed_volume_mm3": 6110.9,
+          "solid_volume_mm3": 6344.1,
+          "clamped_nodes": 204,
+          "loaded_nodes": 134,
+          "cases": [
+            {
+              "case": "vertical",
+              "force_xyz_N": [
+                0.0,
+                0.0,
+                20.0
+              ],
+              "force_direction_port_displacement_mm": 35.815,
+              "peak_displacement_mm": 45.9722
+            },
+            {
+              "case": "lateral",
+              "force_xyz_N": [
+                0.0,
+                10.0,
+                0.0
+              ],
+              "force_direction_port_displacement_mm": 4.8666,
+              "peak_displacement_mm": 8.5741
+            }
+          ],
+          "common_carriage_stiffness_N_mm_rad": null
+        },
+        {
+          "name": "head_carrier",
+          "edition": "compact_small",
+          "pitch_mm": 1.0,
+          "file_sha256": "57cb06506e77cbcbd6900fe303d10d37ef87f713fe46f150a39470f129219c41",
+          "clamped_ports": [
+            "head_roll"
+          ],
+          "loaded_port": "mouth",
+          "occupied_cells": 6509,
+          "tetrahedra": 39054,
+          "computed_volume_mm3": 6509.0,
+          "solid_volume_mm3": 6344.1,
+          "clamped_nodes": 392,
+          "loaded_nodes": 254,
+          "cases": [
+            {
+              "case": "vertical",
+              "force_xyz_N": [
+                0.0,
+                0.0,
+                20.0
+              ],
+              "force_direction_port_displacement_mm": 32.0291,
+              "peak_displacement_mm": 40.5206
+            },
+            {
+              "case": "lateral",
+              "force_xyz_N": [
+                0.0,
+                10.0,
+                0.0
+              ],
+              "force_direction_port_displacement_mm": 4.4155,
+              "peak_displacement_mm": 7.6773
+            }
+          ],
+          "common_carriage_stiffness_N_mm_rad": null
+        }
+      ]
+    }
+  }
+}

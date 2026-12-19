@@ -1,0 +1,6442 @@
+[
+  {
+    "name": "left_hip_yaw__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_yaw__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_yaw__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_yaw__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_yaw__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "left_hip_yaw__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "left_hip_yaw__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_hip_yaw__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_hip_yaw__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "left_hip_roll__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        0.2027872953565125,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_roll__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        0.2027872953565125,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_roll__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        0.2027872953565125,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_roll__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        0.2027872953565125,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_roll__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        0.2027872953565125,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "left_hip_roll__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        0.2027872953565125,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "left_hip_roll__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        0.2027872953565125,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_hip_roll__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        0.2027872953565125,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_hip_roll__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        0.2027872953565125,
+        -0.0,
+        31.5
+      ],
+      [
+        -0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "left_hip_pitch__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "left_hip_pitch",
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_pitch__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_pitch__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_pitch__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "left_hip_pitch",
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_hip_pitch__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "left_hip_pitch__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "left_hip_pitch",
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "left_hip_pitch__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "left_hip_pitch",
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_hip_pitch__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_hip_pitch__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "left_knee__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "left_hip_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_knee__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_knee__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_knee__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "left_hip_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_knee__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "left_knee__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "left_hip_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "left_knee__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "left_hip_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_knee__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_knee__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "left_ankle__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_ankle__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "left_ankle",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_ankle__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "left_ankle",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_ankle__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "left_ankle__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "left_ankle",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "left_ankle__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "left_ankle__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_ankle__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "left_ankle",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "left_ankle__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "left_ankle",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "neck_pitch__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        52.85902
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        218.24795199999997
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "neck_pitch__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        52.85902
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        218.24795199999997
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "neck_pitch__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        52.85902
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        218.24795199999997
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "neck_pitch__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        52.85902
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        218.24795199999997
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "neck_pitch__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        52.85902
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        218.24795199999997
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "neck_pitch__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        52.85902
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        218.24795199999997
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "neck_pitch__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        52.85902
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        218.24795199999997
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "neck_pitch__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        52.85902
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        218.24795199999997
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "neck_pitch__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        52.85902
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        218.24795199999997
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "head_pitch__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        44.87248760000001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        301.289172
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_pitch__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        44.87248760000001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        301.289172
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_pitch__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        44.87248760000001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        301.289172
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_pitch__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        44.87248760000001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        301.289172
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_pitch__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        44.87248760000001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        301.289172
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "head_pitch__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        44.87248760000001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        301.289172
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "head_pitch__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        44.87248760000001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        301.289172
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "head_pitch__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        44.87248760000001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        301.289172
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "head_pitch__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        44.87248760000001
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -20.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        301.289172
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "head_yaw__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        0.5090414157503712,
+        -0.8607420270039436,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        0.8607420270039436,
+        0.5090414157503712,
+        0.0,
+        -7.18
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        363.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_yaw__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        0.5090414157503712,
+        -0.8607420270039436,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        0.8607420270039436,
+        0.5090414157503712,
+        0.0,
+        -7.18
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        363.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_yaw__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        0.5090414157503712,
+        -0.8607420270039436,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        0.8607420270039436,
+        0.5090414157503712,
+        0.0,
+        -7.18
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        363.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_yaw__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        0.5090414157503712,
+        -0.8607420270039436,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        0.8607420270039436,
+        0.5090414157503712,
+        0.0,
+        -7.18
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        363.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_yaw__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        0.5090414157503712,
+        -0.8607420270039436,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        0.8607420270039436,
+        0.5090414157503712,
+        0.0,
+        -7.18
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        363.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "head_yaw__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        0.5090414157503712,
+        -0.8607420270039436,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        0.8607420270039436,
+        0.5090414157503712,
+        0.0,
+        -7.18
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        363.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "head_yaw__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        0.5090414157503712,
+        -0.8607420270039436,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        0.8607420270039436,
+        0.5090414157503712,
+        0.0,
+        -7.18
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        363.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "head_yaw__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        0.5090414157503712,
+        -0.8607420270039436,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        0.8607420270039436,
+        0.5090414157503712,
+        0.0,
+        -7.18
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        363.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "head_yaw__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        0.5090414157503712,
+        -0.8607420270039436,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        0.8607420270039436,
+        0.5090414157503712,
+        0.0,
+        -7.18
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        363.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "head_roll__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -36.0772524
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -0.18000000000000002
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        361.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_roll__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -36.0772524
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -0.18000000000000002
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        361.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_roll__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -36.0772524
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -0.18000000000000002
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        361.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_roll__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -36.0772524
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -0.18000000000000002
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        361.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "head_roll__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -36.0772524
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -0.18000000000000002
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        361.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "head_roll__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -36.0772524
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -0.18000000000000002
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        361.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "head_roll__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -36.0772524
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -0.18000000000000002
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        361.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "head_roll__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -36.0772524
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -0.18000000000000002
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        361.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "head_roll__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -36.0772524
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -0.18000000000000002
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        361.21675200000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "mouth__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        -0.23344536385590553,
+        0.9723699203976766,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        67.9
+      ],
+      [
+        -0.9723699203976766,
+        -0.23344536385590553,
+        0.0,
+        366.97675200000003
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "mouth__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "mouth",
+    "matrix": [
+      [
+        -0.23344536385590553,
+        0.9723699203976766,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        67.9
+      ],
+      [
+        -0.9723699203976766,
+        -0.23344536385590553,
+        0.0,
+        366.97675200000003
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "mouth__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "mouth",
+    "matrix": [
+      [
+        -0.23344536385590553,
+        0.9723699203976766,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        67.9
+      ],
+      [
+        -0.9723699203976766,
+        -0.23344536385590553,
+        0.0,
+        366.97675200000003
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "mouth__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        -0.23344536385590553,
+        0.9723699203976766,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        67.9
+      ],
+      [
+        -0.9723699203976766,
+        -0.23344536385590553,
+        0.0,
+        366.97675200000003
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "mouth__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "mouth",
+    "matrix": [
+      [
+        -0.23344536385590553,
+        0.9723699203976766,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        67.9
+      ],
+      [
+        -0.9723699203976766,
+        -0.23344536385590553,
+        0.0,
+        366.97675200000003
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "mouth__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        -0.23344536385590553,
+        0.9723699203976766,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        67.9
+      ],
+      [
+        -0.9723699203976766,
+        -0.23344536385590553,
+        0.0,
+        366.97675200000003
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "mouth__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        -0.23344536385590553,
+        0.9723699203976766,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        67.9
+      ],
+      [
+        -0.9723699203976766,
+        -0.23344536385590553,
+        0.0,
+        366.97675200000003
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "mouth__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "mouth",
+    "matrix": [
+      [
+        -0.23344536385590553,
+        0.9723699203976766,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        67.9
+      ],
+      [
+        -0.9723699203976766,
+        -0.23344536385590553,
+        0.0,
+        366.97675200000003
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "mouth__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "mouth",
+    "matrix": [
+      [
+        -0.23344536385590553,
+        0.9723699203976766,
+        0.0,
+        44.87248760000001
+      ],
+      [
+        -0.0,
+        0.0,
+        -1.0,
+        67.9
+      ],
+      [
+        -0.9723699203976766,
+        -0.23344536385590553,
+        0.0,
+        366.97675200000003
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "right_hip_yaw__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_yaw__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_yaw__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_yaw__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_yaw__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "right_hip_yaw__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "right_hip_yaw__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_hip_yaw__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_hip_yaw__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        4.858948
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        225.44795200000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "right_hip_roll__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        -0.2027872953565125,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_roll__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        -0.2027872953565125,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_roll__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        -0.2027872953565125,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_roll__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        -0.2027872953565125,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_roll__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        -0.2027872953565125,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "right_hip_roll__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        -0.2027872953565125,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "right_hip_roll__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        -0.2027872953565125,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_hip_roll__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        -0.2027872953565125,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_hip_roll__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -8.961052000000004
+      ],
+      [
+        0.9792228106217657,
+        -0.2027872953565125,
+        -0.0,
+        -31.5
+      ],
+      [
+        0.2027872953565125,
+        0.9792228106217657,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "right_hip_pitch__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "right_hip_pitch",
+    "matrix": [
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_pitch__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_pitch__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_pitch__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "right_hip_pitch",
+    "matrix": [
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_hip_pitch__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "right_hip_pitch__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "right_hip_pitch",
+    "matrix": [
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "right_hip_pitch__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "right_hip_pitch",
+    "matrix": [
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_hip_pitch__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_hip_pitch__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        7.438948
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0,
+        141.247952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "right_knee__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "right_hip_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_knee__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_knee__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_knee__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "right_hip_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_knee__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "right_knee__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "right_hip_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "right_knee__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "right_hip_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_knee__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_knee__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -57.959832
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -109.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        110.647952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "right_ankle__F01_fixed_saddle",
+    "category": "joint",
+    "part": "F01_fixed_saddle",
+    "mesh": "compact_small/outputs/joint/parts/F01_fixed_saddle.stl",
+    "step": "compact_small/outputs/joint/parts/F01_fixed_saddle.step",
+    "color": [
+      0.24,
+      0.3,
+      0.31
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_ankle__F02_moving_fork",
+    "category": "joint",
+    "part": "F02_moving_fork",
+    "mesh": "fit_42/servo/parts/F02_moving_fork.stl",
+    "step": "fit_42/servo/parts/F02_moving_fork.step",
+    "color": [
+      0.33,
+      0.44,
+      0.44
+    ],
+    "motion": "right_ankle",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_ankle__F03_drive_cheek",
+    "category": "joint",
+    "part": "F03_drive_cheek",
+    "mesh": "compact_small/outputs/joint/parts/F03_drive_cheek.stl",
+    "step": "compact_small/outputs/joint/parts/F03_drive_cheek.step",
+    "color": [
+      0.36,
+      0.47,
+      0.47
+    ],
+    "motion": "right_ankle",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_ankle__F04_bearing_cover",
+    "category": "joint",
+    "part": "F04_bearing_cover",
+    "mesh": "compact_small/outputs/joint/parts/F04_bearing_cover.stl",
+    "step": "compact_small/outputs/joint/parts/F04_bearing_cover.step",
+    "color": [
+      0.44,
+      0.53,
+      0.52
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG or PA"
+  },
+  {
+    "name": "right_ankle__REF_5x3p2x8_sleeve",
+    "category": "joint",
+    "part": "REF_5x3p2x8_sleeve",
+    "mesh": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.stl",
+    "step": "compact_small/outputs/joint/parts/REF_5x3p2x8_sleeve.step",
+    "color": [
+      0.65,
+      0.69,
+      0.71
+    ],
+    "motion": "right_ankle",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "metal"
+  },
+  {
+    "name": "right_ankle__REF_MR105ZZ",
+    "category": "joint",
+    "part": "REF_MR105ZZ",
+    "mesh": "compact_small/outputs/joint/parts/REF_MR105ZZ.stl",
+    "step": "compact_small/outputs/joint/parts/REF_MR105ZZ.step",
+    "color": [
+      0.36,
+      0.4,
+      0.43
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "steel"
+  },
+  {
+    "name": "right_ankle__REF_SM30BL_case",
+    "category": "joint",
+    "part": "REF_SM30BL_case",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_case.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_case.step",
+    "color": [
+      0.15,
+      0.17,
+      0.18
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_ankle__REF_SM30BL_shaft",
+    "category": "joint",
+    "part": "REF_SM30BL_shaft",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_shaft.step",
+    "color": [
+      0.31,
+      0.34,
+      0.36
+    ],
+    "motion": "right_ankle",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "servo"
+  },
+  {
+    "name": "right_ankle__REF_SM30BL_horn",
+    "category": "joint",
+    "part": "REF_SM30BL_horn",
+    "mesh": "compact_small/outputs/joint/parts/REF_SM30BL_horn.stl",
+    "step": "compact_small/outputs/joint/parts/REF_SM30BL_horn.step",
+    "color": [
+      0.68,
+      0.74,
+      0.75
+    ],
+    "motion": "right_ankle",
+    "matrix": [
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        -48.959832
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -61.900000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        40.047952
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "aluminium"
+  },
+  {
+    "name": "neck_rear",
+    "category": "frame",
+    "part": "neck_rear",
+    "mesh": "compact_small/outputs/frame/STL/neck_rear.stl",
+    "step": "compact_small/outputs/frame/STEP/neck_rear.step",
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "neck_front",
+    "category": "frame",
+    "part": "neck_front",
+    "mesh": "compact_small/outputs/frame/STL/neck_front.stl",
+    "step": "compact_small/outputs/frame/STEP/neck_front.step",
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "neck_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "trunk",
+    "category": "frame",
+    "part": "trunk",
+    "mesh": "fit_42/revisions/trunk.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "head_pitch_yaw",
+    "category": "frame",
+    "part": "head_pitch_yaw",
+    "mesh": "fit_42/revisions/head_pitch_yaw.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "head_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "head_yaw_roll",
+    "category": "frame",
+    "part": "head_yaw_roll",
+    "mesh": "fit_42/revisions/head_yaw_roll.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "head_yaw",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "head_carrier",
+    "category": "frame",
+    "part": "head_carrier",
+    "mesh": "fit_42/revisions/head_carrier.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "left_yaw_roll",
+    "category": "frame",
+    "part": "left_yaw_roll",
+    "mesh": "fit_42/revisions/left_yaw_roll.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "left_hip_yaw",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "right_yaw_roll",
+    "category": "frame",
+    "part": "right_yaw_roll",
+    "mesh": "fit_42/revisions/right_yaw_roll.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "right_hip_yaw",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "left_roll_pitch",
+    "category": "frame",
+    "part": "left_roll_pitch",
+    "mesh": "fit_42/revisions/left_roll_pitch.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "left_hip_roll",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "right_roll_pitch",
+    "category": "frame",
+    "part": "right_roll_pitch",
+    "mesh": "fit_42/revisions/right_roll_pitch.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "right_hip_roll",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "left_shin",
+    "category": "frame",
+    "part": "left_shin",
+    "mesh": "fit_42/revisions/left_shin.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "left_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "right_shin",
+    "category": "frame",
+    "part": "right_shin",
+    "mesh": "fit_42/revisions/right_shin.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.48,
+      0.49
+    ],
+    "motion": "right_knee",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "left_thigh",
+    "category": "thigh",
+    "part": "left_thigh",
+    "mesh": "compact_small/outputs/thigh/left_thigh.stl",
+    "step": "compact_small/outputs/thigh/STEP/left_thigh.step",
+    "color": [
+      0.37,
+      0.52,
+      0.51
+    ],
+    "motion": "left_hip_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "right_thigh",
+    "category": "thigh",
+    "part": "right_thigh",
+    "mesh": "compact_small/outputs/thigh/right_thigh.stl",
+    "step": "compact_small/outputs/thigh/STEP/right_thigh.step",
+    "color": [
+      0.37,
+      0.52,
+      0.51
+    ],
+    "motion": "right_hip_pitch",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "rear_tray",
+    "category": "tray",
+    "part": "rear_tray",
+    "mesh": "fit_42/revisions/rear_tray.stl",
+    "step": null,
+    "color": [
+      0.33,
+      0.4,
+      0.39
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "head_R",
+    "category": "skin",
+    "part": "head_R",
+    "mesh": "fit_42/revisions/head_R.stl",
+    "step": null,
+    "color": [
+      0.86,
+      0.84,
+      0.78
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "head_L",
+    "category": "skin",
+    "part": "head_L",
+    "mesh": "fit_42/revisions/head_L.stl",
+    "step": null,
+    "color": [
+      0.86,
+      0.84,
+      0.78
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "face",
+    "category": "skin",
+    "part": "face",
+    "mesh": "fit_42/revisions/face.stl",
+    "step": null,
+    "color": [
+      0.18,
+      0.29,
+      0.32
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "eye_ring",
+    "category": "skin",
+    "part": "eye_ring",
+    "mesh": "compact_small/outputs/skin/eye_ring.stl",
+    "step": null,
+    "color": [
+      0.24,
+      0.36,
+      0.38
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "camera_blank",
+    "category": "skin",
+    "part": "camera_blank",
+    "mesh": "compact_small/outputs/skin/camera_blank.stl",
+    "step": null,
+    "color": [
+      0.09,
+      0.12,
+      0.14
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "lamp_blank",
+    "category": "skin",
+    "part": "lamp_blank",
+    "mesh": "compact_small/outputs/skin/lamp_blank.stl",
+    "step": null,
+    "color": [
+      0.7,
+      0.82,
+      0.79
+    ],
+    "motion": "head_roll",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "body_L",
+    "category": "skin",
+    "part": "body_L",
+    "mesh": "fit_42/revisions/body_L.stl",
+    "step": null,
+    "color": [
+      0.86,
+      0.84,
+      0.78
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "body_R",
+    "category": "skin",
+    "part": "body_R",
+    "mesh": "fit_42/revisions/body_R.stl",
+    "step": null,
+    "color": [
+      0.86,
+      0.84,
+      0.78
+    ],
+    "motion": null,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "lower_bill",
+    "category": "skin",
+    "part": "lower_bill",
+    "mesh": "fit_42/revisions/lower_bill.stl",
+    "step": null,
+    "color": [
+      0.97,
+      0.57,
+      0.105
+    ],
+    "motion": "mouth",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "left_foot",
+    "category": "skin",
+    "part": "left_foot",
+    "mesh": "fit_42/revisions/left_foot.stl",
+    "step": null,
+    "color": [
+      0.96,
+      0.62,
+      0.105
+    ],
+    "motion": "left_ankle",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  },
+  {
+    "name": "right_foot",
+    "category": "skin",
+    "part": "right_foot",
+    "mesh": "fit_42/revisions/right_foot.stl",
+    "step": null,
+    "color": [
+      0.96,
+      0.62,
+      0.105
+    ],
+    "motion": "right_ankle",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "material": "PETG"
+  }
+]

@@ -1,0 +1,100 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>双髋与腰梁</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;line-height:1.82;color:#193438;background:#f5f6f1}
+body{margin:0}header{background:#123638;color:#eaf6ed;padding:.95em 1em}nav,main{max-width:1000px;margin:auto}
+nav{display:flex;gap:.35rem 1.25rem;flex-wrap:wrap;align-items:center;font-size:.96rem}
+nav strong{margin-right:auto;color:#87d7c2;font-size:.93em;letter-spacing:.08em}
+nav a{color:#eff9f9;text-decoration:none}a{color:#006d64;text-underline-offset:.25em}a:hover{color:#a94e21}
+main{padding:2rem clamp(.9rem,3vw,2.5rem) 5rem;background:#fff}
+h1,h2,h3{line-height:1.4;letter-spacing:.01em}h1{font-size:clamp(1.75rem,4vw,2.5rem);margin:.1em 0 .6em}h2{font-size:1.45rem;border-top:1px solid #dce4dd;padding-top:1.4rem;margin:2.5rem 0 1rem}h3{font-size:1.12rem}
+main a{font-weight:540}strong{color:#00665e}p,li{overflow-wrap:anywhere}li{margin:.6em 0}ol,ul{padding-left:1.65em}
+figure{overflow-x:auto;margin:1.25em 0}table{border-collapse:collapse;min-width:100%;font-size:.95rem}td,th{padding:.65em .8em;vertical-align:top;text-align:left;border-bottom:1px solid #d4e4dd}th{background:#eff5f1;color:#12685d}td:first-child{min-width:6em}tr:nth-child(even) td{background:#fafbf8}
+img{display:block;max-width:100%;height:auto;max-height:76vh;object-fit:contain;margin:1.2em auto;border-radius:9px}
+footer{border-top:1px solid #d6e0d9;margin-top:2rem;padding-top:1rem}
+@media print{header,footer{display:none}main{padding:0}body{font-size:11pt}h1,h2,h3{break-after:avoid}img,tr,figure{break-inside:avoid;max-height:50vh}a{color:inherit;text-decoration:none}}
+</style></head><body><header><nav><strong>SM30BL　/　P4</strong><a href="../index.html">整机</a><a href="index.html">装配</a><a href="module.html">单轴</a><a href="hips.html">双髋</a><a href="shell.html">外壳</a><a href="pictures.html">分步图</a></nav></header><main id="start"><h1>双髋与腰梁</h1>
+<p><a href="index.html">总装</a> · <a href="pictures.html">分步图</a> · <a href="%E8%A3%85%E9%85%8D%E9%A1%BA%E5%BA%8F.csv">逐步方向</a></p>
+<p>以下为 P4 的对接方向示意，橙色为对接件，绿色与它一起移动。按本包 <a href="../%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">打印件清单</a> 选择左右件，<a href="../structure/index.html">腰梁与四块髋桥</a> 使用新版减料结构。先用两套单轴模组和同侧的 roll_pitch、yaw_roll 两件桥试第 16–18 或 25–27 步，共十个打印件。两侧都试到腰梁需要四套单轴、四块桥及一根腰梁，共二十一个打印件。此时允许暂不接俯仰模组和大腿。验证后拆开复用，正式装配回到完整顺序。</p>
+<h2>双髋的四个动作</h2>
+<p>整机 +X 朝喙，+Y 朝鸭子左侧，+Z 向上。以下说的是<strong>装入</strong>方向。左右侧的外侧分别是 +Y 和 −Y。可拿着组件一起转动便于操作，保持相对方向。安装桥以前先把孔口首层外扩和沉头过高的问题处理好。</p>
+<figure><table>
+<thead>
+<tr>
+<th>左 / 右步骤</th>
+<th>持稳哪个模组</th>
+<th>移动哪些零件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 / 25</td>
+<td>横滚 hip_roll</td>
+<td>俯仰桥 roll_pitch 从上方略偏外侧靠近，每下移 10 mm 同时向内约 2.07 mm，贴到 F02。锁好四颗再继续</td>
+</tr>
+<tr>
+<td>17 / 26</td>
+<td>已装俯仰桥的横滚组</td>
+<td>偏航桥 yaw_roll 从背面向前滑入 10 mm 时，同时向内 0.85 mm、向下 0.66 mm。留意上一步螺钉头，接 F01</td>
+</tr>
+<tr>
+<td>18 / 27</td>
+<td>偏航 hip_yaw</td>
+<td>将横滚和两桥作为一组从下方倾斜靠近。按下图回正，接偏航 F02。F03 已装在位</td>
+</tr>
+<tr>
+<td>19 / 28</td>
+<td>大腿和俯仰组</td>
+<td>把已连接的偏航、横滚、两桥从前上方送向俯仰轴，每向下 2 mm 同时向后 1 mm，接俯仰 F02</td>
+</tr>
+</tbody>
+</table></figure>
+<p><img loading="lazy" src="step_17.png" alt="左髋桥从后方靠近" /></p>
+<p><strong>倾斜合拢的手势</strong>　保持偏航模组不动，令横滚组整体绕前后方向的轴倾斜 11°，使其靠鸭子外侧的边缘略高。先从下方竖直向上靠近。距到位还差约 4.4 mm 时，边上移边回正，整个过程再向内收约 0.53 mm。允许接合面在最后贴住，驱动板侧边不应承受挤压力。遇阻先退出检查支撑、安装方向和螺头。</p>
+<p><img loading="lazy" src="step_18.png" alt="左侧倾斜合拢" /></p>
+<p>用于复核的数学定义如下。左侧 s = 1，右侧 s = −1。取装配体最终位置，绕通过 (4.86, 18s, 175) 的 +X 平行轴按右手定则转动 s × min(2.5q, 11) 度，再平移 (0, 0.12s × min(q, 4.4), −q) mm。装入时 q 从 51 减至 0。这个旋转中心是计算参考，操作时无需在此打孔或增加机构。</p>
+<h2>第 30、31 步沿三段直线接腰梁</h2>
+<p>两腿都保持装配零位，单独托住每条腿。手持的整组始终与最终姿态平行。表中数值表示距最终位置还差多少毫米。<strong>从表头第一行逐行移到最后一行，三方向同时收拢。</strong> 正负按鸭子自己的前、左、上为正，q 是路径插值参数。</p>
+<figure><table>
+<thead>
+<tr>
+<th>位置</th>
+<th style="text-align:right">q</th>
+<th>30 固定左腿，只移腰梁</th>
+<th>31 固定右腿，移左腿连同腰梁</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起点</td>
+<td style="text-align:right">120</td>
+<td>后 48，右 60，上 90</td>
+<td>后 48，左 60，上 90</td>
+</tr>
+<tr>
+<td>第一处转向</td>
+<td style="text-align:right">10</td>
+<td>后 4，右 5，上 7.5</td>
+<td>后 4，左 5，上 7.5</td>
+</tr>
+<tr>
+<td>第二处转向</td>
+<td style="text-align:right">5</td>
+<td>后 2，右 3.5，上 2.5</td>
+<td>后 2，左 3.5，上 2.5</td>
+</tr>
+<tr>
+<td>落座</td>
+<td style="text-align:right">0</td>
+<td>接左偏航 fixed−</td>
+<td>接右偏航 fixed+</td>
+</tr>
+</tbody>
+</table></figure>
+<p>最后两段最要紧。第一段接近后，让腰梁<strong>前进 2、向该侧移 1.5、下降 5</strong>，再<strong>前进 2、向该侧移 3.5、下降 2.5</strong>。逐侧对齐四孔并贴平后起扣。避免借另一条腿作杠杆。两腿合完，先放后托再合躯壳，见<a href="shell.html">托架与外壳</a>。</p>
+<p><img loading="lazy" src="step_31.png" alt="第二条腿接腰梁" /></p>
+<h2>首件检查</h2>
+<ul>
+<li>18、27 倾斜合拢时，重点看偏航桥窗口与偏航 F03 边缘。沉头螺钉应齐平，桥口不得卡住驱动板。</li>
+<li>30、31 检查腰梁与偏航桥、横滚 F01 的距离，重点看左偏航桥切口、腰梁根部和各螺钉座。安装面贴合前先确认线束、插头和螺母完全就位。若有局部发白、裂纹、孔位偏移或轴承偏载，停止装配。</li>
+<li>图中可视网格按 <a href="%E5%90%88%E6%8B%A2%E6%A3%80%E6%9F%A5.csv">装入采样记录</a> 做过离散复核。工具、实际插头、线束和紧固件几何仍需试装。清理支撑和毛刺，保留承力截面。</li>
+</ul>
+<footer><a href="#start">返回页首</a>　·　<a href="index.html">装配手册</a></footer></main></body></html>

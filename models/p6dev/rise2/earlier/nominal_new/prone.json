@@ -1,0 +1,113 @@
+{
+ "case": "prone",
+ "tag": "prone",
+ "seat": true,
+ "tuned": true,
+ "selection": [
+  {
+   "t": 100,
+   "up": [
+    -0.9311024750743312,
+    -0.001165440025763634,
+    0.36475583978875503
+   ],
+   "choice": "rise"
+  }
+ ],
+ "aborted": false,
+ "route": "prone",
+ "entry": {
+  "up": [
+   -0.9311024750743312,
+   -0.001165440025763634,
+   0.36475583978875503
+  ],
+  "height": 0.06954465743943342,
+  "omega": [
+   -3.4144147319411624e-05,
+   0.0009059015989906356,
+   0.0003804629224181858
+  ]
+ },
+ "turn_start": 100,
+ "down": true,
+ "stable": true,
+ "getup": true,
+ "settle": 1.84,
+ "rise_start": 100,
+ "within": false,
+ "fall": {
+  "max_ctrl_step_deg": 0.0,
+  "limit_ms": 1836,
+  "neck_ms": 1766,
+  "work_J": 0.38777861895948595,
+  "neck_work_J": 0.025502430180948346,
+  "stop_Nm": 0.0,
+  "stop_ms": 0,
+  "stop_axis": "left_hip_yaw",
+  "peak5_ground": 317.04841929489095,
+  "peak5_head": 55.48571032842049,
+  "max_deg": 0.0,
+  "axis": "left_hip_yaw",
+  "max_speed": 12.39364954432354,
+  "drive_speed": 4.106346673288143,
+  "nonmouth_max": 0.0,
+  "max_head": 121.85568422756117,
+  "rms_torque": 0.9353866441891555,
+  "motor_ms": [
+   2,
+   0,
+   93,
+   0,
+   8,
+   1766,
+   3,
+   0,
+   0,
+   0,
+   3,
+   0,
+   92,
+   0,
+   7
+  ]
+ },
+ "rise": {
+  "max_ctrl_step_deg": 6.800000000000003,
+  "limit_ms": 1469,
+  "neck_ms": 1024,
+  "work_J": 13.845965828200509,
+  "neck_work_J": 1.580009448989378,
+  "stop_Nm": 1.2362780695257305,
+  "stop_ms": 288,
+  "stop_axis": "neck_pitch",
+  "peak5_ground": 112.82169388495238,
+  "peak5_head": 67.10803159076455,
+  "max_deg": 0.19112044127613165,
+  "axis": "neck_pitch",
+  "max_speed": 8.28524647494762,
+  "drive_speed": 7.627550951076273,
+  "nonmouth_max": 0.19112044127613165,
+  "max_head": 174.49890347233082,
+  "rms_torque": 0.4267410885022113,
+  "motor_ms": [
+   0,
+   0,
+   631,
+   872,
+   381,
+   1024,
+   865,
+   0,
+   0,
+   0,
+   0,
+   0,
+   456,
+   949,
+   377
+  ]
+ },
+ "elapsed": 12.5,
+ "walk_m": null
+}

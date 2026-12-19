@@ -1,0 +1,734 @@
+{
+ "tests": 946,
+ "changed": 83,
+ "intersected": {
+  "left_hip_yaw/F04_bearing_cover <> left_hip_yaw/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_yaw/REF_MR105ZZ <> left_hip_yaw/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_yaw/REF_SM30BL_case <> left_hip_yaw/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "neck_pitch/F03_drive_cheek <> neck_pitch/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "neck_pitch/REF_5x3p2x8_sleeve <> neck_pitch/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "neck_pitch/REF_SM30BL_horn <> neck_pitch/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_yaw/F04_bearing_cover <> right_hip_yaw/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_yaw/REF_MR105ZZ <> right_hip_yaw/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_yaw/REF_SM30BL_case <> right_hip_yaw/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "rear_tray <> body_L": [
+   true,
+   4.095128731883966e-05,
+   4.095128732048891e-05
+  ],
+  "rear_tray <> body_R": [
+   true,
+   1.2342760696127025e-05,
+   1.2342760674528467e-05
+  ],
+  "left_hip_yaw/F03_drive_cheek <> left_hip_yaw/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_yaw/REF_5x3p2x8_sleeve <> left_hip_yaw/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_yaw/REF_SM30BL_horn <> left_hip_yaw/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_roll/F04_bearing_cover <> left_hip_roll/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_roll/REF_MR105ZZ <> left_hip_roll/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_yaw_roll <> left_hip_yaw/F02_moving_fork": [
+   true,
+   2.1288977758153756e-11,
+   8.0984002214988e-12
+  ],
+  "left_yaw_roll <> left_hip_roll/F01_fixed_saddle": [
+   true,
+   9.327523349634601e-13,
+   9.321095024301402e-13
+  ],
+  "left_hip_roll/F03_drive_cheek <> left_hip_roll/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_roll/REF_5x3p2x8_sleeve <> left_hip_roll/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_roll/REF_SM30BL_horn <> left_hip_roll/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_pitch/F03_drive_cheek <> left_hip_pitch/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_pitch/REF_5x3p2x8_sleeve <> left_hip_pitch/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_pitch/REF_SM30BL_horn <> left_hip_pitch/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_pitch/F04_bearing_cover <> left_hip_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_pitch/REF_MR105ZZ <> left_hip_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_pitch/REF_SM30BL_case <> left_hip_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_knee/F04_bearing_cover <> left_knee/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_knee/REF_MR105ZZ <> left_knee/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_thigh <> left_hip_pitch/F01_fixed_saddle": [
+   true,
+   0.0011464678416448423,
+   0.0010702627115405981
+  ],
+  "left_knee/F03_drive_cheek <> left_knee/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_knee/REF_5x3p2x8_sleeve <> left_knee/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_knee/REF_SM30BL_horn <> left_knee/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_ankle/F04_bearing_cover <> left_ankle/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_ankle/REF_MR105ZZ <> left_ankle/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_ankle/REF_SM30BL_case <> left_ankle/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_ankle/F03_drive_cheek <> left_ankle/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_ankle/REF_5x3p2x8_sleeve <> left_ankle/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_ankle/REF_SM30BL_horn <> left_ankle/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "neck_pitch/F04_bearing_cover <> neck_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "neck_pitch/REF_MR105ZZ <> neck_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "neck_pitch/REF_SM30BL_case <> neck_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_pitch/F04_bearing_cover <> head_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_pitch/REF_MR105ZZ <> head_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_pitch/REF_SM30BL_case <> head_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "neck_rear <> neck_pitch/F01_fixed_saddle": [
+   true,
+   6.367769219726334e-05,
+   6.163670406730282e-05
+  ],
+  "neck_rear <> head_pitch/F01_fixed_saddle": [
+   true,
+   0.00011521340475852713,
+   0.00011152010609345595
+  ],
+  "neck_front <> neck_pitch/F01_fixed_saddle": [
+   true,
+   0.0009781693698894714,
+   0.0009468132281688391
+  ],
+  "head_pitch/REF_5x3p2x8_sleeve <> head_pitch/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_yaw/F03_drive_cheek <> head_yaw/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_yaw/REF_5x3p2x8_sleeve <> head_yaw/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_yaw/REF_SM30BL_horn <> head_yaw/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_pitch_yaw <> head_yaw/F02_moving_fork": [
+   true,
+   3.7701615326786387e-06,
+   6.669868173779887e-06
+  ],
+  "head_yaw/F04_bearing_cover <> head_yaw/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_yaw/REF_MR105ZZ <> head_yaw/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_yaw/REF_SM30BL_case <> head_yaw/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_roll/F03_drive_cheek <> head_roll/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_roll/REF_5x3p2x8_sleeve <> head_roll/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_yaw_roll <> head_yaw/F01_fixed_saddle": [
+   true,
+   8.687981272133974e-05,
+   5.1065146561569955e-05
+  ],
+  "head_yaw_roll <> head_roll/F02_moving_fork": [
+   true,
+   6.327041670792072e-05,
+   8.955161667490954e-05
+  ],
+  "head_roll/REF_SM30BL_case <> head_roll/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "mouth/F04_bearing_cover <> mouth/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "mouth/REF_MR105ZZ <> mouth/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "mouth/REF_SM30BL_case <> mouth/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "head_carrier <> head_roll/F01_fixed_saddle": [
+   true,
+   0.0026631997345787283,
+   0.0025461902545750735
+  ],
+  "head_carrier <> mouth/F01_fixed_saddle": [
+   true,
+   0.000902147430770231,
+   0.0009156102608671276
+  ],
+  "head_R <> head_roll/F01_fixed_saddle": [
+   true,
+   6.315291379585968e-08,
+   6.314967146975524e-08
+  ],
+  "head_L <> mouth/F01_fixed_saddle": [
+   false,
+   0.0,
+   0.000452606640397743
+  ],
+  "head_L <> mouth/REF_SM30BL_case": [
+   false,
+   0.0,
+   0.30320810144878324
+  ],
+  "face <> head_R": [
+   true,
+   0.0,
+   0.0
+  ],
+  "face <> head_L": [
+   true,
+   0.0,
+   0.0
+  ],
+  "mouth/F03_drive_cheek <> mouth/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "mouth/REF_5x3p2x8_sleeve <> mouth/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "mouth/REF_SM30BL_horn <> mouth/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "lower_bill <> mouth/F02_moving_fork": [
+   true,
+   1.1627203497396501e-08,
+   1.1561539336793667e-08
+  ],
+  "right_hip_yaw/F03_drive_cheek <> right_hip_yaw/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_yaw/REF_5x3p2x8_sleeve <> right_hip_yaw/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_yaw/REF_SM30BL_horn <> right_hip_yaw/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_roll/F04_bearing_cover <> right_hip_roll/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_roll/REF_MR105ZZ <> right_hip_roll/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_yaw_roll <> right_hip_yaw/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_yaw_roll <> right_hip_roll/F01_fixed_saddle": [
+   true,
+   1.453649406006843e-12,
+   7.940498053297044e-13
+  ],
+  "right_hip_roll/F03_drive_cheek <> right_hip_roll/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_roll/REF_5x3p2x8_sleeve <> right_hip_roll/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_roll/REF_SM30BL_horn <> right_hip_roll/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_pitch/F03_drive_cheek <> right_hip_pitch/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_pitch/REF_5x3p2x8_sleeve <> right_hip_pitch/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_pitch/REF_SM30BL_horn <> right_hip_pitch/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_pitch/F04_bearing_cover <> right_hip_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_pitch/REF_MR105ZZ <> right_hip_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_hip_pitch/REF_SM30BL_case <> right_hip_pitch/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_knee/F04_bearing_cover <> right_knee/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_knee/REF_MR105ZZ <> right_knee/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_thigh <> right_hip_pitch/F01_fixed_saddle": [
+   true,
+   0.0011464678417141,
+   0.0010702779873311855
+  ],
+  "right_knee/F03_drive_cheek <> right_knee/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_knee/REF_5x3p2x8_sleeve <> right_knee/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_knee/REF_SM30BL_horn <> right_knee/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_ankle/F04_bearing_cover <> right_ankle/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_ankle/REF_MR105ZZ <> right_ankle/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_ankle/REF_SM30BL_case <> right_ankle/F01_fixed_saddle": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_ankle/F03_drive_cheek <> right_ankle/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_ankle/REF_5x3p2x8_sleeve <> right_ankle/F02_moving_fork": [
+   true,
+   0.0,
+   0.0
+  ],
+  "right_ankle/REF_SM30BL_horn <> right_ankle/F03_drive_cheek": [
+   true,
+   0.0,
+   0.0
+  ],
+  "left_hip_yaw/moving_hardware <> left_hip_yaw/F02_moving_fork": [
+   true,
+   3.691546256269353e-05,
+   3.691546256269353e-05
+  ],
+  "left_hip_yaw/fixed_positive_port_heads <> body_L": [
+   true,
+   0.00011153043822460383,
+   7.470863236671966e-05
+  ],
+  "left_hip_roll/moving_hardware <> left_hip_roll/F02_moving_fork": [
+   true,
+   3.691546304355814e-05,
+   3.691546304375244e-05
+  ],
+  "left_hip_pitch/moving_hardware <> left_hip_pitch/F02_moving_fork": [
+   true,
+   3.691546309978549e-05,
+   3.691546309978549e-05
+  ],
+  "left_hip_pitch/moving_port_heads <> left_roll_pitch": [
+   true,
+   7.846528752553615e-07,
+   7.846528752374722e-07
+  ],
+  "left_knee/moving_hardware <> left_knee/F02_moving_fork": [
+   true,
+   3.691546303627549e-05,
+   3.691546303627549e-05
+  ],
+  "left_knee/fixed_negative_port_heads <> left_thigh": [
+   true,
+   4.523913933200328e-05,
+   4.523913932820079e-05
+  ],
+  "left_ankle/moving_hardware <> left_ankle/F02_moving_fork": [
+   true,
+   3.691546317036396e-05,
+   3.691546304360939e-05
+  ],
+  "neck_pitch/moving_hardware <> neck_pitch/F02_moving_fork": [
+   true,
+   3.691546304683311e-05,
+   3.691546304683311e-05
+  ],
+  "head_pitch/moving_hardware <> head_pitch/F02_moving_fork": [
+   true,
+   3.69154630537037e-05,
+   3.69154630537037e-05
+  ],
+  "head_pitch/fixed_negative_port_heads <> neck_front": [
+   true,
+   0.00014811473717413673,
+   0.0001481147371785778
+  ],
+  "head_pitch/moving_port_heads <> head_pitch_yaw": [
+   true,
+   0.0007646434135161248,
+   0.0007880636222877082
+  ],
+  "head_yaw/moving_hardware <> head_yaw/F02_moving_fork": [
+   true,
+   3.691546302717902e-05,
+   3.691546292807167e-05
+  ],
+  "head_yaw/fixed_positive_port_heads <> head_yaw_roll": [
+   true,
+   0.0005188807931980455,
+   0.0005622143716172369
+  ],
+  "head_yaw/moving_port_heads <> head_pitch_yaw": [
+   true,
+   0.0006219740385067606,
+   0.0006313382748989357
+  ],
+  "head_roll/moving_hardware <> head_roll/F02_moving_fork": [
+   true,
+   3.691546315860214e-05,
+   3.691546316639113e-05
+  ],
+  "head_roll/fixed_positive_port_heads <> head_carrier": [
+   true,
+   0.0020605595690201,
+   0.002061282714901844
+  ],
+  "head_roll/moving_port_heads <> head_yaw_roll": [
+   true,
+   0.00011024495314606663,
+   0.0001584409195537991
+  ],
+  "head_roll/fixed_negative_port_heads <> head_R": [
+   true,
+   0.0009403849040813031,
+   0.000940384848305482
+  ],
+  "mouth/moving_hardware <> mouth/F02_moving_fork": [
+   true,
+   3.6915463054548733e-05,
+   3.6915463053771584e-05
+  ],
+  "mouth/fixed_positive_port_heads <> head_carrier": [
+   true,
+   0.000848552392528579,
+   0.0008463622811774855
+  ],
+  "mouth/fixed_negative_port_heads <> head_L": [
+   true,
+   0.0015721027279420317,
+   0.001576665278309706
+  ],
+  "mouth/moving_port_heads <> lower_bill": [
+   true,
+   0.0005712121473085723,
+   0.0005712127029150389
+  ],
+  "right_hip_yaw/moving_hardware <> right_hip_yaw/F02_moving_fork": [
+   true,
+   3.691546245532785e-05,
+   3.691546245532785e-05
+  ],
+  "right_hip_yaw/fixed_negative_port_heads <> body_R": [
+   true,
+   6.805812575708035e-05,
+   2.101752313377115e-05
+  ],
+  "right_hip_roll/moving_hardware <> right_hip_roll/F02_moving_fork": [
+   true,
+   3.691546303789829e-05,
+   3.691546303750971e-05
+  ],
+  "right_hip_pitch/moving_hardware <> right_hip_pitch/F02_moving_fork": [
+   true,
+   3.691546310185329e-05,
+   3.691546310185329e-05
+  ],
+  "right_hip_pitch/moving_port_heads <> right_roll_pitch": [
+   true,
+   0.002393593315471327,
+   0.002393593315494563
+  ],
+  "right_knee/moving_hardware <> right_knee/F02_moving_fork": [
+   true,
+   3.6915463091739904e-05,
+   3.6915463091739904e-05
+  ],
+  "right_knee/fixed_positive_port_heads <> right_thigh": [
+   true,
+   4.5239139335039036e-05,
+   4.523913933090347e-05
+  ],
+  "right_ankle/moving_hardware <> right_ankle/F02_moving_fork": [
+   true,
+   3.691546317808508e-05,
+   3.6915463050949026e-05
+  ],
+  "tray_bolts <> body_L": [
+   true,
+   0.0,
+   0.0
+  ],
+  "tray_bolts <> body_R": [
+   true,
+   0.0,
+   0.0
+  ]
+ },
+ "extra": {
+  "head_L <> mouth/REF_SM30BL_case": [
+   false,
+   0.0,
+   0.30320810144878324
+  ]
+ },
+ "cad": {
+  "neck_front": "0a23c59d8d9f95047750791e147ad9b2dae63d18f910f1edef981280aabb9293",
+  "head_L": "f8483a109febefd78d760462517ed97bd46a88f391fb4d82192b1f48a40b50df",
+  "head_R": "b95ab057b68a4ea3deb539b3c3f38690fe5a7485bf6509959b75742f0e278cd2",
+  "head_carrier": "af7872a0089466dffe88817b7cc1de3ea02085225bfe5da80b1203affea3271a",
+  "head_yaw_roll": "0a52447f1a0a9fbe0b7394cff092f634870283eed9720690f9ccd3d017346f24",
+  "head_pitch_yaw": "17d276bf5a4360e5452f32a4d248970f70959743df7d5a65464e7f44f6f93aa6",
+  "neck_rear": "c68064843e4661fd4416c43fe2d0c410843cd2c7c82bb7298469b0606a844a43",
+  "rear_tray": "f43ab0cdf7751cec26606206e392bdbfb4a53cc37c4c0a974d18a75c0bf9bdda",
+  "right_yaw_roll": "a7fca955eb142ed08a0b23b3db50de5e458b988e58b4349e44be2216d4202265",
+  "right_roll_pitch": "e9a8f9659a0c0d4938102c75ad9f0c68a0a56c10f695c9cfb749ddd01392322e",
+  "left_roll_pitch": "339e3a8b2d9786f05f812286ed5e59f77bc346425383717ad6a57da19c53b5c9",
+  "left_yaw_roll": "2ca375ef4c114454bc1d76e123bfb4bf286198924839d8b3e72e7abee7deb887",
+  "trunk": "ba06df61f962d8c8bdeac94cc18ee6c187fce0a31a629876b85095b5cb06af87",
+  "F02_moving_fork": "6803e2dea3c5517fe4b439b73b2cb72cd80958bab37793271a56d0d991b19c31",
+  "F01_fixed_saddle": "ce9d1c74ca2d18cbbae4b8eacb32ee82403cd065fe3ceeefc0a8ad4c2014c7ec",
+  "right_thigh": "f09905bae5ee008d1f1135954ad48ff13244fe0fd091baf1eae94f8548a81172",
+  "left_thigh": "fb8a5baa0be692dfbe54bc8caa63fa93eca4a654df38f60cb7cf1a1a3afac622",
+  "F03_drive_cheek": "8dc8ef4e7093759740ac8d0f966fc3cd76be0fe4790cf3c93cf752a8449ee778",
+  "left_shin": "895ddd2c5fe158a32950cae6e8ab62307bbc258089baad692ad90144460eb5a9",
+  "right_shin": "1cffcf4f449dd6aa7f52db096edf0cc6c3d3850348899171e31af4635fbd6c6e",
+  "F04_bearing_cover": "65223793556b300e9df1f146e9bc516449b5fc906f8bae0a3dedc5c8bc2aa5d7",
+  "left_foot": "48a40c11d88852a24dd92e859c95914724a95d148b1ffcecf33d7c577d72c522",
+  "right_foot": "9f1be8453af2b2af07abebf8040d51b1cb178b4332835c4e76eebb6620bea84d",
+  "body_R": "d8440c4a9da52e30a43eb8cf42161e143e5a97528938e21d0c43ae5b9fde4342",
+  "face": "76d940f0a66f8015485b6acc86a51569fcdbe1375431f7e107aa3312c6b3747e",
+  "lower_bill": "67f8a27bf965cde3a2dde7fac4c324be1711ce4d77eb1ba39ab35a05b2a853d2",
+  "body_L": "3ec7e38c208324532afcd1d1b6e7a603aded73db001f3fd1037509d50ec05f18"
+ },
+ "axes": {
+  "samples": 465,
+  "tested": 225126,
+  "contacts": {
+   "left_hip_yaw/F01_fixed_saddle <> left_knee/REF_SM30BL_case": 4,
+   "left_thigh <> left_shin": 2,
+   "right_hip_yaw/F01_fixed_saddle <> right_knee/REF_SM30BL_case": 4,
+   "right_thigh <> right_shin": 2
+  },
+  "added": {},
+  "examples": {}
+ }
+}

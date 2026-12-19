@@ -1,0 +1,64 @@
+{
+ "variant2/prone.npy": {
+  "file": "variant2/prone.npy",
+  "controls": 116,
+  "max_slew_deg_s": 340.00000000000017,
+  "stable": true,
+  "settled_s": 1.94,
+  "max_error_deg": 0.07635233966111385,
+  "peak_abs_speed": 7.775105220424522,
+  "max_motoring_speed": 7.602527771752102,
+  "peak_ground_N": 232.63751677088393,
+  "peak_head_N": 215.54418703777907,
+  "peak_5ms_head_N": 83.24508913093682,
+  "peak_reaction_Nm": 1.2044175911349384,
+  "reaction_by_axis": {
+   "left_hip_pitch": {
+    "peak_Nm": 0.5381532240473613,
+    "ms": 96,
+    "over_deg": 0.05001635711992784
+   },
+   "neck_pitch": {
+    "peak_Nm": 1.2044175911349384,
+    "ms": 315,
+    "over_deg": 0.07635233966111385
+   },
+   "mouth": {
+    "peak_Nm": 0.0005815774712127977,
+    "ms": 0,
+    "over_deg": 0.005032392822896602
+   },
+   "right_hip_pitch": {
+    "peak_Nm": 0.540399514714866,
+    "ms": 91,
+    "over_deg": 0.06147698724246123
+   }
+  }
+ },
+ "variant2/ff.npy": {
+  "file": "variant2/ff.npy",
+  "controls": 112,
+  "max_slew_deg_s": 340.00000000000017,
+  "stable": true,
+  "settled_s": 2.019,
+  "max_error_deg": 0.125394664104281,
+  "peak_abs_speed": 8.103903670975207,
+  "max_motoring_speed": 7.604336147618283,
+  "peak_ground_N": 219.3372777478523,
+  "peak_head_N": 126.92551971176219,
+  "peak_5ms_head_N": 45.2386795650218,
+  "peak_reaction_Nm": 0.6841134433903374,
+  "reaction_by_axis": {
+   "neck_pitch": {
+    "peak_Nm": 0.6841134433903374,
+    "ms": 373,
+    "over_deg": 0.125394664104281
+   },
+   "mouth": {
+    "peak_Nm": 3.763109260437144e-05,
+    "ms": 0,
+    "over_deg": 0.005030875977613886
+   }
+  }
+ }
+}

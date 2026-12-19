@@ -1,0 +1,742 @@
+[
+  {
+    "name": "head_carrier",
+    "sampled": 32621,
+    "opposite_rays": 9993,
+    "p01_mm": 1.809,
+    "p05_mm": 2.849,
+    "first_layer_section_mm2": 636.13,
+    "inside_08mm": 8,
+    "inside_04mm": 6,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          65.432,
+          85.257,
+          12.373
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "name": "head_pitch_yaw",
+    "sampled": 16911,
+    "opposite_rays": 5431,
+    "p01_mm": 1.495,
+    "p05_mm": 1.617,
+    "first_layer_section_mm2": 58.25,
+    "inside_08mm": 5,
+    "inside_04mm": 0,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          15.113,
+          8.628,
+          17.628
+        ],
+        "count": 5
+      }
+    ]
+  },
+  {
+    "name": "head_yaw_roll",
+    "sampled": 37691,
+    "opposite_rays": 11369,
+    "p01_mm": 1.072,
+    "p05_mm": 1.614,
+    "first_layer_section_mm2": 441.59,
+    "inside_08mm": 94,
+    "inside_04mm": 50,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          113.869,
+          19.771,
+          3.152
+        ],
+        "count": 10
+      },
+      {
+        "print_mm": [
+          109.712,
+          28.193,
+          53.803
+        ],
+        "count": 9
+      },
+      {
+        "print_mm": [
+          109.849,
+          27.911,
+          46.279
+        ],
+        "count": 9
+      }
+    ]
+  },
+  {
+    "name": "left_roll_pitch",
+    "sampled": 17221,
+    "opposite_rays": 6294,
+    "p01_mm": 0.12,
+    "p05_mm": 0.723,
+    "first_layer_section_mm2": 404.95,
+    "inside_08mm": 332,
+    "inside_04mm": 199,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          31.461,
+          24.6,
+          14.31
+        ],
+        "count": 16
+      },
+      {
+        "print_mm": [
+          32.35,
+          23.796,
+          8.913
+        ],
+        "count": 14
+      },
+      {
+        "print_mm": [
+          31.398,
+          23.502,
+          19.084
+        ],
+        "count": 14
+      }
+    ]
+  },
+  {
+    "name": "left_shin",
+    "sampled": 15000,
+    "opposite_rays": 5383,
+    "p01_mm": 1.019,
+    "p05_mm": 2.362,
+    "first_layer_section_mm2": 704.61,
+    "inside_08mm": 46,
+    "inside_04mm": 27,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          1.636,
+          1.947,
+          30.276
+        ],
+        "count": 8
+      },
+      {
+        "print_mm": [
+          10.533,
+          1.621,
+          43.58
+        ],
+        "count": 7
+      },
+      {
+        "print_mm": [
+          35.08,
+          31.418,
+          13.155
+        ],
+        "count": 4
+      }
+    ]
+  },
+  {
+    "name": "left_yaw_roll",
+    "sampled": 44019,
+    "opposite_rays": 17836,
+    "p01_mm": 0.125,
+    "p05_mm": 0.325,
+    "first_layer_section_mm2": 19.88,
+    "inside_08mm": 1388,
+    "inside_04mm": 948,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          76.565,
+          59.418,
+          23.265
+        ],
+        "count": 20
+      },
+      {
+        "print_mm": [
+          80.276,
+          60.512,
+          11.514
+        ],
+        "count": 19
+      },
+      {
+        "print_mm": [
+          80.394,
+          60.859,
+          21.669
+        ],
+        "count": 17
+      }
+    ]
+  },
+  {
+    "name": "neck_front",
+    "sampled": 15000,
+    "opposite_rays": 13308,
+    "p01_mm": 1.873,
+    "p05_mm": 2.0,
+    "first_layer_section_mm2": 328.73,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "neck_rear",
+    "sampled": 15000,
+    "opposite_rays": 13397,
+    "p01_mm": 1.878,
+    "p05_mm": 2.0,
+    "first_layer_section_mm2": 328.73,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "right_roll_pitch",
+    "sampled": 17375,
+    "opposite_rays": 7130,
+    "p01_mm": 0.09,
+    "p05_mm": 0.6,
+    "first_layer_section_mm2": 404.95,
+    "inside_08mm": 425,
+    "inside_04mm": 273,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          34.005,
+          65.655,
+          13.85
+        ],
+        "count": 17
+      },
+      {
+        "print_mm": [
+          34.633,
+          72.173,
+          14.069
+        ],
+        "count": 16
+      },
+      {
+        "print_mm": [
+          40.101,
+          38.394,
+          35.669
+        ],
+        "count": 14
+      }
+    ]
+  },
+  {
+    "name": "right_shin",
+    "sampled": 15000,
+    "opposite_rays": 5432,
+    "p01_mm": 0.933,
+    "p05_mm": 2.128,
+    "first_layer_section_mm2": 704.59,
+    "inside_08mm": 47,
+    "inside_04mm": 11,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          11.188,
+          33.654,
+          43.189
+        ],
+        "count": 14
+      },
+      {
+        "print_mm": [
+          38.954,
+          1.528,
+          4.288
+        ],
+        "count": 6
+      },
+      {
+        "print_mm": [
+          43.062,
+          3.366,
+          10.435
+        ],
+        "count": 3
+      }
+    ]
+  },
+  {
+    "name": "right_yaw_roll",
+    "sampled": 45172,
+    "opposite_rays": 17996,
+    "p01_mm": 0.143,
+    "p05_mm": 0.389,
+    "first_layer_section_mm2": 681.42,
+    "inside_08mm": 1205,
+    "inside_04mm": 907,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          30.408,
+          27.484,
+          22.631
+        ],
+        "count": 20
+      },
+      {
+        "print_mm": [
+          49.548,
+          62.317,
+          19.741
+        ],
+        "count": 17
+      },
+      {
+        "print_mm": [
+          22.713,
+          29.771,
+          15.325
+        ],
+        "count": 16
+      }
+    ]
+  },
+  {
+    "name": "trunk",
+    "sampled": 71149,
+    "opposite_rays": 23780,
+    "p01_mm": 0.177,
+    "p05_mm": 0.522,
+    "first_layer_section_mm2": 1005.13,
+    "inside_08mm": 2121,
+    "inside_04mm": 837,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          12.173,
+          0.279,
+          84.453
+        ],
+        "count": 21
+      },
+      {
+        "print_mm": [
+          19.2,
+          0.002,
+          76.321
+        ],
+        "count": 20
+      },
+      {
+        "print_mm": [
+          17.725,
+          0.001,
+          86.529
+        ],
+        "count": 17
+      }
+    ]
+  },
+  {
+    "name": "F01_fixed_saddle",
+    "sampled": 15000,
+    "opposite_rays": 11803,
+    "p01_mm": 1.902,
+    "p05_mm": 2.0,
+    "first_layer_section_mm2": 868.66,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "F02_moving_fork",
+    "sampled": 15000,
+    "opposite_rays": 13008,
+    "p01_mm": 1.0,
+    "p05_mm": 2.0,
+    "first_layer_section_mm2": 1159.7,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "F03_drive_cheek",
+    "sampled": 15000,
+    "opposite_rays": 10396,
+    "p01_mm": 2.291,
+    "p05_mm": 3.5,
+    "first_layer_section_mm2": 624.97,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "F04_bearing_cover",
+    "sampled": 15000,
+    "opposite_rays": 12009,
+    "p01_mm": 1.7,
+    "p05_mm": 1.7,
+    "first_layer_section_mm2": 183.28,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "body_L",
+    "sampled": 40458,
+    "opposite_rays": 32496,
+    "p01_mm": 0.769,
+    "p05_mm": 1.02,
+    "first_layer_section_mm2": 236.95,
+    "inside_08mm": 481,
+    "inside_04mm": 73,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          67.046,
+          2.68,
+          30.554
+        ],
+        "count": 14
+      },
+      {
+        "print_mm": [
+          38.255,
+          68.933,
+          37.691
+        ],
+        "count": 13
+      },
+      {
+        "print_mm": [
+          83.209,
+          52.707,
+          48.545
+        ],
+        "count": 12
+      }
+    ]
+  },
+  {
+    "name": "body_R",
+    "sampled": 40499,
+    "opposite_rays": 32759,
+    "p01_mm": 0.673,
+    "p05_mm": 0.96,
+    "first_layer_section_mm2": 116.18,
+    "inside_08mm": 660,
+    "inside_04mm": 171,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          67.414,
+          66.826,
+          29.745
+        ],
+        "count": 17
+      },
+      {
+        "print_mm": [
+          37.908,
+          0.13,
+          37.53
+        ],
+        "count": 15
+      },
+      {
+        "print_mm": [
+          59.672,
+          16.86,
+          48.543
+        ],
+        "count": 15
+      }
+    ]
+  },
+  {
+    "name": "camera_blank",
+    "sampled": 15000,
+    "opposite_rays": 11797,
+    "p01_mm": 2.478,
+    "p05_mm": 7.282,
+    "first_layer_section_mm2": 587.18,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "eye_ring",
+    "sampled": 16814,
+    "opposite_rays": 13694,
+    "p01_mm": 1.04,
+    "p05_mm": 2.078,
+    "first_layer_section_mm2": 24.63,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "face",
+    "sampled": 30694,
+    "opposite_rays": 26879,
+    "p01_mm": 1.428,
+    "p05_mm": 1.598,
+    "first_layer_section_mm2": 642.37,
+    "inside_08mm": 5,
+    "inside_04mm": 0,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          26.169,
+          24.091,
+          6.453
+        ],
+        "count": 1
+      },
+      {
+        "print_mm": [
+          27.846,
+          121.484,
+          0.03
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "head_L",
+    "sampled": 106025,
+    "opposite_rays": 92555,
+    "p01_mm": 0.731,
+    "p05_mm": 1.146,
+    "first_layer_section_mm2": 579.25,
+    "inside_08mm": 1281,
+    "inside_04mm": 339,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          67.427,
+          119.341,
+          67.051
+        ],
+        "count": 18
+      },
+      {
+        "print_mm": [
+          20.52,
+          19.111,
+          40.234
+        ],
+        "count": 16
+      },
+      {
+        "print_mm": [
+          59.64,
+          125.372,
+          56.261
+        ],
+        "count": 15
+      }
+    ]
+  },
+  {
+    "name": "head_R",
+    "sampled": 114894,
+    "opposite_rays": 101458,
+    "p01_mm": 0.568,
+    "p05_mm": 1.086,
+    "first_layer_section_mm2": 801.27,
+    "inside_08mm": 2228,
+    "inside_04mm": 575,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          114.268,
+          61.137,
+          65.976
+        ],
+        "count": 19
+      },
+      {
+        "print_mm": [
+          118.763,
+          67.71,
+          67.05
+        ],
+        "count": 19
+      },
+      {
+        "print_mm": [
+          54.901,
+          112.743,
+          22.424
+        ],
+        "count": 16
+      }
+    ]
+  },
+  {
+    "name": "lamp_blank",
+    "sampled": 15000,
+    "opposite_rays": 333,
+    "p01_mm": 2.254,
+    "p05_mm": 2.276,
+    "first_layer_section_mm2": 7.84,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "left_foot",
+    "sampled": 44776,
+    "opposite_rays": 38315,
+    "p01_mm": 0.572,
+    "p05_mm": 1.494,
+    "first_layer_section_mm2": 4099.3,
+    "inside_08mm": 451,
+    "inside_04mm": 325,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          76.047,
+          12.982,
+          19.858
+        ],
+        "count": 20
+      },
+      {
+        "print_mm": [
+          47.504,
+          62.414,
+          38.362
+        ],
+        "count": 18
+      },
+      {
+        "print_mm": [
+          17.811,
+          62.931,
+          38.071
+        ],
+        "count": 16
+      }
+    ]
+  },
+  {
+    "name": "lower_bill",
+    "sampled": 70826,
+    "opposite_rays": 62113,
+    "p01_mm": 0.949,
+    "p05_mm": 1.278,
+    "first_layer_section_mm2": 1653.94,
+    "inside_08mm": 458,
+    "inside_04mm": 118,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          98.382,
+          140.544,
+          12.729
+        ],
+        "count": 16
+      },
+      {
+        "print_mm": [
+          85.955,
+          118.261,
+          13.857
+        ],
+        "count": 13
+      },
+      {
+        "print_mm": [
+          96.481,
+          6.594,
+          11.851
+        ],
+        "count": 10
+      }
+    ]
+  },
+  {
+    "name": "right_foot",
+    "sampled": 44778,
+    "opposite_rays": 38253,
+    "p01_mm": 0.643,
+    "p05_mm": 1.494,
+    "first_layer_section_mm2": 4099.21,
+    "inside_08mm": 450,
+    "inside_04mm": 323,
+    "suspected_thin_regions": [
+      {
+        "print_mm": [
+          76.355,
+          50.715,
+          19.858
+        ],
+        "count": 16
+      },
+      {
+        "print_mm": [
+          76.363,
+          38.329,
+          19.648
+        ],
+        "count": 15
+      },
+      {
+        "print_mm": [
+          75.819,
+          17.232,
+          19.648
+        ],
+        "count": 15
+      }
+    ]
+  },
+  {
+    "name": "left_thigh",
+    "sampled": 23092,
+    "opposite_rays": 20238,
+    "p01_mm": 2.0,
+    "p05_mm": 2.893,
+    "first_layer_section_mm2": 3870.34,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "right_thigh",
+    "sampled": 23092,
+    "opposite_rays": 20220,
+    "p01_mm": 2.0,
+    "p05_mm": 2.931,
+    "first_layer_section_mm2": 3870.34,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  },
+  {
+    "name": "rear_tray",
+    "sampled": 34278,
+    "opposite_rays": 33515,
+    "p01_mm": 2.6,
+    "p05_mm": 2.6,
+    "first_layer_section_mm2": 3619.5,
+    "inside_08mm": 0,
+    "inside_04mm": 0,
+    "suspected_thin_regions": []
+  }
+]

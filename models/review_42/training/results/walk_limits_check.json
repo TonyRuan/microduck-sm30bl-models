@@ -1,0 +1,79 @@
+{
+  "limits_deg": {
+    "left_hip_yaw": [
+      -6,
+      6
+    ],
+    "left_hip_roll": [
+      -11,
+      9
+    ],
+    "left_hip_pitch": [
+      -3,
+      14
+    ],
+    "left_knee": [
+      -9,
+      12
+    ],
+    "left_ankle": [
+      4,
+      25
+    ],
+    "neck_pitch": [
+      -5,
+      6
+    ],
+    "head_pitch": [
+      -5,
+      5
+    ],
+    "head_yaw": [
+      -3,
+      3
+    ],
+    "head_roll": [
+      -3,
+      3
+    ],
+    "mouth": [
+      -0.15,
+      2
+    ],
+    "right_hip_yaw": [
+      -6,
+      8
+    ],
+    "right_hip_roll": [
+      -10,
+      11
+    ],
+    "right_hip_pitch": [
+      -15,
+      3
+    ],
+    "right_knee": [
+      -13,
+      9
+    ],
+    "right_ankle": [
+      -25,
+      -4
+    ]
+  },
+  "seed": 714,
+  "sample": {
+    "interior": {
+      "tested": 512,
+      "samples_with_overlap": 0,
+      "pairs": {},
+      "first": null
+    },
+    "corners": {
+      "tested": 512,
+      "samples_with_overlap": 0,
+      "pairs": {},
+      "first": null
+    }
+  }
+}

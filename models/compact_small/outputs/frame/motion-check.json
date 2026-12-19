@@ -1,0 +1,595 @@
+{
+  "parts": 242,
+  "neutral_positive_volumes_mm3": {},
+  "isolated": {
+    "left_hip_yaw": {
+      "-1": {
+        "last_clear_test_deg": -22,
+        "first_overlap": {
+          "deg": -23,
+          "pairs": [
+            [
+              "left_hip_roll/F01_fixed_saddle",
+              "trunk"
+            ],
+            [
+              "left_hip_roll/rear_plugs",
+              "trunk"
+            ],
+            [
+              "left_knee/F03_drive_cheek",
+              "rear_tray"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 25
+      },
+      "1": {
+        "last_clear_test_deg": 20,
+        "first_overlap": {
+          "deg": 21,
+          "pairs": [
+            [
+              "left_hip_yaw/F02_moving_fork",
+              "skin/body_L"
+            ],
+            [
+              "left_hip_roll/F01_fixed_saddle",
+              "trunk"
+            ],
+            [
+              "left_hip_roll/F03_drive_cheek",
+              "trunk"
+            ],
+            [
+              "left_hip_roll/REF_SM30BL_horn",
+              "trunk"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 30
+      }
+    },
+    "left_hip_roll": {
+      "-1": {
+        "last_clear_test_deg": -14,
+        "first_overlap": {
+          "deg": -15,
+          "pairs": [
+            [
+              "left_hip_roll/F01_fixed_saddle",
+              "left_roll_pitch"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 22
+      },
+      "1": {
+        "last_clear_test_deg": 22,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 86,
+        "target_range_deg": 22
+      }
+    },
+    "left_hip_pitch": {
+      "-1": {
+        "last_clear_test_deg": -54,
+        "first_overlap": {
+          "deg": -55,
+          "pairs": [
+            [
+              "left_hip_pitch/F02_moving_fork",
+              "left_thigh"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      },
+      "1": {
+        "last_clear_test_deg": 86,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 86,
+        "target_range_deg": 86
+      }
+    },
+    "left_knee": {
+      "-1": {
+        "last_clear_test_deg": -86,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 86,
+        "target_range_deg": 86
+      },
+      "1": {
+        "last_clear_test_deg": 50,
+        "first_overlap": {
+          "deg": 51,
+          "pairs": [
+            [
+              "left_shin",
+              "left_thigh"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      }
+    },
+    "left_ankle": {
+      "-1": {
+        "last_clear_test_deg": -55,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      },
+      "1": {
+        "last_clear_test_deg": 76,
+        "first_overlap": {
+          "deg": 77,
+          "pairs": [
+            [
+              "left_ankle/F01_fixed_saddle",
+              "skin/left_foot"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 86,
+        "target_range_deg": 86
+      }
+    },
+    "neck_pitch": {
+      "-1": {
+        "last_clear_test_deg": -55,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      },
+      "1": {
+        "last_clear_test_deg": 17,
+        "first_overlap": {
+          "deg": 18,
+          "pairs": [
+            [
+              "neck_pitch/F01_fixed_saddle",
+              "skin/body_R"
+            ],
+            [
+              "neck_pitch/rear_plugs",
+              "skin/body_R"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      }
+    },
+    "head_pitch": {
+      "-1": {
+        "last_clear_test_deg": -55,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      },
+      "1": {
+        "last_clear_test_deg": 55,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      }
+    },
+    "head_yaw": {
+      "-1": {
+        "last_clear_test_deg": -10,
+        "first_overlap": {
+          "deg": -11,
+          "pairs": [
+            [
+              "head_roll/F03_drive_cheek",
+              "head_pitch_yaw"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 86,
+        "target_range_deg": 86
+      },
+      "1": {
+        "last_clear_test_deg": 8,
+        "first_overlap": {
+          "deg": 9,
+          "pairs": [
+            [
+              "mouth/REF_SM30BL_case",
+              "head_pitch_yaw"
+            ],
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ],
+            [
+              "head_pitch_yaw",
+              "head_yaw_roll"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      }
+    },
+    "head_roll": {
+      "-1": {
+        "last_clear_test_deg": -8,
+        "first_overlap": {
+          "deg": -9,
+          "pairs": [
+            [
+              "head_roll/F02_moving_fork",
+              "head_carrier"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 25
+      },
+      "1": {
+        "last_clear_test_deg": 11,
+        "first_overlap": {
+          "deg": 12,
+          "pairs": [
+            [
+              "mouth/F03_drive_cheek",
+              "head_pitch_yaw"
+            ],
+            [
+              "mouth/REF_SM30BL_case",
+              "head_yaw_roll"
+            ],
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 25
+      }
+    },
+    "mouth": {
+      "-1": {
+        "last_clear_test_deg": 0,
+        "first_overlap": {
+          "deg": -1,
+          "pairs": [
+            [
+              "skin/head_R",
+              "skin/lower_bill"
+            ],
+            [
+              "skin/head_L",
+              "skin/lower_bill"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 5
+      },
+      "1": {
+        "last_clear_test_deg": 30,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 30
+      }
+    },
+    "right_hip_yaw": {
+      "-1": {
+        "last_clear_test_deg": -20,
+        "first_overlap": {
+          "deg": -21,
+          "pairs": [
+            [
+              "right_hip_yaw/F02_moving_fork",
+              "skin/body_R"
+            ],
+            [
+              "right_hip_roll/F01_fixed_saddle",
+              "trunk"
+            ],
+            [
+              "right_hip_roll/F03_drive_cheek",
+              "trunk"
+            ],
+            [
+              "right_hip_roll/REF_SM30BL_horn",
+              "trunk"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 30
+      },
+      "1": {
+        "last_clear_test_deg": 22,
+        "first_overlap": {
+          "deg": 23,
+          "pairs": [
+            [
+              "right_hip_roll/F01_fixed_saddle",
+              "trunk"
+            ],
+            [
+              "right_hip_roll/rear_plugs",
+              "trunk"
+            ],
+            [
+              "right_knee/F03_drive_cheek",
+              "rear_tray"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 25
+      }
+    },
+    "right_hip_roll": {
+      "-1": {
+        "last_clear_test_deg": -13,
+        "first_overlap": {
+          "deg": -14,
+          "pairs": [
+            [
+              "right_roll_pitch",
+              "skin/body_R"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 86,
+        "target_range_deg": 22
+      },
+      "1": {
+        "last_clear_test_deg": 11,
+        "first_overlap": {
+          "deg": 12,
+          "pairs": [
+            [
+              "right_hip_roll/F01_fixed_saddle",
+              "right_roll_pitch"
+            ],
+            [
+              "right_hip_roll/F02_moving_fork",
+              "right_yaw_roll"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 22
+      }
+    },
+    "right_hip_pitch": {
+      "-1": {
+        "last_clear_test_deg": -86,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 86,
+        "target_range_deg": 86
+      },
+      "1": {
+        "last_clear_test_deg": 54,
+        "first_overlap": {
+          "deg": 55,
+          "pairs": [
+            [
+              "right_hip_pitch/F02_moving_fork",
+              "right_thigh"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      }
+    },
+    "right_knee": {
+      "-1": {
+        "last_clear_test_deg": -50,
+        "first_overlap": {
+          "deg": -51,
+          "pairs": [
+            [
+              "right_shin",
+              "right_thigh"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      },
+      "1": {
+        "last_clear_test_deg": 86,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 86,
+        "target_range_deg": 86
+      }
+    },
+    "right_ankle": {
+      "-1": {
+        "last_clear_test_deg": -76,
+        "first_overlap": {
+          "deg": -77,
+          "pairs": [
+            [
+              "right_ankle/F01_fixed_saddle",
+              "skin/right_foot"
+            ]
+          ]
+        },
+        "module_and_active_pads_cap_deg": 86,
+        "target_range_deg": 86
+      },
+      "1": {
+        "last_clear_test_deg": 55,
+        "first_overlap": null,
+        "module_and_active_pads_cap_deg": 55,
+        "target_range_deg": 55
+      }
+    }
+  },
+  "combined": {
+    "2": {
+      "tested": 100,
+      "count": 0,
+      "first_hits": []
+    },
+    "4": {
+      "tested": 100,
+      "count": 0,
+      "first_hits": []
+    },
+    "8": {
+      "tested": 100,
+      "count": 14,
+      "first_hits": [
+        {
+          "id": 29,
+          "pairs": [
+            [
+              "mouth/REF_SM30BL_case",
+              "head_pitch_yaw"
+            ],
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ]
+          ]
+        },
+        {
+          "id": 30,
+          "pairs": [
+            [
+              "mouth/REF_SM30BL_case",
+              "head_pitch_yaw"
+            ],
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ]
+          ]
+        },
+        {
+          "id": 36,
+          "pairs": [
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ]
+          ]
+        },
+        {
+          "id": 38,
+          "pairs": [
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ]
+          ]
+        },
+        {
+          "id": 42,
+          "pairs": [
+            [
+              "mouth/REF_SM30BL_case",
+              "head_pitch_yaw"
+            ],
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ]
+          ]
+        }
+      ]
+    },
+    "12": {
+      "tested": 100,
+      "count": 33,
+      "first_hits": [
+        {
+          "id": 0,
+          "pairs": [
+            [
+              "mouth/F03_drive_cheek",
+              "head_pitch_yaw"
+            ],
+            [
+              "mouth/REF_SM30BL_case",
+              "head_pitch_yaw"
+            ],
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ],
+            [
+              "head_pitch_yaw",
+              "head_yaw_roll"
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "pairs": [
+            [
+              "head_roll/F02_moving_fork",
+              "head_carrier"
+            ],
+            [
+              "head_yaw_roll",
+              "head_carrier"
+            ]
+          ]
+        },
+        {
+          "id": 5,
+          "pairs": [
+            [
+              "head_roll/F02_moving_fork",
+              "head_carrier"
+            ]
+          ]
+        },
+        {
+          "id": 9,
+          "pairs": [
+            [
+              "mouth/F03_drive_cheek",
+              "head_pitch_yaw"
+            ],
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ]
+          ]
+        },
+        {
+          "id": 10,
+          "pairs": [
+            [
+              "head_yaw/F03_drive_cheek",
+              "skin/head_L"
+            ],
+            [
+              "mouth/REF_SM30BL_horn",
+              "head_pitch_yaw"
+            ],
+            [
+              "head_pitch_yaw",
+              "head_yaw_roll"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "combined_sampling": "Uniform independent signed coordinates +/- amplitude, clipped to upstream limits; lower bill allowed 0..amplitude because donor bill closes at 0 degrees. Seed 3287.",
+  "step_degrees": 1,
+  "poses": 1626,
+  "max_scanned_degrees": 90,
+  "method": "FCL triangles, neutral positive-volume (>0.008 mm3) boolean. Cross-module and free accessory checks only; each internal joint separately swept. No dynamic load, floor or cable loops in this check."
+}

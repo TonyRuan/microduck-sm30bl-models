@@ -1,0 +1,115 @@
+{
+  "selected": "guarded",
+  "screening": {
+    "open": {
+      "new_windows": 10,
+      "cut_mm3": 7616.614186048944,
+      "minimum_single_load_relative_stiffness": 0.9708155719281841,
+      "minimum_vertical_relative_stiffness": 0.995177616716917,
+      "normal_pack_ray_count": 7440,
+      "normal_clear_ray_count": 1547,
+      "projected_unshielded_area_mm2": 262.50303038884016,
+      "per_side": {
+        "L": {
+          "sha256": "98ec7e52bd1c1f21340352ba7931d30c5fc2b71f4266a88cf85dd98450e551ee",
+          "old_mm3": 27779.08493099088,
+          "new_mm3": 24003.385809478496,
+          "removed_pct": 13.591877237468475,
+          "bounds": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              127.330322265625,
+              69.50907897949219,
+              52.150428771972656
+            ]
+          ],
+          "watertight": true,
+          "volumes": 1,
+          "genus_change": 5,
+          "added_mm3": 0.0011384986693902925
+        },
+        "R": {
+          "sha256": "cbc027eac5525e88b70f3f211a57eec4a318c2c5d3945e949abf533dd7079f25",
+          "old_mm3": 27393.4612505986,
+          "new_mm3": 23552.54618606204,
+          "removed_pct": 14.021284237867626,
+          "bounds": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              115.47581481933594,
+              69.49038696289062,
+              52.14348602294922
+            ]
+          ],
+          "watertight": true,
+          "volumes": 1,
+          "genus_change": 5,
+          "added_mm3": 0.0005083635020925967
+        }
+      }
+    },
+    "guarded": {
+      "new_windows": 10,
+      "cut_mm3": 6003.203185683673,
+      "minimum_single_load_relative_stiffness": 0.9727304565508107,
+      "minimum_vertical_relative_stiffness": 0.9983835565119401,
+      "normal_pack_ray_count": 4780,
+      "normal_clear_ray_count": 0,
+      "projected_unshielded_area_mm2": 0.0,
+      "per_side": {
+        "L": {
+          "sha256": "0242de82d36907d6df6090a38af4a3baa5c1acd135cbc140178bff204174bb3b",
+          "old_mm3": 27779.08493099088,
+          "new_mm3": 24819.10242492598,
+          "removed_pct": 10.655435603505747,
+          "bounds": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              127.330322265625,
+              69.50907897949219,
+              52.150428771972656
+            ]
+          ],
+          "watertight": true,
+          "volumes": 1,
+          "genus_change": 5,
+          "added_mm3": 0.001207732842703812
+        },
+        "R": {
+          "sha256": "7561cca0f07636cab64f4d7658815d7ebdb2c02df277c17967756bcd348be41c",
+          "old_mm3": 27393.4612505986,
+          "new_mm3": 24350.24057097983,
+          "removed_pct": 11.109295943944542,
+          "bounds": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              115.47581481933594,
+              69.49038696289062,
+              52.14348602294922
+            ]
+          ],
+          "watertight": true,
+          "volumes": 1,
+          "genus_change": 5,
+          "added_mm3": 0.0007080580573985482
+        }
+      }
+    }
+  }
+}

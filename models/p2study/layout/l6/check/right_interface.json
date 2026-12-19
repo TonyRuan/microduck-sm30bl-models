@@ -1,0 +1,152 @@
+{
+  "fixed_side_samples": [
+    {
+      "name": "knee/F02_moving_fork",
+      "min_gap": 63.0217306437388,
+      "at_deg": -16.0
+    },
+    {
+      "name": "knee/F03_drive_cheek",
+      "min_gap": 63.61337474468575,
+      "at_deg": -16.0
+    },
+    {
+      "name": "knee/REF_5x3p2x8_sleeve",
+      "min_gap": 88.28802373385568,
+      "at_deg": -16.0
+    },
+    {
+      "name": "knee/REF_SM30BL_shaft",
+      "min_gap": 86.74816565606626,
+      "at_deg": -16.0
+    },
+    {
+      "name": "knee/REF_SM30BL_horn",
+      "min_gap": 77.88467334377602,
+      "at_deg": -16.0
+    },
+    {
+      "name": "knee/moving_hardware",
+      "min_gap": 66.16229063231529,
+      "at_deg": -16.0
+    },
+    {
+      "name": "knee/moving_port_heads",
+      "min_gap": 59.21514875400404,
+      "at_deg": -16.0
+    },
+    {
+      "name": "ankle/F01_fixed_saddle",
+      "min_gap": 4.114457769707801,
+      "at_deg": -16.0
+    },
+    {
+      "name": "ankle/F04_bearing_cover",
+      "min_gap": 16.700003122123988,
+      "at_deg": -7.75
+    },
+    {
+      "name": "ankle/REF_MR105ZZ",
+      "min_gap": 19.000003134735685,
+      "at_deg": -11.75
+    },
+    {
+      "name": "ankle/REF_SM30BL_case",
+      "min_gap": 4.902180773598314,
+      "at_deg": -16.0
+    },
+    {
+      "name": "ankle/fixed_hardware",
+      "min_gap": 5.9183631657895255,
+      "at_deg": -16.0
+    },
+    {
+      "name": "ankle/rear_plugs",
+      "min_gap": 30.420210979679197,
+      "at_deg": -16.0
+    },
+    {
+      "name": "ankle/fixed_negative_port_heads",
+      "min_gap": 20.852419468077393,
+      "at_deg": 10.0
+    },
+    {
+      "name": "shin",
+      "min_gap": 20.449257947929468,
+      "at_deg": 10.0
+    },
+    {
+      "name": "knee/moving_port_shanks",
+      "min_gap": 61.16027935334644,
+      "at_deg": -16.0
+    },
+    {
+      "name": "ankle/fixed_negative_port_shanks",
+      "min_gap": 22.468113090255805,
+      "at_deg": 10.0
+    }
+  ],
+  "moving_mates": [
+    {
+      "name": "ankle/F02_moving_fork",
+      "overlap_mm3": 0.0,
+      "gap_mm": 3.1627197287775743e-06,
+      "submeshes": 1
+    },
+    {
+      "name": "ankle/F03_drive_cheek",
+      "overlap_mm3": 0.0,
+      "gap_mm": 7.395994567871775,
+      "submeshes": 1
+    },
+    {
+      "name": "ankle/REF_5x3p2x8_sleeve",
+      "overlap_mm3": 0.0,
+      "gap_mm": 21.50773555407715,
+      "submeshes": 1
+    },
+    {
+      "name": "ankle/REF_SM30BL_shaft",
+      "overlap_mm3": 0.0,
+      "gap_mm": 21.269676843834993,
+      "submeshes": 1
+    },
+    {
+      "name": "ankle/REF_SM30BL_horn",
+      "overlap_mm3": 0.0,
+      "gap_mm": 13.468827403666165,
+      "submeshes": 1
+    },
+    {
+      "name": "ankle/moving_hardware",
+      "overlap_mm3": 0.0,
+      "gap_mm": 2.0000045095671766,
+      "submeshes": 9
+    },
+    {
+      "name": "ankle/moving_port_heads",
+      "overlap_mm3": 0.0,
+      "gap_mm": 2.6418261498406537e-06,
+      "submeshes": 4
+    },
+    {
+      "name": "ankle/moving_port_shanks",
+      "overlap_mm3": 0.0,
+      "gap_mm": 0.1997551168298338,
+      "submeshes": 4
+    }
+  ],
+  "range_deg": [
+    -16,
+    10
+  ],
+  "step_deg": 0.25,
+  "descent_intersections": [],
+  "tool_radius_mm": 3.05,
+  "foot_bottom_seat_depth_mm": 3.5,
+  "base_planar": 2.3500000000000014,
+  "intended_contacts": [
+    "ankle/F02_moving_fork",
+    "ankle/moving_port_heads"
+  ]
+}

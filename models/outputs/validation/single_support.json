@@ -1,0 +1,691 @@
+[
+  {
+    "domain": "coupled",
+    "bounds_deg": {
+      "left_hip_yaw": [
+        -2,
+        2
+      ],
+      "left_hip_roll": [
+        -2,
+        2
+      ],
+      "left_hip_pitch": [
+        -10,
+        10
+      ],
+      "left_knee": [
+        -10,
+        10
+      ],
+      "left_ankle": [
+        -10,
+        10
+      ],
+      "right_hip_yaw": [
+        -2,
+        2
+      ],
+      "right_hip_roll": [
+        -2,
+        2
+      ],
+      "right_hip_pitch": [
+        -10,
+        10
+      ],
+      "right_knee": [
+        -10,
+        10
+      ],
+      "right_ankle": [
+        -10,
+        10
+      ],
+      "neck_pitch": [
+        -10,
+        10
+      ],
+      "head_pitch": [
+        -10,
+        10
+      ],
+      "head_yaw": [
+        -10,
+        10
+      ],
+      "head_roll": [
+        -10,
+        10
+      ],
+      "mouth": [
+        -5.0,
+        10
+      ]
+    },
+    "pose_deg": {
+      "left_hip_yaw": 1.9997787168932821,
+      "left_hip_roll": 1.9966757178637682,
+      "left_hip_pitch": 9.954438991855723,
+      "left_knee": -9.046737361957602,
+      "left_ankle": -0.8453150147357424,
+      "right_hip_yaw": -1.9917518391215334,
+      "right_hip_roll": 1.9980649491836413,
+      "right_hip_pitch": 9.871141193912774,
+      "right_knee": -9.850238305907355,
+      "right_ankle": 8.549752926939876,
+      "neck_pitch": -9.955949608504413,
+      "head_pitch": 5.183484589331016,
+      "head_yaw": 9.981262496921126,
+      "head_roll": 9.974786240231374,
+      "mouth": 0.4701628081049729
+    },
+    "A2": {
+      "mass_kg": 3.43152,
+      "com_mm": [
+        -26.9071,
+        7.4388,
+        317.5521
+      ],
+      "sole_margin_mm": -19.2951,
+      "swing_min_z_mm": 13.3476,
+      "joint_Nm": {
+        "left_hip_yaw": 0.46953,
+        "left_hip_roll": 1.6771,
+        "left_hip_pitch": -0.58701,
+        "left_knee": 0.95216,
+        "left_ankle": -0.91214,
+        "right_hip_yaw": 0.05592,
+        "right_hip_roll": -0.01835,
+        "right_hip_pitch": 0.28967,
+        "right_knee": -0.13351,
+        "right_ankle": 0.02269,
+        "neck_pitch": 0.30812,
+        "head_pitch": -0.41025,
+        "head_yaw": -0.00772,
+        "head_roll": -0.04729,
+        "mouth": -0.01042
+      },
+      "max_rated_fraction": 1.7102
+    },
+    "A1_limited": {
+      "mass_kg": 3.34152,
+      "com_mm": [
+        -27.122,
+        7.4588,
+        317.7472
+      ],
+      "sole_margin_mm": -19.2755,
+      "swing_min_z_mm": 13.3476,
+      "joint_Nm": {
+        "left_hip_yaw": 0.45714,
+        "left_hip_roll": 1.63245,
+        "left_hip_pitch": -0.57872,
+        "left_knee": 0.9344,
+        "left_ankle": -0.89543,
+        "right_hip_yaw": 0.05432,
+        "right_hip_roll": -0.0178,
+        "right_hip_pitch": 0.28248,
+        "right_knee": -0.13078,
+        "right_ankle": 0.02269,
+        "neck_pitch": 0.30047,
+        "head_pitch": -0.39983,
+        "head_yaw": -0.00759,
+        "head_roll": -0.04651,
+        "mouth": -0.01042
+      },
+      "max_rated_fraction": 2.0808
+    },
+    "inter_module_pairs": null,
+    "all_parts_min_z_mm": null,
+    "feasible": {
+      "A1_limited": false,
+      "A2": false
+    },
+    "path_interpolation_geometry_only": []
+  },
+  {
+    "domain": "individual",
+    "bounds_deg": {
+      "left_hip_yaw": [
+        -10,
+        10
+      ],
+      "left_hip_roll": [
+        -10,
+        10
+      ],
+      "left_hip_pitch": [
+        -10,
+        10
+      ],
+      "left_knee": [
+        -10,
+        10
+      ],
+      "left_ankle": [
+        -10,
+        10
+      ],
+      "right_hip_yaw": [
+        -10,
+        10
+      ],
+      "right_hip_roll": [
+        -10,
+        10
+      ],
+      "right_hip_pitch": [
+        -10,
+        10
+      ],
+      "right_knee": [
+        -10,
+        10
+      ],
+      "right_ankle": [
+        -10,
+        10
+      ],
+      "neck_pitch": [
+        -10,
+        10
+      ],
+      "head_pitch": [
+        -10,
+        10
+      ],
+      "head_yaw": [
+        -10,
+        10
+      ],
+      "head_roll": [
+        -10,
+        10
+      ],
+      "mouth": [
+        -5.0,
+        10
+      ]
+    },
+    "pose_deg": {
+      "left_hip_yaw": 10.0,
+      "left_hip_roll": 10.0,
+      "left_hip_pitch": 10.0,
+      "left_knee": -8.539366031968486,
+      "left_ankle": -0.1294837560287848,
+      "right_hip_yaw": -10.0,
+      "right_hip_roll": 10.0,
+      "right_hip_pitch": 10.0,
+      "right_knee": -9.999999999999996,
+      "right_ankle": 10.0,
+      "neck_pitch": -10.0,
+      "head_pitch": 8.963303964839684,
+      "head_yaw": 10.0,
+      "head_roll": 10.0,
+      "mouth": 1.6558291717453986
+    },
+    "A2": {
+      "mass_kg": 3.43152,
+      "com_mm": [
+        -24.6464,
+        33.2641,
+        321.6607
+      ],
+      "sole_margin_mm": 6.5325,
+      "swing_min_z_mm": 19.6663,
+      "joint_Nm": {
+        "left_hip_yaw": -0.14255,
+        "left_hip_roll": 0.85005,
+        "left_hip_pitch": -0.46783,
+        "left_knee": 0.84219,
+        "left_ankle": -0.83606,
+        "right_hip_yaw": 0.25428,
+        "right_hip_roll": -0.0946,
+        "right_hip_pitch": 0.25816,
+        "right_knee": -0.12292,
+        "right_ankle": 0.02208,
+        "neck_pitch": 0.37345,
+        "head_pitch": -0.45713,
+        "head_yaw": -0.01978,
+        "head_roll": -0.08138,
+        "mouth": -0.01012
+      },
+      "max_rated_fraction": 0.8668
+    },
+    "A1_limited": {
+      "mass_kg": 3.34152,
+      "com_mm": [
+        -24.8513,
+        33.2877,
+        321.8544
+      ],
+      "sole_margin_mm": 6.5559,
+      "swing_min_z_mm": 19.6663,
+      "joint_Nm": {
+        "left_hip_yaw": -0.13844,
+        "left_hip_roll": 0.82699,
+        "left_hip_pitch": -0.46234,
+        "left_knee": 0.82699,
+        "left_ankle": -0.82102,
+        "right_hip_yaw": 0.24694,
+        "right_hip_roll": -0.09191,
+        "right_hip_pitch": 0.25182,
+        "right_knee": -0.12043,
+        "right_ankle": 0.02208,
+        "neck_pitch": 0.36432,
+        "head_pitch": -0.44573,
+        "head_yaw": -0.01938,
+        "head_roll": -0.08003,
+        "mouth": -0.01012
+      },
+      "max_rated_fraction": 1.0541
+    },
+    "inter_module_pairs": [],
+    "all_parts_min_z_mm": -0.0,
+    "feasible": {
+      "A1_limited": false,
+      "A2": true
+    },
+    "path_interpolation_geometry_only": [
+      {
+        "fraction": 0.0,
+        "pairs": [],
+        "com_support_margin_mm": -27.3024,
+        "swing_min_z_mm": 0.0
+      },
+      {
+        "fraction": 0.05,
+        "pairs": [],
+        "com_support_margin_mm": -25.7375,
+        "swing_min_z_mm": -0.4673
+      },
+      {
+        "fraction": 0.1,
+        "pairs": [],
+        "com_support_margin_mm": -24.1525,
+        "swing_min_z_mm": -0.7087
+      },
+      {
+        "fraction": 0.15000000000000002,
+        "pairs": [],
+        "com_support_margin_mm": -22.5484,
+        "swing_min_z_mm": -0.7314
+      },
+      {
+        "fraction": 0.2,
+        "pairs": [],
+        "com_support_margin_mm": -20.9284,
+        "swing_min_z_mm": -0.5427
+      },
+      {
+        "fraction": 0.25,
+        "pairs": [],
+        "com_support_margin_mm": -19.2916,
+        "swing_min_z_mm": -0.1505
+      },
+      {
+        "fraction": 0.30000000000000004,
+        "pairs": [],
+        "com_support_margin_mm": -17.639,
+        "swing_min_z_mm": 0.4368
+      },
+      {
+        "fraction": 0.35000000000000003,
+        "pairs": [],
+        "com_support_margin_mm": -15.9717,
+        "swing_min_z_mm": 1.0991
+      },
+      {
+        "fraction": 0.4,
+        "pairs": [],
+        "com_support_margin_mm": -14.2909,
+        "swing_min_z_mm": 1.6966
+      },
+      {
+        "fraction": 0.45,
+        "pairs": [],
+        "com_support_margin_mm": -12.5975,
+        "swing_min_z_mm": 2.4653
+      },
+      {
+        "fraction": 0.5,
+        "pairs": [],
+        "com_support_margin_mm": -10.8927,
+        "swing_min_z_mm": 3.3971
+      },
+      {
+        "fraction": 0.55,
+        "pairs": [],
+        "com_support_margin_mm": -9.1777,
+        "swing_min_z_mm": 4.4833
+      },
+      {
+        "fraction": 0.6000000000000001,
+        "pairs": [],
+        "com_support_margin_mm": -7.4535,
+        "swing_min_z_mm": 5.7148
+      },
+      {
+        "fraction": 0.65,
+        "pairs": [],
+        "com_support_margin_mm": -5.7214,
+        "swing_min_z_mm": 7.0822
+      },
+      {
+        "fraction": 0.7000000000000001,
+        "pairs": [],
+        "com_support_margin_mm": -3.9824,
+        "swing_min_z_mm": 8.5763
+      },
+      {
+        "fraction": 0.75,
+        "pairs": [],
+        "com_support_margin_mm": -2.2376,
+        "swing_min_z_mm": 10.1875
+      },
+      {
+        "fraction": 0.8,
+        "pairs": [],
+        "com_support_margin_mm": -0.4883,
+        "swing_min_z_mm": 11.9064
+      },
+      {
+        "fraction": 0.8500000000000001,
+        "pairs": [],
+        "com_support_margin_mm": 1.2645,
+        "swing_min_z_mm": 13.7235
+      },
+      {
+        "fraction": 0.9,
+        "pairs": [],
+        "com_support_margin_mm": 3.0197,
+        "swing_min_z_mm": 15.6289
+      },
+      {
+        "fraction": 0.9500000000000001,
+        "pairs": [],
+        "com_support_margin_mm": 4.776,
+        "swing_min_z_mm": 17.6128
+      },
+      {
+        "fraction": 1.0,
+        "pairs": [],
+        "com_support_margin_mm": 6.5325,
+        "swing_min_z_mm": 19.6663
+      }
+    ]
+  },
+  {
+    "domain": "extended",
+    "bounds_deg": {
+      "left_hip_yaw": [
+        -10,
+        10
+      ],
+      "left_hip_roll": [
+        -10,
+        16
+      ],
+      "left_hip_pitch": [
+        -15,
+        15
+      ],
+      "left_knee": [
+        -15,
+        15
+      ],
+      "left_ankle": [
+        -15,
+        15
+      ],
+      "right_hip_yaw": [
+        -10,
+        10
+      ],
+      "right_hip_roll": [
+        -10,
+        10
+      ],
+      "right_hip_pitch": [
+        -15,
+        15
+      ],
+      "right_knee": [
+        -15,
+        15
+      ],
+      "right_ankle": [
+        -15,
+        15
+      ],
+      "neck_pitch": [
+        -15,
+        15
+      ],
+      "head_pitch": [
+        -15,
+        15
+      ],
+      "head_yaw": [
+        -10,
+        10
+      ],
+      "head_roll": [
+        -10,
+        10
+      ],
+      "mouth": [
+        -5.0,
+        10
+      ]
+    },
+    "pose_deg": {
+      "left_hip_yaw": 10.0,
+      "left_hip_roll": 16.0,
+      "left_hip_pitch": 15.0,
+      "left_knee": -6.536722774155353,
+      "left_ankle": -3.942326396919188,
+      "right_hip_yaw": -10.0,
+      "right_hip_roll": 10.0,
+      "right_hip_pitch": 15.0,
+      "right_knee": -15.0,
+      "right_ankle": 15.0,
+      "neck_pitch": -15.0,
+      "head_pitch": -12.953786375931497,
+      "head_yaw": 10.0,
+      "head_roll": 10.0,
+      "mouth": -5.0
+    },
+    "A2": {
+      "mass_kg": 3.43152,
+      "com_mm": [
+        -13.3242,
+        39.598,
+        329.2237
+      ],
+      "sole_margin_mm": 12.878,
+      "swing_min_z_mm": 38.624,
+      "joint_Nm": {
+        "left_hip_yaw": -0.44775,
+        "left_hip_roll": 0.65082,
+        "left_hip_pitch": -0.52569,
+        "left_knee": 0.64156,
+        "left_ankle": -0.45505,
+        "right_hip_yaw": 0.33671,
+        "right_hip_roll": -0.18079,
+        "right_hip_pitch": 0.28798,
+        "right_knee": -0.14191,
+        "right_ankle": 0.02412,
+        "neck_pitch": 0.26463,
+        "head_pitch": -0.26919,
+        "head_yaw": -0.04547,
+        "head_roll": -0.11095,
+        "mouth": -0.00853
+      },
+      "max_rated_fraction": 0.6636
+    },
+    "A1_limited": {
+      "mass_kg": 3.34152,
+      "com_mm": [
+        -13.5517,
+        39.642,
+        329.4246
+      ],
+      "sole_margin_mm": 12.9218,
+      "swing_min_z_mm": 38.624,
+      "joint_Nm": {
+        "left_hip_yaw": -0.43522,
+        "left_hip_roll": 0.63234,
+        "left_hip_pitch": -0.51948,
+        "left_knee": 0.63234,
+        "left_ankle": -0.45074,
+        "right_hip_yaw": 0.32704,
+        "right_hip_roll": -0.17564,
+        "right_hip_pitch": 0.28091,
+        "right_knee": -0.139,
+        "right_ankle": 0.02412,
+        "neck_pitch": 0.25747,
+        "head_pitch": -0.26191,
+        "head_yaw": -0.04465,
+        "head_roll": -0.10912,
+        "mouth": -0.00853
+      },
+      "max_rated_fraction": 0.806
+    },
+    "inter_module_pairs": [],
+    "all_parts_min_z_mm": 0.0,
+    "feasible": {
+      "A1_limited": true,
+      "A2": true
+    },
+    "path_interpolation_geometry_only": [
+      {
+        "fraction": 0.0,
+        "pairs": [],
+        "com_support_margin_mm": -27.3024,
+        "swing_min_z_mm": 0.0
+      },
+      {
+        "fraction": 0.05,
+        "pairs": [],
+        "com_support_margin_mm": -25.4975,
+        "swing_min_z_mm": -0.3834
+      },
+      {
+        "fraction": 0.1,
+        "pairs": [],
+        "com_support_margin_mm": -23.662,
+        "swing_min_z_mm": -0.4174
+      },
+      {
+        "fraction": 0.15000000000000002,
+        "pairs": [],
+        "com_support_margin_mm": -21.7973,
+        "swing_min_z_mm": -0.111
+      },
+      {
+        "fraction": 0.2,
+        "pairs": [],
+        "com_support_margin_mm": -19.9047,
+        "swing_min_z_mm": 0.5253
+      },
+      {
+        "fraction": 0.25,
+        "pairs": [],
+        "com_support_margin_mm": -17.9857,
+        "swing_min_z_mm": 1.4804
+      },
+      {
+        "fraction": 0.30000000000000004,
+        "pairs": [],
+        "com_support_margin_mm": -16.0425,
+        "swing_min_z_mm": 2.3108
+      },
+      {
+        "fraction": 0.35000000000000003,
+        "pairs": [],
+        "com_support_margin_mm": -14.0765,
+        "swing_min_z_mm": 3.405
+      },
+      {
+        "fraction": 0.4,
+        "pairs": [],
+        "com_support_margin_mm": -12.0887,
+        "swing_min_z_mm": 4.7865
+      },
+      {
+        "fraction": 0.45,
+        "pairs": [],
+        "com_support_margin_mm": -10.0807,
+        "swing_min_z_mm": 6.4426
+      },
+      {
+        "fraction": 0.5,
+        "pairs": [],
+        "com_support_margin_mm": -8.0539,
+        "swing_min_z_mm": 8.3589
+      },
+      {
+        "fraction": 0.55,
+        "pairs": [],
+        "com_support_margin_mm": -6.0101,
+        "swing_min_z_mm": 10.5221
+      },
+      {
+        "fraction": 0.6000000000000001,
+        "pairs": [],
+        "com_support_margin_mm": -3.9508,
+        "swing_min_z_mm": 12.9178
+      },
+      {
+        "fraction": 0.65,
+        "pairs": [],
+        "com_support_margin_mm": -1.8777,
+        "swing_min_z_mm": 15.5314
+      },
+      {
+        "fraction": 0.7000000000000001,
+        "pairs": [],
+        "com_support_margin_mm": 0.2075,
+        "swing_min_z_mm": 18.3475
+      },
+      {
+        "fraction": 0.75,
+        "pairs": [],
+        "com_support_margin_mm": 2.3031,
+        "swing_min_z_mm": 21.351
+      },
+      {
+        "fraction": 0.8,
+        "pairs": [],
+        "com_support_margin_mm": 4.4074,
+        "swing_min_z_mm": 24.5262
+      },
+      {
+        "fraction": 0.8500000000000001,
+        "pairs": [],
+        "com_support_margin_mm": 6.5188,
+        "swing_min_z_mm": 27.8563
+      },
+      {
+        "fraction": 0.9,
+        "pairs": [],
+        "com_support_margin_mm": 8.6355,
+        "swing_min_z_mm": 31.3259
+      },
+      {
+        "fraction": 0.9500000000000001,
+        "pairs": [],
+        "com_support_margin_mm": 10.7558,
+        "swing_min_z_mm": 34.9202
+      },
+      {
+        "fraction": 1.0,
+        "pairs": [],
+        "com_support_margin_mm": 12.878,
+        "swing_min_z_mm": 38.624
+      }
+    ]
+  }
+]

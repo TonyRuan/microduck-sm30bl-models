@@ -1,0 +1,62 @@
+{
+  "18": {
+    "left_yaw_roll | left_hip_yaw/F01_fixed_saddle": {
+      "min": 0.441909917749872,
+      "q": 0.8500000000000001
+    },
+    "left_yaw_roll | left_hip_yaw/F03_drive_cheek": {
+      "min": 0.2999135878690833,
+      "q": 1.4000000000000001
+    },
+    "left_yaw_roll | left_hip_yaw/REF_SM30BL_case": {
+      "min": 0.908790308811365,
+      "q": 0.0
+    }
+  },
+  "27": {
+    "right_yaw_roll | right_hip_yaw/F01_fixed_saddle": {
+      "min": 0.4560273667563263,
+      "q": 1.1500000000000001
+    },
+    "right_yaw_roll | right_hip_yaw/F03_drive_cheek": {
+      "min": 0.2999135878690833,
+      "q": 1.4000000000000001
+    },
+    "right_yaw_roll | right_hip_yaw/REF_SM30BL_case": {
+      "min": 0.9211596346785984,
+      "q": 0.0
+    }
+  },
+  "13": {
+    "left_shin | left_ankle/REF_SM30BL_case": {
+      "min": 0.401963831562958,
+      "q": 0.0
+    },
+    "left_shin | left_ankle/fixed_hardware": {
+      "min": 0.4210487931907119,
+      "q": 0.0
+    }
+  },
+  "22": {
+    "right_shin | right_ankle/REF_SM30BL_case": {
+      "min": 0.40200197810382554,
+      "q": 0.0
+    },
+    "right_shin | right_ankle/fixed_hardware": {
+      "min": 0.4210487931907119,
+      "q": 0.0
+    }
+  },
+  "20": {
+    "skin/left_foot | left_ankle/F03_drive_cheek": {
+      "min": 0.699848798728932,
+      "q": 0.0
+    }
+  },
+  "29": {
+    "skin/right_foot | right_ankle/F03_drive_cheek": {
+      "min": 0.6994115245400689,
+      "q": 0.05
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "scope": "Same actuator widths, FDM shells, clocking, axial slides, 6 mm posterior hip yaw offset and 7 mm rightward head yaw offset at each scale. Fixed and moving metal hardware protrusions and socket clearances included. Inter-module solid intersections at neutral with unchanged placement strategy; no skins or links in this comparison.",
+  "results": [
+    {
+      "uniform_scale": 1.0,
+      "overlap_pairs": 29,
+      "volumes_mm3": {
+        "left_hip_yaw | left_hip_roll": 1077.701,
+        "left_hip_yaw | left_hip_pitch": 46.637,
+        "left_hip_yaw | neck_pitch": 2563.772,
+        "left_hip_yaw | head_pitch": 41.5,
+        "left_hip_yaw | right_hip_yaw": 3774.594,
+        "left_hip_yaw | right_hip_roll": 54.215,
+        "left_hip_roll | left_hip_pitch": 5213.512,
+        "left_hip_roll | left_knee": 680.603,
+        "left_hip_roll | neck_pitch": 0.152,
+        "left_hip_roll | right_hip_yaw": 54.215,
+        "left_hip_roll | right_hip_roll": 5435.589,
+        "left_hip_pitch | left_knee": 11485.645,
+        "left_knee | left_ankle": 5761.606,
+        "neck_pitch | head_pitch": 14861.252,
+        "neck_pitch | right_hip_yaw": 3820.487,
+        "neck_pitch | right_hip_roll": 0.251,
+        "head_pitch | head_yaw": 1256.419,
+        "head_pitch | head_roll": 167.632,
+        "head_pitch | mouth": 1082.258,
+        "head_pitch | right_hip_yaw": 96.051,
+        "head_yaw | head_roll": 2551.292,
+        "head_yaw | mouth": 2858.638,
+        "head_roll | mouth": 5355.876,
+        "right_hip_yaw | right_hip_roll": 1077.702,
+        "right_hip_yaw | right_hip_pitch": 46.637,
+        "right_hip_roll | right_hip_pitch": 5213.511,
+        "right_hip_roll | right_knee": 680.603,
+        "right_hip_pitch | right_knee": 11485.645,
+        "right_knee | right_ankle": 5761.606
+      }
+    },
+    {
+      "uniform_scale": 1.5,
+      "overlap_pairs": 10,
+      "volumes_mm3": {
+        "left_hip_yaw | left_hip_roll": 10.876,
+        "left_hip_roll | right_hip_roll": 7.396,
+        "left_hip_pitch | left_knee": 374.096,
+        "neck_pitch | head_pitch": 222.657,
+        "neck_pitch | right_hip_yaw": 147.199,
+        "head_yaw | head_roll": 423.327,
+        "head_yaw | mouth": 78.099,
+        "head_roll | mouth": 334.796,
+        "right_hip_yaw | right_hip_roll": 10.876,
+        "right_hip_pitch | right_knee": 374.096
+      }
+    },
+    {
+      "uniform_scale": 1.8,
+      "overlap_pairs": 0,
+      "volumes_mm3": {}
+    }
+  ]
+}

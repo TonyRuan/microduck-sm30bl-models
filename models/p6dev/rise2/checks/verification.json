@@ -1,0 +1,78 @@
+{
+  "ff": {
+    "summary_matches": true,
+    "mesh_checked": true,
+    "clashes": 328,
+    "other": 0,
+    "production_fields_identical": true,
+    "exact_stride23": true,
+    "ground_mm": -1.7271899876995747,
+    "sha256": "bb9f27162b55742264949d850868d68306fcc34b788b51c9d2ea18cc3f39319e"
+  },
+  "fb": {
+    "summary_matches": true,
+    "mesh_checked": false,
+    "clashes": 330,
+    "other": 0
+  },
+  "prone": {
+    "summary_matches": true,
+    "mesh_checked": false,
+    "clashes": 319,
+    "other": 0
+  },
+  "back": {
+    "summary_matches": true,
+    "mesh_checked": false,
+    "clashes": 328,
+    "other": 0
+  },
+  "fl": {
+    "summary_matches": true,
+    "mesh_checked": false,
+    "clashes": 326,
+    "other": 0
+  },
+  "fr": {
+    "summary_matches": true,
+    "mesh_checked": false,
+    "clashes": 307,
+    "other": 0
+  },
+  "left": {
+    "summary_matches": true,
+    "mesh_checked": false,
+    "clashes": 314,
+    "other": 0
+  },
+  "right": {
+    "summary_matches": true,
+    "mesh_checked": false,
+    "clashes": 342,
+    "other": 0
+  },
+  "afterwalk": {
+    "summary_matches": true,
+    "mesh_checked": false,
+    "clashes": 328,
+    "other": 0
+  },
+  "challenge": {
+    "summary_matches": true,
+    "mesh_checked": true,
+    "clashes": 71,
+    "other": 71,
+    "production_fields_identical": true,
+    "exact_stride23": true,
+    "ground_mm": -0.5606102484707662,
+    "sha256": "0263fd40dfe2bc64919567da8c935a6e4d1cdacb48172aa8f725d7859d5a9a28"
+  },
+  "seat_mixed": {
+    "synthetic": true,
+    "raw": 9,
+    "summary_py_other": 9,
+    "other": 6,
+    "threshold_risk": 6,
+    "stock_fcl": 3
+  }
+}

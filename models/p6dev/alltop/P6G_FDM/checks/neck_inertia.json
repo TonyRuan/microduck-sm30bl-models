@@ -1,0 +1,23 @@
+{
+ "columns": [
+  "neck_pitch_gravity_Nm",
+  "locked_other_dof_inertia_kg_m2"
+ ],
+ "samples": 6600,
+ "stride_ms": 20,
+ "stand_before": [
+  -0.25298604277032966,
+  0.018581060283038756
+ ],
+ "stand_after": [
+  -0.24761269833571328,
+  0.018390379538747358
+ ],
+ "stand_inertia_reduction_pct": 1.026210245200354,
+ "max_abs_same_pose_gravity_delta_Nm": 0.012485235598279854,
+ "range_inertia_reduction_pct": [
+  0.8370935597449614,
+  1.0262073161280916,
+  1.2648436704690402
+ ]
+}

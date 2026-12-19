@@ -1,0 +1,74 @@
+{
+  "trajectory_sha256": "8da8c1fed5cfbc7fe0937d12e19298ea915421bb2be5b1b7dd977907d44f6eca",
+  "max_sampled_qpos_error": 0.0,
+  "ms_samples": 20000,
+  "order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "foot_order": [
+    "left",
+    "right"
+  ],
+  "forward_counts": [
+    59,
+    60
+  ],
+  "median_whole_foot_clearance_mm": [
+    6.740519722013547,
+    7.016832615041135
+  ],
+  "contact_weighted_slip_mm_s": 9.431256450431434,
+  "joint_samples_outside_walk_box": 0,
+  "mean_positive_joint_power_W": 1.8365623867282865,
+  "one_second_max_rms_Nm": [
+    0.3896459654881498,
+    0.49525868556112257,
+    0.38959364490591486,
+    0.536059229384,
+    0.3821639854538991,
+    0.39677632472786234,
+    0.4929939712486741,
+    0.37363205088617707,
+    0.5020199488237808,
+    0.3751810177246063
+  ],
+  "speed_abs_rad_s": [
+    1.6202483921866289,
+    3.297676046258148,
+    3.580450012711692,
+    4.501565830886531,
+    5.332329590190124,
+    1.7501903798658227,
+    3.036628199802903,
+    3.5754774498096715,
+    4.207194004994588,
+    5.357720961895849
+  ],
+  "peak_torque_Nm": [
+    0.7851669382611561,
+    0.980665,
+    0.980665,
+    0.980665,
+    0.980665,
+    0.8114245169922558,
+    0.980665,
+    0.980665,
+    0.980665,
+    0.980665
+  ],
+  "max_ms_force_N": [
+    159.69492610251228,
+    127.71100437498268
+  ],
+  "quad_cad_samples": 0,
+  "quad_collisions": {}
+}

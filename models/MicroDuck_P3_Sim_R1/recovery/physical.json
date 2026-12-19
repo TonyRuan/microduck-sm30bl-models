@@ -1,0 +1,146 @@
+[
+ {
+  "side": "prone",
+  "test": "unchanged",
+  "final_z": 0.20483702442423277,
+  "pose50": 50,
+  "drive_speed": 20.41053762063974,
+  "max_speed": 20.41053762063974,
+  "above_no_load_milliseconds": 586
+ },
+ {
+  "side": "prone",
+  "test": "stops",
+  "final_z": 0.073678843576408,
+  "pose50": 0,
+  "drive_speed": 20.23460210778111,
+  "max_speed": 20.23460210778111,
+  "above_no_load_milliseconds": 556
+ },
+ {
+  "side": "prone",
+  "test": "speed",
+  "final_z": 0.0737265012939757,
+  "pose50": 0,
+  "drive_speed": 7.64136677438826,
+  "max_speed": 11.67005329475415,
+  "above_no_load_milliseconds": 0
+ },
+ {
+  "side": "prone",
+  "test": "both",
+  "final_z": 0.07372233285683609,
+  "pose50": 0,
+  "drive_speed": 10.372009724978021,
+  "max_speed": 11.111823182520899,
+  "above_no_load_milliseconds": 2
+ },
+ {
+  "side": "back",
+  "test": "unchanged",
+  "final_z": 0.20575757283159504,
+  "pose50": 50,
+  "drive_speed": 16.61336956794786,
+  "max_speed": 16.61336956794786,
+  "above_no_load_milliseconds": 492
+ },
+ {
+  "side": "back",
+  "test": "stops",
+  "final_z": 0.07371123816691304,
+  "pose50": 0,
+  "drive_speed": 26.010296754303,
+  "max_speed": 26.010296754303,
+  "above_no_load_milliseconds": 495
+ },
+ {
+  "side": "back",
+  "test": "speed",
+  "final_z": 0.07457070429867069,
+  "pose50": 0,
+  "drive_speed": 10.467000565992695,
+  "max_speed": 13.063629187314021,
+  "above_no_load_milliseconds": 2
+ },
+ {
+  "side": "back",
+  "test": "both",
+  "final_z": 0.07457078610781688,
+  "pose50": 0,
+  "drive_speed": 10.562115808504975,
+  "max_speed": 12.158547599104805,
+  "above_no_load_milliseconds": 3
+ },
+ {
+  "side": "ff",
+  "test": "unchanged",
+  "final_z": 0.20391715929546234,
+  "pose50": 50,
+  "drive_speed": 20.726998933264642,
+  "max_speed": 20.726998933264642,
+  "above_no_load_milliseconds": 552
+ },
+ {
+  "side": "ff",
+  "test": "stops",
+  "final_z": 0.07370269096776422,
+  "pose50": 0,
+  "drive_speed": 20.506478710577177,
+  "max_speed": 20.506478710577177,
+  "above_no_load_milliseconds": 522
+ },
+ {
+  "side": "ff",
+  "test": "speed",
+  "final_z": 0.07370429857952845,
+  "pose50": 0,
+  "drive_speed": 10.56383158930529,
+  "max_speed": 10.92939791505115,
+  "above_no_load_milliseconds": 5
+ },
+ {
+  "side": "ff",
+  "test": "both",
+  "final_z": 0.07368852462011728,
+  "pose50": 0,
+  "drive_speed": 10.413349993849481,
+  "max_speed": 10.915285803747548,
+  "above_no_load_milliseconds": 5
+ },
+ {
+  "side": "fb",
+  "test": "unchanged",
+  "final_z": 0.2039657118643777,
+  "pose50": 50,
+  "drive_speed": 21.37075133461222,
+  "max_speed": 21.37075133461222,
+  "above_no_load_milliseconds": 638
+ },
+ {
+  "side": "fb",
+  "test": "stops",
+  "final_z": 0.07457050312401438,
+  "pose50": 0,
+  "drive_speed": 22.29733949464773,
+  "max_speed": 22.586980326011258,
+  "above_no_load_milliseconds": 680
+ },
+ {
+  "side": "fb",
+  "test": "speed",
+  "final_z": 0.07457085107464155,
+  "pose50": 0,
+  "drive_speed": 10.492812659647052,
+  "max_speed": 10.509607335023443,
+  "above_no_load_milliseconds": 7
+ },
+ {
+  "side": "fb",
+  "test": "both",
+  "final_z": 0.07457081812183315,
+  "pose50": 0,
+  "drive_speed": 11.37940179384217,
+  "max_speed": 11.37940179384217,
+  "above_no_load_milliseconds": 13
+ }
+]

@@ -1,0 +1,82 @@
+{
+  "threshold_mm3": 0.008,
+  "angles_step_deg": 1,
+  "neutral_positive_overlap_mm3": {},
+  "bbox_v1_xyz_mm": [
+    39.4,
+    72.0,
+    65.5
+  ],
+  "bbox_v2_xyz_mm": [
+    39.0,
+    62.2,
+    66.6
+  ],
+  "v2_extent_minmax_mm": [
+    -19.5,
+    -38.20000076293945,
+    -15.399999618530273,
+    19.5,
+    24.0,
+    51.20000076293945
+  ],
+  "v1_added_structure_volume_cm3": 25.074,
+  "v2_added_structure_volume_cm3": 20.317,
+  "module_sweep": [
+    {
+      "last_clear_deg": -86,
+      "first_collision_deg": -87,
+      "first_pairs_mm3": {
+        "F01_fixed_saddle / F02_moving_fork": 0.3597
+      }
+    },
+    {
+      "last_clear_deg": 86,
+      "first_collision_deg": 87,
+      "first_pairs_mm3": {
+        "F01_fixed_saddle / F02_moving_fork": 0.3597
+      }
+    }
+  ],
+  "sample_3_5mm_link_plates_and_button_heads": {
+    "-1": [
+      {
+        "last_clear_deg": -86,
+        "first_collision_deg": -87,
+        "first_pairs_mm3": {
+          "F01_fixed_saddle / F02_moving_fork": 0.3597
+        }
+      },
+      {
+        "last_clear_deg": 55,
+        "first_collision_deg": 56,
+        "first_pairs_mm3": {
+          "sample fixed plate / F02_moving_fork": 0.0106
+        }
+      }
+    ],
+    "1": [
+      {
+        "last_clear_deg": -55,
+        "first_collision_deg": -56,
+        "first_pairs_mm3": {
+          "sample fixed plate / F02_moving_fork": 0.0106
+        }
+      },
+      {
+        "last_clear_deg": 86,
+        "first_collision_deg": 87,
+        "first_pairs_mm3": {
+          "F01_fixed_saddle / F02_moving_fork": 0.3597
+        }
+      }
+    ]
+  },
+  "virtual_plug_dimensions_mm": [
+    7,
+    14,
+    16
+  ],
+  "retainer_endfloat_mm": 0.2,
+  "notes": "Sweeps are isolated single-joint nominal rigid geometry. Virtual plug envelopes are included. External link shape, flexible cable loops, head screws and neighboring modules are evaluated in the whole-body assembly."
+}

@@ -1,0 +1,427 @@
+[
+  {
+    "joint": "neck_pitch",
+    "lo": -54,
+    "hi": 16,
+    "base": {
+      "pair": [
+        "body_R",
+        "neck_pitch/F01_fixed_saddle"
+      ],
+      "lower_mm": 0.24210046681684058,
+      "closest_mm": 0.25357394242764253,
+      "angle_deg": 17.00000000005523,
+      "probes": 139
+    },
+    "suggestion": {
+      "pair": [
+        "body_R",
+        "neck_pitch/F01_fixed_saddle"
+      ],
+      "lower_mm": 0.5392502271945886,
+      "closest_mm": 0.5412141918111785,
+      "angle_deg": 16.0,
+      "probes": 421
+    }
+  },
+  {
+    "joint": "head_yaw",
+    "lo": -8,
+    "hi": 5,
+    "base": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_roll/F03_drive_cheek"
+      ],
+      "lower_mm": 0.008009562398279253,
+      "closest_mm": 0.01581877113681555,
+      "angle_deg": -10.00000000003249,
+      "probes": 43
+    },
+    "suggestion": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_roll/F03_drive_cheek"
+      ],
+      "lower_mm": 0.5657088298355223,
+      "closest_mm": 0.5676953642562412,
+      "angle_deg": -3.7058105468749996,
+      "probes": 917
+    }
+  },
+  {
+    "joint": "head_yaw",
+    "lo": -8,
+    "hi": 5,
+    "base": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ],
+      "lower_mm": 0.04617415439902364,
+      "closest_mm": 0.05786028214953782,
+      "angle_deg": 8.000000000025992,
+      "probes": 49
+    },
+    "suggestion": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ],
+      "lower_mm": 0.5206970728631442,
+      "closest_mm": 0.5226050405509616,
+      "angle_deg": 5.0,
+      "probes": 115
+    }
+  },
+  {
+    "joint": "head_yaw",
+    "lo": -8,
+    "hi": 5,
+    "base": {
+      "pair": [
+        "head_pitch/moving_port_heads",
+        "head_yaw_roll"
+      ],
+      "lower_mm": 0.27631238119865015,
+      "closest_mm": 0.28760332460847554,
+      "angle_deg": -10.00000000003249,
+      "probes": 59
+    },
+    "suggestion": {
+      "pair": [
+        "head_pitch/moving_port_heads",
+        "head_yaw_roll"
+      ],
+      "lower_mm": 0.34359562423514267,
+      "closest_mm": 0.3454517652426639,
+      "angle_deg": -8.0,
+      "probes": 81
+    }
+  },
+  {
+    "joint": "head_yaw",
+    "lo": -8,
+    "hi": 5,
+    "base": {
+      "pair": [
+        "head_yaw/moving_port_heads",
+        "head_roll/F03_drive_cheek"
+      ],
+      "lower_mm": 0.6178904524459257,
+      "closest_mm": 0.6292885278382472,
+      "angle_deg": -10.00000000003249,
+      "probes": 67
+    },
+    "suggestion": {
+      "pair": [
+        "head_yaw/moving_port_heads",
+        "head_roll/F03_drive_cheek"
+      ],
+      "lower_mm": 0.7101990731524117,
+      "closest_mm": 0.7119388283973408,
+      "angle_deg": -8.0,
+      "probes": 71
+    }
+  },
+  {
+    "joint": "head_roll",
+    "lo": -6,
+    "hi": 8,
+    "base": {
+      "pair": [
+        "head_yaw_roll",
+        "mouth/REF_SM30BL_case"
+      ],
+      "lower_mm": 0.19061529136235453,
+      "closest_mm": 0.20241386272685152,
+      "angle_deg": 11.00000000003574,
+      "probes": 65
+    },
+    "suggestion": {
+      "pair": [
+        "head_yaw_roll",
+        "mouth/REF_SM30BL_case"
+      ],
+      "lower_mm": 0.44055014381200824,
+      "closest_mm": 0.44241927891105215,
+      "angle_deg": 8.0,
+      "probes": 111
+    }
+  },
+  {
+    "joint": "head_roll",
+    "lo": -6,
+    "hi": 8,
+    "base": {
+      "pair": [
+        "head_roll/moving_port_shanks",
+        "head_carrier"
+      ],
+      "lower_mm": 0.32508734095178904,
+      "closest_mm": 0.33689349387978235,
+      "angle_deg": -8.000000000025992,
+      "probes": 31
+    },
+    "suggestion": {
+      "pair": [
+        "head_roll/moving_port_shanks",
+        "head_carrier"
+      ],
+      "lower_mm": 0.5903897287736123,
+      "closest_mm": 0.5915589127773476,
+      "angle_deg": -6.000000000000001,
+      "probes": 29
+    }
+  },
+  {
+    "joint": "head_roll",
+    "lo": -6,
+    "hi": 8,
+    "base": {
+      "pair": [
+        "head_roll/F02_moving_fork",
+        "head_carrier"
+      ],
+      "lower_mm": 0.34734274839899265,
+      "closest_mm": 0.35420075461138106,
+      "angle_deg": -8.000000000025992,
+      "probes": 19
+    },
+    "suggestion": {
+      "pair": [
+        "head_roll/F02_moving_fork",
+        "head_carrier"
+      ],
+      "lower_mm": 1.0875060496997604,
+      "closest_mm": 1.08912097288207,
+      "angle_deg": -6.000000000000001,
+      "probes": 41
+    }
+  },
+  {
+    "joint": "head_roll",
+    "lo": -6,
+    "hi": 8,
+    "base": {
+      "pair": [
+        "head_yaw_roll",
+        "head_L"
+      ],
+      "lower_mm": 0.4182126004944798,
+      "closest_mm": 0.43006845514477143,
+      "angle_deg": -1.2646484375041083,
+      "probes": 115
+    },
+    "suggestion": {
+      "pair": [
+        "head_yaw_roll",
+        "head_L"
+      ],
+      "lower_mm": 0.4281122031572335,
+      "closest_mm": 0.43005967215449425,
+      "angle_deg": -1.2678222656250002,
+      "probes": 171
+    }
+  },
+  {
+    "joint": "head_roll",
+    "lo": -6,
+    "hi": 8,
+    "base": {
+      "pair": [
+        "head_yaw_roll",
+        "mouth/F01_fixed_saddle"
+      ],
+      "lower_mm": 0.6088446246979603,
+      "closest_mm": 0.6208425241260116,
+      "angle_deg": 7.2519531250235625,
+      "probes": 1663
+    },
+    "suggestion": {
+      "pair": [
+        "head_yaw_roll",
+        "mouth/F01_fixed_saddle"
+      ],
+      "lower_mm": 0.6188432824548433,
+      "closest_mm": 0.6208425241260116,
+      "angle_deg": 7.234375000000002,
+      "probes": 3947
+    }
+  },
+  {
+    "joint": "head_roll",
+    "lo": -6,
+    "hi": 8,
+    "base": {
+      "pair": [
+        "head_roll/F02_moving_fork",
+        "head_L"
+      ],
+      "lower_mm": 0.6887280699398571,
+      "closest_mm": 0.6997736830118441,
+      "angle_deg": 11.00000000003574,
+      "probes": 199
+    },
+    "suggestion": {
+      "pair": [
+        "head_roll/F02_moving_fork",
+        "head_L"
+      ],
+      "lower_mm": 0.7455259034263464,
+      "closest_mm": 0.7475249908304215,
+      "angle_deg": 7.801757812500001,
+      "probes": 763
+    }
+  },
+  {
+    "joint": "head_roll",
+    "lo": -6,
+    "hi": 8,
+    "base": {
+      "pair": [
+        "head_roll/F02_moving_fork",
+        "head_R"
+      ],
+      "lower_mm": 0.6996860582824836,
+      "closest_mm": 0.7085108025681403,
+      "angle_deg": -4.752929687515443,
+      "probes": 1025
+    },
+    "suggestion": {
+      "pair": [
+        "head_roll/F02_moving_fork",
+        "head_R"
+      ],
+      "lower_mm": 0.7065189707323196,
+      "closest_mm": 0.7085108001367371,
+      "angle_deg": 7.661621093749999,
+      "probes": 3233
+    }
+  },
+  {
+    "joint": "mouth",
+    "lo": 1,
+    "hi": 29,
+    "base": {
+      "pair": [
+        "mouth/REF_SM30BL_case",
+        "lower_bill"
+      ],
+      "lower_mm": 0.21519422635341637,
+      "closest_mm": 0.22500000574690762,
+      "angle_deg": 30.00000000009747,
+      "probes": 73
+    },
+    "suggestion": {
+      "pair": [
+        "mouth/REF_SM30BL_case",
+        "lower_bill"
+      ],
+      "lower_mm": 0.3049909434840075,
+      "closest_mm": 0.3068933796935264,
+      "angle_deg": 29.000000000000004,
+      "probes": 63
+    }
+  },
+  {
+    "joint": "mouth",
+    "lo": 1,
+    "hi": 29,
+    "base": {
+      "pair": [
+        "head_L",
+        "lower_bill"
+      ],
+      "lower_mm": 0.42421085960288785,
+      "closest_mm": 0.4359627710998836,
+      "angle_deg": 13.135986328167679,
+      "probes": 279
+    },
+    "suggestion": {
+      "pair": [
+        "head_L",
+        "lower_bill"
+      ],
+      "lower_mm": 0.43396463206400887,
+      "closest_mm": 0.43596253489694514,
+      "angle_deg": 13.135498046875004,
+      "probes": 389
+    }
+  },
+  {
+    "joint": "mouth",
+    "lo": 1,
+    "hi": 29,
+    "base": {
+      "pair": [
+        "head_R",
+        "lower_bill"
+      ],
+      "lower_mm": 0.42632504253023723,
+      "closest_mm": 0.4381458277527759,
+      "angle_deg": 13.143310546917704,
+      "probes": 285
+    },
+    "suggestion": {
+      "pair": [
+        "head_R",
+        "lower_bill"
+      ],
+      "lower_mm": 0.43619128350016123,
+      "closest_mm": 0.4381458070340287,
+      "angle_deg": 13.143188476562502,
+      "probes": 397
+    }
+  },
+  {
+    "joint": "mouth",
+    "lo": 1,
+    "hi": 29,
+    "base": {
+      "pair": [
+        "head_L",
+        "mouth/F02_moving_fork"
+      ],
+      "lower_mm": 0.4909569652367319,
+      "closest_mm": 0.502861385316659,
+      "angle_deg": 4.3505859375141345,
+      "probes": 173
+    },
+    "suggestion": {
+      "pair": [
+        "head_L",
+        "mouth/F02_moving_fork"
+      ],
+      "lower_mm": 0.5009537584510521,
+      "closest_mm": 0.5028614185251538,
+      "angle_deg": 4.349609375000001,
+      "probes": 237
+    }
+  },
+  {
+    "joint": "mouth",
+    "lo": 1,
+    "hi": 29,
+    "base": {
+      "pair": [
+        "mouth/F01_fixed_saddle",
+        "lower_bill"
+      ],
+      "lower_mm": 0.5995201541407521,
+      "closest_mm": 0.6112509283117146,
+      "angle_deg": 15.351562500049878,
+      "probes": 289
+    },
+    "suggestion": {
+      "pair": [
+        "mouth/F01_fixed_saddle",
+        "lower_bill"
+      ],
+      "lower_mm": 0.6092603786533427,
+      "closest_mm": 0.6112508937198367,
+      "angle_deg": 15.352050781250004,
+      "probes": 447
+    }
+  }
+]

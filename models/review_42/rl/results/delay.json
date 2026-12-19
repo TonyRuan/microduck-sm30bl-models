@@ -1,0 +1,235 @@
+{
+  "control_hz": 50,
+  "physics_hz": 1000,
+  "description": "Pure constant delay after computation; no change to kinematics, torque, or reported reference observations. Nominal-floor starts with zero velocity, 200Hz footfall measurement. No CAD guard for these sensitivity trials.",
+  "trials": {
+    "parameters": [
+      {
+        "lag_ms": 0,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          1.0186712317994495,
+          -0.03789049150567547,
+          0.004623839960031378
+        ],
+        "peak_tilt_deg": 7.323237006198974,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      },
+      {
+        "lag_ms": 2,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          0.9785964058557595,
+          -0.04577472442490547,
+          0.003565742062311361
+        ],
+        "peak_tilt_deg": 7.281733326944745,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      },
+      {
+        "lag_ms": 5,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          0.8442530346728835,
+          -0.020908655409227043,
+          0.0026554388241794846
+        ],
+        "peak_tilt_deg": 7.340979696549451,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      },
+      {
+        "lag_ms": 10,
+        "seconds": 5.121,
+        "stance_completed": false,
+        "com_delta_m": [
+          0.07898304498771987,
+          -0.06575581746551894,
+          -0.06531670932149045
+        ],
+        "peak_tilt_deg": 30.16626125906462,
+        "forward_landings": [
+          11,
+          12
+        ],
+        "adjacent_alternations": 20
+      },
+      {
+        "lag_ms": 15,
+        "seconds": 4.226,
+        "stance_completed": false,
+        "com_delta_m": [
+          0.05558873437214424,
+          -0.06050204781696991,
+          -0.0427666792943214
+        ],
+        "peak_tilt_deg": 32.292098409293224,
+        "forward_landings": [
+          8,
+          9
+        ],
+        "adjacent_alternations": 16
+      },
+      {
+        "lag_ms": 20,
+        "seconds": 3.391,
+        "stance_completed": false,
+        "com_delta_m": [
+          -0.0942127480115239,
+          -0.022370564253663863,
+          -0.05797804232099704
+        ],
+        "peak_tilt_deg": 30.473529005969777,
+        "forward_landings": [
+          5,
+          6
+        ],
+        "adjacent_alternations": 10
+      },
+      {
+        "lag_ms": 30,
+        "seconds": 5.441,
+        "stance_completed": false,
+        "com_delta_m": [
+          0.1046589004959261,
+          -0.012725687000386397,
+          -0.07329039726808129
+        ],
+        "peak_tilt_deg": 31.761039129677837,
+        "forward_landings": [
+          9,
+          10
+        ],
+        "adjacent_alternations": 16
+      }
+    ],
+    "derating_parameters": [
+      {
+        "lag_ms": 0,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          1.2076961292731365,
+          0.1182923987432472,
+          0.005522102188855071
+        ],
+        "peak_tilt_deg": 7.882582820459323,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      },
+      {
+        "lag_ms": 2,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          1.2245059002408156,
+          0.1083999001394335,
+          0.005066515030131613
+        ],
+        "peak_tilt_deg": 7.822930427505554,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      },
+      {
+        "lag_ms": 5,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          1.249118085984873,
+          0.0998118791137445,
+          0.005478025526103464
+        ],
+        "peak_tilt_deg": 7.79194297172448,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      },
+      {
+        "lag_ms": 10,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          1.268602754895791,
+          0.08658766340512024,
+          0.005467566316733091
+        ],
+        "peak_tilt_deg": 7.6829718445600585,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      },
+      {
+        "lag_ms": 15,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          1.2485220402826185,
+          0.036412031584919485,
+          0.005764846392042444
+        ],
+        "peak_tilt_deg": 7.784900527305051,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      },
+      {
+        "lag_ms": 20,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          1.2220631254256102,
+          -0.057405623932362024,
+          0.005033729741766135
+        ],
+        "peak_tilt_deg": 7.68902749600905,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      },
+      {
+        "lag_ms": 30,
+        "seconds": 12.0,
+        "stance_completed": true,
+        "com_delta_m": [
+          1.006155047355979,
+          -0.16917136333421046,
+          0.006008149008671498
+        ],
+        "peak_tilt_deg": 7.738686382478567,
+        "forward_landings": [
+          34,
+          35
+        ],
+        "adjacent_alternations": 68
+      }
+    ]
+  }
+}

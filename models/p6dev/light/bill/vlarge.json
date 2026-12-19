@@ -1,0 +1,34 @@
+{
+  "name": "vlarge",
+  "sha256": "9b98e49de682a6d95d9b87d5486a751fcf9918b4249abf504a2af8267111ef7e",
+  "stock_sha256": "58cef72d4ef61268daf7bb0f7b8d670df85d4c9e4d2f172edea4c93415c8cacd",
+  "parameters": [
+    31,
+    34,
+    32,
+    3.5
+  ],
+  "volume_before_mm3": 36682.13855723098,
+  "volume_after_mm3": 31272.55140874373,
+  "removed_ml": 5.409587355058637,
+  "area_before_mm2": 35814.45382115719,
+  "area_after_mm2": 31817.583053867515,
+  "area_windows_mm2": 2533.593226887417,
+  "percent_volume_removed": 14.747197322257183,
+  "closed_solid": true,
+  "solid_count": 1,
+  "removed_aabb_mm": [
+    [
+      97.94999999999997,
+      -55.99999999999999,
+      328.168305434461
+    ],
+    [
+      128.95,
+      56.00000000000003,
+      330.64999401732086
+    ]
+  ],
+  "checked_samples": 148000,
+  "removed_zone_min_ground_gap_lower_bound_mm": 9.423815221485256
+}

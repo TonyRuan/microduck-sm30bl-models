@@ -1,0 +1,125 @@
+[
+ {
+  "seq": 17,
+  "pairs": 14,
+  "moving_components": 1,
+  "fixed_components": 14,
+  "already_installed_bolts": 4,
+  "end_mm": 61.0,
+  "step_mm": 0.1,
+  "poses": 711,
+  "peak_mm3": 0.0,
+  "collisions": {}
+ },
+ {
+  "seq": 18,
+  "pairs": 192,
+  "moving_components": 16,
+  "fixed_components": 12,
+  "already_installed_bolts": 8,
+  "end_mm": 51.0,
+  "step_mm": 0.1,
+  "poses": 611,
+  "peak_mm3": 1.8479833051114969e-06,
+  "collisions": {
+   "left_yaw_roll / left_hip_yaw/F03_drive_cheek": {
+    "mm3": 1.8479833051114969e-06,
+    "q": 0.0,
+    "box": [
+     -5.141050815582275,
+     16.920852902260695,
+     174.24795532226562,
+     8.370335603434716,
+     35.0517692565918,
+     175.05224609375
+    ]
+   }
+  }
+ },
+ {
+  "seq": 26,
+  "pairs": 14,
+  "moving_components": 1,
+  "fixed_components": 14,
+  "already_installed_bolts": 4,
+  "end_mm": 61.0,
+  "step_mm": 0.1,
+  "poses": 711,
+  "peak_mm3": 0.0,
+  "collisions": {}
+ },
+ {
+  "seq": 27,
+  "pairs": 192,
+  "moving_components": 16,
+  "fixed_components": 12,
+  "already_installed_bolts": 8,
+  "end_mm": 51.0,
+  "step_mm": 0.1,
+  "poses": 611,
+  "peak_mm3": 2.4532673082230923e-06,
+  "collisions": {
+   "right_yaw_roll / right_hip_yaw/F03_drive_cheek": {
+    "mm3": 2.4532673082230923e-06,
+    "q": 0.0,
+    "box": [
+     1.3243363856032078,
+     -35.03435962749704,
+     175.04794311523438,
+     13.858946800231934,
+     -18.355499303087274,
+     175.0518035888672
+    ]
+   }
+  }
+ },
+ {
+  "seq": 30,
+  "pairs": 74,
+  "moving_components": 1,
+  "fixed_components": 74,
+  "already_installed_bolts": 36,
+  "end_mm": 91.0,
+  "step_mm": 0.1,
+  "poses": 1011,
+  "peak_mm3": 0.0,
+  "collisions": {}
+ },
+ {
+  "seq": 31,
+  "pairs": 5624,
+  "moving_components": 76,
+  "fixed_components": 74,
+  "already_installed_bolts": 76,
+  "end_mm": 100.0,
+  "step_mm": 0.1,
+  "poses": 1101,
+  "peak_mm3": 3.6961517837770345e-07,
+  "collisions": {
+   "trunk / right_hip_roll/F01_fixed_saddle": {
+    "mm3": 3.6961517837770345e-07,
+    "q": 2.975,
+    "box": [
+     -16.11104965209961,
+     -11.4578333589333,
+     140.59876407258324,
+     -16.085080753090224,
+     -11.452056884765625,
+     140.60512946624863
+    ]
+   }
+  }
+ },
+ {
+  "seq": 34,
+  "pairs": 11935,
+  "moving_components": 155,
+  "fixed_components": 77,
+  "already_installed_bolts": 132,
+  "end_mm": 118.0,
+  "step_mm": 0.1,
+  "poses": 1281,
+  "peak_mm3": 0.0,
+  "collisions": {}
+ }
+]

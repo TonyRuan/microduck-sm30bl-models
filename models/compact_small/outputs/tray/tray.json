@@ -1,0 +1,39 @@
+{
+  "name": "rear_tray",
+  "motion": null,
+  "material": "PETG",
+  "volume_mm3": 26720.845968084617,
+  "holes_XZ_mm": [
+    [
+      -57.333333333333336,
+      211.55555555555557
+    ],
+    [
+      -36.53333333333334,
+      176.0888888888889
+    ]
+  ],
+  "tab_mating_plane_abs_y_mm": 40.88888888888889,
+  "tab_thickness_mm": 3.5,
+  "grip_mm": 9.5,
+  "strap_slot_mm": [
+    4.8,
+    13
+  ],
+  "cargo_size_xyz_mm": [
+    28.0,
+    58.0,
+    90.0
+  ],
+  "cargo_min_mm": [
+    -71.35555555555555,
+    -29.0,
+    105.37222222222223
+  ],
+  "cargo_center_mm": [
+    -57.355555555555554,
+    0.0,
+    150.37222222222223
+  ],
+  "attachment": "Four M3x14 low button heads from skin into plain nuts inboard of tray ears."
+}

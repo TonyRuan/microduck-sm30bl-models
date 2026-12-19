@@ -1,0 +1,334 @@
+{
+  "task": "balance",
+  "episode_seconds": 8.0,
+  "perturbations": true,
+  "cad_guard": true,
+  "action_order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "mouth",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "obs_size": 62,
+  "physics_timestep_s": 0.002,
+  "policy_timestep_s": 0.02,
+  "model_xml_sha256": {
+    "robot.xml": "e92410a8769f502b5f988a5b88022ef748b2ce616c7cb3a22b13d47bed1697bd",
+    "scene.xml": "375d542b329c9ad12ce7997382cc4c5472a14dd26f49765af19865b5fce3db42"
+  },
+  "versions": {
+    "mujoco": "4.1.0",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "controllers": {
+    "zero": [
+      {
+        "seed": 91,
+        "control_steps": 359,
+        "seconds": 7.18,
+        "reached_horizon": false,
+        "reason": "cad_contact",
+        "cad_contact_pairs": [
+          [
+            "left_hip_roll/F01_fixed_saddle",
+            "trunk"
+          ]
+        ],
+        "return_sum": 355.44672,
+        "reward_per_step": 0.9901,
+        "com_delta_xyz_m": [
+          0.0004,
+          4e-05,
+          -3e-05
+        ],
+        "avg_forward_m_s": 6e-05,
+        "forward_command_m_s": 0.0,
+        "forward_speed_rmse_m_s": 0.0064,
+        "both_soles_fraction": 1.0,
+        "single_sole_fractions": [
+          0.0,
+          0.0
+        ],
+        "contact_flag_switches": [
+          0,
+          0
+        ],
+        "contact_mean_slip_m_s": 4e-05,
+        "max_tilt_error_deg": 1.5309,
+        "peak_actuator_abs_nm": 0.67737
+      },
+      {
+        "seed": 92,
+        "control_steps": 347,
+        "seconds": 6.94,
+        "reached_horizon": false,
+        "reason": "cad_contact",
+        "cad_contact_pairs": [
+          [
+            "left_hip_roll/F01_fixed_saddle",
+            "trunk"
+          ]
+        ],
+        "return_sum": 343.87926,
+        "reward_per_step": 0.99101,
+        "com_delta_xyz_m": [
+          7e-05,
+          -3e-05,
+          -3e-05
+        ],
+        "avg_forward_m_s": 1e-05,
+        "forward_command_m_s": 0.0,
+        "forward_speed_rmse_m_s": 0.00169,
+        "both_soles_fraction": 1.0,
+        "single_sole_fractions": [
+          0.0,
+          0.0
+        ],
+        "contact_flag_switches": [
+          0,
+          0
+        ],
+        "contact_mean_slip_m_s": 2e-05,
+        "max_tilt_error_deg": 0.364,
+        "peak_actuator_abs_nm": 0.60461
+      },
+      {
+        "seed": 93,
+        "control_steps": 3,
+        "seconds": 0.06,
+        "reached_horizon": false,
+        "reason": "cad_contact",
+        "cad_contact_pairs": [
+          [
+            "left_hip_roll/F01_fixed_saddle",
+            "trunk"
+          ]
+        ],
+        "return_sum": 0.9871,
+        "reward_per_step": 0.32903,
+        "com_delta_xyz_m": [
+          0.00047,
+          1e-05,
+          -9e-05
+        ],
+        "avg_forward_m_s": 0.00787,
+        "forward_command_m_s": 0.0,
+        "forward_speed_rmse_m_s": 0.00804,
+        "both_soles_fraction": 1.0,
+        "single_sole_fractions": [
+          0.0,
+          0.0
+        ],
+        "contact_flag_switches": [
+          0,
+          0
+        ],
+        "contact_mean_slip_m_s": 0.00014,
+        "max_tilt_error_deg": 0.1843,
+        "peak_actuator_abs_nm": 0.58837
+      }
+    ],
+    "random": [
+      {
+        "seed": 91,
+        "control_steps": 104,
+        "seconds": 2.08,
+        "reached_horizon": false,
+        "reason": "excessive_tilt",
+        "cad_contact_pairs": [],
+        "return_sum": 74.46083,
+        "reward_per_step": 0.71597,
+        "com_delta_xyz_m": [
+          -0.1748,
+          -0.00504,
+          -0.04941
+        ],
+        "avg_forward_m_s": -0.08404,
+        "forward_command_m_s": 0.0,
+        "forward_speed_rmse_m_s": 0.16832,
+        "both_soles_fraction": 0.9423,
+        "single_sole_fractions": [
+          0.0385,
+          0.0192
+        ],
+        "contact_flag_switches": [
+          4,
+          5
+        ],
+        "contact_mean_slip_m_s": 0.02466,
+        "max_tilt_error_deg": 52.8499,
+        "peak_actuator_abs_nm": 0.98067
+      },
+      {
+        "seed": 92,
+        "control_steps": 288,
+        "seconds": 5.76,
+        "reached_horizon": false,
+        "reason": "excessive_tilt",
+        "cad_contact_pairs": [],
+        "return_sum": 234.04422,
+        "reward_per_step": 0.81265,
+        "com_delta_xyz_m": [
+          -0.16952,
+          0.01536,
+          -0.04363
+        ],
+        "avg_forward_m_s": -0.02943,
+        "forward_command_m_s": 0.0,
+        "forward_speed_rmse_m_s": 0.1077,
+        "both_soles_fraction": 0.9722,
+        "single_sole_fractions": [
+          0.0139,
+          0.0139
+        ],
+        "contact_flag_switches": [
+          5,
+          4
+        ],
+        "contact_mean_slip_m_s": 0.02205,
+        "max_tilt_error_deg": 52.1642,
+        "peak_actuator_abs_nm": 0.98067
+      },
+      {
+        "seed": 93,
+        "control_steps": 50,
+        "seconds": 1.0,
+        "reached_horizon": false,
+        "reason": "excessive_tilt",
+        "cad_contact_pairs": [],
+        "return_sum": 28.91126,
+        "reward_per_step": 0.57823,
+        "com_delta_xyz_m": [
+          0.11319,
+          -0.00291,
+          -0.05304
+        ],
+        "avg_forward_m_s": 0.11319,
+        "forward_command_m_s": 0.0,
+        "forward_speed_rmse_m_s": 0.15759,
+        "both_soles_fraction": 0.96,
+        "single_sole_fractions": [
+          0.02,
+          0.02
+        ],
+        "contact_flag_switches": [
+          2,
+          2
+        ],
+        "contact_mean_slip_m_s": 0.01998,
+        "max_tilt_error_deg": 52.7149,
+        "peak_actuator_abs_nm": 0.98067
+      }
+    ],
+    "ppo": [
+      {
+        "seed": 91,
+        "control_steps": 400,
+        "seconds": 8.0,
+        "reached_horizon": true,
+        "reason": "time_limit",
+        "cad_contact_pairs": [],
+        "return_sum": 397.68595,
+        "reward_per_step": 0.99421,
+        "com_delta_xyz_m": [
+          0.00109,
+          0.00133,
+          0.00016
+        ],
+        "avg_forward_m_s": 0.00014,
+        "forward_command_m_s": 0.0,
+        "forward_speed_rmse_m_s": 0.00651,
+        "both_soles_fraction": 1.0,
+        "single_sole_fractions": [
+          0.0,
+          0.0
+        ],
+        "contact_flag_switches": [
+          0,
+          0
+        ],
+        "contact_mean_slip_m_s": 0.00014,
+        "max_tilt_error_deg": 1.4443,
+        "peak_actuator_abs_nm": 0.77325
+      },
+      {
+        "seed": 92,
+        "control_steps": 400,
+        "seconds": 8.0,
+        "reached_horizon": true,
+        "reason": "time_limit",
+        "cad_contact_pairs": [],
+        "return_sum": 398.11963,
+        "reward_per_step": 0.9953,
+        "com_delta_xyz_m": [
+          5e-05,
+          0.00142,
+          -0.00015
+        ],
+        "avg_forward_m_s": 1e-05,
+        "forward_command_m_s": 0.0,
+        "forward_speed_rmse_m_s": 0.00183,
+        "both_soles_fraction": 1.0,
+        "single_sole_fractions": [
+          0.0,
+          0.0
+        ],
+        "contact_flag_switches": [
+          0,
+          0
+        ],
+        "contact_mean_slip_m_s": 7e-05,
+        "max_tilt_error_deg": 1.0308,
+        "peak_actuator_abs_nm": 0.71889
+      },
+      {
+        "seed": 93,
+        "control_steps": 142,
+        "seconds": 2.84,
+        "reached_horizon": false,
+        "reason": "cad_contact",
+        "cad_contact_pairs": [
+          [
+            "left_hip_roll/F01_fixed_saddle",
+            "trunk"
+          ]
+        ],
+        "return_sum": 138.95453,
+        "reward_per_step": 0.97855,
+        "com_delta_xyz_m": [
+          -2e-05,
+          0.00138,
+          6e-05
+        ],
+        "avg_forward_m_s": -1e-05,
+        "forward_command_m_s": 0.0,
+        "forward_speed_rmse_m_s": 0.01045,
+        "both_soles_fraction": 1.0,
+        "single_sole_fractions": [
+          0.0,
+          0.0
+        ],
+        "contact_flag_switches": [
+          0,
+          0
+        ],
+        "contact_mean_slip_m_s": 0.00027,
+        "max_tilt_error_deg": 1.5227,
+        "peak_actuator_abs_nm": 0.72607
+      }
+    ]
+  }
+}

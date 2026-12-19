@@ -1,0 +1,41 @@
+{
+ "head_carrier": {
+  "source_sha256": "642fee931d3a4729887936f1014f12f9aa65acd31cbbdda990cda5068e2db6e0",
+  "link_sha256": "57cb06506e77cbcbd6900fe303d10d37ef87f713fe46f150a39470f129219c41",
+  "spacing_mm": 1.0,
+  "initial_historical_pocket_centres": 14008,
+  "prior_pocket_centres_restored_to_stock": 1573,
+  "all_added_stock_centres": 5864,
+  "prior_pocket_centres_retained_on_new_piece": 48,
+  "all_added_centres_on_new_piece": 242,
+  "fine_spacing_mm": 0.25,
+  "all_added_estimate_mm3": 328.09375,
+  "legacy_mask_overlap_estimate_mm3": 45.3125
+ },
+ "head_pitch_yaw": {
+  "source_sha256": "79bb0ed2c631d0c848cbf76e144c09f803d2450e6986b2e5118ffc1a77f1e076",
+  "link_sha256": "e3f789306ee77ab49d3605f62f43695f52c1cf5ef0599ddaac3a065e1cbef5cd",
+  "spacing_mm": 1.0,
+  "initial_historical_pocket_centres": 25233,
+  "prior_pocket_centres_restored_to_stock": 2433,
+  "all_added_stock_centres": 2587,
+  "prior_pocket_centres_retained_on_new_piece": 933,
+  "all_added_centres_on_new_piece": 959,
+  "fine_spacing_mm": 0.25,
+  "all_added_estimate_mm3": 1044.265625,
+  "legacy_mask_overlap_estimate_mm3": 910.90625
+ },
+ "head_yaw_roll": {
+  "source_sha256": "47542f37426876f11261ea335d31c72ca6a1d92f5a11bcc7bde18055183461b7",
+  "link_sha256": "b2c6908e48c39c404798d8bea4eb7bf1843f7098e9def8282886330ce4af2053",
+  "spacing_mm": 1.0,
+  "initial_historical_pocket_centres": 51187,
+  "prior_pocket_centres_restored_to_stock": 12447,
+  "all_added_stock_centres": 12657,
+  "prior_pocket_centres_retained_on_new_piece": 6987,
+  "all_added_centres_on_new_piece": 7181,
+  "fine_spacing_mm": 0.25,
+  "all_added_estimate_mm3": 7272.25,
+  "legacy_mask_overlap_estimate_mm3": 6713.90625
+ }
+}

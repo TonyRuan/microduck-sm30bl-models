@@ -1,0 +1,41 @@
+{
+  "tag": "SD",
+  "size": 1.45,
+  "tets": 31251,
+  "nodes": 8975,
+  "fixed_nodes": 228,
+  "cases": {
+    "ears_x": {
+      "compliance_mm": 0.09853629603416539,
+      "max_disp_mm": 0.1851058760329343
+    },
+    "ears_y": {
+      "compliance_mm": 0.3952161102153384,
+      "max_disp_mm": 0.8813866802786224
+    },
+    "ears_z": {
+      "compliance_mm": 0.40351313403938854,
+      "max_disp_mm": 0.7482084415792641
+    },
+    "bearing_x": {
+      "compliance_mm": 0.13777214336144034,
+      "max_disp_mm": 0.2999664422469391
+    },
+    "bearing_y": {
+      "compliance_mm": 0.30796486681043683,
+      "max_disp_mm": 0.5802562154164691
+    },
+    "bearing_z": {
+      "compliance_mm": 0.33683343923874015,
+      "max_disp_mm": 0.5774827430288298
+    },
+    "torque_x": {
+      "compliance_mm": 0.1466762446789422,
+      "max_disp_mm": 0.3863430147773812
+    },
+    "torque_z": {
+      "compliance_mm": 0.33058285267620424,
+      "max_disp_mm": 0.667260456460532
+    }
+  }
+}

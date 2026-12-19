@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="microduck_sm30bl_floor">
+  <include file="robot.xml" />
+  <asset>
+    <texture type="2d" name="tiles" builtin="checker" rgb1=".23 .29 .30" rgb2=".35 .40 .38" width="256" height="256" />
+    <material name="floor_mat" texture="tiles" texrepeat="8 8" texuniform="true" reflectance=".05" />
+  </asset>
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 .02" material="floor_mat" contype="1" conaffinity="2" condim="4" friction=".75 .0015 .0001" solref=".008 1" solimp=".92 .98 .001" />
+    <light name="key_light" pos=".45 -.65 1.6" dir="-.25 .30 -1" diffuse=".9 .9 .9" />
+    <light name="fill_light" pos="-.4 .6 .8" dir=".2 -.4 -.8" diffuse=".45 .45 .45" castshadow="false" />
+    <camera name="overview" mode="targetbody" target="torso" pos=".60 -.69 .42" fovy="38" />
+  </worldbody>
+</mujoco>

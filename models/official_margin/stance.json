@@ -1,0 +1,150 @@
+{
+  "official_mjcf": {
+    "scene": "sources/microduck/scene_allcollisions.xml",
+    "sha256": "e4a1c237ffd376082be51a8eeffd3d3f887de3a4c6e161d3e97162e8aada4a3c",
+    "mass_kg": 0.820658,
+    "com_mm": [
+      1.3773116550584363,
+      -0.2657631287588041,
+      139.9860362383847
+    ],
+    "legs": [
+      {
+        "side": "left",
+        "thigh_mm": 42.00001052868912,
+        "shank_mm": 41.999999999999936,
+        "support_N": 3.9987510865427827,
+        "projected_arm_mm": 18.42821023606423,
+        "leg_gravity_Nm": 0.010126169962640602,
+        "knee_abs_Nm": 0.06356365574186007
+      },
+      {
+        "side": "right",
+        "thigh_mm": 42.00001052868912,
+        "shank_mm": 41.999999999999964,
+        "support_N": 4.049154689157217,
+        "projected_arm_mm": 18.428210236064235,
+        "leg_gravity_Nm": 0.010136838990016444,
+        "knee_abs_Nm": 0.06448183490011808
+      }
+    ],
+    "avg_knee_Nm": 0.06402274532098907,
+    "static_balance_max_abs": 1.7763568394002505e-15,
+    "torque_Nm": {
+      "left_hip_yaw": 0.0,
+      "left_hip_roll": -0.06360824814804687,
+      "left_hip_pitch": -0.0029861616316519766,
+      "left_knee": -0.06356365574186006,
+      "left_ankle": -0.0011567548473231065,
+      "neck_pitch": -0.019081253029636952,
+      "head_pitch": -0.02668632166657452,
+      "head_yaw": -5.42617459828073e-20,
+      "head_roll": -0.0005761936309947788,
+      "mouth": -0.005426668496168916,
+      "right_hip_yaw": 0.0,
+      "right_hip_roll": 0.06486621211427102,
+      "right_hip_pitch": 0.003201232747924611,
+      "right_knee": 0.06448183490011807,
+      "right_ankle": 0.0011503478326744666
+    },
+    "relative_mass_times_length": 1.0,
+    "relative_static_knee": 1.0
+  },
+  "fit42": {
+    "scene": "fit_42/training/model/scene.xml",
+    "sha256": "375d542b329c9ad12ce7997382cc4c5472a14dd26f49765af19865b5fce3db42",
+    "mass_kg": 3.5175524668850002,
+    "com_mm": [
+      -40.64437201016838,
+      1.8275010692213434,
+      209.0692099205255
+    ],
+    "legs": [
+      {
+        "side": "left",
+        "thigh_mm": 72.20360396468033,
+        "shank_mm": 71.17134254740455,
+        "support_N": 17.777070066947235,
+        "projected_arm_mm": 34.12780735441773,
+        "leg_gravity_Nm": 0.05868059486836054,
+        "knee_abs_Nm": 0.5480118277024008
+      },
+      {
+        "side": "right",
+        "thigh_mm": 72.20360396468033,
+        "shank_mm": 71.17134254740455,
+        "support_N": 16.71833583243055,
+        "projected_arm_mm": 34.12780735441773,
+        "leg_gravity_Nm": 0.0586779379271664,
+        "knee_abs_Nm": 0.5118822066484825
+      }
+    ],
+    "avg_knee_Nm": 0.5299470171754417,
+    "static_balance_max_abs": 2.0122792321330962e-16,
+    "torque_Nm": {
+      "left_hip_yaw": -0.12792601438861428,
+      "left_hip_roll": -0.5059854849379044,
+      "left_hip_pitch": -0.22740026416815556,
+      "left_knee": -0.5480118277024008,
+      "left_ankle": 0.1435240936628966,
+      "neck_pitch": -0.4435874259203469,
+      "head_pitch": 0.16608076840557803,
+      "head_yaw": -0.03046693568223091,
+      "head_roll": -0.06984930766071536,
+      "mouth": -0.037533840632589105,
+      "right_hip_yaw": 0.12065877642198816,
+      "right_hip_roll": 0.47679446321379415,
+      "right_hip_pitch": 0.20418617038284853,
+      "right_knee": 0.5118822066484825,
+      "right_ankle": -0.13472166237439473
+    },
+    "relative_mass_times_length": 7.315976552319084,
+    "relative_static_knee": 8.277480362931344
+  },
+  "light": {
+    "scene": "platform_compare/biped/scene.xml",
+    "sha256": "87e80702585bed4892d14b92d3ddb01dfa6d01d67dbcb9c6f46428518e8024c6",
+    "mass_kg": 2.3409060307146734,
+    "com_mm": [
+      -45.160770243215396,
+      -0.08179563927544578,
+      137.74566399017664
+    ],
+    "legs": [
+      {
+        "side": "left",
+        "thigh_mm": 72.20360396468033,
+        "shank_mm": 71.17134254740455,
+        "support_N": 11.552381202947068,
+        "projected_arm_mm": 29.611409121370723,
+        "leg_gravity_Nm": 0.058680594868360546,
+        "knee_abs_Nm": 0.28340169125813797
+      },
+      {
+        "side": "right",
+        "thigh_mm": 72.20360396468033,
+        "shank_mm": 71.17134254740455,
+        "support_N": 11.404064923160982,
+        "projected_arm_mm": 29.611409121370723,
+        "leg_gravity_Nm": 0.0586779379271664,
+        "knee_abs_Nm": 0.27901249415922663
+      }
+    ],
+    "avg_knee_Nm": 0.28120709270868227,
+    "static_balance_max_abs": 7.105427357601002e-15,
+    "torque_Nm": {
+      "left_hip_yaw": -0.057595175075449034,
+      "left_hip_roll": -0.22390389559305068,
+      "left_hip_pitch": -0.14309575742066166,
+      "left_knee": -0.28340169125813797,
+      "left_ankle": 0.03958778842447076,
+      "right_hip_yaw": 0.05909517760057377,
+      "right_hip_roll": 0.22987635487148722,
+      "right_hip_pitch": 0.13917321296777396,
+      "right_knee": 0.27901249415922663,
+      "right_ankle": -0.03902575659478859
+    },
+    "relative_mass_times_length": 4.868730116499721,
+    "relative_static_knee": 4.39229981936579
+  }
+}

@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>P1 双髋腰梁</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#153134;font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+nav{background:#122e32;color:#fff}nav div,main,footer{margin:auto;width:min(1080px,94vw)}nav div{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;padding:20px 0}nav a{color:#e9f7f3;text-decoration:none;font-size:.96rem}nav a:first-child{font-weight:700;font-size:1.3rem;margin-right:auto;letter-spacing:.025em;color:#94dfd5}
+main{background:#fff;border:1px solid #e1e9e5;border-radius:16px;margin-top:30px;padding:clamp(16px,4vw,52px)}h1,h2,h3{line-height:1.35;letter-spacing:-.02em}h1{font-size:clamp(27px,3vw,42px);margin-top:0}h2{border-top:1px solid #d8e3df;padding-top:25px;margin-top:40px;font-size:1.5rem}h3{font-size:1.15rem;color:#1a5952}p,li{overflow-wrap:anywhere}li{margin:10px 0}li::marker{color:#00796c;font-weight:600}
+a{color:#006d63;text-underline-offset:4px;text-decoration-color:#85b6ae}a:hover{color:#be4b25}img,video{display:block;margin:16px auto;max-width:100%;height:auto;border-radius:12px}video{background:#112b2e;width:100%}
+table{width:100%;border-collapse:collapse;font-size:.935rem;line-height:1.5}th,td{border-bottom:1px solid #dce6df;padding:12px 14px;text-align:left;min-width:5em}th{background:#ecf4f0;white-space:nowrap}tbody tr:nth-child(even){background:#f7f9f8}.scroll{overflow:auto}code,pre{font:14px/1.7 ui-monospace,monospace;background:#f0f5f2;color:#0a5149}pre{overflow:auto;padding:18px}footer{padding:18px 0 60px;font-size:14px;color:#45605d}.runs{padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:10px}.runs label{padding:14px 16px;border:1px solid #d1ded9;border-radius:10px;display:flex;align-items:center;gap:16px}.runs input{width:21px;height:21px;accent-color:#006b61}.runs label:has(:checked){background:#e1f3ed}small{font-size:.83rem;color:#486761}summary{cursor:pointer}strong{color:#103c38}
+@media print{body,main{background:white;border:none;margin:0;width:100%;padding:0}body{font-size:10pt}nav,footer,video{display:none}h2{break-after:avoid}img,table,figure,tr{break-inside:avoid}img{max-height:70vh}a{color:#123;text-decoration:none}}
+</style><body><nav><div><a href="../../index.html">MicroDuck  /  P1</a><a href="../../index.html#plates">打印</a><a href="../../guide/module.html">装一轴</a><a href="../../guide/hips.html">双髋</a><a href="../../guide/README.html">总装</a><a href="../../guide/pictures.html">分步图</a><a href="../../验证报告.html">验证与仿真</a></div></nav><main><h1>P1 双髋腰梁</h1>
+<p>本轮仅对腰梁 trunk 左右两侧作前后共四处让位。前侧避开横滚驱动板 F03，后侧避开横滚舵机插头的硬壳。没有移动髋轴或修改紧固件。使用 P1 整机打印清单中的 trunk.stl 一件，保留原打印朝向。切除约 74.04 mm³，占原实体体积约 0.072%。重量按整机切片清单计算。</p>
+<p><img loading="lazy" src="sections.png" alt="右髋的前后剖面，橙色为删去材料" /></p>
+<h2>原干涉与当前净距</h2>
+<p>右髋偏航 −5.98562842°、横滚 +8.55119808° 时，原驱动板与腰梁的三角网格返回 4 项交叉记录。相同姿态装上新腰梁后无交叉，最近距离为 1.565 mm。右髋偏航 +6° 时，后插头硬壳与腰梁原净距 0.364 mm，现为 1.291 mm。两侧采用镜像切削体，实际打印件已经包含让位槽。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>腰梁相邻件</th>
+<th style="text-align:right">双侧偏航 ±5° 的网格最近值</th>
+<th style="text-align:right">双侧偏航 ±6° 的网格最近值</th>
+<th style="text-align:right">±6° 内扣除网格间运动量的下界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F03 横滚驱动板</td>
+<td style="text-align:right">1.962 mm</td>
+<td style="text-align:right">1.315 mm</td>
+<td style="text-align:right">1.146 mm</td>
+</tr>
+<tr>
+<td>横滚舵机后插头硬壳</td>
+<td style="text-align:right">1.343 mm</td>
+<td style="text-align:right">1.291 mm</td>
+<td style="text-align:right">1.260 mm</td>
+</tr>
+<tr>
+<td>横滚舵机壳体</td>
+<td style="text-align:right">0.818 mm</td>
+<td style="text-align:right">0.818 mm</td>
+<td style="text-align:right">0.812 mm</td>
+</tr>
+<tr>
+<td>F01 横滚固定座</td>
+<td style="text-align:right">1.289 mm</td>
+<td style="text-align:right">1.289 mm</td>
+<td style="text-align:right">1.258 mm</td>
+</tr>
+</tbody>
+</table></div>
+<p>F03 同步扫横滚 ±11°。偏航、横滚每隔 0.25° 取点，两侧合计 8722 点。其余三项随偏航运动，仅作一维检查。另对直接随左右髋偏航或横滚运动的 68 个部件逐一检查其与腰梁的距离。将 ±6° 和 ±11° 构成的角度区域递归划分，按每个区间的中心距离扣除最大转动半径乘半角宽度之和，半角宽度使用弧度。共 546 次距离查询，所有区域的名义刚体净距下界不小于 0.805 mm。<a href="summary.json">量距汇总</a> 与 <a href="interval.json">区间记录</a> 采用装配坐标。</p>
+<p>该区间只用于腰梁与上述两级关节随动零件的局部核对。下一级髋俯仰、膝、脚和颈部各自运动、软线、打印误差与材料变形另行考虑。不能把这个角度框直接当成整机可运行范围。</p>
+<h2>接口与试装</h2>
+<p>三处装配端口合计 12 个 M3 孔均做了原、新几何布尔对照。每个孔周半径 4.3 mm、距安装面 0.01 至 3.49 mm 的区域未检出去料，沿轴线半径 2.85 mm、距安装面 5.15 至 120 mm 的送钉通道未被腰梁挡住。装配坐标与打印坐标 STL 读回均为单一封闭实体。详见<a href="interface.json">接口核对</a>。</p>
+<p>固定位采用左右髋端口，载荷施加于颈根端口。有限元模型使用均匀线弹性体，弹性模量取 1500 MPa、泊松比取 0.34，比较三个方向平移和转动组合下的相对刚度。1.8 mm 体素计算的最不利刚度保留 99.78%，竖直 10 N 载荷位移由 0.3581 mm 变为 0.3582 mm。1.5 mm 体素复算的最不利刚度保留 99.71%，竖直 10 N 对应位移由 0.3232 mm 变为 0.3233 mm。该对照没有模拟 FDM 的层间强度、填充路径、疲劳、孔边裂纹和冲击，不能用于给出实物承载额定值。</p>
+<p>断电空装时先清理槽内残留支撑和毛边，插上实物接头并预留线束弯曲空间，再在有承托的条件下缓慢检查两侧计划动作。重点观察横滚舵机壳体下角、F03 边缘及后插头线根。若擦碰、夹线或必须用螺钉压紧才能到位，先核对方向、舵机版本、孔位和打印偏差，勿硬推越过阻力。</p>
+</main><footer>SM30BL　/　P1　　 工程样机　 ·　 毫米　 ·　 100%　　 <a href="../../guide/五金清单.csv">五金清单</a>　 <a href="../../分盘图.png">分盘图</a></footer></body></html>

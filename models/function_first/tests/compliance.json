@@ -1,0 +1,587 @@
+[
+  {
+    "case": "rigid",
+    "shared_band_deg": [
+      -11.26,
+      -11.35
+    ],
+    "shared_width_deg": 0.1,
+    "max_rail_compression_mm": 0.040833613199420346,
+    "peak_Nm": 0.9948128443108295,
+    "max_tilt_deg": 0.011013155618709728,
+    "pad_step_N": 1.4701545302652441,
+    "max_unbalance": 0.5041779362560566
+  },
+  {
+    "case": "hard_pad",
+    "shared_band_deg": [
+      -13.92,
+      -14.01
+    ],
+    "shared_width_deg": 0.1,
+    "max_rail_compression_mm": 0.04092716900894134,
+    "peak_Nm": 0.9544406005393424,
+    "max_tilt_deg": 0.9454671238632725,
+    "pad_step_N": 1.549504388178157,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_pad",
+    "shared_band_deg": [
+      -12.84,
+      -13.97
+    ],
+    "shared_width_deg": 1.14,
+    "max_rail_compression_mm": 1.34796223310397,
+    "peak_Nm": 0.9544406005393424,
+    "max_tilt_deg": 0.52971642337413,
+    "pad_step_N": 0.1758054692969182,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "softer_ends",
+    "shared_band_deg": [
+      -12.86,
+      -14.19
+    ],
+    "shared_width_deg": 1.34,
+    "max_rail_compression_mm": 1.3494777515390128,
+    "peak_Nm": 0.8764948205891843,
+    "max_tilt_deg": 0.5374331119897369,
+    "pad_step_N": 0.15241948007730421,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "firm_pad",
+    "shared_band_deg": [
+      -13.39,
+      -13.99
+    ],
+    "shared_width_deg": 0.61,
+    "max_rail_compression_mm": 0.6745759188693244,
+    "peak_Nm": 0.9544406005393424,
+    "max_tilt_deg": 0.7440206809565824,
+    "pad_step_N": 0.3114241873671517,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_limit",
+    "shared_band_deg": [
+      -12.28,
+      -13.95
+    ],
+    "shared_width_deg": 1.68,
+    "max_rail_compression_mm": 2.0211610279365293,
+    "peak_Nm": 0.9544406005393424,
+    "max_tilt_deg": 0.31629100372267405,
+    "pad_step_N": 0.11955938018025591,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal12",
+    "shared_band_deg": [
+      -12.9,
+      -14.51
+    ],
+    "shared_width_deg": 1.62,
+    "max_rail_compression_mm": 1.351639682474162,
+    "peak_Nm": 0.8613697583541801,
+    "max_tilt_deg": 0.5488156275462593,
+    "pad_step_N": 0.1285365362373101,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal15",
+    "shared_band_deg": [
+      -12.88,
+      -14.38
+    ],
+    "shared_width_deg": 1.51,
+    "max_rail_compression_mm": 1.3508119314559337,
+    "peak_Nm": 0.8651266388864753,
+    "max_tilt_deg": 0.5443840328134578,
+    "pad_step_N": 0.13667383482150175,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal8",
+    "shared_band_deg": [
+      -12.93,
+      -14.81
+    ],
+    "shared_width_deg": 1.89,
+    "max_rail_compression_mm": 1.3536887863191833,
+    "peak_Nm": 0.8554327283245635,
+    "max_tilt_deg": 0.5610963118175689,
+    "pad_step_N": 0.11225775416187922,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "rigid_L",
+    "shared_band_deg": [
+      -11.21,
+      -11.32
+    ],
+    "shared_width_deg": 0.12,
+    "max_rail_compression_mm": 0.04082403844786711,
+    "peak_Nm": 1.5079899579023757,
+    "max_tilt_deg": 0.018121560185044402,
+    "pad_step_N": 1.4699945899195068,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "rigid_R",
+    "shared_band_deg": [
+      -11.22,
+      -11.32
+    ],
+    "shared_width_deg": 0.11,
+    "max_rail_compression_mm": 0.04082595289097268,
+    "peak_Nm": 1.2533226588574382,
+    "max_tilt_deg": 0.018348469354729134,
+    "pad_step_N": 1.469994565047143,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "rigid_L3",
+    "shared_band_deg": [
+      -11.12,
+      -11.26
+    ],
+    "shared_width_deg": 0.15,
+    "max_rail_compression_mm": 0.04080681985851482,
+    "peak_Nm": 2.0285176107907374,
+    "max_tilt_deg": 0.04409544325530963,
+    "pad_step_N": 0.9989983939865468,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "rigid_R3",
+    "shared_band_deg": [
+      -11.12,
+      -11.27
+    ],
+    "shared_width_deg": 0.16,
+    "max_rail_compression_mm": 0.04080681985851482,
+    "peak_Nm": 2.0255542233288044,
+    "max_tilt_deg": 0.046515698473385124,
+    "pad_step_N": 0.9995214957670306,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "hard_pad_L",
+    "shared_band_deg": [
+      -13.87,
+      -13.99
+    ],
+    "shared_width_deg": 0.13,
+    "max_rail_compression_mm": 0.04092716900894134,
+    "peak_Nm": 1.4675273289469066,
+    "max_tilt_deg": 0.9454671238632725,
+    "pad_step_N": 1.5493582368641263,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "hard_pad_R",
+    "shared_band_deg": [
+      -13.88,
+      -13.99
+    ],
+    "shared_width_deg": 0.12,
+    "max_rail_compression_mm": 0.04092716900894134,
+    "peak_Nm": 1.1952888455216129,
+    "max_tilt_deg": 0.9454671238632725,
+    "pad_step_N": 1.5493583277183625,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "hard_pad_L3",
+    "shared_band_deg": [
+      -13.79,
+      -13.92
+    ],
+    "shared_width_deg": 0.14,
+    "max_rail_compression_mm": 0.04092716900894134,
+    "peak_Nm": 2.007095426038686,
+    "max_tilt_deg": 0.9454671238632725,
+    "pad_step_N": 1.0672561818410244,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "hard_pad_R3",
+    "shared_band_deg": [
+      -13.8,
+      -13.94
+    ],
+    "shared_width_deg": 0.15,
+    "max_rail_compression_mm": 0.04092716900894134,
+    "peak_Nm": 2.0070380799305707,
+    "max_tilt_deg": 0.9454671238632725,
+    "pad_step_N": 1.063268304111105,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_pad_L",
+    "shared_band_deg": [
+      -12.79,
+      -13.95
+    ],
+    "shared_width_deg": 1.17,
+    "max_rail_compression_mm": 1.34796223310397,
+    "peak_Nm": 1.4675273289469066,
+    "max_tilt_deg": 0.52971642337413,
+    "pad_step_N": 0.16973616079965126,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_pad_R",
+    "shared_band_deg": [
+      -12.8,
+      -13.95
+    ],
+    "shared_width_deg": 1.16,
+    "max_rail_compression_mm": 1.34796223310397,
+    "peak_Nm": 1.1952888455216129,
+    "max_tilt_deg": 0.52971642337413,
+    "pad_step_N": 0.1758199836911878,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_pad_L3",
+    "shared_band_deg": [
+      -12.71,
+      -13.88
+    ],
+    "shared_width_deg": 1.18,
+    "max_rail_compression_mm": 1.34796223310397,
+    "peak_Nm": 2.007095426038686,
+    "max_tilt_deg": 0.52971642337413,
+    "pad_step_N": 0.16972247028928678,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_pad_R3",
+    "shared_band_deg": [
+      -12.72,
+      -13.89
+    ],
+    "shared_width_deg": 1.18,
+    "max_rail_compression_mm": 1.34796223310397,
+    "peak_Nm": 2.0070380799305707,
+    "max_tilt_deg": 0.52971642337413,
+    "pad_step_N": 0.16965319640413057,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "softer_ends_L",
+    "shared_band_deg": [
+      -12.82,
+      -14.17
+    ],
+    "shared_width_deg": 1.36,
+    "max_rail_compression_mm": 1.3494777515390128,
+    "peak_Nm": 1.0048380288736622,
+    "max_tilt_deg": 0.5374331119897369,
+    "pad_step_N": 0.15243356019966114,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "softer_ends_R",
+    "shared_band_deg": [
+      -12.84,
+      -14.17
+    ],
+    "shared_width_deg": 1.34,
+    "max_rail_compression_mm": 1.3494777515390128,
+    "peak_Nm": 0.8858424541410936,
+    "max_tilt_deg": 0.5374331119897369,
+    "pad_step_N": 0.1524334821913449,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "softer_ends_L3",
+    "shared_band_deg": [
+      -12.74,
+      -14.12
+    ],
+    "shared_width_deg": 1.39,
+    "max_rail_compression_mm": 1.3494777515390128,
+    "peak_Nm": 1.261378471153,
+    "max_tilt_deg": 0.5374331119897369,
+    "pad_step_N": 0.15246172044437856,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "softer_ends_R3",
+    "shared_band_deg": [
+      -12.76,
+      -14.12
+    ],
+    "shared_width_deg": 1.37,
+    "max_rail_compression_mm": 1.3494777515390128,
+    "peak_Nm": 1.1424298696318527,
+    "max_tilt_deg": 0.5374331119897369,
+    "pad_step_N": 0.15246148641942625,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "firm_pad_L",
+    "shared_band_deg": [
+      -13.35,
+      -13.97
+    ],
+    "shared_width_deg": 0.63,
+    "max_rail_compression_mm": 0.6745289541476799,
+    "peak_Nm": 1.4675273289469066,
+    "max_tilt_deg": 0.7440206809565824,
+    "pad_step_N": 0.3113609651842535,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "firm_pad_R",
+    "shared_band_deg": [
+      -13.36,
+      -13.97
+    ],
+    "shared_width_deg": 0.62,
+    "max_rail_compression_mm": 0.6745477352079735,
+    "peak_Nm": 1.1952888455216129,
+    "max_tilt_deg": 0.7440206809565824,
+    "pad_step_N": 0.3111343936536559,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "firm_pad_L3",
+    "shared_band_deg": [
+      -13.26,
+      -13.9
+    ],
+    "shared_width_deg": 0.65,
+    "max_rail_compression_mm": 0.6744538941898025,
+    "peak_Nm": 2.007095426038686,
+    "max_tilt_deg": 0.7440206809565824,
+    "pad_step_N": 0.3112345208184921,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "firm_pad_R3",
+    "shared_band_deg": [
+      -13.28,
+      -13.91
+    ],
+    "shared_width_deg": 0.64,
+    "max_rail_compression_mm": 0.6744632710654903,
+    "peak_Nm": 2.0070380799305707,
+    "max_tilt_deg": 0.7440206809565824,
+    "pad_step_N": 0.31100534047351314,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_limit_L",
+    "shared_band_deg": [
+      -12.23,
+      -13.93
+    ],
+    "shared_width_deg": 1.71,
+    "max_rail_compression_mm": 2.021022284476893,
+    "peak_Nm": 1.4675273289469066,
+    "max_tilt_deg": 0.31629100372267405,
+    "pad_step_N": 0.11956911040759444,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_limit_R",
+    "shared_band_deg": [
+      -12.24,
+      -13.93
+    ],
+    "shared_width_deg": 1.7,
+    "max_rail_compression_mm": 2.0210777678501737,
+    "peak_Nm": 1.1952888455216129,
+    "max_tilt_deg": 0.31629100372267405,
+    "pad_step_N": 0.11956907784677284,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_limit_L3",
+    "shared_band_deg": [
+      -12.15,
+      -13.86
+    ],
+    "shared_width_deg": 1.72,
+    "max_rail_compression_mm": 2.0208005375187548,
+    "peak_Nm": 2.007095426038686,
+    "max_tilt_deg": 0.31629100372267405,
+    "pad_step_N": 0.1167319644977507,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "soft_limit_R3",
+    "shared_band_deg": [
+      -12.16,
+      -13.88
+    ],
+    "shared_width_deg": 1.73,
+    "max_rail_compression_mm": 2.0208282395832087,
+    "peak_Nm": 2.0070380799305707,
+    "max_tilt_deg": 0.31629100372267405,
+    "pad_step_N": 0.11669870234791446,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal12_L",
+    "shared_band_deg": [
+      -12.87,
+      -14.48
+    ],
+    "shared_width_deg": 1.62,
+    "max_rail_compression_mm": 1.351639682474162,
+    "peak_Nm": 0.9229534592846623,
+    "max_tilt_deg": 0.5488156275462593,
+    "pad_step_N": 0.12854953665156454,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal12_R",
+    "shared_band_deg": [
+      -12.88,
+      -14.48
+    ],
+    "shared_width_deg": 1.61,
+    "max_rail_compression_mm": 1.351639682474162,
+    "peak_Nm": 0.830610398197205,
+    "max_tilt_deg": 0.5488156275462593,
+    "pad_step_N": 0.12854946175711213,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal12_L3",
+    "shared_band_deg": [
+      -12.78,
+      -14.44
+    ],
+    "shared_width_deg": 1.67,
+    "max_rail_compression_mm": 1.351639682474162,
+    "peak_Nm": 1.046140124678471,
+    "max_tilt_deg": 0.5488156275462593,
+    "pad_step_N": 0.12857553748008677,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal12_R3",
+    "shared_band_deg": [
+      -12.81,
+      -14.44
+    ],
+    "shared_width_deg": 1.64,
+    "max_rail_compression_mm": 1.351639682474162,
+    "peak_Nm": 0.9537609774987977,
+    "max_tilt_deg": 0.5488156275462593,
+    "pad_step_N": 0.12857531279672685,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal15_L",
+    "shared_band_deg": [
+      -12.85,
+      -14.36
+    ],
+    "shared_width_deg": 1.52,
+    "max_rail_compression_mm": 1.3508119314559337,
+    "peak_Nm": 0.9421447093074165,
+    "max_tilt_deg": 0.5443840328134578,
+    "pad_step_N": 0.1366872673634516,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal15_R",
+    "shared_band_deg": [
+      -12.86,
+      -14.36
+    ],
+    "shared_width_deg": 1.51,
+    "max_rail_compression_mm": 1.3508119314559337,
+    "peak_Nm": 0.8436406546801926,
+    "max_tilt_deg": 0.5443840328134578,
+    "pad_step_N": 0.13668719062750156,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal15_L3",
+    "shared_band_deg": [
+      -12.76,
+      -14.32
+    ],
+    "shared_width_deg": 1.57,
+    "max_rail_compression_mm": 1.3508119314559337,
+    "peak_Nm": 1.0960750553152678,
+    "max_tilt_deg": 0.5443840328134578,
+    "pad_step_N": 0.13671413244734865,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal15_R3",
+    "shared_band_deg": [
+      -12.79,
+      -14.32
+    ],
+    "shared_width_deg": 1.54,
+    "max_rail_compression_mm": 1.3508119314559337,
+    "peak_Nm": 0.9976021546856106,
+    "max_tilt_deg": 0.5443840328134578,
+    "pad_step_N": 0.13671390223949054,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal8_L",
+    "shared_band_deg": [
+      -12.91,
+      -14.79
+    ],
+    "shared_width_deg": 1.89,
+    "max_rail_compression_mm": 1.3536887863191833,
+    "peak_Nm": 0.8964929438871183,
+    "max_tilt_deg": 0.5610963118175689,
+    "pad_step_N": 0.11226969133812847,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal8_R",
+    "shared_band_deg": [
+      -12.91,
+      -14.79
+    ],
+    "shared_width_deg": 1.89,
+    "max_rail_compression_mm": 1.3536887863191833,
+    "peak_Nm": 0.81460631087491,
+    "max_tilt_deg": 0.5610963118175689,
+    "pad_step_N": 0.1122696219240309,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal8_L3",
+    "shared_band_deg": [
+      -12.82,
+      -14.75
+    ],
+    "shared_width_deg": 1.94,
+    "max_rail_compression_mm": 1.3536887863191833,
+    "peak_Nm": 0.9786262376529193,
+    "max_tilt_deg": 0.5610963118175689,
+    "pad_step_N": 0.1122935656906261,
+    "max_unbalance": 1.0
+  },
+  {
+    "case": "equal8_R3",
+    "shared_band_deg": [
+      -12.86,
+      -14.75
+    ],
+    "shared_width_deg": 1.9,
+    "max_rail_compression_mm": 1.3536887863191833,
+    "peak_Nm": 0.8945447687500288,
+    "max_tilt_deg": 0.5610963118175689,
+    "pad_step_N": 0.11229335744833246,
+    "max_unbalance": 1.0
+  }
+]

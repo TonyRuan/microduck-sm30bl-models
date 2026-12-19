@@ -1,0 +1,383 @@
+{
+  "biped": {
+    "total_g": 2340.9060307146733,
+    "categories_g": {
+      "printed": 810.8819000000003,
+      "REF_5x3p2x8_sleeve": 2.46,
+      "REF_MR105ZZ": 11.500000000000002,
+      "REF_SM30BL_case": 1020.0,
+      "REF_SM30BL_horn": 30.67645234750352,
+      "cargo": 250.0,
+      "fasteners": 177.3359854251579,
+      "wires": 38.051692954152124
+    },
+    "body_checks": [
+      {
+        "name": "torso",
+        "mass_g": 731.7084157246738,
+        "error_mass_g": 0.0,
+        "error_com_mm": 0.0,
+        "tensor_rel_error": 7.657425227371495e-15,
+        "min_eigenvalue_kg_m2": 0.001170230883003797
+      },
+      {
+        "name": "left_hip_yaw_link",
+        "mass_g": 211.41270609484332,
+        "error_mass_g": 4.843292433776014e-09,
+        "error_com_mm": 1.9333223456671698e-10,
+        "tensor_rel_error": 1.1948168737151682e-11,
+        "min_eigenvalue_kg_m2": 6.72852335883381e-05
+      },
+      {
+        "name": "left_hip_roll_link",
+        "mass_g": 75.60706624339367,
+        "error_mass_g": 3.936850845320805e-10,
+        "error_com_mm": 4.6001280878325594e-10,
+        "tensor_rel_error": 6.5831997078682336e-12,
+        "min_eigenvalue_kg_m2": 2.2138184028481063e-05
+      },
+      {
+        "name": "left_hip_pitch_link",
+        "mass_g": 278.38664594629284,
+        "error_mass_g": 3.70714570152586e-09,
+        "error_com_mm": 6.329765037207017e-10,
+        "tensor_rel_error": 1.5107612996053909e-12,
+        "min_eigenvalue_kg_m2": 8.825684414269661e-05
+      },
+      {
+        "name": "left_knee_link",
+        "mass_g": 173.2495060948433,
+        "error_mass_g": 4.843292433776014e-09,
+        "error_com_mm": 4.398172301214836e-10,
+        "tensor_rel_error": 3.3196480259200324e-11,
+        "min_eigenvalue_kg_m2": 4.993917821354139e-05
+      },
+      {
+        "name": "left_ankle_link",
+        "mass_g": 64.27913312169683,
+        "error_mass_g": 3.031602746617068e-10,
+        "error_com_mm": 3.377517536021576e-10,
+        "tensor_rel_error": 2.6389776127914046e-12,
+        "min_eigenvalue_kg_m2": 3.472965351647243e-05
+      },
+      {
+        "name": "right_hip_yaw_link",
+        "mass_g": 212.9663060948433,
+        "error_mass_g": 4.843292433776014e-09,
+        "error_com_mm": 1.0824739503110313e-10,
+        "tensor_rel_error": 1.1039975783708331e-11,
+        "min_eigenvalue_kg_m2": 6.763208488976567e-05
+      },
+      {
+        "name": "right_hip_roll_link",
+        "mass_g": 77.38536624339368,
+        "error_mass_g": 3.936712067442727e-10,
+        "error_com_mm": 4.6334394645256986e-10,
+        "tensor_rel_error": 4.217327405311746e-12,
+        "min_eigenvalue_kg_m2": 2.2718009860364703e-05
+      },
+      {
+        "name": "right_hip_pitch_link",
+        "mass_g": 278.38474594629287,
+        "error_mass_g": 3.70714570152586e-09,
+        "error_com_mm": 5.708642611220925e-10,
+        "tensor_rel_error": 5.389253096415483e-12,
+        "min_eigenvalue_kg_m2": 8.825494253071042e-05
+      },
+      {
+        "name": "right_knee_link",
+        "mass_g": 173.2349060948433,
+        "error_mass_g": 4.843292433776014e-09,
+        "error_com_mm": 4.914897667430802e-10,
+        "tensor_rel_error": 2.448343912837511e-11,
+        "min_eigenvalue_kg_m2": 4.993297920409052e-05
+      },
+      {
+        "name": "right_ankle_link",
+        "mass_g": 64.29123312169683,
+        "error_mass_g": 3.031602746617068e-10,
+        "error_com_mm": 1.167943145486836e-10,
+        "tensor_rel_error": 6.82820900752739e-12,
+        "min_eigenvalue_kg_m2": 3.4735342855028465e-05
+      }
+    ],
+    "asset_sha256": "87e80702585bed4892d14b92d3ddb01dfa6d01d67dbcb9c6f46428518e8024c6"
+  },
+  "quad": {
+    "total_g": 2577.47262024,
+    "categories_g": {
+      "budget_body_and_links": 452.0,
+      "electronics": 250.0,
+      "joints": 1827.4726202400004,
+      "pads": 48.0
+    },
+    "joint_categories_g": {
+      "printed": 291.2508000000001,
+      "REF_5x3p2x8_sleeve": 2.952,
+      "REF_MR105ZZ": 13.800000000000002,
+      "REF_SM30BL_case": 1224.0,
+      "REF_SM30BL_horn": 36.81174281700422,
+      "fasteners": 212.99604556140446,
+      "wires": 45.66203154498255
+    },
+    "body_checks": [
+      {
+        "name": "torso",
+        "mass_g": 961.4928388,
+        "error_mass_g": 1.1102230246251565e-13,
+        "error_com_mm": 0.0,
+        "tensor_rel_error": 7.961989084738233e-15,
+        "min_eigenvalue_kg_m2": 0.003357553526953466
+      },
+      {
+        "name": "FL_roll_link",
+        "mass_g": 173.57660612,
+        "error_mass_g": 0.0,
+        "error_com_mm": 3.925231146709438e-14,
+        "tensor_rel_error": 8.701682959466426e-15,
+        "min_eigenvalue_kg_m2": 5.861852768584665e-05
+      },
+      {
+        "name": "FL_pitch_link",
+        "mass_g": 174.07660611999998,
+        "error_mass_g": 0.0,
+        "error_com_mm": 3.3993498887762956e-14,
+        "tensor_rel_error": 3.770056985354922e-16,
+        "min_eigenvalue_kg_m2": 5.4744207823675386e-05
+      },
+      {
+        "name": "FL_knee_link",
+        "mass_g": 56.34173312,
+        "error_mass_g": 0.0,
+        "error_com_mm": 6.938893903907228e-15,
+        "tensor_rel_error": 5.850881438774764e-17,
+        "min_eigenvalue_kg_m2": 9.579022186560004e-06
+      },
+      {
+        "name": "FR_roll_link",
+        "mass_g": 173.57660612,
+        "error_mass_g": 0.0,
+        "error_com_mm": 3.925231146709438e-14,
+        "tensor_rel_error": 8.701682959466426e-15,
+        "min_eigenvalue_kg_m2": 5.861852768584665e-05
+      },
+      {
+        "name": "FR_pitch_link",
+        "mass_g": 174.07660611999998,
+        "error_mass_g": 0.0,
+        "error_com_mm": 3.3993498887762956e-14,
+        "tensor_rel_error": 3.770056985354922e-16,
+        "min_eigenvalue_kg_m2": 5.4744207823675386e-05
+      },
+      {
+        "name": "FR_knee_link",
+        "mass_g": 56.34173312,
+        "error_mass_g": 0.0,
+        "error_com_mm": 6.938893903907228e-15,
+        "tensor_rel_error": 5.850881438774764e-17,
+        "min_eigenvalue_kg_m2": 9.579022186560004e-06
+      },
+      {
+        "name": "RL_roll_link",
+        "mass_g": 173.57660612,
+        "error_mass_g": 0.0,
+        "error_com_mm": 3.925231146709438e-14,
+        "tensor_rel_error": 8.701682959466426e-15,
+        "min_eigenvalue_kg_m2": 5.861852768584665e-05
+      },
+      {
+        "name": "RL_pitch_link",
+        "mass_g": 174.07660611999998,
+        "error_mass_g": 0.0,
+        "error_com_mm": 3.3993498887762956e-14,
+        "tensor_rel_error": 3.770056985354922e-16,
+        "min_eigenvalue_kg_m2": 5.4744207823675386e-05
+      },
+      {
+        "name": "RL_knee_link",
+        "mass_g": 56.34173312,
+        "error_mass_g": 0.0,
+        "error_com_mm": 6.938893903907228e-15,
+        "tensor_rel_error": 5.850881438774764e-17,
+        "min_eigenvalue_kg_m2": 9.579022186560004e-06
+      },
+      {
+        "name": "RR_roll_link",
+        "mass_g": 173.57660612,
+        "error_mass_g": 0.0,
+        "error_com_mm": 3.925231146709438e-14,
+        "tensor_rel_error": 8.701682959466426e-15,
+        "min_eigenvalue_kg_m2": 5.861852768584665e-05
+      },
+      {
+        "name": "RR_pitch_link",
+        "mass_g": 174.07660611999998,
+        "error_mass_g": 0.0,
+        "error_com_mm": 3.3993498887762956e-14,
+        "tensor_rel_error": 3.770056985354922e-16,
+        "min_eigenvalue_kg_m2": 5.4744207823675386e-05
+      },
+      {
+        "name": "RR_knee_link",
+        "mass_g": 56.34173312,
+        "error_mass_g": 0.0,
+        "error_com_mm": 6.938893903907228e-15,
+        "tensor_rel_error": 5.850881438774764e-17,
+        "min_eigenvalue_kg_m2": 9.579022186560004e-06
+      }
+    ],
+    "asset_sha256": "4cc48d3153bb239a66108e7d66303ca937c18510068a19723d076c47262bb5d0",
+    "mass_scenarios": {
+      "baseline": {
+        "frame_g": 452.0,
+        "total_g": 2577.47262024,
+        "stand_com_mm": [
+          -10.193044832317186,
+          0.0,
+          157.74726486891606
+        ],
+        "body_mass_g": {
+          "torso": 961.4928388000001,
+          "FL_roll_link": 173.57660612,
+          "FL_pitch_link": 174.07660611999998,
+          "FL_knee_link": 56.34173312,
+          "FR_roll_link": 173.57660612,
+          "FR_pitch_link": 174.07660611999998,
+          "FR_knee_link": 56.34173312,
+          "RL_roll_link": 173.57660612,
+          "RL_pitch_link": 174.07660611999998,
+          "RL_knee_link": 56.34173312,
+          "RR_roll_link": 173.57660612,
+          "RR_pitch_link": 174.07660611999998,
+          "RR_knee_link": 56.34173312
+        },
+        "total_g_with_joint_options": {
+          "grid35": 2562.7896403518,
+          "grid15": 2553.319929896521,
+          "lines100": 2593.2384630434403,
+          "baseline": 2577.47262024
+        }
+      },
+      "mix": {
+        "frame_g": 390.32681151261494,
+        "total_g": 2515.7994317525995,
+        "stand_com_mm": [
+          -9.9283729805488,
+          0.0,
+          158.89948142177914
+        ],
+        "body_mass_g": {
+          "torso": 1016.4032790556159,
+          "FL_roll_link": 161.762296087131,
+          "FL_pitch_link": 164.770864079449,
+          "FL_knee_link": 48.315878007666,
+          "FR_roll_link": 161.762296087131,
+          "FR_pitch_link": 164.770864079449,
+          "FR_knee_link": 48.315878007666,
+          "RL_roll_link": 161.762296087131,
+          "RL_pitch_link": 164.770864079449,
+          "RL_knee_link": 48.315878007666,
+          "RR_roll_link": 161.762296087131,
+          "RR_pitch_link": 164.770864079449,
+          "RR_knee_link": 48.315878007666
+        },
+        "total_g_with_joint_options": {
+          "grid35": 2501.1164518644005,
+          "grid15": 2491.64674140912,
+          "lines100": 2531.5652745560396,
+          "baseline": 2515.7994317525995
+        }
+      },
+      "base": {
+        "frame_g": 475.0180431477253,
+        "total_g": 2600.4906633877245,
+        "stand_com_mm": [
+          -9.79729204439856,
+          0.0,
+          158.75715733105352
+        ],
+        "body_mass_g": {
+          "torso": 1067.247826463692,
+          "FL_roll_link": 163.60352004016198,
+          "FL_pitch_link": 167.737370606228,
+          "FL_knee_link": 51.969818584618,
+          "FR_roll_link": 163.60352004016198,
+          "FR_pitch_link": 167.737370606228,
+          "FR_knee_link": 51.969818584618,
+          "RL_roll_link": 163.60352004016198,
+          "RL_pitch_link": 167.737370606228,
+          "RL_knee_link": 51.969818584618,
+          "RR_roll_link": 163.60352004016198,
+          "RR_pitch_link": 167.737370606228,
+          "RR_knee_link": 51.969818584618
+        },
+        "total_g_with_joint_options": {
+          "grid35": 2585.807683499524,
+          "grid15": 2576.337973044245,
+          "lines100": 2616.256506191164,
+          "baseline": 2600.4906633877245
+        }
+      },
+      "stress": {
+        "frame_g": 558.4783100166383,
+        "total_g": 2683.950930256644,
+        "stand_com_mm": [
+          -9.796231297575527,
+          0.0,
+          158.5982033864696
+        ],
+        "body_mass_g": {
+          "torso": 1067.247826463692,
+          "FL_roll_link": 173.57660612,
+          "FL_pitch_link": 174.07660611999998,
+          "FL_knee_link": 56.522563708237996,
+          "FR_roll_link": 173.57660612,
+          "FR_pitch_link": 174.07660611999998,
+          "FR_knee_link": 56.522563708237996,
+          "RL_roll_link": 173.57660612,
+          "RL_pitch_link": 174.07660611999998,
+          "RL_knee_link": 56.522563708237996,
+          "RR_roll_link": 173.57660612,
+          "RR_pitch_link": 174.07660611999998,
+          "RR_knee_link": 56.522563708237996
+        },
+        "total_g_with_joint_options": {
+          "grid35": 2669.267950368444,
+          "grid15": 2659.7982399131647,
+          "lines100": 2699.7167730600845,
+          "baseline": 2683.950930256644
+        }
+      },
+      "lean": {
+        "frame_g": 345.4970376391372,
+        "total_g": 2470.969657879136,
+        "stand_com_mm": [
+          -9.986473915796044,
+          0.0,
+          159.02599873969115
+        ],
+        "body_mass_g": {
+          "torso": 991.5862260908439,
+          "FL_roll_link": 160.702014003036,
+          "FL_pitch_link": 162.93397854488302,
+          "FL_knee_link": 46.209865399154005,
+          "FR_roll_link": 160.702014003036,
+          "FR_pitch_link": 162.93397854488302,
+          "FR_knee_link": 46.209865399154005,
+          "RL_roll_link": 160.702014003036,
+          "RL_pitch_link": 162.93397854488302,
+          "RL_knee_link": 46.209865399154005,
+          "RR_roll_link": 160.702014003036,
+          "RR_pitch_link": 162.93397854488302,
+          "RR_knee_link": 46.209865399154005
+        },
+        "total_g_with_joint_options": {
+          "grid35": 2456.286677990936,
+          "grid15": 2446.816967535656,
+          "lines100": 2486.7355006825755,
+          "baseline": 2470.969657879136
+        }
+      }
+    }
+  }
+}

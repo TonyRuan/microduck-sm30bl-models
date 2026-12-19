@@ -1,0 +1,233 @@
+{
+  "surface_sha": "a3d83485db6f8a31497c1ed83d1bd0ed411c991875ab901d3a95d576d1d05cd2",
+  "items": [
+    {
+      "label": "linear",
+      "trial": "A60",
+      "queries": 406,
+      "min_gap_mm_deg": {
+        "neck_pitch/F01_fixed_saddle": [
+          3.499999999999932,
+          -54
+        ],
+        "neck_pitch/fixed_positive_port_shanks": [
+          0.2996329829541619,
+          -51
+        ],
+        "neck_pitch/F02_moving_fork": [
+          0.8317135417373789,
+          -55
+        ],
+        "neck_pitch/moving_hardware": [
+          4.376233367910592,
+          -32
+        ],
+        "neck_pitch/moving_port_heads": [
+          4.0529526131142815,
+          -37
+        ]
+      },
+      "seat_overlap_mm3": {
+        "neck_front": 0.0,
+        "neck_pitch/fixed_positive_port_heads": 0.0
+      },
+      "max_trunk_contact_mm": 0.10890486167430424,
+      "contact_deg": [
+        -33,
+        -34,
+        -35,
+        -36,
+        -37,
+        -38,
+        -39,
+        -40,
+        -41,
+        -42,
+        -43,
+        -44,
+        -45,
+        -46,
+        -47,
+        -48,
+        -49,
+        -50,
+        -51,
+        -52,
+        -53,
+        -54,
+        -55
+      ]
+    },
+    {
+      "label": "TDS_fit",
+      "trial": "A60",
+      "queries": 406,
+      "min_gap_mm_deg": {
+        "neck_pitch/F01_fixed_saddle": [
+          3.499999999999932,
+          -54
+        ],
+        "neck_pitch/fixed_positive_port_shanks": [
+          0.2996329829541619,
+          -51
+        ],
+        "neck_pitch/F02_moving_fork": [
+          0.8317135417373789,
+          -55
+        ],
+        "neck_pitch/moving_hardware": [
+          4.376233367910592,
+          -32
+        ],
+        "neck_pitch/moving_port_heads": [
+          4.057227506286256,
+          -37
+        ]
+      },
+      "seat_overlap_mm3": {
+        "neck_front": 0.0,
+        "neck_pitch/fixed_positive_port_heads": 0.0
+      },
+      "max_trunk_contact_mm": 0.08114803692373584,
+      "contact_deg": [
+        -33,
+        -34,
+        -35,
+        -36,
+        -37,
+        -38,
+        -39,
+        -40,
+        -41,
+        -42,
+        -43,
+        -44,
+        -45,
+        -46,
+        -47,
+        -48,
+        -49,
+        -50,
+        -51,
+        -52,
+        -53,
+        -54,
+        -55
+      ]
+    },
+    {
+      "label": "linear",
+      "trial": "B66",
+      "queries": 407,
+      "min_gap_mm_deg": {
+        "neck_pitch/F01_fixed_saddle": [
+          3.499999999999932,
+          -54
+        ],
+        "neck_pitch/fixed_positive_port_shanks": [
+          0.2996329829541619,
+          -51
+        ],
+        "neck_pitch/F02_moving_fork": [
+          0.8317135417373789,
+          -55
+        ],
+        "neck_pitch/moving_hardware": [
+          4.153315419388813,
+          -32
+        ],
+        "neck_pitch/moving_port_heads": [
+          4.035504183973327,
+          -37
+        ]
+      },
+      "seat_overlap_mm3": {
+        "neck_front": 0.0,
+        "neck_pitch/fixed_positive_port_heads": 0.0
+      },
+      "max_trunk_contact_mm": 0.14505145008196507,
+      "contact_deg": [
+        -33,
+        -34,
+        -35,
+        -36,
+        -37,
+        -38,
+        -39,
+        -40,
+        -41,
+        -42,
+        -43,
+        -44,
+        -45,
+        -46,
+        -47,
+        -48,
+        -49,
+        -50,
+        -51,
+        -52,
+        -53,
+        -54,
+        -55
+      ]
+    },
+    {
+      "label": "TDS_fit",
+      "trial": "B66",
+      "queries": 407,
+      "min_gap_mm_deg": {
+        "neck_pitch/F01_fixed_saddle": [
+          3.499999999999932,
+          -54
+        ],
+        "neck_pitch/fixed_positive_port_shanks": [
+          0.2996329829541619,
+          -51
+        ],
+        "neck_pitch/F02_moving_fork": [
+          0.8317135417373789,
+          -55
+        ],
+        "neck_pitch/moving_hardware": [
+          4.153315419388813,
+          -32
+        ],
+        "neck_pitch/moving_port_heads": [
+          4.042298497801519,
+          -37
+        ]
+      },
+      "seat_overlap_mm3": {
+        "neck_front": 0.0,
+        "neck_pitch/fixed_positive_port_heads": 0.0
+      },
+      "max_trunk_contact_mm": 0.10492215547489536,
+      "contact_deg": [
+        -33,
+        -34,
+        -35,
+        -36,
+        -37,
+        -38,
+        -39,
+        -40,
+        -41,
+        -42,
+        -43,
+        -44,
+        -45,
+        -46,
+        -47,
+        -48,
+        -49,
+        -50,
+        -51,
+        -52,
+        -53,
+        -54,
+        -55
+      ]
+    }
+  ]
+}

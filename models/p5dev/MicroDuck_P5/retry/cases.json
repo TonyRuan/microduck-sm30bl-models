@@ -1,0 +1,131 @@
+[
+ {
+  "case": "ff",
+  "brace": false,
+  "after": 5.8,
+  "mu": 0.9,
+  "plan": "matched",
+  "tag": "ff13",
+  "tries": 4
+ },
+ {
+  "case": "ff",
+  "brace": false,
+  "after": 5.8,
+  "ratio": 0.9,
+  "plan": "matched",
+  "tag": "ff14",
+  "tries": 4
+ },
+ {
+  "case": "prone",
+  "brace": false,
+  "after": 5.8,
+  "mu": 0.9,
+  "plan": "matched",
+  "tag": "prone13",
+  "tries": 4
+ },
+ {
+  "case": "prone",
+  "brace": false,
+  "after": 5.8,
+  "ratio": 0.9,
+  "plan": "matched",
+  "tag": "prone14",
+  "tries": 4
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 9.0,
+  "mu": 0.55,
+  "plan": "matched",
+  "tag": "back12",
+  "tries": 4
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 9.0,
+  "mu": 0.9,
+  "plan": "matched",
+  "tag": "back13",
+  "tries": 4
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 9.0,
+  "ratio": 0.9,
+  "plan": "matched",
+  "tag": "back14",
+  "tries": 4
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 9.0,
+  "wait": 1.8,
+  "plan": "matched",
+  "tag": "back4",
+  "tries": 4
+ },
+ {
+  "case": "back",
+  "brace": false,
+  "after": 9.0,
+  "g": 240,
+  "plan": "matched",
+  "tag": "back8",
+  "tries": 4
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 9.0,
+  "pitch": 2.0,
+  "plan": "matched",
+  "tag": "fb1",
+  "tries": 4
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 9.0,
+  "ratio": 0.9,
+  "plan": "matched",
+  "tag": "fb14",
+  "tries": 4
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 9.0,
+  "roll": 2.0,
+  "plan": "matched",
+  "tag": "fb3",
+  "tries": 4
+ },
+ {
+  "case": "fb",
+  "brace": false,
+  "after": 9.0,
+  "g": 200,
+  "plan": "matched",
+  "tag": "fb6",
+  "tries": 4
+ },
+ {
+  "case": "pushL",
+  "tag": "pushL1",
+  "at": 3.62,
+  "dv": [
+   0,
+   0.79
+  ],
+  "after": 9.0,
+  "plan": "matched",
+  "tries": 4
+ }
+]

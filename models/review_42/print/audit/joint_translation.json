@@ -1,0 +1,922 @@
+[
+  {
+    "seq": 1,
+    "moving": [
+      "head_pitch_yaw"
+    ],
+    "fixed": [
+      "head_pitch"
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 2,
+    "moving": [
+      "head_pitch",
+      "head_pitch_yaw"
+    ],
+    "fixed": [
+      "head_yaw"
+    ],
+    "direction": [
+      -0.8607420270039436,
+      0.5090414157503712,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "head_pitch_yaw",
+        "head_yaw/F02_moving_fork"
+      ]
+    }
+  },
+  {
+    "seq": 3,
+    "moving": [
+      "head_yaw_roll"
+    ],
+    "fixed": [
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_yaw"
+    ],
+    "direction": [
+      0.5090414157503712,
+      0.8607420270039436,
+      0.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 4,
+    "moving": [
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_yaw",
+      "head_yaw_roll"
+    ],
+    "fixed": [
+      "head_roll"
+    ],
+    "direction": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 17.8,
+      "pair": [
+        "head_pitch_yaw",
+        "head_roll/F03_drive_cheek"
+      ]
+    }
+  },
+  {
+    "seq": 5,
+    "moving": [
+      "head_carrier"
+    ],
+    "fixed": [
+      "mouth"
+    ],
+    "direction": [
+      -0.23344536385590553,
+      0.0,
+      -0.9723699203976766
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 6,
+    "moving": [
+      "head_carrier",
+      "mouth"
+    ],
+    "fixed": [
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll"
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "blocked": {
+      "step_mm": 1.8,
+      "pair": [
+        "head_carrier",
+        "head_roll/rear_plugs"
+      ]
+    }
+  },
+  {
+    "seq": 7,
+    "moving": [
+      "lower_bill"
+    ],
+    "fixed": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "mouth"
+    ],
+    "direction": [
+      0.9723699203976766,
+      0.0,
+      -0.23344536385590553
+    ],
+    "blocked": {
+      "step_mm": 1.0,
+      "pair": [
+        "skin/lower_bill",
+        "mouth/F02_moving_fork"
+      ]
+    }
+  },
+  {
+    "seq": 8,
+    "moving": [
+      "neck_rear"
+    ],
+    "fixed": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lower_bill",
+      "mouth"
+    ],
+    "direction": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 9,
+    "moving": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lower_bill",
+      "mouth",
+      "neck_rear"
+    ],
+    "fixed": [
+      "neck_pitch"
+    ],
+    "direction": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 10,
+    "moving": [
+      "neck_front"
+    ],
+    "fixed": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lower_bill",
+      "mouth",
+      "neck_pitch",
+      "neck_rear"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 12,
+    "moving": [
+      "left_shin"
+    ],
+    "fixed": [
+      "left_knee"
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 13,
+    "moving": [
+      "left_knee",
+      "left_shin"
+    ],
+    "fixed": [
+      "left_ankle"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 1.0,
+      "pair": [
+        "left_shin",
+        "left_ankle/fixed_hardware"
+      ]
+    }
+  },
+  {
+    "seq": 14,
+    "moving": [
+      "left_thigh"
+    ],
+    "fixed": [
+      "left_ankle",
+      "left_knee",
+      "left_shin"
+    ],
+    "direction": [
+      1.0,
+      -0.0,
+      -0.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 15,
+    "moving": [
+      "left_ankle",
+      "left_knee",
+      "left_shin",
+      "left_thigh"
+    ],
+    "fixed": [
+      "left_hip_pitch"
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 16,
+    "moving": [
+      "left_roll_pitch"
+    ],
+    "fixed": [
+      "left_hip_roll"
+    ],
+    "direction": [
+      0.0,
+      0.2027872953565125,
+      0.9792228106217657
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "left_roll_pitch",
+        "left_hip_roll/F02_moving_fork"
+      ]
+    }
+  },
+  {
+    "seq": 17,
+    "moving": [
+      "left_yaw_roll"
+    ],
+    "fixed": [
+      "left_hip_roll",
+      "left_roll_pitch"
+    ],
+    "direction": [
+      0.0,
+      0.9792228106217657,
+      -0.2027872953565125
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "left_yaw_roll",
+        "left_hip_roll/F01_fixed_saddle"
+      ]
+    }
+  },
+  {
+    "seq": 18,
+    "moving": [
+      "left_hip_roll",
+      "left_roll_pitch",
+      "left_yaw_roll"
+    ],
+    "fixed": [
+      "left_hip_yaw"
+    ],
+    "direction": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "left_yaw_roll",
+        "left_hip_yaw/F03_drive_cheek"
+      ]
+    }
+  },
+  {
+    "seq": 19,
+    "moving": [
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_roll_pitch",
+      "left_yaw_roll"
+    ],
+    "fixed": [
+      "left_ankle",
+      "left_hip_pitch",
+      "left_knee",
+      "left_shin",
+      "left_thigh"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "left_roll_pitch",
+        "left_hip_pitch/F02_moving_fork"
+      ]
+    }
+  },
+  {
+    "seq": 20,
+    "moving": [
+      "left_foot"
+    ],
+    "fixed": [
+      "left_ankle",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh",
+      "left_yaw_roll"
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "skin/left_foot",
+        "left_ankle/F03_drive_cheek"
+      ]
+    }
+  },
+  {
+    "seq": 21,
+    "moving": [
+      "right_shin"
+    ],
+    "fixed": [
+      "right_knee"
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 22,
+    "moving": [
+      "right_knee",
+      "right_shin"
+    ],
+    "fixed": [
+      "right_ankle"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 1.0,
+      "pair": [
+        "right_shin",
+        "right_ankle/fixed_hardware"
+      ]
+    }
+  },
+  {
+    "seq": 23,
+    "moving": [
+      "right_thigh"
+    ],
+    "fixed": [
+      "right_ankle",
+      "right_knee",
+      "right_shin"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 24,
+    "moving": [
+      "right_ankle",
+      "right_knee",
+      "right_shin",
+      "right_thigh"
+    ],
+    "fixed": [
+      "right_hip_pitch"
+    ],
+    "direction": [
+      0.0,
+      -0.0,
+      -1.0
+    ],
+    "blocked": null
+  },
+  {
+    "seq": 25,
+    "moving": [
+      "right_roll_pitch"
+    ],
+    "fixed": [
+      "right_hip_roll"
+    ],
+    "direction": [
+      0.0,
+      -0.2027872953565125,
+      0.9792228106217657
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "right_roll_pitch",
+        "right_hip_roll/F02_moving_fork"
+      ]
+    }
+  },
+  {
+    "seq": 26,
+    "moving": [
+      "right_yaw_roll"
+    ],
+    "fixed": [
+      "right_hip_roll",
+      "right_roll_pitch"
+    ],
+    "direction": [
+      0.0,
+      -0.9792228106217657,
+      -0.2027872953565125
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "right_yaw_roll",
+        "right_hip_roll/F01_fixed_saddle"
+      ]
+    }
+  },
+  {
+    "seq": 27,
+    "moving": [
+      "right_hip_roll",
+      "right_roll_pitch",
+      "right_yaw_roll"
+    ],
+    "fixed": [
+      "right_hip_yaw"
+    ],
+    "direction": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "right_yaw_roll",
+        "right_hip_yaw/F03_drive_cheek"
+      ]
+    }
+  },
+  {
+    "seq": 28,
+    "moving": [
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_roll_pitch",
+      "right_yaw_roll"
+    ],
+    "fixed": [
+      "right_ankle",
+      "right_hip_pitch",
+      "right_knee",
+      "right_shin",
+      "right_thigh"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "right_roll_pitch",
+        "right_hip_pitch/F02_moving_fork"
+      ]
+    }
+  },
+  {
+    "seq": 29,
+    "moving": [
+      "right_foot"
+    ],
+    "fixed": [
+      "right_ankle",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_knee",
+      "right_roll_pitch",
+      "right_shin",
+      "right_thigh",
+      "right_yaw_roll"
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "skin/right_foot",
+        "right_ankle/F03_drive_cheek"
+      ]
+    }
+  },
+  {
+    "seq": 30,
+    "moving": [
+      "trunk"
+    ],
+    "fixed": [
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh",
+      "left_yaw_roll"
+    ],
+    "direction": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 2.6,
+      "pair": [
+        "trunk",
+        "left_yaw_roll"
+      ]
+    }
+  },
+  {
+    "seq": 31,
+    "moving": [
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh",
+      "left_yaw_roll",
+      "trunk"
+    ],
+    "fixed": [
+      "right_ankle",
+      "right_foot",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_knee",
+      "right_roll_pitch",
+      "right_shin",
+      "right_thigh",
+      "right_yaw_roll"
+    ],
+    "direction": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 1.8,
+      "pair": [
+        "trunk",
+        "right_yaw_roll"
+      ]
+    }
+  },
+  {
+    "seq": 32,
+    "moving": [
+      "body_L"
+    ],
+    "fixed": [
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh",
+      "left_yaw_roll",
+      "right_ankle",
+      "right_foot",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_knee",
+      "right_roll_pitch",
+      "right_shin",
+      "right_thigh",
+      "right_yaw_roll",
+      "trunk"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "skin/body_L",
+        "trunk"
+      ]
+    }
+  },
+  {
+    "seq": 33,
+    "moving": [
+      "body_R"
+    ],
+    "fixed": [
+      "body_L",
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh",
+      "left_yaw_roll",
+      "right_ankle",
+      "right_foot",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_knee",
+      "right_roll_pitch",
+      "right_shin",
+      "right_thigh",
+      "right_yaw_roll",
+      "trunk"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "skin/body_R",
+        "trunk"
+      ]
+    }
+  },
+  {
+    "seq": 34,
+    "moving": [
+      "body_L",
+      "body_R",
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh",
+      "left_yaw_roll",
+      "right_ankle",
+      "right_foot",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_knee",
+      "right_roll_pitch",
+      "right_shin",
+      "right_thigh",
+      "right_yaw_roll",
+      "trunk"
+    ],
+    "fixed": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lower_bill",
+      "mouth",
+      "neck_front",
+      "neck_pitch",
+      "neck_rear"
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "blocked": {
+      "step_mm": 1.0,
+      "pair": [
+        "skin/body_L",
+        "neck_pitch/F03_drive_cheek"
+      ]
+    }
+  },
+  {
+    "seq": 35,
+    "moving": [
+      "head_R"
+    ],
+    "fixed": [
+      "body_L",
+      "body_R",
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh",
+      "left_yaw_roll",
+      "lower_bill",
+      "mouth",
+      "neck_front",
+      "neck_pitch",
+      "neck_rear",
+      "right_ankle",
+      "right_foot",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_knee",
+      "right_roll_pitch",
+      "right_shin",
+      "right_thigh",
+      "right_yaw_roll",
+      "trunk"
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "blocked": {
+      "step_mm": 0.5,
+      "pair": [
+        "skin/head_R",
+        "head_carrier"
+      ]
+    }
+  },
+  {
+    "seq": 36,
+    "moving": [
+      "head_L"
+    ],
+    "fixed": [
+      "body_L",
+      "body_R",
+      "head_R",
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh",
+      "left_yaw_roll",
+      "lower_bill",
+      "mouth",
+      "neck_front",
+      "neck_pitch",
+      "neck_rear",
+      "right_ankle",
+      "right_foot",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_knee",
+      "right_roll_pitch",
+      "right_shin",
+      "right_thigh",
+      "right_yaw_roll",
+      "trunk"
+    ],
+    "direction": [
+      0.23344536385590553,
+      0.0,
+      0.9723699203976766
+    ],
+    "blocked": {
+      "step_mm": 0.1,
+      "pair": [
+        "skin/head_L",
+        "head_carrier"
+      ]
+    }
+  }
+]

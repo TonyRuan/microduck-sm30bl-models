@@ -1,0 +1,128 @@
+[
+  {
+    "step": "10",
+    "part": "neck_front",
+    "nearest": "neck_pitch/fixed_positive_port_heads",
+    "gap_mm": 0.45031974597577573
+  },
+  {
+    "step": "14",
+    "part": "left_thigh",
+    "nearest": "left_knee/fixed_negative_port_heads",
+    "gap_mm": 41.00659105179847
+  },
+  {
+    "step": "15",
+    "part": "left_thigh",
+    "nearest": "left_hip_pitch/F01_fixed_saddle",
+    "gap_mm": 0.6500000000000057
+  },
+  {
+    "step": "19",
+    "part": "left_thigh",
+    "nearest": "left_roll_pitch",
+    "gap_mm": 24.087269216909014
+  },
+  {
+    "step": "20",
+    "part": "left_thigh",
+    "nearest": "left_foot",
+    "gap_mm": 100.5167859495391
+  },
+  {
+    "step": "23",
+    "part": "right_thigh",
+    "nearest": "right_knee/fixed_positive_port_heads",
+    "gap_mm": 41.00659105179847
+  },
+  {
+    "step": "24",
+    "part": "right_thigh",
+    "nearest": "right_hip_pitch/F01_fixed_saddle",
+    "gap_mm": 0.6500000000000057
+  },
+  {
+    "step": "28",
+    "part": "right_thigh",
+    "nearest": "right_roll_pitch",
+    "gap_mm": 24.087269216909014
+  },
+  {
+    "step": "29",
+    "part": "right_thigh",
+    "nearest": "right_foot",
+    "gap_mm": 100.51728705373681
+  },
+  {
+    "step": "30",
+    "part": "left_thigh",
+    "nearest": "trunk",
+    "gap_mm": 74.79247016353162
+  },
+  {
+    "step": "31",
+    "part": "left_thigh",
+    "nearest": "right_hip_roll/F01_fixed_saddle",
+    "gap_mm": 91.11553671771307
+  },
+  {
+    "step": "31",
+    "part": "right_thigh",
+    "nearest": "trunk",
+    "gap_mm": 74.79258689021212
+  },
+  {
+    "step": "31A",
+    "part": "left_thigh",
+    "nearest": "rear_tray",
+    "gap_mm": 78.14686413973975
+  },
+  {
+    "step": "31A",
+    "part": "right_thigh",
+    "nearest": "rear_tray",
+    "gap_mm": 78.1468452843229
+  },
+  {
+    "step": "32",
+    "part": "left_thigh",
+    "nearest": "body_L",
+    "gap_mm": 54.01048070880073
+  },
+  {
+    "step": "32",
+    "part": "right_thigh",
+    "nearest": "body_L",
+    "gap_mm": 101.25290848450231
+  },
+  {
+    "step": "33",
+    "part": "left_thigh",
+    "nearest": "body_R",
+    "gap_mm": 101.25290848450231
+  },
+  {
+    "step": "33",
+    "part": "right_thigh",
+    "nearest": "body_R",
+    "gap_mm": 53.878117181732044
+  },
+  {
+    "step": "34",
+    "part": "neck_front",
+    "nearest": "trunk",
+    "gap_mm": 24.30930709031202
+  },
+  {
+    "step": "34",
+    "part": "left_thigh",
+    "nearest": "neck_pitch/F03_drive_cheek",
+    "gap_mm": 97.49119806868218
+  },
+  {
+    "step": "34",
+    "part": "right_thigh",
+    "nearest": "neck_pitch/F02_moving_fork",
+    "gap_mm": 95.19376987539637
+  }
+]

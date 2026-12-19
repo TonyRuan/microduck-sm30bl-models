@@ -1,0 +1,461 @@
+[
+  {
+    "mass_kg": 3.3110407636343098,
+    "seconds": 20.0,
+    "reason": "time_limit",
+    "detail": null,
+    "dx_m": 1.5893089319240021,
+    "dy_m": -0.07114066242037212,
+    "any_leg_hit_pct": 5.115,
+    "leg_sum_square_Nm2": 1.4869902254593645,
+    "alternations": 115,
+    "out_of_bounds_ms": 0,
+    "ratio": 1,
+    "case": "stock",
+    "k_N_m": null,
+    "free_m": 0.023,
+    "hold_Nm": [
+      -0.3799700000000399,
+      0.3557499999999598
+    ],
+    "static_assist_Nm": [
+      0.0,
+      0.0
+    ],
+    "max_force_N": 0.0,
+    "max_opposing_torque_Nm": 0.0,
+    "opposing_at_deg": -86.0,
+    "knee_rms_Nm": [
+      0.510649031710996,
+      0.4641837903330304
+    ],
+    "knee_hit_pct": [
+      0.545,
+      0.545
+    ],
+    "hip_pitch_hit_pct": [
+      1.115,
+      0.62
+    ],
+    "walk_assist_range_Nm": [
+      0.0,
+      0.0
+    ],
+    "opposing_ms_pct": [
+      29.025000000000002,
+      30.805
+    ],
+    "opposing_saturation_pct": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "mass_kg": 3.33504076363431,
+    "seconds": 20.0,
+    "reason": "time_limit",
+    "detail": null,
+    "dx_m": 1.5935543796098353,
+    "dy_m": -0.07403346093909284,
+    "any_leg_hit_pct": 5.0,
+    "leg_sum_square_Nm2": 1.4993501147375736,
+    "alternations": 115,
+    "out_of_bounds_ms": 0,
+    "ratio": 1,
+    "case": "hardware",
+    "k_N_m": 0.0,
+    "free_m": 0.023,
+    "hold_Nm": [
+      -0.3814500000000003,
+      0.35727999999995985
+    ],
+    "static_assist_Nm": [
+      0.0,
+      0.0
+    ],
+    "max_force_N": 0.0,
+    "max_opposing_torque_Nm": 0.0,
+    "opposing_at_deg": -86.0,
+    "knee_rms_Nm": [
+      0.5116821500869206,
+      0.4651891899850595
+    ],
+    "knee_hit_pct": [
+      0.575,
+      0.48
+    ],
+    "hip_pitch_hit_pct": [
+      1.075,
+      0.625
+    ],
+    "walk_assist_range_Nm": [
+      0.0,
+      0.0
+    ],
+    "opposing_ms_pct": [
+      28.53,
+      30.620000000000005
+    ],
+    "opposing_saturation_pct": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "mass_kg": 3.33504076363431,
+    "seconds": 20.0,
+    "reason": "time_limit",
+    "detail": null,
+    "dx_m": 1.587043310423503,
+    "dy_m": -0.07145446344319852,
+    "any_leg_hit_pct": 4.19,
+    "leg_sum_square_Nm2": 1.396366020129514,
+    "alternations": 115,
+    "out_of_bounds_ms": 0,
+    "ratio": 1,
+    "case": "assist",
+    "k_N_m": 380.0,
+    "free_m": 0.023,
+    "hold_Nm": [
+      -0.2876099999999997,
+      0.26343999999995993
+    ],
+    "static_assist_Nm": [
+      -0.09383882097420976,
+      0.09383882097420976
+    ],
+    "max_force_N": 11.159396884438253,
+    "max_opposing_torque_Nm": 0.10473674285880825,
+    "opposing_at_deg": 1.5,
+    "knee_rms_Nm": [
+      0.4544285875724812,
+      0.4119437949050065
+    ],
+    "knee_hit_pct": [
+      0.04,
+      0.13999999999999999
+    ],
+    "hip_pitch_hit_pct": [
+      1.105,
+      0.64
+    ],
+    "walk_assist_range_Nm": [
+      0.08961384589223592,
+      0.1013070467936876
+    ],
+    "opposing_ms_pct": [
+      37.86,
+      39.910000000000004
+    ],
+    "opposing_saturation_pct": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "mass_kg": 3.33504076363431,
+    "seconds": 20.0,
+    "reason": "time_limit",
+    "detail": null,
+    "dx_m": 1.5891495847340071,
+    "dy_m": -0.06594806618324385,
+    "any_leg_hit_pct": 4.315,
+    "leg_sum_square_Nm2": 1.4105874077324179,
+    "alternations": 115,
+    "out_of_bounds_ms": 0,
+    "ratio": 1,
+    "case": "soft",
+    "k_N_m": 323.0,
+    "free_m": 0.023,
+    "hold_Nm": [
+      -0.30168999999996005,
+      0.2775200000000402
+    ],
+    "static_assist_Nm": [
+      -0.07976299782807829,
+      0.07976299782807829
+    ],
+    "max_force_N": 9.485487351772516,
+    "max_opposing_torque_Nm": 0.089026231429987,
+    "opposing_at_deg": 1.5,
+    "knee_rms_Nm": [
+      0.4624718881434242,
+      0.41918491590308365
+    ],
+    "knee_hit_pct": [
+      0.04,
+      0.18
+    ],
+    "hip_pitch_hit_pct": [
+      1.09,
+      0.675
+    ],
+    "walk_assist_range_Nm": [
+      0.07617140281552653,
+      0.08611680458926686
+    ],
+    "opposing_ms_pct": [
+      37.4,
+      39.415
+    ],
+    "opposing_saturation_pct": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "mass_kg": 3.33504076363431,
+    "seconds": 20.0,
+    "reason": "time_limit",
+    "detail": null,
+    "dx_m": 1.5875911981804798,
+    "dy_m": -0.06996469909802965,
+    "any_leg_hit_pct": 4.38,
+    "leg_sum_square_Nm2": 1.3851528782837816,
+    "alternations": 115,
+    "out_of_bounds_ms": 0,
+    "ratio": 1,
+    "case": "stiff",
+    "k_N_m": 437.0,
+    "free_m": 0.023,
+    "hold_Nm": [
+      -0.27353000000004,
+      0.24936999999995968
+    ],
+    "static_assist_Nm": [
+      -0.10791464412034123,
+      0.10791464412034123
+    ],
+    "max_force_N": 12.833306417103993,
+    "max_opposing_torque_Nm": 0.1204472542876295,
+    "opposing_at_deg": 1.5,
+    "knee_rms_Nm": [
+      0.4469536574841825,
+      0.40565478417724765
+    ],
+    "knee_hit_pct": [
+      0.025,
+      0.12
+    ],
+    "hip_pitch_hit_pct": [
+      1.135,
+      0.69
+    ],
+    "walk_assist_range_Nm": [
+      0.10304213147640681,
+      0.11650493823748308
+    ],
+    "opposing_ms_pct": [
+      38.675,
+      40.135
+    ],
+    "opposing_saturation_pct": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "mass_kg": 3.33504076363431,
+    "seconds": 20.0,
+    "reason": "time_limit",
+    "detail": null,
+    "dx_m": 1.5913908753112627,
+    "dy_m": -0.07348950796142092,
+    "any_leg_hit_pct": 4.625,
+    "leg_sum_square_Nm2": 1.4441156403709572,
+    "alternations": 115,
+    "out_of_bounds_ms": 0,
+    "ratio": 1,
+    "case": "mild",
+    "k_N_m": 190.0,
+    "free_m": 0.023,
+    "hold_Nm": [
+      -0.33453,
+      0.3103599999999602
+    ],
+    "static_assist_Nm": [
+      -0.04691941048710488,
+      0.04691941048710488
+    ],
+    "max_force_N": 5.579698442219127,
+    "max_opposing_torque_Nm": 0.05236837142940413,
+    "opposing_at_deg": 1.5,
+    "knee_rms_Nm": [
+      0.4818427690781207,
+      0.4368812539476661
+    ],
+    "knee_hit_pct": [
+      0.2,
+      0.35000000000000003
+    ],
+    "hip_pitch_hit_pct": [
+      1.095,
+      0.61
+    ],
+    "walk_assist_range_Nm": [
+      0.04479996498933042,
+      0.05065940593094406
+    ],
+    "opposing_ms_pct": [
+      36.405,
+      38.415
+    ],
+    "opposing_saturation_pct": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "mass_kg": 3.33504076363431,
+    "seconds": 20.0,
+    "reason": "time_limit",
+    "detail": null,
+    "dx_m": 1.5897532231830862,
+    "dy_m": -0.06458203758921074,
+    "any_leg_hit_pct": 4.3999999999999995,
+    "leg_sum_square_Nm2": 1.4196775638560772,
+    "alternations": 115,
+    "out_of_bounds_ms": 0,
+    "ratio": 1,
+    "case": "medium",
+    "k_N_m": 285.0,
+    "free_m": 0.023,
+    "hold_Nm": [
+      -0.3110700000000002,
+      0.28689999999995974
+    ],
+    "static_assist_Nm": [
+      -0.07037911573065732,
+      0.07037911573065732
+    ],
+    "max_force_N": 8.36954766332869,
+    "max_opposing_torque_Nm": 0.0785525571441062,
+    "opposing_at_deg": 1.5,
+    "knee_rms_Nm": [
+      0.46779598254057064,
+      0.4243119607115455
+    ],
+    "knee_hit_pct": [
+      0.055,
+      0.245
+    ],
+    "hip_pitch_hit_pct": [
+      1.085,
+      0.62
+    ],
+    "walk_assist_range_Nm": [
+      0.0671998444477776,
+      0.07599120865438222
+    ],
+    "opposing_ms_pct": [
+      36.97,
+      39.1
+    ],
+    "opposing_saturation_pct": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "mass_kg": 3.33504076363431,
+    "seconds": 20.0,
+    "reason": "time_limit",
+    "detail": null,
+    "dx_m": 1.5923334918348657,
+    "dy_m": -0.07631273223985255,
+    "any_leg_hit_pct": 4.84,
+    "leg_sum_square_Nm2": 1.470307780018291,
+    "alternations": 115,
+    "out_of_bounds_ms": 0,
+    "ratio": 1,
+    "case": "light",
+    "k_N_m": 95.0,
+    "free_m": 0.023,
+    "hold_Nm": [
+      -0.3579899999999998,
+      0.33381999999996004
+    ],
+    "static_assist_Nm": [
+      -0.02345970524355244,
+      0.02345970524355244
+    ],
+    "max_force_N": 2.7898492211095633,
+    "max_opposing_torque_Nm": 0.026184185714702064,
+    "opposing_at_deg": 1.5,
+    "knee_rms_Nm": [
+      0.49641583052457317,
+      0.4506203279547869
+    ],
+    "knee_hit_pct": [
+      0.325,
+      0.415
+    ],
+    "hip_pitch_hit_pct": [
+      1.0999999999999999,
+      0.685
+    ],
+    "walk_assist_range_Nm": [
+      0.02240654217890822,
+      0.02533191520376353
+    ],
+    "opposing_ms_pct": [
+      33.135,
+      37.32
+    ],
+    "opposing_saturation_pct": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "mass_kg": 3.33504076363431,
+    "seconds": 20.0,
+    "reason": "time_limit",
+    "detail": null,
+    "dx_m": 1.5870765352716958,
+    "dy_m": -0.06719952239091045,
+    "any_leg_hit_pct": 4.3,
+    "leg_sum_square_Nm2": 1.389955678023037,
+    "alternations": 115,
+    "out_of_bounds_ms": 0,
+    "ratio": 1,
+    "case": "preload",
+    "k_N_m": 350.0,
+    "free_m": 0.02,
+    "hold_Nm": [
+      -0.2794100000000399,
+      0.25524999999996023
+    ],
+    "static_assist_Nm": [
+      -0.10203538649535965,
+      0.10203538649535965
+    ],
+    "max_force_N": 11.32839186724576,
+    "max_opposing_torque_Nm": 0.10993424877027348,
+    "opposing_at_deg": -1.5,
+    "knee_rms_Nm": [
+      0.4502304693902176,
+      0.40830193221521577
+    ],
+    "knee_hit_pct": [
+      0.034999999999999996,
+      0.13
+    ],
+    "hip_pitch_hit_pct": [
+      1.0999999999999999,
+      0.695
+    ],
+    "walk_assist_range_Nm": [
+      0.09842953599502856,
+      0.10803322907484172
+    ],
+    "opposing_ms_pct": [
+      38.125,
+      40.07
+    ],
+    "opposing_saturation_pct": [
+      0.0,
+      0.0
+    ]
+  }
+]

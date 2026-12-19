@@ -1,0 +1,427 @@
+[
+  {
+    "seed": 118,
+    "model_sha256": "67c51c5204856b58b938e9f6e7ce31526e5340a57467ff771e75611dc5e64aa9",
+    "command_sha256": "1ded01e24edc7d96a06886c96ab9d5edf729c90898b9c0f41b2efca42de282ef",
+    "duration_s": 20.0,
+    "dt_s": 0.001,
+    "ctrl_dt_s": 0.02,
+    "free_base": true,
+    "external_forces": false,
+    "initial_pose": "stand",
+    "initial_horizontal_velocity_m_s": [
+      0.003445517157001351,
+      0.003500495334415458
+    ],
+    "mass_kg": 3.5175524668850002,
+    "com_delta_xyz_m": [
+      1.5805453621567545,
+      -0.0026470508550546492,
+      0.004627761056909374
+    ],
+    "foot_total_xy_m": [
+      [
+        1.5891207074838047,
+        -0.0020557136317671115
+      ],
+      [
+        1.5805768767372508,
+        0.0007252563715716281
+      ]
+    ],
+    "mean_forward_m_s": 0.07902726810783772,
+    "max_tilt_from_reference_deg": 7.649394826788179,
+    "end_heading_deg": 6.030548572033312,
+    "max_abs_heading_deg": 18.58090893328465,
+    "min_com_height_m": 0.20755143547765006,
+    "first_fall_s": null,
+    "peak_other_body_ground_N": 0.0,
+    "max_abs_torque_Nm": 0.980665,
+    "torque_limits_observed": true,
+    "max_ctrl_slew_deg_s": 120.00000000000001,
+    "mean_loaded_contact_point_slip_mm_s": 5.554514674633491,
+    "foot_CAD_min_z_mm": [
+      -0.4120310483273562,
+      -0.3893164312718106
+    ],
+    "counts": {
+      "right": 60,
+      "left": 59
+    },
+    "alternating_transitions": 118,
+    "forward_counts": {
+      "left": 59,
+      "right": 60
+    },
+    "alternating_forward_transitions": 118,
+    "peak_vertical_force_per_foot_N": [
+      221.2047392637398,
+      203.34067704569844
+    ],
+    "peak_total_vertical_force_N": 245.9925685554351,
+    "max_joint_limit_overshoot_deg": {
+      "left_hip_yaw": 0.0,
+      "left_hip_roll": 0.0,
+      "left_hip_pitch": 0.0,
+      "left_knee": 0.0,
+      "left_ankle": 0.0,
+      "neck_pitch": 0.0,
+      "head_pitch": 0.0,
+      "head_yaw": 0.0,
+      "head_roll": 0.0,
+      "mouth": 0.014579756624655278,
+      "right_hip_yaw": 0.0,
+      "right_hip_roll": 0.0,
+      "right_hip_pitch": 0.0,
+      "right_knee": 0.0,
+      "right_ankle": 0.0
+    },
+    "CAD": {
+      "cad_every_physics_steps": 100,
+      "samples": 201,
+      "with_overlap": 0,
+      "pair_counts": {},
+      "first_s": {}
+    }
+  },
+  {
+    "seed": 119,
+    "model_sha256": "67c51c5204856b58b938e9f6e7ce31526e5340a57467ff771e75611dc5e64aa9",
+    "command_sha256": "5afeee4dcd6d5f434e5c58c75f8c3786d3c262b34de09875b4a3c30ccfcf72c3",
+    "duration_s": 20.0,
+    "dt_s": 0.001,
+    "ctrl_dt_s": 0.02,
+    "free_base": true,
+    "external_forces": false,
+    "initial_pose": "stand",
+    "initial_horizontal_velocity_m_s": [
+      0.0036499231949968787,
+      0.0018568976998220253
+    ],
+    "mass_kg": 3.5175524668850002,
+    "com_delta_xyz_m": [
+      1.579046309131493,
+      0.01017155281829787,
+      0.004513860119829044
+    ],
+    "foot_total_xy_m": [
+      [
+        1.5846250993788646,
+        0.010839154760586514
+      ],
+      [
+        1.5807631848639958,
+        0.013153812908250614
+      ]
+    ],
+    "mean_forward_m_s": 0.07895231545657465,
+    "max_tilt_from_reference_deg": 7.651079380610398,
+    "end_heading_deg": 7.5500416729961435,
+    "max_abs_heading_deg": 19.12898757599378,
+    "min_com_height_m": 0.20755439604042364,
+    "first_fall_s": null,
+    "peak_other_body_ground_N": 0.0,
+    "max_abs_torque_Nm": 0.980665,
+    "torque_limits_observed": true,
+    "max_ctrl_slew_deg_s": 120.00000000000001,
+    "mean_loaded_contact_point_slip_mm_s": 5.523762715356329,
+    "foot_CAD_min_z_mm": [
+      -0.4329009464152933,
+      -0.39767467564823245
+    ],
+    "counts": {
+      "right": 60,
+      "left": 59
+    },
+    "alternating_transitions": 118,
+    "forward_counts": {
+      "left": 59,
+      "right": 60
+    },
+    "alternating_forward_transitions": 118,
+    "peak_vertical_force_per_foot_N": [
+      221.91771697775215,
+      205.34537100012255
+    ],
+    "peak_total_vertical_force_N": 243.5464375818355,
+    "max_joint_limit_overshoot_deg": {
+      "left_hip_yaw": 0.0,
+      "left_hip_roll": 0.0,
+      "left_hip_pitch": 0.0,
+      "left_knee": 0.0,
+      "left_ankle": 0.0,
+      "neck_pitch": 0.0,
+      "head_pitch": 0.0,
+      "head_yaw": 0.0,
+      "head_roll": 0.0,
+      "mouth": 0.014318820250139393,
+      "right_hip_yaw": 0.0,
+      "right_hip_roll": 0.0,
+      "right_hip_pitch": 0.0,
+      "right_knee": 0.0,
+      "right_ankle": 0.0
+    },
+    "CAD": {
+      "cad_every_physics_steps": 100,
+      "samples": 201,
+      "with_overlap": 0,
+      "pair_counts": {},
+      "first_s": {}
+    }
+  },
+  {
+    "seed": 120,
+    "model_sha256": "67c51c5204856b58b938e9f6e7ce31526e5340a57467ff771e75611dc5e64aa9",
+    "command_sha256": "0ed6cc8a92bc7070045dad142a6090b58a4c04dc8fb2b2450cd171382642ed54",
+    "duration_s": 20.0,
+    "dt_s": 0.001,
+    "ctrl_dt_s": 0.02,
+    "free_base": true,
+    "external_forces": false,
+    "initial_pose": "stand",
+    "initial_horizontal_velocity_m_s": [
+      0.002829932474204675,
+      -0.003543440300510885
+    ],
+    "mass_kg": 3.5175524668850002,
+    "com_delta_xyz_m": [
+      1.5704052276985079,
+      0.014706580103330556,
+      0.004419286796130434
+    ],
+    "foot_total_xy_m": [
+      [
+        1.5751149039850683,
+        0.015473995987500266
+      ],
+      [
+        1.5734193374662577,
+        0.017744455596493888
+      ]
+    ],
+    "mean_forward_m_s": 0.07852026138492539,
+    "max_tilt_from_reference_deg": 7.750821283906664,
+    "end_heading_deg": 8.294224742485866,
+    "max_abs_heading_deg": 20.9935231483117,
+    "min_com_height_m": 0.20751711452185753,
+    "first_fall_s": null,
+    "peak_other_body_ground_N": 0.0,
+    "max_abs_torque_Nm": 0.980665,
+    "torque_limits_observed": true,
+    "max_ctrl_slew_deg_s": 120.00000000000001,
+    "mean_loaded_contact_point_slip_mm_s": 5.60693828656048,
+    "foot_CAD_min_z_mm": [
+      -0.42313749362423925,
+      -0.395767287922337
+    ],
+    "counts": {
+      "right": 60,
+      "left": 59
+    },
+    "alternating_transitions": 118,
+    "forward_counts": {
+      "left": 59,
+      "right": 60
+    },
+    "alternating_forward_transitions": 118,
+    "peak_vertical_force_per_foot_N": [
+      219.0234455298123,
+      204.0426506233946
+    ],
+    "peak_total_vertical_force_N": 243.72287385610522,
+    "max_joint_limit_overshoot_deg": {
+      "left_hip_yaw": 0.0,
+      "left_hip_roll": 0.0,
+      "left_hip_pitch": 0.0,
+      "left_knee": 0.0,
+      "left_ankle": 0.0,
+      "neck_pitch": 0.0,
+      "head_pitch": 0.0,
+      "head_yaw": 0.0,
+      "head_roll": 0.0,
+      "mouth": 0.014555649424635716,
+      "right_hip_yaw": 0.0,
+      "right_hip_roll": 0.0,
+      "right_hip_pitch": 0.0,
+      "right_knee": 0.0,
+      "right_ankle": 0.0
+    },
+    "CAD": {
+      "cad_every_physics_steps": 100,
+      "samples": 201,
+      "with_overlap": 0,
+      "pair_counts": {},
+      "first_s": {}
+    }
+  },
+  {
+    "seed": 121,
+    "model_sha256": "67c51c5204856b58b938e9f6e7ce31526e5340a57467ff771e75611dc5e64aa9",
+    "command_sha256": "7cfd4a4592bc88ca35da737659442e77282f63f61077823f4d75b804e39348e4",
+    "duration_s": 20.0,
+    "dt_s": 0.001,
+    "ctrl_dt_s": 0.02,
+    "free_base": true,
+    "external_forces": false,
+    "initial_pose": "stand",
+    "initial_horizontal_velocity_m_s": [
+      0.0010625264705562242,
+      -0.0016167802095794848
+    ],
+    "mass_kg": 3.5175524668850002,
+    "com_delta_xyz_m": [
+      1.5827623109589701,
+      -0.009317642216868094,
+      0.004541857927579412
+    ],
+    "foot_total_xy_m": [
+      [
+        1.5901312187732342,
+        -0.00871032952432943
+      ],
+      [
+        1.5840687231326727,
+        -0.0061690662912096544
+      ]
+    ],
+    "mean_forward_m_s": 0.0791381155479485,
+    "max_tilt_from_reference_deg": 7.5906525566342316,
+    "end_heading_deg": 6.892114549208003,
+    "max_abs_heading_deg": 16.324879916410822,
+    "min_com_height_m": 0.20753245965555348,
+    "first_fall_s": null,
+    "peak_other_body_ground_N": 0.0,
+    "max_abs_torque_Nm": 0.980665,
+    "torque_limits_observed": true,
+    "max_ctrl_slew_deg_s": 120.00000000000001,
+    "mean_loaded_contact_point_slip_mm_s": 5.5313755723848415,
+    "foot_CAD_min_z_mm": [
+      -0.4234465510096729,
+      -0.3807006127936191
+    ],
+    "counts": {
+      "right": 60,
+      "left": 59
+    },
+    "alternating_transitions": 118,
+    "forward_counts": {
+      "left": 59,
+      "right": 60
+    },
+    "alternating_forward_transitions": 118,
+    "peak_vertical_force_per_foot_N": [
+      220.7358083166317,
+      198.12112819623587
+    ],
+    "peak_total_vertical_force_N": 242.85441436136557,
+    "max_joint_limit_overshoot_deg": {
+      "left_hip_yaw": 0.0,
+      "left_hip_roll": 0.0,
+      "left_hip_pitch": 0.0,
+      "left_knee": 0.0,
+      "left_ankle": 0.0,
+      "neck_pitch": 0.0,
+      "head_pitch": 0.0,
+      "head_yaw": 0.0,
+      "head_roll": 0.0,
+      "mouth": 0.015445280846727853,
+      "right_hip_yaw": 0.0,
+      "right_hip_roll": 0.0,
+      "right_hip_pitch": 0.0,
+      "right_knee": 0.0,
+      "right_ankle": 0.0
+    },
+    "CAD": {
+      "cad_every_physics_steps": 100,
+      "samples": 201,
+      "with_overlap": 0,
+      "pair_counts": {},
+      "first_s": {}
+    }
+  },
+  {
+    "seed": 122,
+    "model_sha256": "67c51c5204856b58b938e9f6e7ce31526e5340a57467ff771e75611dc5e64aa9",
+    "command_sha256": "0c6e1d2f27bc500b28c0ede0bdc29dcb3d826f1979c2529162e3e67e3d221ce5",
+    "duration_s": 20.0,
+    "dt_s": 0.001,
+    "ctrl_dt_s": 0.02,
+    "free_base": true,
+    "external_forces": false,
+    "initial_pose": "stand",
+    "initial_horizontal_velocity_m_s": [
+      0.0026028206159609654,
+      -0.0025950079910939837
+    ],
+    "mass_kg": 3.5175524668850002,
+    "com_delta_xyz_m": [
+      1.5741569825315267,
+      0.010885652880280008,
+      0.004551867275015858
+    ],
+    "foot_total_xy_m": [
+      [
+        1.582950037766106,
+        0.011805158380469874
+      ],
+      [
+        1.5756632044424506,
+        0.014711497170575141
+      ]
+    ],
+    "mean_forward_m_s": 0.07870784912657633,
+    "max_tilt_from_reference_deg": 7.602246817365715,
+    "end_heading_deg": 6.593035518092181,
+    "max_abs_heading_deg": 19.19439419619376,
+    "min_com_height_m": 0.2075255236153094,
+    "first_fall_s": null,
+    "peak_other_body_ground_N": 0.0,
+    "max_abs_torque_Nm": 0.980665,
+    "torque_limits_observed": true,
+    "max_ctrl_slew_deg_s": 120.00000000000001,
+    "mean_loaded_contact_point_slip_mm_s": 5.607724115285368,
+    "foot_CAD_min_z_mm": [
+      -0.44183797737435904,
+      -0.38721576653516154
+    ],
+    "counts": {
+      "right": 60,
+      "left": 59
+    },
+    "alternating_transitions": 118,
+    "forward_counts": {
+      "left": 59,
+      "right": 60
+    },
+    "alternating_forward_transitions": 118,
+    "peak_vertical_force_per_foot_N": [
+      232.00637468675393,
+      202.19478996429834
+    ],
+    "peak_total_vertical_force_N": 252.92398931550505,
+    "max_joint_limit_overshoot_deg": {
+      "left_hip_yaw": 0.0,
+      "left_hip_roll": 0.0,
+      "left_hip_pitch": 0.0,
+      "left_knee": 0.0,
+      "left_ankle": 0.0,
+      "neck_pitch": 0.0,
+      "head_pitch": 0.0,
+      "head_yaw": 0.0,
+      "head_roll": 0.0,
+      "mouth": 0.014423390135888295,
+      "right_hip_yaw": 0.0,
+      "right_hip_roll": 0.0,
+      "right_hip_pitch": 0.0,
+      "right_knee": 0.0,
+      "right_ankle": 0.0
+    },
+    "CAD": {
+      "cad_every_physics_steps": 100,
+      "samples": 201,
+      "with_overlap": 0,
+      "pair_counts": {},
+      "first_s": {}
+    }
+  }
+]

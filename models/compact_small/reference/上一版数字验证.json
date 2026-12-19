@@ -1,0 +1,185 @@
+{
+  "size_xyz_mm": [
+    259.11,
+    271.2,
+    475.773
+  ],
+  "head_xyz_mm": [
+    220.977,
+    165.164,
+    106.319
+  ],
+  "head_width_ratio": 0.34715,
+  "ranges": {
+    "left_hip_yaw": [
+      -22,
+      20
+    ],
+    "left_hip_roll": [
+      -13,
+      22
+    ],
+    "left_hip_pitch": [
+      -54,
+      86
+    ],
+    "left_knee": [
+      -86,
+      50
+    ],
+    "left_ankle": [
+      -55,
+      74
+    ],
+    "neck_pitch": [
+      -18,
+      17
+    ],
+    "head_pitch": [
+      -55,
+      55
+    ],
+    "head_yaw": [
+      -10,
+      8
+    ],
+    "head_roll": [
+      -8,
+      11
+    ],
+    "mouth": [
+      0,
+      30
+    ],
+    "right_hip_yaw": [
+      -20,
+      22
+    ],
+    "right_hip_roll": [
+      -13,
+      9
+    ],
+    "right_hip_pitch": [
+      -86,
+      54
+    ],
+    "right_knee": [
+      -50,
+      86
+    ],
+    "right_ankle": [
+      -74,
+      55
+    ]
+  },
+  "combined": {
+    "2": {
+      "count": 0,
+      "tested": 100
+    },
+    "4": {
+      "count": 0,
+      "tested": 100
+    },
+    "8": {
+      "count": 17,
+      "tested": 100
+    },
+    "12": {
+      "count": 43,
+      "tested": 100
+    }
+  },
+  "standing": {
+    "A2": {
+      "angle_deg": 7.5,
+      "mass_kg": 3.3253,
+      "com_mm": [
+        -20.355,
+        1.295,
+        234.895
+      ],
+      "margin_mm": 22.128,
+      "forces_N": [
+        16.59,
+        16.02
+      ],
+      "cop_mm": [
+        [
+          -20.355,
+          87.348
+        ],
+        [
+          -20.355,
+          -87.821
+        ]
+      ],
+      "hold_Nm": {
+        "left_hip_yaw": -0.07643,
+        "left_hip_roll": -0.57574,
+        "left_hip_pitch": -0.0294,
+        "left_knee": -0.70834,
+        "left_ankle": 0.56612,
+        "neck_pitch": -0.10703,
+        "head_pitch": -0.01323,
+        "head_yaw": -0.01378,
+        "head_roll": -0.05589,
+        "mouth": -0.0645,
+        "right_hip_yaw": 0.07326,
+        "right_hip_roll": 0.55167,
+        "right_hip_pitch": 0.02129,
+        "right_knee": 0.68302,
+        "right_ankle": -0.54639
+      },
+      "peak_joint": "left_knee",
+      "peak_Nm": 0.70834,
+      "peak_rated_fraction": 0.722
+    },
+    "A1_limited": {
+      "angle_deg": 7.5,
+      "mass_kg": 3.2353,
+      "com_mm": [
+        -20.278,
+        1.286,
+        235.218
+      ],
+      "margin_mm": 22.051,
+      "forces_N": [
+        16.14,
+        15.588
+      ],
+      "cop_mm": [
+        [
+          -20.278,
+          87.348
+        ],
+        [
+          -20.278,
+          -87.821
+        ]
+      ],
+      "hold_Nm": {
+        "left_hip_yaw": -0.07458,
+        "left_hip_roll": -0.56184,
+        "left_hip_pitch": -0.02881,
+        "left_knee": -0.69005,
+        "left_ankle": 0.55177,
+        "neck_pitch": -0.09897,
+        "head_pitch": -0.01852,
+        "head_yaw": -0.01341,
+        "head_roll": -0.05361,
+        "mouth": -0.0645,
+        "right_hip_yaw": 0.07153,
+        "right_hip_roll": 0.53861,
+        "right_hip_pitch": 0.02101,
+        "right_knee": 0.66552,
+        "right_ankle": -0.53265
+      },
+      "peak_joint": "left_knee",
+      "peak_Nm": 0.69005,
+      "peak_rated_fraction": 0.88
+    }
+  },
+  "source": "Previously delivered 1.80-scale compact design. Neutral reference and sampled tests.",
+  "nominal_A2_mass_kg": 3.3253252199648986
+}

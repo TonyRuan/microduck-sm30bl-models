@@ -1,0 +1,35 @@
+{
+  "axis": "head_yaw",
+  "covered_rad": [
+    -0.20071286397991495,
+    0.16580627893991495
+  ],
+  "uncertain": [
+    [
+      [
+        "head_pitch_yaw",
+        "head_roll/F03_drive_cheek"
+      ],
+      [
+        [
+          -0.20071286397991495,
+          -0.17422612904234908
+        ]
+      ]
+    ],
+    [
+      [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ],
+      [
+        [
+          0.14504640561047144,
+          0.16580627893991495
+        ]
+      ]
+    ]
+  ],
+  "axial_separated": 206,
+  "distance_probes": 320
+}

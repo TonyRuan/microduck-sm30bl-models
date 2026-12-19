@@ -1,0 +1,108 @@
+{
+ "sha256": "984ac1b0016b00916b017d31da141a2ec7aaaf394484446bf669e41eeb8e8490",
+ "T": [
+  [
+   0.9999971000124724,
+   -0.0017999912961933302,
+   -0.0015999993684233107,
+   -30.8808589902478
+  ],
+  [
+   0.0017971107029423757,
+   0.9999967652100121,
+   -0.0017999896202832637,
+   -5.879992695231824
+  ],
+  [
+   0.0016032341584110489,
+   0.001797109024345785,
+   0.9999971000154888,
+   328.8178067265525
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "ratio": [
+  [
+   0.935672972336995,
+   1.1385346308817668
+  ],
+  [
+   0.9515732972689647,
+   1.1396974344205066
+  ]
+ ],
+ "sliced": {
+  "check": 3,
+  "skips": [],
+  "first": {
+   "SKIRT": 155.05338,
+   "SUPPORT": 44.66485,
+   "WALL-INNER": 9.46277999999998,
+   "WALL-OUTER": 2.6742900000000134,
+   "SKIN": 15.483000000000004
+  },
+  "total_g": 49.67245015150937,
+  "profile": "grid35",
+  "settings": {
+   "layer_height": 0.2,
+   "layer_height_0": 0.2,
+   "machine_width": 220,
+   "machine_depth": 220,
+   "machine_height": 250,
+   "machine_nozzle_size": 0.4,
+   "line_width": 0.4,
+   "wall_line_width": 0.4,
+   "wall_line_count": 5,
+   "material_diameter": 1.75,
+   "infill_line_distance": 2.2857142857142856,
+   "top_layers": 4,
+   "bottom_layers": 4,
+   "machine_center_is_zero": false,
+   "center_object": true,
+   "support_type": "everywhere",
+   "support_angle": 50,
+   "brim_line_count": 10,
+   "infill_pattern": "grid",
+   "infill_sparse_density": 35,
+   "infill_line_width": 0.4,
+   "support_enable": true,
+   "adhesion_type": "brim"
+  },
+  "name": "head_yaw_roll",
+  "sha256": "984ac1b0016b00916b017d31da141a2ec7aaaf394484446bf669e41eeb8e8490",
+  "layers": 313,
+  "lengths": {
+   "SKIRT": 155.05338,
+   "SUPPORT": 4453.780510000088,
+   "WALL-INNER": 7415.36433,
+   "WALL-OUTER": 2210.8595200000063,
+   "SKIN": 613.3080199999995,
+   "FILL": 1412.5830599999983
+  },
+  "mass": 35.59380848110191,
+  "g1_moves_with_e": 479952,
+  "bounds_xy": [
+   [
+    50.795,
+    81.029
+   ],
+   [
+    170.048,
+    139.744
+   ]
+  ],
+  "supports_enabled": true,
+  "adhesion": "brim",
+  "support_paths": 305
+ },
+ "hits": 0,
+ "gap": [
+  0.09947335694452226,
+  0.014399550680034543
+ ]
+}

@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="SM30BL_12_quadruped">
+  <compiler angle="radian" meshdir="../../quad/assets" autolimits="true" inertiafromgeom="true" />
+  <option timestep="0.001" integrator="implicitfast" gravity="0 0 -9.80665" cone="elliptic" iterations="35" />
+  <statistic center="0 0 0.105" extent="0.47" />
+  <default>
+    <joint damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+    <geom contype="2" conaffinity="1" condim="4" friction=".75 .0015 .0001" solref=".012 1" solimp=".90 .97 .001" group="2" />
+    <default class="collision">
+      <geom group="3" rgba="0 0 0 0" />
+    </default>
+    <default class="detail">
+      <geom density="0" contype="0" conaffinity="0" group="2" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="F01_fixed_saddle" file="F01_fixed_saddle.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="F02_moving_fork" file="F02_moving_fork.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="F03_drive_cheek" file="F03_drive_cheek.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="F04_bearing_cover" file="F04_bearing_cover.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_5x3p2x8_sleeve" file="REF_5x3p2x8_sleeve.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_MR105ZZ" file="REF_MR105ZZ.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_SM30BL_case" file="REF_SM30BL_case.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_SM30BL_horn" file="REF_SM30BL_horn.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_SM30BL_shaft" file="REF_SM30BL_shaft.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <material name="frame" rgba=".105 .252 .267 1" specular="0.23" shininess="0.28" />
+    <material name="orange" rgba="1 .5 .035 1" specular="0.23" shininess="0.28" />
+    <material name="dark" rgba=".08 .115 .14 1" specular="0.23" shininess="0.28" />
+    <material name="white" rgba=".91 .937 .90 1" specular="0.23" shininess="0.28" />
+    <material name="metal" rgba=".60 .665 .68 1" specular="0.23" shininess="0.28" />
+    <material name="pad" rgba=".038 .052 .065 1" specular="0.23" shininess="0.28" />
+    <texture type="2d" name="tiles" builtin="checker" rgb1=".23 .29 .30" rgb2=".35 .40 .38" width="256" height="256" />
+    <material name="floor_mat" texture="tiles" texrepeat="8 8" texuniform="true" reflectance="0.05" />
+  </asset>
+  <worldbody>
+    <geom name="ground" type="plane" size="0 0 .02" material="floor_mat" contype="1" conaffinity="2" group="0" solref=".008 1" solimp=".92 .98 .001" />
+    <light pos=".45 -.65 1.6" dir="-.25 .30 -1" diffuse=".9 .9 .9" />
+    <light pos="-.4 .6 .8" dir=".2 -.4 -.8" diffuse=".45 .45 .45" castshadow="false" />
+    <camera name="overview" mode="targetbody" target="torso" pos=".48 -.56 .32" fovy="38" />
+    <body name="torso" pos="0 0 0.178048565">
+      <freejoint name="root" />
+      <site name="imu" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+      <geom type="box" pos="0 0 -0.02" size="0.104 0.05 0.002" mass="0.0624888880723" material="frame" name="belly" />
+      <geom type="box" pos="0 0 0.024" size="0.104 0.05 0.002" mass="0.0624888880723" material="white" name="deck" />
+      <geom type="box" pos="0 0 0.002" size="0.065 0.038 0.019" mass="0.25" material="dark" name="electronics_allowance" />
+      <geom type="box" pos="-0.088 0 0.002" size="0.012 0.049 0.02" mass="0.03421451655266" material="frame" />
+      <geom type="box" pos="-0.088 -0.052 -0.006" size="0.0155 0.0065 0.014" mass="0.005671644510231" material="orange" />
+      <geom type="box" pos="-0.088 0.052 -0.006" size="0.0155 0.0065 0.014" mass="0.005671644510231" material="orange" />
+      <geom type="box" pos="0.088 0 0.002" size="0.012 0.049 0.02" mass="0.03421451655266" material="frame" />
+      <geom type="box" pos="0.088 -0.052 -0.006" size="0.0155 0.0065 0.014" mass="0.005671644510231" material="orange" />
+      <geom type="box" pos="0.088 0.052 -0.006" size="0.0155 0.0065 0.014" mass="0.005671644510231" material="orange" />
+      <geom type="box" pos="0.094 0 0.0265" size="0.01 0.049 0.0005" mass="0" material="orange" class="detail" />
+      <geom type="box" pos="0.101 -0.025 0.007" size="0.0015 0.0115 0.0045" mass="0" material="white" class="detail" />
+      <geom type="box" pos="0.101 0.025 0.007" size="0.0015 0.0115 0.0045" mass="0" material="white" class="detail" />
+      <geom type="mesh" pos="0.07225 0.073 0.02" xyaxes="0 1 0 0 0 1" mesh="F01_fixed_saddle" material="frame" class="detail" name="FL_roll_F01_fixed_saddle" />
+      <geom type="mesh" pos="0.07225 0.073 0.02" xyaxes="0 1 0 0 0 1" mesh="F04_bearing_cover" material="metal" class="detail" name="FL_roll_F04_bearing_cover" />
+      <geom type="mesh" pos="0.07225 0.073 0.02" xyaxes="0 1 0 0 0 1" mesh="REF_MR105ZZ" material="metal" class="detail" name="FL_roll_REF_MR105ZZ" />
+      <geom type="mesh" pos="0.07225 0.073 0.02" xyaxes="0 1 0 0 0 1" mesh="REF_SM30BL_case" material="dark" class="detail" name="FL_roll_REF_SM30BL_case" />
+      <geom type="box" pos="0.088 0.073 0.01" size="0.0285 0.013 0.0215" mass="0.1306358794277" material="frame" class="collision" name="FL_roll_case" />
+      <body name="FL_roll_link" pos="0.088 0.073 0.02">
+        <joint name="FL_roll" axis="1 0 0" range="-0.42 0.42" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="F02_moving_fork" material="white" class="detail" name="FL_roll_F02_moving_fork" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="F03_drive_cheek" material="orange" class="detail" name="FL_roll_F03_drive_cheek" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="FL_roll_REF_5x3p2x8_sleeve" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="FL_roll_REF_SM30BL_horn" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="FL_roll_REF_SM30BL_shaft" />
+        <geom type="box" pos="0 0 0.016" size="0.0295 0.01 0.0045" mass="0.02206633919701" material="frame" class="collision" name="FL_roll_fork" />
+        <geom type="box" pos="0.024 0.006 0.027" size="0.025 0.011 0.003" mass="0.004385083802145" material="white" />
+        <geom type="box" pos="0.044 0.018 0.008" size="0.0035 0.014 0.022" mass="0.005240324080891" material="white" />
+        <geom type="mesh" pos="0.066 0.00825 -0.02" xyaxes="1 -0 0 0 0 -1" mesh="F01_fixed_saddle" material="frame" class="detail" name="FL_pitch_F01_fixed_saddle" />
+        <geom type="mesh" pos="0.066 0.00825 -0.02" xyaxes="1 -0 0 0 0 -1" mesh="F04_bearing_cover" material="metal" class="detail" name="FL_pitch_F04_bearing_cover" />
+        <geom type="mesh" pos="0.066 0.00825 -0.02" xyaxes="1 -0 0 0 0 -1" mesh="REF_MR105ZZ" material="metal" class="detail" name="FL_pitch_REF_MR105ZZ" />
+        <geom type="mesh" pos="0.066 0.00825 -0.02" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_case" material="dark" class="detail" name="FL_pitch_REF_SM30BL_case" />
+        <geom type="box" pos="0.066 0.024 -0.01" size="0.013 0.0285 0.0215" mass="0.1269975427277" material="frame" class="collision" name="FL_pitch_case" />
+        <body name="FL_pitch_link" pos="0.066 0.024 -0.02">
+          <joint name="FL_pitch" axis="0 1 0" range="-0.32 0.9" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="F02_moving_fork" material="white" class="detail" name="FL_pitch_F02_moving_fork" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="F03_drive_cheek" material="orange" class="detail" name="FL_pitch_F03_drive_cheek" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="FL_pitch_REF_5x3p2x8_sleeve" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="FL_pitch_REF_SM30BL_horn" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="FL_pitch_REF_SM30BL_shaft" />
+          <geom type="box" pos="0 0 -0.016" size="0.01 0.0295 0.0045" mass="0.02206633919701" material="frame" class="collision" name="FL_pitch_fork" />
+          <geom type="box" pos="0 0 -0.039" size="0.01 0.0115 0.0155" mass="0.006708666459305" material="frame" />
+          <geom type="box" pos="-0.017 0.012 -0.052" size="0.0025 0.0075 0.0225" mass="0.002574352982789" material="white" />
+          <geom type="box" pos="0.017 0.012 -0.052" size="0.0025 0.0075 0.0225" mass="0.002574352982789" material="white" />
+          <geom type="mesh" pos="0 -0.01575 -0.092" xyaxes="1 -0 0 0 0 -1" mesh="F01_fixed_saddle" material="frame" class="detail" name="FL_knee_F01_fixed_saddle" />
+          <geom type="mesh" pos="0 -0.01575 -0.092" xyaxes="1 -0 0 0 0 -1" mesh="F04_bearing_cover" material="metal" class="detail" name="FL_knee_F04_bearing_cover" />
+          <geom type="mesh" pos="0 -0.01575 -0.092" xyaxes="1 -0 0 0 0 -1" mesh="REF_MR105ZZ" material="metal" class="detail" name="FL_knee_REF_MR105ZZ" />
+          <geom type="mesh" pos="0 -0.01575 -0.092" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_case" material="dark" class="detail" name="FL_knee_REF_SM30BL_case" />
+          <geom type="box" pos="0 0 -0.082" size="0.013 0.0285 0.0215" mass="0.1269975427277" material="frame" class="collision" name="FL_knee_case" />
+          <body name="FL_knee_link" pos="0 0 -0.092">
+            <joint name="FL_knee" axis="0 1 0" range="-1.62 -0.24" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="F02_moving_fork" material="white" class="detail" name="FL_knee_F02_moving_fork" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="F03_drive_cheek" material="orange" class="detail" name="FL_knee_F03_drive_cheek" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="FL_knee_REF_5x3p2x8_sleeve" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="FL_knee_REF_SM30BL_horn" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="FL_knee_REF_SM30BL_shaft" />
+            <geom type="box" pos="0 0 -0.016" size="0.01 0.0295 0.0045" mass="0.02206633919701" material="frame" class="collision" name="FL_knee_fork" />
+            <geom type="box" pos="0 0 -0.03" size="0.0105 0.013 0.006" mass="0.003610211973987" material="orange" />
+            <geom type="capsule" pos="0 0 -0.058" size="0.009 0.026" mass="0.007257920305167" material="frame" />
+            <geom type="sphere" pos="0 0 -0.092" size="0.014" mass="0.012" material="pad" priority="1" solref=".002 1" solimp=".97 .995 .001" name="FL_sole_pad" />
+            <site name="FL_sole" pos="0 0 -0.092" type="sphere" size=".001" rgba="0 0 0 0" />
+          </body>
+        </body>
+      </body>
+      <geom type="mesh" pos="0.07225 -0.073 0.02" xyaxes="0 1 0 0 0 1" mesh="F01_fixed_saddle" material="frame" class="detail" name="FR_roll_F01_fixed_saddle" />
+      <geom type="mesh" pos="0.07225 -0.073 0.02" xyaxes="0 1 0 0 0 1" mesh="F04_bearing_cover" material="metal" class="detail" name="FR_roll_F04_bearing_cover" />
+      <geom type="mesh" pos="0.07225 -0.073 0.02" xyaxes="0 1 0 0 0 1" mesh="REF_MR105ZZ" material="metal" class="detail" name="FR_roll_REF_MR105ZZ" />
+      <geom type="mesh" pos="0.07225 -0.073 0.02" xyaxes="0 1 0 0 0 1" mesh="REF_SM30BL_case" material="dark" class="detail" name="FR_roll_REF_SM30BL_case" />
+      <geom type="box" pos="0.088 -0.073 0.01" size="0.0285 0.013 0.0215" mass="0.1306358794277" material="frame" class="collision" name="FR_roll_case" />
+      <body name="FR_roll_link" pos="0.088 -0.073 0.02">
+        <joint name="FR_roll" axis="1 0 0" range="-0.42 0.42" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="F02_moving_fork" material="white" class="detail" name="FR_roll_F02_moving_fork" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="F03_drive_cheek" material="orange" class="detail" name="FR_roll_F03_drive_cheek" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="FR_roll_REF_5x3p2x8_sleeve" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="FR_roll_REF_SM30BL_horn" />
+        <geom type="mesh" pos="-0.01575 0 0" xyaxes="0 1 0 0 0 1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="FR_roll_REF_SM30BL_shaft" />
+        <geom type="box" pos="0 0 0.016" size="0.0295 0.01 0.0045" mass="0.02206633919701" material="frame" class="collision" name="FR_roll_fork" />
+        <geom type="box" pos="0.024 -0.006 0.027" size="0.025 0.011 0.003" mass="0.004385083802145" material="white" />
+        <geom type="box" pos="0.044 -0.018 0.008" size="0.0035 0.014 0.022" mass="0.005240324080891" material="white" />
+        <geom type="mesh" pos="0.066 -0.00825 -0.02" xyaxes="-1 -0 -0 0 0 -1" mesh="F01_fixed_saddle" material="frame" class="detail" name="FR_pitch_F01_fixed_saddle" />
+        <geom type="mesh" pos="0.066 -0.00825 -0.02" xyaxes="-1 -0 -0 0 0 -1" mesh="F04_bearing_cover" material="metal" class="detail" name="FR_pitch_F04_bearing_cover" />
+        <geom type="mesh" pos="0.066 -0.00825 -0.02" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_MR105ZZ" material="metal" class="detail" name="FR_pitch_REF_MR105ZZ" />
+        <geom type="mesh" pos="0.066 -0.00825 -0.02" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_case" material="dark" class="detail" name="FR_pitch_REF_SM30BL_case" />
+        <geom type="box" pos="0.066 -0.024 -0.01" size="0.013 0.0285 0.0215" mass="0.1269975427277" material="frame" class="collision" name="FR_pitch_case" />
+        <body name="FR_pitch_link" pos="0.066 -0.024 -0.02">
+          <joint name="FR_pitch" axis="0 1 0" range="-0.32 0.9" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="F02_moving_fork" material="white" class="detail" name="FR_pitch_F02_moving_fork" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="F03_drive_cheek" material="orange" class="detail" name="FR_pitch_F03_drive_cheek" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="FR_pitch_REF_5x3p2x8_sleeve" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="FR_pitch_REF_SM30BL_horn" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="FR_pitch_REF_SM30BL_shaft" />
+          <geom type="box" pos="0 0 -0.016" size="0.01 0.0295 0.0045" mass="0.02206633919701" material="frame" class="collision" name="FR_pitch_fork" />
+          <geom type="box" pos="0 0 -0.039" size="0.01 0.0115 0.0155" mass="0.006708666459305" material="frame" />
+          <geom type="box" pos="-0.017 -0.012 -0.052" size="0.0025 0.0075 0.0225" mass="0.002574352982789" material="white" />
+          <geom type="box" pos="0.017 -0.012 -0.052" size="0.0025 0.0075 0.0225" mass="0.002574352982789" material="white" />
+          <geom type="mesh" pos="0 0.01575 -0.092" xyaxes="-1 -0 -0 0 0 -1" mesh="F01_fixed_saddle" material="frame" class="detail" name="FR_knee_F01_fixed_saddle" />
+          <geom type="mesh" pos="0 0.01575 -0.092" xyaxes="-1 -0 -0 0 0 -1" mesh="F04_bearing_cover" material="metal" class="detail" name="FR_knee_F04_bearing_cover" />
+          <geom type="mesh" pos="0 0.01575 -0.092" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_MR105ZZ" material="metal" class="detail" name="FR_knee_REF_MR105ZZ" />
+          <geom type="mesh" pos="0 0.01575 -0.092" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_case" material="dark" class="detail" name="FR_knee_REF_SM30BL_case" />
+          <geom type="box" pos="0 0 -0.082" size="0.013 0.0285 0.0215" mass="0.1269975427277" material="frame" class="collision" name="FR_knee_case" />
+          <body name="FR_knee_link" pos="0 0 -0.092">
+            <joint name="FR_knee" axis="0 1 0" range="-1.62 -0.24" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="F02_moving_fork" material="white" class="detail" name="FR_knee_F02_moving_fork" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="F03_drive_cheek" material="orange" class="detail" name="FR_knee_F03_drive_cheek" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="FR_knee_REF_5x3p2x8_sleeve" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="FR_knee_REF_SM30BL_horn" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="FR_knee_REF_SM30BL_shaft" />
+            <geom type="box" pos="0 0 -0.016" size="0.01 0.0295 0.0045" mass="0.02206633919701" material="frame" class="collision" name="FR_knee_fork" />
+            <geom type="box" pos="0 0 -0.03" size="0.0105 0.013 0.006" mass="0.003610211973987" material="orange" />
+            <geom type="capsule" pos="0 0 -0.058" size="0.009 0.026" mass="0.007257920305167" material="frame" />
+            <geom type="sphere" pos="0 0 -0.092" size="0.014" mass="0.012" material="pad" priority="1" solref=".002 1" solimp=".97 .995 .001" name="FR_sole_pad" />
+            <site name="FR_sole" pos="0 0 -0.092" type="sphere" size=".001" rgba="0 0 0 0" />
+          </body>
+        </body>
+      </body>
+      <geom type="mesh" pos="-0.07225 0.073 0.02" xyaxes="0 -1 0 0 0 1" mesh="F01_fixed_saddle" material="frame" class="detail" name="RL_roll_F01_fixed_saddle" />
+      <geom type="mesh" pos="-0.07225 0.073 0.02" xyaxes="0 -1 0 0 0 1" mesh="F04_bearing_cover" material="metal" class="detail" name="RL_roll_F04_bearing_cover" />
+      <geom type="mesh" pos="-0.07225 0.073 0.02" xyaxes="0 -1 0 0 0 1" mesh="REF_MR105ZZ" material="metal" class="detail" name="RL_roll_REF_MR105ZZ" />
+      <geom type="mesh" pos="-0.07225 0.073 0.02" xyaxes="0 -1 0 0 0 1" mesh="REF_SM30BL_case" material="dark" class="detail" name="RL_roll_REF_SM30BL_case" />
+      <geom type="box" pos="-0.088 0.073 0.01" size="0.0285 0.013 0.0215" mass="0.1306358794277" material="frame" class="collision" name="RL_roll_case" />
+      <body name="RL_roll_link" pos="-0.088 0.073 0.02">
+        <joint name="RL_roll" axis="1 0 0" range="-0.42 0.42" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="F02_moving_fork" material="white" class="detail" name="RL_roll_F02_moving_fork" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="F03_drive_cheek" material="orange" class="detail" name="RL_roll_F03_drive_cheek" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="RL_roll_REF_5x3p2x8_sleeve" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="RL_roll_REF_SM30BL_horn" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="RL_roll_REF_SM30BL_shaft" />
+        <geom type="box" pos="0 0 0.016" size="0.0295 0.01 0.0045" mass="0.02206633919701" material="frame" class="collision" name="RL_roll_fork" />
+        <geom type="box" pos="-0.024 0.006 0.027" size="0.025 0.011 0.003" mass="0.004385083802145" material="white" />
+        <geom type="box" pos="-0.044 0.018 0.008" size="0.0035 0.014 0.022" mass="0.005240324080891" material="white" />
+        <geom type="mesh" pos="-0.066 0.00825 -0.02" xyaxes="1 -0 0 0 0 -1" mesh="F01_fixed_saddle" material="frame" class="detail" name="RL_pitch_F01_fixed_saddle" />
+        <geom type="mesh" pos="-0.066 0.00825 -0.02" xyaxes="1 -0 0 0 0 -1" mesh="F04_bearing_cover" material="metal" class="detail" name="RL_pitch_F04_bearing_cover" />
+        <geom type="mesh" pos="-0.066 0.00825 -0.02" xyaxes="1 -0 0 0 0 -1" mesh="REF_MR105ZZ" material="metal" class="detail" name="RL_pitch_REF_MR105ZZ" />
+        <geom type="mesh" pos="-0.066 0.00825 -0.02" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_case" material="dark" class="detail" name="RL_pitch_REF_SM30BL_case" />
+        <geom type="box" pos="-0.066 0.024 -0.01" size="0.013 0.0285 0.0215" mass="0.1269975427277" material="frame" class="collision" name="RL_pitch_case" />
+        <body name="RL_pitch_link" pos="-0.066 0.024 -0.02">
+          <joint name="RL_pitch" axis="0 1 0" range="-0.32 0.9" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="F02_moving_fork" material="white" class="detail" name="RL_pitch_F02_moving_fork" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="F03_drive_cheek" material="orange" class="detail" name="RL_pitch_F03_drive_cheek" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="RL_pitch_REF_5x3p2x8_sleeve" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="RL_pitch_REF_SM30BL_horn" />
+          <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="RL_pitch_REF_SM30BL_shaft" />
+          <geom type="box" pos="0 0 -0.016" size="0.01 0.0295 0.0045" mass="0.02206633919701" material="frame" class="collision" name="RL_pitch_fork" />
+          <geom type="box" pos="0 0 -0.039" size="0.01 0.0115 0.0155" mass="0.006708666459305" material="frame" />
+          <geom type="box" pos="-0.017 0.012 -0.052" size="0.0025 0.0075 0.0225" mass="0.002574352982789" material="white" />
+          <geom type="box" pos="0.017 0.012 -0.052" size="0.0025 0.0075 0.0225" mass="0.002574352982789" material="white" />
+          <geom type="mesh" pos="0 -0.01575 -0.092" xyaxes="1 -0 0 0 0 -1" mesh="F01_fixed_saddle" material="frame" class="detail" name="RL_knee_F01_fixed_saddle" />
+          <geom type="mesh" pos="0 -0.01575 -0.092" xyaxes="1 -0 0 0 0 -1" mesh="F04_bearing_cover" material="metal" class="detail" name="RL_knee_F04_bearing_cover" />
+          <geom type="mesh" pos="0 -0.01575 -0.092" xyaxes="1 -0 0 0 0 -1" mesh="REF_MR105ZZ" material="metal" class="detail" name="RL_knee_REF_MR105ZZ" />
+          <geom type="mesh" pos="0 -0.01575 -0.092" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_case" material="dark" class="detail" name="RL_knee_REF_SM30BL_case" />
+          <geom type="box" pos="0 0 -0.082" size="0.013 0.0285 0.0215" mass="0.1269975427277" material="frame" class="collision" name="RL_knee_case" />
+          <body name="RL_knee_link" pos="0 0 -0.092">
+            <joint name="RL_knee" axis="0 1 0" range="-1.62 -0.24" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="F02_moving_fork" material="white" class="detail" name="RL_knee_F02_moving_fork" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="F03_drive_cheek" material="orange" class="detail" name="RL_knee_F03_drive_cheek" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="RL_knee_REF_5x3p2x8_sleeve" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="RL_knee_REF_SM30BL_horn" />
+            <geom type="mesh" pos="0 -0.01575 0" xyaxes="1 -0 0 0 0 -1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="RL_knee_REF_SM30BL_shaft" />
+            <geom type="box" pos="0 0 -0.016" size="0.01 0.0295 0.0045" mass="0.02206633919701" material="frame" class="collision" name="RL_knee_fork" />
+            <geom type="box" pos="0 0 -0.03" size="0.0105 0.013 0.006" mass="0.003610211973987" material="orange" />
+            <geom type="capsule" pos="0 0 -0.058" size="0.009 0.026" mass="0.007257920305167" material="frame" />
+            <geom type="sphere" pos="0 0 -0.092" size="0.014" mass="0.012" material="pad" priority="1" solref=".002 1" solimp=".97 .995 .001" name="RL_sole_pad" />
+            <site name="RL_sole" pos="0 0 -0.092" type="sphere" size=".001" rgba="0 0 0 0" />
+          </body>
+        </body>
+      </body>
+      <geom type="mesh" pos="-0.07225 -0.073 0.02" xyaxes="0 -1 0 0 0 1" mesh="F01_fixed_saddle" material="frame" class="detail" name="RR_roll_F01_fixed_saddle" />
+      <geom type="mesh" pos="-0.07225 -0.073 0.02" xyaxes="0 -1 0 0 0 1" mesh="F04_bearing_cover" material="metal" class="detail" name="RR_roll_F04_bearing_cover" />
+      <geom type="mesh" pos="-0.07225 -0.073 0.02" xyaxes="0 -1 0 0 0 1" mesh="REF_MR105ZZ" material="metal" class="detail" name="RR_roll_REF_MR105ZZ" />
+      <geom type="mesh" pos="-0.07225 -0.073 0.02" xyaxes="0 -1 0 0 0 1" mesh="REF_SM30BL_case" material="dark" class="detail" name="RR_roll_REF_SM30BL_case" />
+      <geom type="box" pos="-0.088 -0.073 0.01" size="0.0285 0.013 0.0215" mass="0.1306358794277" material="frame" class="collision" name="RR_roll_case" />
+      <body name="RR_roll_link" pos="-0.088 -0.073 0.02">
+        <joint name="RR_roll" axis="1 0 0" range="-0.42 0.42" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="F02_moving_fork" material="white" class="detail" name="RR_roll_F02_moving_fork" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="F03_drive_cheek" material="orange" class="detail" name="RR_roll_F03_drive_cheek" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="RR_roll_REF_5x3p2x8_sleeve" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="RR_roll_REF_SM30BL_horn" />
+        <geom type="mesh" pos="0.01575 0 0" xyaxes="0 -1 0 0 0 1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="RR_roll_REF_SM30BL_shaft" />
+        <geom type="box" pos="0 0 0.016" size="0.0295 0.01 0.0045" mass="0.02206633919701" material="frame" class="collision" name="RR_roll_fork" />
+        <geom type="box" pos="-0.024 -0.006 0.027" size="0.025 0.011 0.003" mass="0.004385083802145" material="white" />
+        <geom type="box" pos="-0.044 -0.018 0.008" size="0.0035 0.014 0.022" mass="0.005240324080891" material="white" />
+        <geom type="mesh" pos="-0.066 -0.00825 -0.02" xyaxes="-1 -0 -0 0 0 -1" mesh="F01_fixed_saddle" material="frame" class="detail" name="RR_pitch_F01_fixed_saddle" />
+        <geom type="mesh" pos="-0.066 -0.00825 -0.02" xyaxes="-1 -0 -0 0 0 -1" mesh="F04_bearing_cover" material="metal" class="detail" name="RR_pitch_F04_bearing_cover" />
+        <geom type="mesh" pos="-0.066 -0.00825 -0.02" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_MR105ZZ" material="metal" class="detail" name="RR_pitch_REF_MR105ZZ" />
+        <geom type="mesh" pos="-0.066 -0.00825 -0.02" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_case" material="dark" class="detail" name="RR_pitch_REF_SM30BL_case" />
+        <geom type="box" pos="-0.066 -0.024 -0.01" size="0.013 0.0285 0.0215" mass="0.1269975427277" material="frame" class="collision" name="RR_pitch_case" />
+        <body name="RR_pitch_link" pos="-0.066 -0.024 -0.02">
+          <joint name="RR_pitch" axis="0 1 0" range="-0.32 0.9" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="F02_moving_fork" material="white" class="detail" name="RR_pitch_F02_moving_fork" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="F03_drive_cheek" material="orange" class="detail" name="RR_pitch_F03_drive_cheek" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="RR_pitch_REF_5x3p2x8_sleeve" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="RR_pitch_REF_SM30BL_horn" />
+          <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="RR_pitch_REF_SM30BL_shaft" />
+          <geom type="box" pos="0 0 -0.016" size="0.01 0.0295 0.0045" mass="0.02206633919701" material="frame" class="collision" name="RR_pitch_fork" />
+          <geom type="box" pos="0 0 -0.039" size="0.01 0.0115 0.0155" mass="0.006708666459305" material="frame" />
+          <geom type="box" pos="-0.017 -0.012 -0.052" size="0.0025 0.0075 0.0225" mass="0.002574352982789" material="white" />
+          <geom type="box" pos="0.017 -0.012 -0.052" size="0.0025 0.0075 0.0225" mass="0.002574352982789" material="white" />
+          <geom type="mesh" pos="0 0.01575 -0.092" xyaxes="-1 -0 -0 0 0 -1" mesh="F01_fixed_saddle" material="frame" class="detail" name="RR_knee_F01_fixed_saddle" />
+          <geom type="mesh" pos="0 0.01575 -0.092" xyaxes="-1 -0 -0 0 0 -1" mesh="F04_bearing_cover" material="metal" class="detail" name="RR_knee_F04_bearing_cover" />
+          <geom type="mesh" pos="0 0.01575 -0.092" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_MR105ZZ" material="metal" class="detail" name="RR_knee_REF_MR105ZZ" />
+          <geom type="mesh" pos="0 0.01575 -0.092" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_case" material="dark" class="detail" name="RR_knee_REF_SM30BL_case" />
+          <geom type="box" pos="0 0 -0.082" size="0.013 0.0285 0.0215" mass="0.1269975427277" material="frame" class="collision" name="RR_knee_case" />
+          <body name="RR_knee_link" pos="0 0 -0.092">
+            <joint name="RR_knee" axis="0 1 0" range="-1.62 -0.24" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="F02_moving_fork" material="white" class="detail" name="RR_knee_F02_moving_fork" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="F03_drive_cheek" material="orange" class="detail" name="RR_knee_F03_drive_cheek" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_5x3p2x8_sleeve" material="metal" class="detail" name="RR_knee_REF_5x3p2x8_sleeve" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_horn" material="metal" class="detail" name="RR_knee_REF_SM30BL_horn" />
+            <geom type="mesh" pos="0 0.01575 0" xyaxes="-1 -0 -0 0 0 -1" mesh="REF_SM30BL_shaft" material="metal" class="detail" name="RR_knee_REF_SM30BL_shaft" />
+            <geom type="box" pos="0 0 -0.016" size="0.01 0.0295 0.0045" mass="0.02206633919701" material="frame" class="collision" name="RR_knee_fork" />
+            <geom type="box" pos="0 0 -0.03" size="0.0105 0.013 0.006" mass="0.003610211973987" material="orange" />
+            <geom type="capsule" pos="0 0 -0.058" size="0.009 0.026" mass="0.007257920305167" material="frame" />
+            <geom type="sphere" pos="0 0 -0.092" size="0.014" mass="0.012" material="pad" priority="1" solref=".002 1" solimp=".97 .995 .001" name="RR_sole_pad" />
+            <site name="RR_sole" pos="0 0 -0.092" type="sphere" size=".001" rgba="0 0 0 0" />
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="FL_roll" joint="FL_roll" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.5017220833 0.5017220833" />
+    <position name="FL_pitch" joint="FL_pitch" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.4017220833 0.9817220833" />
+    <position name="FL_knee" joint="FL_knee" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-1.701722083 -0.1582779167" />
+    <position name="FR_roll" joint="FR_roll" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.5017220833 0.5017220833" />
+    <position name="FR_pitch" joint="FR_pitch" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.4017220833 0.9817220833" />
+    <position name="FR_knee" joint="FR_knee" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-1.701722083 -0.1582779167" />
+    <position name="RL_roll" joint="RL_roll" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.5017220833 0.5017220833" />
+    <position name="RL_pitch" joint="RL_pitch" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.4017220833 0.9817220833" />
+    <position name="RL_knee" joint="RL_knee" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-1.701722083 -0.1582779167" />
+    <position name="RR_roll" joint="RR_roll" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.5017220833 0.5017220833" />
+    <position name="RR_pitch" joint="RR_pitch" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.4017220833 0.9817220833" />
+    <position name="RR_knee" joint="RR_knee" kp="12" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-1.701722083 -0.1582779167" />
+  </actuator>
+  <sensor>
+    <framequat name="imu_quat" objtype="site" objname="imu" />
+    <gyro name="imu_gyro" site="imu" />
+    <accelerometer name="imu_accelerometer" site="imu" />
+  </sensor>
+  <keyframe>
+    <key name="stand" qpos="0 0 0.178048565 1 0 0 0 0 0.47 -0.94 0 0.47 -0.94 0 0.47 -0.94 0 0.47 -0.94" ctrl="-0.00454467795837939 0.474975687076806 -0.921252858670777 0.00454467795837939 0.474975687076806 -0.921252858670777 -0.00609554146283855 0.474975687076806 -0.918560460226063 0.00609554146283855 0.474975687076806 -0.918560460226063" />
+  </keyframe>
+</mujoco>

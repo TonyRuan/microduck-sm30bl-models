@@ -1,0 +1,236 @@
+[
+  {
+    "seq": 16,
+    "bridge": "left_roll_pitch",
+    "against": "left_hip_roll/F02_moving_fork",
+    "directions": 87,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      0.2027872953565125,
+      0.9792228106217657
+    ]
+  },
+  {
+    "seq": 16,
+    "bridge": "left_roll_pitch",
+    "against": "left_hip_roll",
+    "directions": 87,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      0.2027872953565125,
+      0.9792228106217657
+    ]
+  },
+  {
+    "seq": 17,
+    "bridge": "left_yaw_roll",
+    "against": "left_hip_roll/F01_fixed_saddle",
+    "directions": 85,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      0.9792228106217657,
+      -0.2027872953565125
+    ]
+  },
+  {
+    "seq": 17,
+    "bridge": "left_yaw_roll",
+    "against": "left_hip_roll",
+    "directions": 85,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      0.9792228106217657,
+      -0.2027872953565125
+    ]
+  },
+  {
+    "seq": 18,
+    "bridge": "left_yaw_roll",
+    "against": "left_hip_yaw/F02_moving_fork",
+    "directions": 89,
+    "pass_1mm": 56,
+    "first_hit_best_mm": 999.0,
+    "best_direction": [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  },
+  {
+    "seq": 18,
+    "bridge": "left_yaw_roll",
+    "against": "left_hip_yaw/F03_drive_cheek",
+    "directions": 89,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  },
+  {
+    "seq": 18,
+    "bridge": "left_yaw_roll",
+    "against": "left_hip_yaw",
+    "directions": 89,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  },
+  {
+    "seq": 19,
+    "bridge": "left_roll_pitch",
+    "against": "left_hip_pitch/F02_moving_fork",
+    "directions": 89,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seq": 19,
+    "bridge": "left_roll_pitch",
+    "against": "left_hip_pitch",
+    "directions": 89,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seq": 25,
+    "bridge": "right_roll_pitch",
+    "against": "right_hip_roll/F02_moving_fork",
+    "directions": 87,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      -0.2027872953565125,
+      0.9792228106217657
+    ]
+  },
+  {
+    "seq": 25,
+    "bridge": "right_roll_pitch",
+    "against": "right_hip_roll",
+    "directions": 87,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      -0.2027872953565125,
+      0.9792228106217657
+    ]
+  },
+  {
+    "seq": 26,
+    "bridge": "right_yaw_roll",
+    "against": "right_hip_roll/F01_fixed_saddle",
+    "directions": 87,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      -0.9792228106217657,
+      -0.2027872953565125
+    ]
+  },
+  {
+    "seq": 26,
+    "bridge": "right_yaw_roll",
+    "against": "right_hip_roll",
+    "directions": 87,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      0.0,
+      -0.9792228106217657,
+      -0.2027872953565125
+    ]
+  },
+  {
+    "seq": 27,
+    "bridge": "right_yaw_roll",
+    "against": "right_hip_yaw/F02_moving_fork",
+    "directions": 88,
+    "pass_1mm": 57,
+    "first_hit_best_mm": 999.0,
+    "best_direction": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "seq": 27,
+    "bridge": "right_yaw_roll",
+    "against": "right_hip_yaw/F03_drive_cheek",
+    "directions": 88,
+    "pass_1mm": 2,
+    "first_hit_best_mm": 999.0,
+    "best_direction": [
+      0.0,
+      0.0,
+      -1.0
+    ]
+  },
+  {
+    "seq": 27,
+    "bridge": "right_yaw_roll",
+    "against": "right_hip_yaw",
+    "directions": 88,
+    "pass_1mm": 1,
+    "first_hit_best_mm": 2.0,
+    "best_direction": [
+      0.0,
+      0.7071067811865475,
+      -0.7071067811865475
+    ]
+  },
+  {
+    "seq": 28,
+    "bridge": "right_roll_pitch",
+    "against": "right_hip_pitch/F02_moving_fork",
+    "directions": 89,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seq": 28,
+    "bridge": "right_roll_pitch",
+    "against": "right_hip_pitch",
+    "directions": 89,
+    "pass_1mm": 0,
+    "first_hit_best_mm": 0.05,
+    "best_direction": [
+      1.0,
+      0.0,
+      0.0
+    ]
+  }
+]

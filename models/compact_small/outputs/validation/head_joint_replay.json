@@ -1,0 +1,32 @@
+{
+  "method": "Actual triangle pair proximity using the released scene and all three strengthened head links. Isolated joints sampled every two degrees across the previously clear limits with endpoints included, plus all previously clear random coupled poses. A repeatable supplemental head test alongside the full model sweep.",
+  "checked_poses": 929,
+  "tested_by_group": {
+    "zero": 1,
+    "left_hip_yaw": 21,
+    "left_hip_roll": 19,
+    "left_hip_pitch": 70,
+    "left_knee": 68,
+    "left_ankle": 66,
+    "neck_pitch": 18,
+    "head_pitch": 56,
+    "head_yaw": 9,
+    "head_roll": 10,
+    "mouth": 15,
+    "right_hip_yaw": 21,
+    "right_hip_roll": 12,
+    "right_hip_pitch": 70,
+    "right_knee": 68,
+    "right_ankle": 65,
+    "2": 100,
+    "4": 100,
+    "8": 83,
+    "12": 57
+  },
+  "contacts": [],
+  "mesh_sha256": {
+    "head_carrier": "44f8ab73b3e9c987cde3fa91681c3f6f4c7eaf63c771b78fc5c6a14a614070fa",
+    "head_pitch_yaw": "e8e5d522b1cbefac8722e3b1fb20744cac3753938aa42ceffc130ccf500d8e9c",
+    "head_yaw_roll": "3df5c028e9a15b9686ddea3c5f7f208ba2c89843828f83ad3376ce41e25ff390"
+  }
+}

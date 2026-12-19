@@ -1,0 +1,140 @@
+[
+  {
+    "name": "left_thigh",
+    "motion": "left_hip_pitch",
+    "mesh": "compact/outputs/thigh/left_thigh.stl",
+    "step": "compact/outputs/thigh/STEP/left_thigh.step",
+    "volume_mm3": 21975.931144535978,
+    "material": "PETG",
+    "center_mass_mm": [
+      -26.18843943941306,
+      125.24995075549562,
+      143.3747119275278
+    ],
+    "ports": [
+      {
+        "joint": "left_hip_pitch",
+        "port": "fixed+",
+        "holes": [
+          [
+            -6.561052,
+            105.0,
+            140.747952
+          ],
+          [
+            -6.561052,
+            93.0,
+            140.747952
+          ],
+          [
+            5.438948,
+            105.0,
+            140.747952
+          ],
+          [
+            5.438948,
+            93.0,
+            140.747952
+          ]
+        ]
+      },
+      {
+        "joint": "left_knee",
+        "port": "fixed-",
+        "holes": [
+          [
+            -35.459832,
+            105.0,
+            136.647952
+          ],
+          [
+            -35.459832,
+            93.0,
+            136.647952
+          ],
+          [
+            -35.459832,
+            105.0,
+            124.647952
+          ],
+          [
+            -35.459832,
+            93.0,
+            124.647952
+          ]
+        ]
+      }
+    ],
+    "thickness_mm": 3.0,
+    "pad_mm": 3.5
+  },
+  {
+    "name": "right_thigh",
+    "motion": "right_hip_pitch",
+    "mesh": "compact/outputs/thigh/right_thigh.stl",
+    "step": "compact/outputs/thigh/STEP/right_thigh.step",
+    "volume_mm3": 21975.931144535956,
+    "material": "PETG",
+    "center_mass_mm": [
+      -26.188439439413088,
+      -125.24995075549569,
+      143.37471192752787
+    ],
+    "ports": [
+      {
+        "joint": "right_hip_pitch",
+        "port": "fixed-",
+        "holes": [
+          [
+            -6.561052,
+            -105.0,
+            140.747952
+          ],
+          [
+            -6.561052,
+            -93.0,
+            140.747952
+          ],
+          [
+            5.438948,
+            -105.0,
+            140.747952
+          ],
+          [
+            5.438948,
+            -93.0,
+            140.747952
+          ]
+        ]
+      },
+      {
+        "joint": "right_knee",
+        "port": "fixed+",
+        "holes": [
+          [
+            -35.459832,
+            -105.0,
+            136.647952
+          ],
+          [
+            -35.459832,
+            -93.0,
+            136.647952
+          ],
+          [
+            -35.459832,
+            -105.0,
+            124.647952
+          ],
+          [
+            -35.459832,
+            -93.0,
+            124.647952
+          ]
+        ]
+      }
+    ],
+    "thickness_mm": 3.0,
+    "pad_mm": 3.5
+  }
+]

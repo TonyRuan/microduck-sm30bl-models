@@ -1,0 +1,132 @@
+{
+ "case": "fr",
+ "brace": true,
+ "after": 9.0,
+ "plan": "matched",
+ "tries": 3,
+ "tag": "fr",
+ "planner": {
+  "log": [
+   {
+    "stable": false,
+    "score": 5599.19070560493,
+    "over": 0.5984957771292797,
+    "head": 298.3425983855892,
+    "key": "fixed"
+   },
+   {
+    "stable": true,
+    "score": 156.94428831413956,
+    "over": 0.2821921892106623,
+    "head": 99.14358365520354,
+    "key": "predict_back0"
+   }
+  ],
+  "best": {
+   "stable": true,
+   "score": 156.94428831413956,
+   "over": 0.2821921892106623,
+   "head": 99.14358365520354,
+   "key": "predict_back0"
+  },
+  "seconds": 11.095600874628872
+ },
+ "route": [
+  "right",
+  "back"
+ ],
+ "entry": {
+  "up": [
+   0.7241314972350819,
+   0.6143292352821125,
+   -0.31342170535840985
+  ],
+  "height": 0.10466290458161277,
+  "omega": [
+   -0.0006695933378088093,
+   -0.000351045610880592,
+   -0.003987228054026658
+  ]
+ },
+ "branch": "back",
+ "down": true,
+ "stable": true,
+ "getup": true,
+ "settle": 4.36,
+ "rise_start": 212,
+ "within": false,
+ "fall": {
+  "max_ctrl_step_deg": 6.536914700000006,
+  "limit_ms": 454,
+  "neck_ms": 117,
+  "work_J": 2.0716230567834435,
+  "neck_work_J": 0.567755407014667,
+  "stop_Nm": 0.0,
+  "stop_ms": 0,
+  "stop_axis": "left_hip_yaw",
+  "peak5_ground": 316.23071477769173,
+  "peak5_head": 300.4980820149897,
+  "max_deg": 0.0,
+  "axis": "left_hip_yaw",
+  "max_speed": 7.9179431119141475,
+  "drive_speed": 6.925652146017545,
+  "nonmouth_max": 0.0,
+  "max_head": 692.8504386895459,
+  "rms_torque": 0.4607083100832246,
+  "motor_ms": [
+   8,
+   71,
+   30,
+   0,
+   0,
+   117,
+   7,
+   0,
+   40,
+   0,
+   64,
+   193,
+   100,
+   29,
+   2
+  ]
+ },
+ "rise": {
+  "max_ctrl_step_deg": 38.72676938663959,
+  "limit_ms": 3759,
+  "neck_ms": 2542,
+  "work_J": 19.592099648834704,
+  "neck_work_J": 1.423854943925462,
+  "stop_Nm": 3.2812363841266934,
+  "stop_ms": 893,
+  "stop_axis": "left_hip_pitch",
+  "peak5_ground": 137.6479715206935,
+  "peak5_head": 99.14358365520354,
+  "max_deg": 0.2821921892106623,
+  "axis": "right_hip_pitch",
+  "max_speed": 9.502888582831593,
+  "drive_speed": 7.64326674939891,
+  "nonmouth_max": 0.2821921892106623,
+  "max_head": 223.02477734253944,
+  "rms_torque": 0.5955984300986079,
+  "motor_ms": [
+   85,
+   7,
+   1343,
+   538,
+   597,
+   2542,
+   862,
+   16,
+   0,
+   0,
+   80,
+   243,
+   1601,
+   542,
+   569
+  ]
+ },
+ "elapsed": 11.0,
+ "walk_m": null
+}

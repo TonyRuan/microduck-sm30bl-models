@@ -1,0 +1,33 @@
+{
+  "note": "Measured on the left and right fitted zero-pose geometry. Ring/horn mass centroids represent axial center planes. Printed tolerances, shaft runout and elastic deflection require physical measurement.",
+  "sides": {
+    "left": {
+      "horn_center_mm": [
+        -48.95983,
+        107.05901,
+        40.04795
+      ],
+      "inner_bearing_center_mm": [
+        -48.95983,
+        56.95,
+        40.04795
+      ],
+      "center_to_center_mm": 50.109,
+      "axis_offset_mm": 0.0
+    },
+    "right": {
+      "horn_center_mm": [
+        -48.95983,
+        -107.05901,
+        40.04795
+      ],
+      "inner_bearing_center_mm": [
+        -48.95983,
+        -56.95,
+        40.04795
+      ],
+      "center_to_center_mm": 50.109,
+      "axis_offset_mm": 0.0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "joint": "left_knee",
+    "receiver": "left_thigh",
+    "hole": 3,
+    "route": {
+      "outward": [
+        0.0,
+        116.287,
+        -319.495
+      ],
+      "above_seat_mm": 2.0
+    }
+  },
+  {
+    "joint": "left_knee",
+    "receiver": "left_thigh",
+    "hole": 4,
+    "route": {
+      "outward": [
+        0.0,
+        -116.287,
+        319.495
+      ],
+      "above_seat_mm": 2.0
+    }
+  },
+  {
+    "joint": "right_knee",
+    "receiver": "right_thigh",
+    "hole": 3,
+    "route": {
+      "outward": [
+        0.0,
+        -116.287,
+        319.495
+      ],
+      "above_seat_mm": 2.0
+    }
+  },
+  {
+    "joint": "right_knee",
+    "receiver": "right_thigh",
+    "hole": 4,
+    "route": {
+      "outward": [
+        0.0,
+        170.0,
+        -294.449
+      ],
+      "above_seat_mm": 2.0
+    }
+  }
+]

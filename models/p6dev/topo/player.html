@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck · 材料密度迭代</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193943;background:#f4f6f2;font:16px/1.6 system-ui,-apple-system,"PingFang SC",sans-serif}main{margin:0 auto;padding:24px 4%;max-width:1240px}header,nav,.flex{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}h1{font-size:clamp(24px,3vw,36px);margin:5px 0}small{letter-spacing:2px;color:#147665;font-weight:700}nav{justify-content:start;margin:15px 0}button,select{font:inherit;cursor:pointer;color:inherit;border:1px solid #d1dcd6;border-radius:9px;background:white;padding:6px 14px}button.sel,#play{background:#075553;color:#fff}article{display:grid;grid-template-columns:1.15fr 1fr;gap:14px}section{background:white;border-radius:16px;padding:18px;min-width:0;border:1px solid #dce6df}figure{display:grid;place-items:center;background:#eef2ef;height:min(33vw,370px);margin:18px 0;border-radius:8px}canvas,img{width:100%;height:100%;max-width:100%;max-height:min(33vw,370px);object-fit:contain}canvas{padding:16px}h2{margin:0;font-size:19px}aside,p{font-size:14px;color:#4e6267}p{margin-bottom:0}aside{margin:14px 0}#control{display:flex;gap:10px;align-items:center}input{accent-color:#037972;flex:1;min-width:40px}strong{font-variant-numeric:tabular-nums}i{display:inline-block;width:92px;height:10px;background:linear-gradient(90deg,#e57539,#f1e9bb,#006f69);border-radius:3px}em{display:inline-block;width:10px;height:10px;background:#566371;margin-left:10px;border-radius:2px}#cad{height:40px}footer{margin-top:16px;font-size:14px;color:#536969}@media(max-width:780px){article{grid-template-columns:1fr}figure{height:51vw}canvas,img{max-height:51vw}button,select{padding:5px 9px}section{padding:13px}}
+</style><main><header><div><small>MICRODUCK &nbsp; / &nbsp; P6E &nbsp; / &nbsp; SIMP</small><h1>材料是怎样被留下来的？</h1></div><b id="desc"></b></header><nav id="tabs"></nav><article><section>
+<div class="flex"><h2>求解中的相对密度</h2><select aria-label="视角" id="views"></select></div>
+<figure><canvas id="map"></canvas></figure><div id="control"><button id="play">播放</button><input id="it" aria-label="迭代轮数" type="range" min="1" max="190" value="1"><strong id="read"></strong></div><aside>趋向移除　<i></i>　趋向保留　<em></em> 保护区</aside></section>
+<section><div class="flex" id="cad"><h2>最终打印几何</h2><b id="delta"></b></div><figure><img id="out" alt="实际模型渲染"></figure><b id="part"></b><p id="info"></p></section></article>
+<footer>拖动滑块逐轮查看。每帧来自求解记录，颜色表示单元相对密度，显示时量化为 251 级。立体件只显示沿视线最外层的单元。最终零件经过阈值提取、圆角平滑和薄边处理，再按 PETG 参数切片。密度值不等于打印填充率或强度。重量不含支撑和外沿。</footer></main>
+<script>
+const data=/*DATA*/[],el=id=>document.getElementById(id),sel=el('views'),bar=el('it'),canvas=el('map'),ctx=canvas.getContext('2d')
+const lut=Array.from({length:251},(_,i)=>{const a=[229,117,57],b=[241,233,187],c=[0,111,105],t=i/125;return a.map((v,j)=>Math.round(t<1?v+(b[j]-v)*t:b[j]+(c[j]-b[j])*(t-1)))})
+let item,view,mask,field,loop=0
+function stop(){clearInterval(loop);loop=0;el('play').textContent='播放'}
+function update(){
+ let k=+bar.value-1,off=k*view.n,img=ctx.createImageData(view.w,view.h),j=0
+ for(let i=0;i<mask.length;i++){let m=mask.charCodeAt(i),rgb=m==0?[238,242,239]:m==2?[86,99,113]:lut[field.charCodeAt(off+j++)];img.data.set(rgb,i*4);img.data[i*4+3]=255}
+ ctx.putImageData(img,0,0);el('read').textContent=(k+1)+' / '+item.steps
+}
+function loadView(){view=item.views[sel.selectedIndex];mask=atob(view.mask);field=atob(view.d);canvas.width=view.w;canvas.height=view.h;update()}
+function pick(i){
+ stop();item=data[i];bar.max=item.steps;bar.value=item.steps;sel.replaceChildren(...item.views.map((v,k)=>new Option(v.title,k)));sel.selectedIndex=0
+ el('out').src=item.image;el('info').textContent=item.note;el('part').textContent=item.name+'　·　新增 '+item.windows+' 个窗口'
+ el('desc').textContent=item.nd.toLocaleString()+' 个密度变量　·　'+item.steps+' 轮记录'
+ el('delta').textContent='P6D '+item.old.toFixed(2)+' → P6E '+item.mass.toFixed(2)+' g'
+ Array.from(el('tabs').children).forEach((b,j)=>b.className=i==j?'sel':'');loadView()
+}
+data.forEach((v,i)=>{let b=document.createElement('button');b.textContent=v.name;b.onclick=()=>pick(i);el('tabs').append(b)})
+sel.onchange=loadView;bar.oninput=()=>{stop();update()};el('play').onclick=()=>{if(loop)return stop();if(+bar.value===item.steps)bar.value=1;update();el('play').textContent='暂停';loop=setInterval(()=>{bar.value=+bar.value+1;update();if(+bar.value===item.steps)stop()},Math.max(48,5300/item.steps))}
+pick(0)
+</script></html>

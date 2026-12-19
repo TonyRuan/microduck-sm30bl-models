@@ -1,0 +1,178 @@
+{
+  "count": 18500,
+  "clashes": 0,
+  "hits": {},
+  "geometry_sha256": "950c9f2568671dc421d590ded540c5887c2311d303632887ef3195f1c77eee6e",
+  "interval_cache": true,
+  "joint_order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "mouth",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "range_observed_deg": [
+    [
+      -11.805502869240168,
+      9.86877673913277
+    ],
+    [
+      -9.336412996346299,
+      14.376327265647426
+    ],
+    [
+      -41.75770104671638,
+      45.94886382256114
+    ],
+    [
+      -85.81719364527275,
+      2.061192337865828
+    ],
+    [
+      -53.4395426817595,
+      40.88100287588176
+    ],
+    [
+      -46.75364217873597,
+      13.364910605462233
+    ],
+    [
+      -38.62866752407259,
+      40.92123338445385
+    ],
+    [
+      -7.6916221807874035,
+      5.478239425271883
+    ],
+    [
+      -5.513405789322321,
+      8.130836739782744
+    ],
+    [
+      0.13057423952469932,
+      1.7811220896532571
+    ],
+    [
+      -7.05002151022939,
+      8.726728866661986
+    ],
+    [
+      -11.76314818612777,
+      8.53197992688246
+    ],
+    [
+      -37.00286736314057,
+      51.994362020740226
+    ],
+    [
+      -11.574426001132746,
+      81.78398427081224
+    ],
+    [
+      -19.279702285831508,
+      51.12509005053448
+    ]
+  ],
+  "over_limit_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "outside_xml": 0,
+  "max_joint_step_deg": 0.46951494428539675,
+  "contacts": [],
+  "seat_hits": {},
+  "nonseat_hits": {},
+  "early_hits": {},
+  "secondary_hits": {},
+  "other_hits": {},
+  "other": 0,
+  "other_frames": [],
+  "nonseat_count": 0,
+  "early_count": 0,
+  "secondary_count": 0,
+  "seat_count": 0,
+  "summary_py_other": 0,
+  "confirmed_secondary_hits": {},
+  "confirmed_secondary_count": 0,
+  "crosschecked_seat_pairs": 0,
+  "stock_sha256": {
+    "neck_front": "185d0026ca26048b02c500469264cb1443f46900ee95a591af92ea5883326385",
+    "left_thigh": "b55548879cc8f05e713370369f548bb57b5ec117c65c2ddf3407826c54af5ffc",
+    "right_thigh": "6694dee15bde0a07887471644f1172ebf4020282ac74907ef90d65a470dc3c30"
+  },
+  "confirmed_secondary_ms": [],
+  "schema": "p6b-seat-v2",
+  "sha256": "8fc87227583f48c899283e48c86294059c4116d8e4445b37c8722edb4b0c060c",
+  "source_sha256": "8fc87227583f48c899283e48c86294059c4116d8e4445b37c8722edb4b0c060c",
+  "step_ms": 1.0,
+  "stride": 1,
+  "source_step_ms": 1.0,
+  "source_count": 18500,
+  "ground_checked": false,
+  "index_convention": "hits and ground_near.frame use sampled indices. source_ms = index * stride",
+  "start_recovery_ms": 2000,
+  "start_recovery_source": "P6 default",
+  "fall_overlap": 0,
+  "recovery_overlap": 0,
+  "all_overlaps": 0,
+  "ground": null,
+  "other_ms": [],
+  "angle_screen_all_frames": {
+    "neck_pitch/F02_moving_fork <> neck_front": {
+      "axis": 5,
+      "sign": -1,
+      "on_deg": 55.0249,
+      "threshold_deg": 56.948,
+      "max_angle_deg": 46.75364217873597,
+      "max_ms": 10940,
+      "remaining_deg": 10.194357821264028,
+      "at_or_beyond_ms": []
+    },
+    "left_hip_pitch/F02_moving_fork <> left_thigh": {
+      "axis": 2,
+      "sign": -1,
+      "on_deg": 54.0249,
+      "threshold_deg": 54.578,
+      "max_angle_deg": 41.75770104671638,
+      "max_ms": 10689,
+      "remaining_deg": 12.820298953283626,
+      "at_or_beyond_ms": []
+    },
+    "right_hip_pitch/F02_moving_fork <> right_thigh": {
+      "axis": 12,
+      "sign": 1,
+      "on_deg": 54.0249,
+      "threshold_deg": 54.578,
+      "max_angle_deg": 51.994362020740226,
+      "max_ms": 11136,
+      "remaining_deg": 2.583637979259777,
+      "at_or_beyond_ms": []
+    }
+  },
+  "seat_tolerance_deg": 0.002,
+  "nominal_arm_mm": 21.65,
+  "secondary_risk_ms": []
+}

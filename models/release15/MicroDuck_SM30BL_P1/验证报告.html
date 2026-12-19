@@ -1,0 +1,201 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>P1 工程验证　/　2026-12-12</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#153134;font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+nav{background:#122e32;color:#fff}nav div,main,footer{margin:auto;width:min(1080px,94vw)}nav div{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;padding:20px 0}nav a{color:#e9f7f3;text-decoration:none;font-size:.96rem}nav a:first-child{font-weight:700;font-size:1.3rem;margin-right:auto;letter-spacing:.025em;color:#94dfd5}
+main{background:#fff;border:1px solid #e1e9e5;border-radius:16px;margin-top:30px;padding:clamp(16px,4vw,52px)}h1,h2,h3{line-height:1.35;letter-spacing:-.02em}h1{font-size:clamp(27px,3vw,42px);margin-top:0}h2{border-top:1px solid #d8e3df;padding-top:25px;margin-top:40px;font-size:1.5rem}h3{font-size:1.15rem;color:#1a5952}p,li{overflow-wrap:anywhere}li{margin:10px 0}li::marker{color:#00796c;font-weight:600}
+a{color:#006d63;text-underline-offset:4px;text-decoration-color:#85b6ae}a:hover{color:#be4b25}img,video{display:block;margin:16px auto;max-width:100%;height:auto;border-radius:12px}video{background:#112b2e;width:100%}
+table{width:100%;border-collapse:collapse;font-size:.935rem;line-height:1.5}th,td{border-bottom:1px solid #dce6df;padding:12px 14px;text-align:left;min-width:5em}th{background:#ecf4f0;white-space:nowrap}tbody tr:nth-child(even){background:#f7f9f8}.scroll{overflow:auto}code,pre{font:14px/1.7 ui-monospace,monospace;background:#f0f5f2;color:#0a5149}pre{overflow:auto;padding:18px}footer{padding:18px 0 60px;font-size:14px;color:#45605d}.runs{padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:10px}.runs label{padding:14px 16px;border:1px solid #d1ded9;border-radius:10px;display:flex;align-items:center;gap:16px}.runs input{width:21px;height:21px;accent-color:#006b61}.runs label:has(:checked){background:#e1f3ed}small{font-size:.83rem;color:#486761}summary{cursor:pointer}strong{color:#103c38}
+@media print{body,main{background:white;border:none;margin:0;width:100%;padding:0}body{font-size:10pt}nav,footer,video{display:none}h2{break-after:avoid}img,table,figure,tr{break-inside:avoid}img{max-height:70vh}a{color:#123;text-decoration:none}}
+</style><body><nav><div><a href="./index.html">MicroDuck  /  P1</a><a href="./index.html#plates">打印</a><a href="./guide/module.html">装一轴</a><a href="./guide/hips.html">双髋</a><a href="./guide/README.html">总装</a><a href="./guide/pictures.html">分步图</a><a href="./验证报告.html">验证与仿真</a></div></nav><main><h1>P1 工程验证　/　2026-12-12</h1>
+<p><strong>建议用这套几何做首台工程样机，先验证左踝和双髋。</strong> 对完整头颈、两侧支承、装配空间和步行均有数值复核。当前证据支持机械打样和智能体训练，尚不足以承诺实机跑跳、连续大负荷工作或靠喙独自撑起整机。</p>
+<p><a href="./index.html">打印入口</a>　<a href="guide/README.html">装配证据</a>　<a href="walk.mp4">20 秒行走</a>　<a href="feet.mp4">足端四分之一速</a>　<a href="checks/%E6%AD%A5%E8%A1%8C%E9%80%90%E8%BD%B4.csv">逐轴力矩</a></p>
+<h2>结构和打印</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>处理和复核</th>
+<th>实物重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>双髋腰梁</td>
+<td>四个局部避让槽，12 个孔座保留。原右髋碰撞姿态净距变为 1.565 mm</td>
+<td>让开硬插头后还需要软线弯曲空间</td>
+</tr>
+<tr>
+<td>双侧髋俯仰桥、头部连接桥</td>
+<td>对驱动板、舵盘或尾插去料。三件共 24 个孔座按半径 3.3 mm 检查，所查配对净距约 0.42 mm</td>
+<td>检查 F03、沉头外凸和桥内残留支撑</td>
+</tr>
+<tr>
+<td>小腿与踝</td>
+<td>两侧小腿各去两处相切边，R0.5 mm，机壳至小腿约 0.402 mm。两个踝都有 MR105ZZ 从动支撑</td>
+<td>轴套和舵盘同轴，不允许拧紧后卡涩</td>
+</tr>
+<tr>
+<td>两只脚</td>
+<td>各去掉约 28.02 mm³ 的两处薄尖边，保留接地面和孔座</td>
+<td>外侧 F03 附近要清理毛边</td>
+</tr>
+<tr>
+<td>头壳、躯壳、偏航桥</td>
+<td>改用更适合打印的摆向。两半头壳距底 0.10 mm 处截面约 587 和 623 mm²</td>
+<td>头壳与躯壳装入途中最紧约 0.16 mm，先看<a href="guide/shell_fit.png">内侧清理图</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="checks/hip/README.html">腰梁剖面及量距</a>覆盖双髋偏航 ±6°、横滚 ±11° 下腰梁与 68 个直接随动件。扣除区间采样之间的最大运动量后，名义刚体净距下界约 0.805 mm。两个体素尺度的均匀材料刚度对照最差保留 99.71%。这只说明改槽影响小，未给出 FDM 实物的层间强度与疲劳寿命。</p>
+<p><a href="guide/%E5%90%88%E6%8B%A2%E6%A3%80%E6%9F%A5.csv">装配路径</a>共 37 段、53,907 个姿态，单对最大交叠约 0.00000275 mm³，低于 0.0001 mm³ 数值筛查阈值。另查 152 个螺钉位置和下喙张开 0–20° 的 201 个姿态。完整文件见<a href="guide/checks.json">装配记录</a>。<a href="checks/surface_checks.json">跨组件三角面复核</a>检查标称步行 1,001 帧、换姿态 201 帧、随机 1,200 帧、边界组合 800 帧、点头和屈伸 1,086 帧，共 4,288 帧，筛查结果为零交叉。筛查排除了同一刚体与单轴模组内部，未覆盖任意组合、连续运动、线缆、挠度和真实紧固工具。</p>
+<p><a href="checks/manufacturing.json">制造记录</a>覆盖 27 种正式件和 3 种量规，均为单个封闭实体。13 个 3MF 从文件读回后逐件核对三角面、尺寸和数量。以同一摆位拼合的网格交给 CuraEngine WASM 试切，逐件和逐盘均有路径，未见整层缺件或 XY 越界。头颈盘一度出现墙路径方向错误，调整其平面位置后通过重切。不同切片器会重新生成支撑、填充与路径，仍要检查预览。单件切片记录的哈希对应单件 STL，盘级切片记录的哈希对应中间拼盘网格，正式 3MF 哈希在<a href="%E5%88%86%E7%9B%98%E6%B8%85%E5%8D%95.csv">分盘清单</a>。</p>
+<h2>重量与力臂</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>构成</th>
+<th style="text-align:right">模型质量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15 个舵机本体，每个 102 g</td>
+<td style="text-align:right">1530.0 g</td>
+</tr>
+<tr>
+<td>装机 PETG，逐件切片乘数量</td>
+<td style="text-align:right">1138.8 g</td>
+</tr>
+<tr>
+<td>金属盘、轴承、套筒</td>
+<td style="text-align:right">67.0 g</td>
+</tr>
+<tr>
+<td>紧固件及线束预算</td>
+<td style="text-align:right">335.0 g</td>
+</tr>
+<tr>
+<td>电池、电控和附属件预算</td>
+<td style="text-align:right">250.0 g</td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align:right">3320.7 g</td>
+</tr>
+</tbody>
+</table></div>
+<p>采用各路径挤出丝长、1.75 mm 丝径及 1.27 g/cm³ 密度，零件净重扣除支撑和附着边。按分盘路径独立复算得约 1139.1 g。质心和单位质量惯量按每件几何近似均匀分布，用平行轴定理汇总到各刚体，详见<a href="checks/mass.json">分件质量表</a>。局部填充差异、舵机内部质量分布、实际线材和零件公差会影响结果。请用<a href="guide/%E5%AE%9E%E7%A7%B0%E8%AE%B0%E5%BD%95.csv">实称表</a>校正。</p>
+<p>行走站姿将髋俯仰轴和膝轴的前后距离从 Simple15 的约 47.3 mm 缩至 29.7 mm，活动头颈质心距颈根的水平距离从约 41.2 mm 缩至 25.5 mm。压力中心初始目标向脚内侧偏 9.7 mm，行走后由地面接触决定。代价是腿向上伸直的几何余量约 6.8 mm，跳跃需要另行下蹲蓄力和落地验证。保留头颈四个自由度与独立下喙，行走时只用小角度范围。</p>
+<h2>步行表现</h2><video controls preload="none" poster="walk.png" src="walk.mp4"></video>
+<p>自由浮动基座，MuJoCo 物理步长 1 ms，控制 50 Hz，参考周期 340 ms，指令变化率上限 120°/s。无外力扶持，无强制足底黏连。位置伺服模型以 12 V 额定 10 kgf·cm 换算得到 ±0.980665 N·m 的输出限幅。厂家另列 30 kgf·cm 堵转值。<a href="https://ftservo.github.io/ftservo-wiki/products/models/sm-30bl-c001/main/">飞特 SM-30BL-C001 型号页</a> 解释了两者的区别。恒定限幅、增益、阻尼、接触及回差均未用手里的真机辨识。真实出力还受速度、电压和温升影响。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>同样长的 20 秒测试</th>
+<th style="text-align:right">整机估重</th>
+<th style="text-align:right">前进</th>
+<th style="text-align:right">各轴 RMS 最大值</th>
+<th style="text-align:right">任一轴限幅时间占比</th>
+<th style="text-align:right">限幅前各轴请求绝对值 P99 的最大值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="checks/prior_simple_full_control.json">Simple15</a></td>
+<td style="text-align:right">3321.6 g</td>
+<td style="text-align:right">1.619 m</td>
+<td style="text-align:right">0.501 N·m</td>
+<td style="text-align:right">3.39%</td>
+<td style="text-align:right">1.019 N·m</td>
+</tr>
+<tr>
+<td><a href="checks/prior_balance_tuned.json">Balance15</a></td>
+<td style="text-align:right">3312.4 g</td>
+<td style="text-align:right">1.594 m</td>
+<td style="text-align:right">0.401 N·m</td>
+<td style="text-align:right">2.51%</td>
+<td style="text-align:right">1.052 N·m</td>
+</tr>
+<tr>
+<td><a href="checks/balance_tuned.json">P1</a></td>
+<td style="text-align:right">3320.7 g</td>
+<td style="text-align:right">1.588 m</td>
+<td style="text-align:right">0.396 N·m</td>
+<td style="text-align:right">5.26%</td>
+<td style="text-align:right">1.315 N·m</td>
+</tr>
+</tbody>
+</table></div>
+<p>相较 Simple15，P1 的最忙轴 RMS 降了约 21.0%，相较紧邻的 Balance15 仅降 1.2%，估重多 8.3 g，主要来自头壳新摆向。三版的站姿、配平和步态参数都有变化，历史两版周期为 320 ms。不能把综合收益全归到结构。P1 的改进重点是把干涉修掉、提高打印可行性并承受固定延迟。<strong>瞬时扭矩余量仍有限。</strong> 20 秒最忙的是右膝，限幅较多的是左右踝，分别为 2.33% 和 2.19%。最大发出请求约 1.84 N·m，实际输出由模型截到约 0.981 N·m。限幅前请求反映控制器误差，不能直接视为所需电机额定扭矩。</p>
+<p><a href="checks/balance_tuned.npz">标称 20 秒轨迹</a>录得左 53、右 54 次有效前迈，共 105 次左右交替。每次要求连续卸载至少 25 ms、整脚最大净离地至少 1.5 mm、对侧承重超过 3 N 的时间占比至少 85%、向前位移超过 1 mm。起步阶段有一次左脚对侧承重条件不足未计入，之后连续交替。整脚净抬高中位数 5.06 mm，承重接触滑速均值 2.48 mm/s。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th><a href="checks/long.json">60 秒测试</a></th>
+<th style="text-align:right">前进</th>
+<th style="text-align:right">末端侧偏</th>
+<th style="text-align:right">交替</th>
+<th style="text-align:right">最忙轴 RMS</th>
+<th style="text-align:right">任一轴限幅</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标称</td>
+<td style="text-align:right">5.018 m</td>
+<td style="text-align:right">−196 mm</td>
+<td style="text-align:right">341</td>
+<td style="text-align:right">0.403 N·m</td>
+<td style="text-align:right">5.48%</td>
+</tr>
+<tr>
+<td>固定延迟 5 ms</td>
+<td style="text-align:right">4.904 m</td>
+<td style="text-align:right">−39 mm</td>
+<td style="text-align:right">343</td>
+<td style="text-align:right">0.401 N·m</td>
+<td style="text-align:right">5.05%</td>
+</tr>
+<tr>
+<td>固定延迟 10 ms</td>
+<td style="text-align:right">4.890 m</td>
+<td style="text-align:right">+114 mm</td>
+<td style="text-align:right">343</td>
+<td style="text-align:right">0.404 N·m</td>
+<td style="text-align:right">4.99%</td>
+</tr>
+<tr>
+<td>出力上限 85%</td>
+<td style="text-align:right">4.943 m</td>
+<td style="text-align:right">−107 mm</td>
+<td style="text-align:right">343</td>
+<td style="text-align:right">0.391 N·m</td>
+<td style="text-align:right">14.44%</td>
+</tr>
+<tr>
+<td>出力上限 90% 且延迟 5 ms</td>
+<td style="text-align:right">4.929 m</td>
+<td style="text-align:right">+82 mm</td>
+<td style="text-align:right">343</td>
+<td style="text-align:right">0.397 N·m</td>
+<td style="text-align:right">8.86%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><a href="checks/walk_tests.json">15 组短测</a>含摩擦系数 0.5 和 1.0、躯干重心处增减 30 g、初始横向速度 ±0.03 m/s 等，14 组走满。出力上限降到 75% 时，9.08 秒左踝超出行走角度框。该停止条件不能解释为机械撞限位。</li>
+<li>在每个 20 ms 控制周期内，独立抽取整数毫秒指令延迟。种子 8775–8794 各测 60 秒。<a href="checks/jitter5.json">0–5 ms</a> 20/20 完成，<a href="checks/jitter.json">0–10 ms</a> 17/20 完成。失败分别为右踝 12.20 秒、左踝 8.42 秒、右髋偏航 7.68 秒。部分种子用于筛选，统计仅描述这些测试。先测真实总线时序并尽量稳定下发间隔。额外延迟没有覆盖传感器、计算、通信错帧及电机内部的所有滞后。</li>
+<li><a href="checks/loadcases.json">双脚支撑逆动力学</a>中，行走站姿最大静力矩约 0.313 N·m，15 mm、3 Hz 屈伸最大约 0.625 N·m。同一台机器切换至 ready 姿态后，颈根 ±5°、2.5 Hz 点头峰值约 0.766 N·m，压力中心最小边距约 4.46 mm。行走站姿做同样的点头会超出支撑域约 1.90 mm。3.5 Hz 点头需约 1.159 N·m，两姿态均不推荐。这是给定轨迹的逆动力学校核，未验证舵机实际跟踪或带载操作。</li>
+</ul>
+<h2>强化学习与复验</h2>
+<p>主场景为 <a href="simulation/balance.xml">balance.xml</a>，另有<a href="simulation/ready.xml">同机预备姿态</a>。<a href="simulation/duck_env.py">Gymnasium 环境</a>的 Duck() 以参考步态为基础，动作是 15 个归一化的位置修正量，最大 ±2°，观测 56 维，含仿真真值。环境按<a href="simulation/bounds.json">行走角度框</a>提前终止。MJCF 关节范围更宽，未证明全范围无干涉。行走框也不适用装配时的 20° 张喙。训练更大的头部动作前需重验相应的碰撞和稳定性。</p>
+<p>通过 Gymnasium 接口检查。零残差 1,000 帧在本机逐帧复现标称位置，最大差为 0。环境观测边界为正负无穷，会出现提示。参考控制读取积分前的运动学数据，独立计分另做前向更新，终点距离差小于 0.1 mm。<a href="checks/residual.json">随机残差试验</a>每一档用 8 个种子运行 5 秒，每帧各轴独立均匀扰动。±0.05°、±0.25°、±1°、±2° 分别完成 8、7、3、3 次。建议从小幅动作启动训练，同时对踝部限幅、侧向漂移与能耗计入代价。包内提供参考控制器与环境，没有声称已训练新的 PPO 策略或已实现实机迁移。</p>
+<p>在 Python 3.12 独立环境进入 simulation 后执行以下命令。复验脚本会更新 checks 中对应的轨迹和结果，建议先在副本运行。跨平台接触求解可能产生差异。脚本无实机总线接口。</p>
+<pre><code class="language-sh">python -m pip install -r requirements.txt
+python duck_env.py
+python verify.py
+python loadtest.py
+python timing.py
+python residual_test.py
+</code></pre>
+<p><a href="guide/%E8%88%B5%E6%9C%BA%E6%A0%87%E5%AE%9A%E8%AE%B0%E5%BD%95.csv">姿态与轴向记录表</a>　<a href="simulation/foot.py">足端事件判据</a>　<a href="simulation/feedback.py">参考控制器</a>　<a href="simulation/tuned.json">参数</a></p>
+</main><footer>SM30BL　/　P1　　 工程样机　 ·　 毫米　 ·　 100%　　 <a href="./guide/五金清单.csv">五金清单</a>　 <a href="./分盘图.png">分盘图</a></footer></body></html>

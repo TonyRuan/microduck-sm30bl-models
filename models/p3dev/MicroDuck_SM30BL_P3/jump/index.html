@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>P3 的双脚起跳验证</title><style>*{box-sizing:border-box}body{font:16px/1.8 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;background:#f3f5f1;color:#122f32;margin:0}main{max-width:1040px;padding:32px clamp(15px,4vw,58px) 52px;background:#fff;margin:auto}h1{font-size:clamp(25px,4vw,41px);line-height:1.26;margin:15px 0 21px}h2{margin:42px 0 14px;line-height:1.45;border-top:1px solid #dbe7df;padding-top:20px;font-size:24px}a{color:#006d63;text-decoration-thickness:1px;text-underline-offset:4px}img,video{width:100%;display:block;border-radius:10px}figure{margin:18px 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px;border-bottom:1px solid #e2eae5}th{color:white;background:#174344;text-align:left}tr:nth-child(even){background:#f1f7f5}li{margin-bottom:12px}section{display:grid;grid-template-columns:1fr 1fr;gap:12px}pre{overflow:auto;background:#edf3f2;padding:14px;font-size:14px}nav{font:600 13px/1.6 system-ui;color:#467471;letter-spacing:1px}strong{color:#094c47}figure{overflow:auto}main>p:first-of-type{font-size:18px} @media(max-width:650px){section{grid-template-columns:1fr}table{min-width:480px}svg{min-width:560px}} img{max-height:950px;object-fit:contain} video{background:#183e42} td{vertical-align:top} </style><main><nav><a href="../index.html">← P3 整机</a></nav><h1>P3 的双脚起跳验证</h1>
+<p><strong>这组仿真能重复做毫米级小跳，跑跳的力矩储备仍然不足。</strong> 在 3.29656 kg 的 P3 上，先前 P2 的 120°/s 指令两种插值方式都没离地。重排腿部发力和头颈摆动后，直接驱动就能短暂腾空。把扭矩限值统一下调 10%，两种方式的净空都低于 1 mm。当前成果适合用来测试仿真模型、学习起跳时序和落地控制。未实测的设备不宜直接执行这些指令。</p>
+<h2>同一份 balance.xml 的结果</h2>
+<figure><table>
+<thead>
+<tr>
+<th>目标变化上限</th>
+<th>两帧间控制</th>
+<th style="text-align:right">离地竖速 m/s</th>
+<th style="text-align:right">腾空 ms</th>
+<th style="text-align:right">离地后质心上升 mm</th>
+<th style="text-align:right">双足净空 mm</th>
+<th style="text-align:right">左 / 右踝达限 ms</th>
+<th style="text-align:right">落稳后倾角变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>120°/s</td>
+<td>保持</td>
+<td style="text-align:right">0.240</td>
+<td style="text-align:right">57</td>
+<td style="text-align:right">2.827</td>
+<td style="text-align:right">2.991</td>
+<td style="text-align:right">73 / 68</td>
+<td style="text-align:right">0.197°</td>
+</tr>
+<tr>
+<td>120°/s</td>
+<td>线性插值</td>
+<td style="text-align:right">0.199</td>
+<td style="text-align:right">51</td>
+<td style="text-align:right">1.921</td>
+<td style="text-align:right">2.271</td>
+<td style="text-align:right">66 / 70</td>
+<td style="text-align:right">0.267°</td>
+</tr>
+<tr>
+<td>240°/s</td>
+<td>保持</td>
+<td style="text-align:right">0.245</td>
+<td style="text-align:right">55</td>
+<td style="text-align:right">2.945</td>
+<td style="text-align:right">3.890</td>
+<td style="text-align:right">93 / 85</td>
+<td style="text-align:right">0.243°</td>
+</tr>
+<tr>
+<td>240°/s</td>
+<td>线性插值</td>
+<td style="text-align:right">0.253</td>
+<td style="text-align:right">53</td>
+<td style="text-align:right">3.148</td>
+<td style="text-align:right">3.059</td>
+<td style="text-align:right">90 / 85</td>
+<td style="text-align:right">0.207°</td>
+</tr>
+</tbody>
+</table></figure>
+<p>主试验采用 50 Hz，每帧目标角最多改变 2.4°。240°/s 是另行优化的扩展试验，每帧最多 4.8°。目标变化限制不等于实际输出轴转速限制。四组轴速峰值依次为 6.20、6.02、7.21、6.27 rad/s。120°/s 保持和插值两组，至少一轴达到额定扭矩的累计时间分别为 86 和 77 ms。各轴可能同时触限，不能相加。前者机身最大倾角变化 5.51°，末态质心前移 14.59 mm，有落点漂移。</p>
+<p>双足必须同时满足全机无接触、两个足部实际网格最低顶点均高于地面。取同一次腾空中双脚较低净空的最大值，另算从首次离地到最高点的质心高度差。120°/s 保持的质心最高点比站立时高 13.27 mm，其中只有 2.83 mm 出现在离地后。四组离地段的质心曲线与离散自由落体的最大偏差均小于 0.008 mm。网格仅用于离地判定，接触求解沿用原 XML 的离散接触点。实体之间的自碰撞仍需独立检查。</p>
+<h2>哪些条件会改变结果</h2>
+<ul>
+<li>120°/s 每隔 2.46 秒发一次动作，连续三次不重置状态。保持方式净空为 2.99、2.30、2.15 mm，插值方式为 2.27、1.91、1.98 mm。间隔含充分回稳时间，未验证快速连续跳。</li>
+<li>单独把仿真步长从 1 ms 降至 0.5 ms，两组净空为 3.11 和 2.31 mm。单独设地面摩擦系数为 0.55 时分别为 3.02 和 2.33 mm。给控制量增加 10 ms 时间常数的一阶滤波后，分别降至 1.56 和 1.23 mm。</li>
+<li>扭矩上限降至额定的 90%，两组净空为 0.65 和 0.84 mm。240°/s 保持组在空载转速降至标称值的 90% 时，轴速达到 7.21 rad/s，超过本试验保守筛选线 6.88 rad/s。该版本不作主推。</li>
+<li>将头颈目标固定到站姿并沿用其他指令，120°/s 两组都会摔倒。此时足部抬高来自翻倒，应剔除。该对照只说明协同对当前波形有用，不能排除其他腿部控制方式。没有把本轮控制优化的收益归因于小腿改版。</li>
+<li><strong>着地载荷需要实测。</strong> 120°/s 保持和插值的地面法向合力峰值为 287 和 275 N，减半步长后为 281 和 263 N。保持组在 346 ms 那一帧左脚约 277 N、右脚约 10 N。瞬时峰值受接触球布局、刚度、步长和接触先后影响。它只描述求解器的法向力，不能直接换算为零件局部应力、舵机输出扭矩或安全载荷。未建模足底实际柔性、轴承间隙、齿轮冲击、供电压降和热衰减。应重点检查左右脚不均匀着地时踝部与支撑件的载荷。</li>
+</ul>
+<h2>如何复算</h2>
+<p>在本目录运行。依赖沿用相邻 simulation 目录。默认在 recheck 子目录生成新报告及轨迹。只需四组主试验时可追加 <code>--single</code>。</p>
+<pre><code class="language-bash">python -m pip install -r ../simulation/requirements.txt
+python replay.py --jobs 2
+</code></pre>
+<ul>
+<li><code>commands.json</code> 存放相对站姿的目标偏移，单位 rad。旧版波形也移至同一份 P3 模型的站姿。主试验从站姿静置 0.60 秒后开始，初始质心速度约 0.000007 m/s。48 帧动作结束后保持站姿 1.50 秒。浮动基座，无外力、额外储能或状态重置。全部 15 轴保持动力学和位置伺服，主动改变左右髋横滚、髋俯仰、膝、踝及颈与头部俯仰的目标。</li>
+<li>根据 <a href="https://www.feetechrc.com/Data/feetechrc/upload/file/20260622/6391773557722774916658958.pdf">飞特 SM30BL 规格书</a> 的 12 V 标称点，设额定上限 0.980665 N·m，空载 73 rpm。逐步按扭矩请求方向取额定上限与线性扭矩转速包络中较低的一项。2.942 N·m 堵转点仅参与近似斜率。反向制动也受额定上限约束。模型未标定真实舵机的闭环增益、延迟及速度曲线。</li>
+<li><code>summary.csv</code> 共 40 组工况，三次重复分别成行。除腾空指标外，其余数据按整组统计。<code>results.json</code> 含每轴峰值、限幅时间、事件和文件摘要。<code>stable</code> 要求无非足底接触，关节未超出 bounds.json，倾角变化全程不超过 10°，末态小于 2°，末态质心速度低于 0.02 m/s，末态各轴及基座角速度分量低于 0.04 rad/s，轴速不超过该工况空载值。<code>usable</code> 另要求每次至少腾空 20 ms，质心上升和双足净空均至少 1 mm。这些是本次仿真筛选条件。</li>
+<li><code>raw/*.npz</code> 是四组主试验每 1 ms 的积分前状态。t 是动作开始后的秒数，qpos 含浮动基座和关节，qvel 为速度，ctrl 为目标，requested 和 torque 分别为限幅前后扭矩，com 和 vcom 为质心位置与速度，clear 和 loads 为左右足底网格最低高度和法向力，sole 为足部参考点，contact 表示存在接触，tilt 为相对初始倾角。使用 SI 单位。</li>
+</ul>
+<h3>可选的局部再优化</h3>
+<pre><code class="language-bash">python -m pip install cma==4.6.0
+python optimize.py --rate 120
+python optimize.py --rate 120 --generations 30
+</code></pre>
+<p>不指定代数时，程序从 seeds.json 的 17 组时间节点和静态微调量重建交付波形，逐元素核对。指定代数后从现有节点重新搜索，微调量归零，结果另存 experiment。快速搜索仅保留足底接触代理，综合保持和插值下的离地速度、腾空、落稳、漂移与限幅，并对 120°/s 方案加入降扭工况。候选再由完整 XML 和速度相关限幅复验。交付轨迹是多轮局部搜索后筛选的可行解，无法据此确定机械上限。</p>
+</main></html>

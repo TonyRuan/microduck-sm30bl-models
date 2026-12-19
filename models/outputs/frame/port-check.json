@@ -1,0 +1,149 @@
+{
+  "valid_printable_link_solids": 13,
+  "fastening_ports": 27,
+  "pilots_checked": 108,
+  "nominal_pilot_diameter_mm": 4.0,
+  "nominal_pilot_depth_mm": 5.2,
+  "port_pitch_mm": [
+    12,
+    12
+  ],
+  "check": "For all four axes, classify solid/air on exported world-coordinate meshes at \u00b12.2 mm radius, along centers to 5.0 mm, and at 5.55 mm material floor.",
+  "matches": [
+    {
+      "joint": "left_hip_yaw",
+      "contact": "fixed",
+      "link": "trunk_bridge"
+    },
+    {
+      "joint": "left_hip_yaw",
+      "contact": "moving",
+      "link": "left_yaw_to_roll"
+    },
+    {
+      "joint": "left_hip_roll",
+      "contact": "fixed",
+      "link": "left_yaw_to_roll"
+    },
+    {
+      "joint": "left_hip_roll",
+      "contact": "moving",
+      "link": "left_hip_spacer"
+    },
+    {
+      "joint": "left_hip_pitch",
+      "contact": "fixed",
+      "link": "left_hip_spacer"
+    },
+    {
+      "joint": "left_hip_pitch",
+      "contact": "moving",
+      "link": "left_thigh_spacer"
+    },
+    {
+      "joint": "left_knee",
+      "contact": "fixed",
+      "link": "left_thigh_spacer"
+    },
+    {
+      "joint": "left_knee",
+      "contact": "moving",
+      "link": "left_shin_spacer"
+    },
+    {
+      "joint": "left_ankle",
+      "contact": "fixed",
+      "link": "left_shin_spacer"
+    },
+    {
+      "joint": "right_hip_yaw",
+      "contact": "fixed",
+      "link": "trunk_bridge"
+    },
+    {
+      "joint": "right_hip_yaw",
+      "contact": "moving",
+      "link": "right_yaw_to_roll"
+    },
+    {
+      "joint": "right_hip_roll",
+      "contact": "fixed",
+      "link": "right_yaw_to_roll"
+    },
+    {
+      "joint": "right_hip_roll",
+      "contact": "moving",
+      "link": "right_hip_spacer"
+    },
+    {
+      "joint": "right_hip_pitch",
+      "contact": "fixed",
+      "link": "right_hip_spacer"
+    },
+    {
+      "joint": "right_hip_pitch",
+      "contact": "moving",
+      "link": "right_thigh_spacer"
+    },
+    {
+      "joint": "right_knee",
+      "contact": "fixed",
+      "link": "right_thigh_spacer"
+    },
+    {
+      "joint": "right_knee",
+      "contact": "moving",
+      "link": "right_shin_spacer"
+    },
+    {
+      "joint": "right_ankle",
+      "contact": "fixed",
+      "link": "right_shin_spacer"
+    },
+    {
+      "joint": "neck_pitch",
+      "contact": "fixed",
+      "link": "trunk_bridge"
+    },
+    {
+      "joint": "neck_pitch",
+      "contact": "moving",
+      "link": "neck_spacer"
+    },
+    {
+      "joint": "head_pitch",
+      "contact": "fixed",
+      "link": "neck_spacer"
+    },
+    {
+      "joint": "head_pitch",
+      "contact": "moving",
+      "link": "pitch_to_head_yaw"
+    },
+    {
+      "joint": "head_yaw",
+      "contact": "fixed",
+      "link": "pitch_to_head_yaw"
+    },
+    {
+      "joint": "head_yaw",
+      "contact": "moving",
+      "link": "yaw_to_head_roll"
+    },
+    {
+      "joint": "head_roll",
+      "contact": "fixed",
+      "link": "yaw_to_head_roll"
+    },
+    {
+      "joint": "head_roll",
+      "contact": "moving",
+      "link": "head_cheek_bridge"
+    },
+    {
+      "joint": "mouth",
+      "contact": "fixed",
+      "link": "head_cheek_bridge"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "engine": "CuraEngine 5.11.0-alpha.0, @mosaicslicer/curaengine 0.0.3",
+  "definition_tags": [
+    "5.8.1",
+    "5.11.0"
+  ],
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 5,
+    "material_diameter": 1.75,
+    "infill_line_distance": 1.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10
+  },
+  "category": "joint",
+  "recoveries": [],
+  "parts": [
+    {
+      "name": "FIT_bearing_coupon",
+      "layers": 20,
+      "g1_moves_with_e": 23301,
+      "bounds_xy": [
+        [
+          80.2,
+          100.2
+        ],
+        [
+          139.8,
+          119.8
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "f024f9ff8e6cd702ee0e8fd44d0e587c48da95ca0d804cc0ab0df464d7feec72"
+    },
+    {
+      "name": "J01_fixed_cradle",
+      "layers": 176,
+      "g1_moves_with_e": 98819,
+      "bounds_xy": [
+        [
+          86.5,
+          78.25
+        ],
+        [
+          133.5,
+          141.75
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 148,
+      "sha256": "a8ee0fe1690727179ef9d11af545456fb55eb05f12d6972483d23f6fc29cc4e1"
+    },
+    {
+      "name": "J02_moving_spine",
+      "layers": 204,
+      "g1_moves_with_e": 48497,
+      "bounds_xy": [
+        [
+          95,
+          75.7
+        ],
+        [
+          125,
+          144.3
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 192,
+      "sha256": "ed82b3b8495eb05573de35fc3890153470ca5dcb084898e00ea0e4815b055e21"
+    },
+    {
+      "name": "J03_drive_arm",
+      "layers": 22,
+      "g1_moves_with_e": 34748,
+      "bounds_xy": [
+        [
+          97.8,
+          89.5
+        ],
+        [
+          122.199,
+          130.496
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "9f1aad91a86385c90d38337bf5b64d4f270235f1bb7da467a889bd7265886c9f"
+    },
+    {
+      "name": "J05_fixed_port",
+      "layers": 61,
+      "g1_moves_with_e": 25119,
+      "bounds_xy": [
+        [
+          86.5,
+          93.675
+        ],
+        [
+          133.5,
+          126.325
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 51,
+      "sha256": "10a531b81b57af583fe3c7faa51da5d1e88a50f273a5fb988d565ba40ded1cf2"
+    },
+    {
+      "name": "J06_bearing_retainer",
+      "layers": 8,
+      "g1_moves_with_e": 6901,
+      "bounds_xy": [
+        [
+          94.175,
+          99.796
+        ],
+        [
+          125.824,
+          120.206
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "36860da3d93fcf1230d13b47ed7d23b6b12774cb8e1658c4bccac1ac176ef255"
+    }
+  ]
+}

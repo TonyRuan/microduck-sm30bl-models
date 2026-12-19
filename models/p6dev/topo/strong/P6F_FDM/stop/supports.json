@@ -1,0 +1,80 @@
+[
+  {
+    "part": "neck_front",
+    "n_segments": 147,
+    "bounds_mm": [
+      [
+        81.93988537597656,
+        1.3215001907348665,
+        0.1
+      ],
+      [
+        84.94388537597655,
+        15.799500190734861,
+        8.5
+      ]
+    ],
+    "open_axes_counts": [
+      147,
+      147,
+      6,
+      0,
+      147,
+      147
+    ],
+    "all_axes_blocked": 0,
+    "first_layer_untouched": true
+  },
+  {
+    "part": "left_thigh",
+    "n_segments": 350,
+    "bounds_mm": [
+      [
+        73.4959653930664,
+        26.17483731079102,
+        0.1
+      ],
+      [
+        78.2819653930664,
+        31.226337310791024,
+        28.500000000000004
+      ]
+    ],
+    "open_axes_counts": [
+      350,
+      312,
+      11,
+      0,
+      350,
+      350
+    ],
+    "all_axes_blocked": 0,
+    "first_layer_untouched": true
+  },
+  {
+    "part": "right_thigh",
+    "n_segments": 414,
+    "bounds_mm": [
+      [
+        73.72596539306642,
+        39.02933731079102,
+        0.1
+      ],
+      [
+        79.11296539306642,
+        44.54233731079101,
+        28.500000000000004
+      ]
+    ],
+    "open_axes_counts": [
+      414,
+      414,
+      16,
+      0,
+      362,
+      414
+    ],
+    "all_axes_blocked": 0,
+    "first_layer_untouched": true
+  }
+]

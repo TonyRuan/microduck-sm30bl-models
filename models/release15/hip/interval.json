@@ -1,0 +1,682 @@
+{
+  "left_hip_yaw/F02_moving_fork": {
+    "samples": 1,
+    "low_mm": 2.377084274490833,
+    "witness_mm": 5.2304045443746565,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_yaw/F03_drive_cheek": {
+    "samples": 3,
+    "low_mm": 2.1227072667835767,
+    "witness_mm": 3.531127919554279,
+    "witness_yaw_roll_deg": [
+      3.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_yaw/REF_5x3p2x8_sleeve": {
+    "samples": 1,
+    "low_mm": 19.477319586373493,
+    "witness_mm": 19.846431907703465,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_yaw/REF_SM30BL_shaft": {
+    "samples": 1,
+    "low_mm": 21.44048760291896,
+    "witness_mm": 21.82039751335125,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_yaw/REF_SM30BL_horn": {
+    "samples": 1,
+    "low_mm": 14.197551115494825,
+    "witness_mm": 15.900576798704098,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_yaw/moving_hardware": {
+    "samples": 1,
+    "low_mm": 7.5945553269294965,
+    "witness_mm": 10.037159048022508,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_yaw/moving_port_heads": {
+    "samples": 1,
+    "low_mm": 4.117271924153004,
+    "witness_mm": 7.278594600761071,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/F01_fixed_saddle": {
+    "samples": 15,
+    "low_mm": 0.8479278849078061,
+    "witness_mm": 1.2919100741827014,
+    "witness_yaw_roll_deg": [
+      -1.5,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/F02_moving_fork": {
+    "samples": 7,
+    "low_mm": 1.6016485845194839,
+    "witness_mm": 5.500021873743674,
+    "witness_yaw_roll_deg": [
+      3.0,
+      8.25
+    ],
+    "failed": []
+  },
+  "left_hip_roll/F03_drive_cheek": {
+    "samples": 63,
+    "low_mm": 0.9390330606111874,
+    "witness_mm": 1.9344980507735268,
+    "witness_yaw_roll_deg": [
+      5.25,
+      0.6875
+    ],
+    "failed": []
+  },
+  "left_hip_roll/F04_bearing_cover": {
+    "samples": 1,
+    "low_mm": 3.0045076241436917,
+    "witness_mm": 5.734516722594367,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/REF_5x3p2x8_sleeve": {
+    "samples": 1,
+    "low_mm": 12.740917164406053,
+    "witness_mm": 16.016931862224624,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/REF_MR105ZZ": {
+    "samples": 1,
+    "low_mm": 11.43030772551633,
+    "witness_mm": 13.667462599307408,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/REF_SM30BL_case": {
+    "samples": 105,
+    "low_mm": 0.805070827391208,
+    "witness_mm": 0.8198817413672771,
+    "witness_yaw_roll_deg": [
+      4.359375,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/REF_SM30BL_shaft": {
+    "samples": 1,
+    "low_mm": 10.467427256955368,
+    "witness_mm": 14.567708721822378,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/REF_SM30BL_horn": {
+    "samples": 5,
+    "low_mm": 1.1851100864995936,
+    "witness_mm": 4.676283275825679,
+    "witness_yaw_roll_deg": [
+      3.0,
+      -5.5
+    ],
+    "failed": []
+  },
+  "left_hip_roll/fixed_hardware": {
+    "samples": 3,
+    "low_mm": 2.228285272445195,
+    "witness_mm": 3.858022400661538,
+    "witness_yaw_roll_deg": [
+      -3.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/moving_hardware": {
+    "samples": 1,
+    "low_mm": 3.6861262113997437,
+    "witness_mm": 13.238009816029855,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/rear_plugs": {
+    "samples": 7,
+    "low_mm": 0.8545325178806409,
+    "witness_mm": 1.3118199281386418,
+    "witness_yaw_roll_deg": [
+      -5.25,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/fixed_positive_port_heads": {
+    "samples": 1,
+    "low_mm": 36.78044438040232,
+    "witness_mm": 39.58284650682896,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/moving_port_heads": {
+    "samples": 1,
+    "low_mm": 12.086128176429117,
+    "witness_mm": 22.11786310191054,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_pitch/F02_moving_fork": {
+    "samples": 1,
+    "low_mm": 18.069612043714898,
+    "witness_mm": 46.28486177465253,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_pitch/F03_drive_cheek": {
+    "samples": 1,
+    "low_mm": 31.314174091721497,
+    "witness_mm": 42.0659155909092,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_pitch/REF_5x3p2x8_sleeve": {
+    "samples": 1,
+    "low_mm": 57.90160396880239,
+    "witness_mm": 84.1115936736558,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_pitch/REF_SM30BL_shaft": {
+    "samples": 1,
+    "low_mm": 40.130003027495185,
+    "witness_mm": 51.28854068342931,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_pitch/REF_SM30BL_horn": {
+    "samples": 1,
+    "low_mm": 37.65545586324372,
+    "witness_mm": 49.161969222034834,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_pitch/moving_hardware": {
+    "samples": 1,
+    "low_mm": 20.38665992486424,
+    "witness_mm": 48.628464439740775,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_pitch/moving_port_heads": {
+    "samples": 1,
+    "low_mm": 45.27369855789598,
+    "witness_mm": 66.70114920798893,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_yaw_roll": {
+    "samples": 31,
+    "low_mm": 0.8063455295663504,
+    "witness_mm": 1.139587333535419,
+    "witness_yaw_roll_deg": [
+      5.625,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_roll_pitch": {
+    "samples": 5,
+    "low_mm": 4.682010121036706,
+    "witness_mm": 16.612646907502672,
+    "witness_yaw_roll_deg": [
+      3.0,
+      5.5
+    ],
+    "failed": []
+  },
+  "left_hip_yaw/moving_port_shanks": {
+    "samples": 1,
+    "low_mm": 5.98937887408427,
+    "witness_mm": 8.94852272835748,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/fixed_positive_port_shanks": {
+    "samples": 1,
+    "low_mm": 30.113190278153564,
+    "witness_mm": 32.67556981494104,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_roll/moving_port_shanks": {
+    "samples": 1,
+    "low_mm": 10.108128638274046,
+    "witness_mm": 19.39645050594297,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "left_hip_pitch/moving_port_shanks": {
+    "samples": 1,
+    "low_mm": 47.2207504414669,
+    "witness_mm": 68.15155173192942,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_yaw/F02_moving_fork": {
+    "samples": 1,
+    "low_mm": 2.596171315786154,
+    "witness_mm": 5.4494915856699775,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_yaw/F03_drive_cheek": {
+    "samples": 3,
+    "low_mm": 2.1222666979191587,
+    "witness_mm": 3.5306873506898615,
+    "witness_yaw_roll_deg": [
+      -3.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_yaw/REF_5x3p2x8_sleeve": {
+    "samples": 1,
+    "low_mm": 19.477948891045045,
+    "witness_mm": 19.847061212375017,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_yaw/REF_SM30BL_shaft": {
+    "samples": 1,
+    "low_mm": 21.440487602918964,
+    "witness_mm": 21.820397513351253,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_yaw/REF_SM30BL_horn": {
+    "samples": 1,
+    "low_mm": 14.193754686367354,
+    "witness_mm": 15.896780369576627,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_yaw/moving_hardware": {
+    "samples": 1,
+    "low_mm": 7.6000373017228675,
+    "witness_mm": 10.042641022815879,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_yaw/moving_port_heads": {
+    "samples": 1,
+    "low_mm": 4.1174628531949375,
+    "witness_mm": 7.278785529803005,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/F01_fixed_saddle": {
+    "samples": 15,
+    "low_mm": 0.8440129691460695,
+    "witness_mm": 1.2889312600833067,
+    "witness_yaw_roll_deg": [
+      1.5,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/F02_moving_fork": {
+    "samples": 7,
+    "low_mm": 1.406097857409295,
+    "witness_mm": 5.304471146633485,
+    "witness_yaw_roll_deg": [
+      -3.0,
+      -8.25
+    ],
+    "failed": []
+  },
+  "right_hip_roll/F03_drive_cheek": {
+    "samples": 63,
+    "low_mm": 0.9452868413072255,
+    "witness_mm": 1.9347097136367113,
+    "witness_yaw_roll_deg": [
+      -5.25,
+      -0.6875
+    ],
+    "failed": []
+  },
+  "right_hip_roll/F04_bearing_cover": {
+    "samples": 1,
+    "low_mm": 3.0065232430708138,
+    "witness_mm": 5.736532341521489,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/REF_5x3p2x8_sleeve": {
+    "samples": 1,
+    "low_mm": 12.731053022591624,
+    "witness_mm": 16.007067720410195,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/REF_MR105ZZ": {
+    "samples": 1,
+    "low_mm": 11.429203548098464,
+    "witness_mm": 13.66635842188954,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/REF_SM30BL_case": {
+    "samples": 109,
+    "low_mm": 0.8052463373304856,
+    "witness_mm": 0.8182458790698501,
+    "witness_yaw_roll_deg": [
+      -4.48828125,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/REF_SM30BL_shaft": {
+    "samples": 1,
+    "low_mm": 10.45648972939852,
+    "witness_mm": 14.55677119426553,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/REF_SM30BL_horn": {
+    "samples": 5,
+    "low_mm": 1.1576387255018061,
+    "witness_mm": 4.648811914827892,
+    "witness_yaw_roll_deg": [
+      -3.0,
+      -5.5
+    ],
+    "failed": []
+  },
+  "right_hip_roll/fixed_hardware": {
+    "samples": 3,
+    "low_mm": 2.23121713452222,
+    "witness_mm": 3.860954262738563,
+    "witness_yaw_roll_deg": [
+      3.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/moving_hardware": {
+    "samples": 1,
+    "low_mm": 3.6951758333114295,
+    "witness_mm": 13.247059437941541,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/rear_plugs": {
+    "samples": 7,
+    "low_mm": 0.8543846187245587,
+    "witness_mm": 1.3116720289825596,
+    "witness_yaw_roll_deg": [
+      5.25,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/fixed_negative_port_heads": {
+    "samples": 1,
+    "low_mm": 36.780144690622386,
+    "witness_mm": 39.58248675083705,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/moving_port_heads": {
+    "samples": 1,
+    "low_mm": 12.08456173634336,
+    "witness_mm": 22.116296661824784,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_pitch/F02_moving_fork": {
+    "samples": 1,
+    "low_mm": 18.044304049138702,
+    "witness_mm": 46.25955378007634,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_pitch/F03_drive_cheek": {
+    "samples": 1,
+    "low_mm": 31.286036865128764,
+    "witness_mm": 42.037778364316466,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_pitch/REF_5x3p2x8_sleeve": {
+    "samples": 1,
+    "low_mm": 57.9009599594344,
+    "witness_mm": 84.11094966428782,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_pitch/REF_SM30BL_shaft": {
+    "samples": 1,
+    "low_mm": 40.1367057110856,
+    "witness_mm": 51.29524336701972,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_pitch/REF_SM30BL_horn": {
+    "samples": 1,
+    "low_mm": 37.6550943498716,
+    "witness_mm": 49.16160770866271,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_pitch/moving_hardware": {
+    "samples": 1,
+    "low_mm": 20.39209389514334,
+    "witness_mm": 48.633898410019874,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_pitch/moving_port_heads": {
+    "samples": 1,
+    "low_mm": 45.26918155552558,
+    "witness_mm": 66.69663220561853,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_yaw_roll": {
+    "samples": 37,
+    "low_mm": 0.8392779191189358,
+    "witness_mm": 1.0038707876482889,
+    "witness_yaw_roll_deg": [
+      -4.875,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_roll_pitch": {
+    "samples": 5,
+    "low_mm": 4.68146573106177,
+    "witness_mm": 16.611136840337682,
+    "witness_yaw_roll_deg": [
+      -3.0,
+      -5.5
+    ],
+    "failed": []
+  },
+  "right_hip_yaw/moving_port_shanks": {
+    "samples": 1,
+    "low_mm": 6.019563014068154,
+    "witness_mm": 8.978706868341364,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/fixed_negative_port_shanks": {
+    "samples": 1,
+    "low_mm": 30.112490312831024,
+    "witness_mm": 32.6748698496185,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_roll/moving_port_shanks": {
+    "samples": 1,
+    "low_mm": 10.121246405518065,
+    "witness_mm": 19.409568273186988,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  },
+  "right_hip_pitch/moving_port_shanks": {
+    "samples": 1,
+    "low_mm": 47.215078198826525,
+    "witness_mm": 68.14587948928904,
+    "witness_yaw_roll_deg": [
+      0.0,
+      0.0
+    ],
+    "failed": []
+  }
+}

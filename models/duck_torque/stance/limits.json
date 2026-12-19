@@ -1,0 +1,81 @@
+{
+  "extended": {
+    "box_deg": {
+      "left_hip_yaw": [
+        -6,
+        6
+      ],
+      "left_hip_roll": [
+        -11,
+        9
+      ],
+      "left_hip_pitch": [
+        -13,
+        14
+      ],
+      "left_knee": [
+        -29,
+        12
+      ],
+      "left_ankle": [
+        -6,
+        25
+      ],
+      "neck_pitch": [
+        -5,
+        6
+      ],
+      "head_pitch": [
+        -5,
+        5
+      ],
+      "head_yaw": [
+        -3,
+        3
+      ],
+      "head_roll": [
+        -3,
+        3
+      ],
+      "mouth": [
+        -0.15,
+        2
+      ],
+      "right_hip_yaw": [
+        -6,
+        8
+      ],
+      "right_hip_roll": [
+        -10,
+        11
+      ],
+      "right_hip_pitch": [
+        -15,
+        13
+      ],
+      "right_knee": [
+        -13,
+        29
+      ],
+      "right_ankle": [
+        -25,
+        6
+      ]
+    },
+    "seed": 714,
+    "stats": {
+      "random": {
+        "count": 512,
+        "hit_poses": 0,
+        "issues": {},
+        "first": null
+      },
+      "corners": {
+        "count": 512,
+        "hit_poses": 0,
+        "issues": {},
+        "first": null
+      }
+    }
+  }
+}

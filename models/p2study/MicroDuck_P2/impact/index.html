@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>脚跟落地时的踝部制动</title><style>*{box-sizing:border-box}body{font:16px/1.8 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;background:#f3f5f1;color:#122f32;margin:0}main{max-width:1040px;padding:32px clamp(15px,4vw,58px) 52px;background:#fff;margin:auto}h1{font-size:clamp(25px,4vw,41px);line-height:1.26;margin:15px 0 21px}h2{margin:42px 0 14px;line-height:1.45;border-top:1px solid #dbe7df;padding-top:20px;font-size:24px}a{color:#006d63;text-decoration-thickness:1px;text-underline-offset:4px}img,video{width:100%;display:block;border-radius:10px}figure{margin:18px 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px;border-bottom:1px solid #e2eae5}th{color:white;background:#174344;text-align:left}tr:nth-child(even){background:#f1f7f5}li{margin-bottom:12px}section{display:grid;grid-template-columns:1fr 1fr;gap:12px}pre{overflow:auto;background:#edf3f2;padding:14px;font-size:14px}nav{font:600 13px/1.6 system-ui;color:#467471;letter-spacing:1px}strong{color:#094c47}figure{overflow:auto}main>p:first-of-type{font-size:18px} @media(max-width:650px){section{grid-template-columns:1fr}table{min-width:480px}svg{min-width:560px}}</style><main><nav><a href="../index.html">← 返回整机对照</a></nav><h1>脚跟落地时的踝部制动</h1>
+<p><img src="impact.png" alt="20 秒逐毫秒复验" /></p>
+<p>P1 与 P2 分别使用各自构型和配套步态，平地、无附加延迟，仿真步长 1 ms。两版都采用 2 ms 足底接触时间常数和 0.980665 N·m 输出限幅。比较反映结构与步态的综合改变。接触参数尚未用实物标定，无法据此估计跑跳或抗跌落极限。</p>
+<figure><table>
+<thead>
+<tr>
+<th>20 秒记录</th>
+<th style="text-align:right"><a href="P1_impact.json">P1</a></th>
+<th style="text-align:right"><a href="P2_impact.json">P2</a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发生踝限幅的触地事件</td>
+<td style="text-align:right">109 / 110</td>
+<td style="text-align:right">11 / 110</td>
+</tr>
+<tr>
+<td>双踝限幅累计时间</td>
+<td style="text-align:right">904 ms</td>
+<td style="text-align:right">16 ms</td>
+</tr>
+<tr>
+<td>任一轴限幅累计时间</td>
+<td style="text-align:right">1,051 ms</td>
+<td style="text-align:right">61 ms</td>
+</tr>
+<tr>
+<td>初触瞬间向下速度中位数</td>
+<td style="text-align:right">0.289 m/s</td>
+<td style="text-align:right">0.151 m/s</td>
+</tr>
+<tr>
+<td>初触首个采样的地面法向力中位数</td>
+<td style="text-align:right">118.1 N</td>
+<td style="text-align:right">60.6 N</td>
+</tr>
+<tr>
+<td>全程单脚法向力峰值</td>
+<td style="text-align:right">155.9 N</td>
+<td style="text-align:right">124.8 N</td>
+</tr>
+<tr>
+<td>初触后 15 ms 踝力矩请求峰值的中位数</td>
+<td style="text-align:right">1.588 N·m</td>
+<td style="text-align:right">0.910 N·m</td>
+</tr>
+<tr>
+<td>全程踝力矩请求绝对峰值</td>
+<td style="text-align:right">1.843 N·m</td>
+<td style="text-align:right">1.255 N·m</td>
+</tr>
+<tr>
+<td>全程踝力矩 RMS 较大值</td>
+<td style="text-align:right">0.388 N·m</td>
+<td style="text-align:right">0.360 N·m</td>
+</tr>
+<tr>
+<td>承重滑速均值</td>
+<td style="text-align:right">5.71 mm/s</td>
+<td style="text-align:right">5.06 mm/s</td>
+</tr>
+<tr>
+<td>法向冲量加权滑速</td>
+<td style="text-align:right">13.92 mm/s</td>
+<td style="text-align:right">7.51 mm/s</td>
+</tr>
+</tbody>
+</table></figure>
+<p>P1 的踝限幅全在触地后第 1 至 10 ms，P2 的 16 ms 全在触地后第 1 至 3 ms，期间均为负机械功。两版初触的合并压力中心相对踝轴向后距离中位数为 21.8 和 20.4 mm。P2 的接触点下落速度较低，首帧法向力也较小。脚踝仍会偶尔限幅。制动尖峰的改善不能直接换算成蹬地可用扭矩。</p>
+<h2>读图与原始数据</h2>
+<ul>
+<li>每只脚法向力连续 20 ms 低于 3 N 后首次超过 3 N，记为触地。统计该时刻起的 15 个样本内是否发生踝限幅。此处不要求整脚抬高或向前迈步，因此事件数与有效步数分开统计。</li>
+<li><a href="P1_landing.csv">P1 触地明细</a>和 <a href="P2_landing.csv">P2 触地明细</a>每行一次事件。世界 X 向前，Z 向上。初触速度按各接触点法向力加权。地面力矩为外力在踝点的力矩，含冲击。控制器请求由位置误差和阻尼项相加，舵机输出另行限幅。</li>
+<li><a href="median.csv">逐时刻中位数</a>按触地对齐，左右踝统一为脚跟着地后转动方向为正，制动力矩请求为正。图中画的是每一时刻的中位数。表格先取每次触地 15 ms 内的峰值再取中位数，口径略有不同。</li>
+<li><a href="P1_impact.npz">P1 记录</a>与 <a href="P2_impact.npz">P2 记录</a>的 trace 维度依次为时刻、左右脚、物理量，字段见 columns。承重滑速对单脚法向力大于 3 N 的样本求平均，脚内接触点按力加权。冲量加权项对所有接触按法向力和时间累计。</li>
+</ul>
+<h2>复算</h2>
+<p>使用仿真包的 Python 环境。在本目录副本中运行，脚本会重写本目录结果。绘图另需 Pillow 及中文字体。</p>
+<pre><code class="language-sh">python impact.py --xml ../simulation/p1.xml --profile ../simulation/p1.json --name P1
+python impact.py --xml ../simulation/balance.xml --profile ../simulation/tuned.json --name P2
+python compare.py
+</code></pre>
+<p>若未找到字体，可给 compare.py 添加 --font 参数和中文字体路径。impact.py 可选 --trace 参数指定对应 20 秒参考 NPZ 文件，核对 15 轴每毫秒的实际扭矩和请求。随附结果已在原计算环境核对，输出力矩最大差值均为零。JSON 记录包内两个场景和步态参数的 SHA256，已按包内相对路径重跑。</p>
+</main></html>

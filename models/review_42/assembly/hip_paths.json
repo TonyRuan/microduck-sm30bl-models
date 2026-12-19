@@ -1,0 +1,181 @@
+[
+ {
+  "seq": 16,
+  "bridge": "left_roll_pitch",
+  "other": "left_hip_roll/F02_moving_fork",
+  "center_mm": [
+   8.038947999999996,
+   36.3668950885563,
+   164.74929945492238
+  ],
+  "probes": 1600,
+  "count_free_015": 0,
+  "count_free_1": 0,
+  "best": []
+ },
+ {
+  "seq": 17,
+  "bridge": "left_yaw_roll",
+  "other": "left_hip_roll/F01_fixed_saddle",
+  "center_mm": [
+   8.038947999999996,
+   48.56697185355931,
+   127.50137163433034
+  ],
+  "probes": 1600,
+  "count_free_015": 0,
+  "count_free_1": 0,
+  "best": []
+ },
+ {
+  "seq": 18,
+  "bridge": "left_yaw_roll",
+  "other": "left_hip_yaw/F03_drive_cheek",
+  "center_mm": [
+   4.858948,
+   7.5,
+   208.44795200000002
+  ],
+  "probes": 1600,
+  "count_free_015": 1,
+  "count_free_1": 0,
+  "best": [
+   {
+    "direction": [
+     -0.35511498221776705,
+     -0.12334251066162671,
+     -0.9266498661674546
+    ],
+    "rotvec_per_mm": [
+     0.0040695896274221734,
+     -0.008165182325927625,
+     -0.033693291869385085
+    ],
+    "first_collision": 0.5
+   }
+  ]
+ },
+ {
+  "seq": 19,
+  "bridge": "left_roll_pitch",
+  "other": "left_hip_pitch/F02_moving_fork",
+  "center_mm": [
+   31.438948,
+   92.0,
+   141.247952
+  ],
+  "probes": 1600,
+  "count_free_015": 0,
+  "count_free_1": 0,
+  "best": []
+ },
+ {
+  "seq": 25,
+  "bridge": "right_roll_pitch",
+  "other": "right_hip_roll/F02_moving_fork",
+  "center_mm": [
+   8.038947999999996,
+   -36.3668950885563,
+   164.74929945492238
+  ],
+  "probes": 1600,
+  "count_free_015": 0,
+  "count_free_1": 0,
+  "best": []
+ },
+ {
+  "seq": 26,
+  "bridge": "right_yaw_roll",
+  "other": "right_hip_roll/F01_fixed_saddle",
+  "center_mm": [
+   8.038947999999996,
+   -48.56697185355931,
+   127.50137163433034
+  ],
+  "probes": 1600,
+  "count_free_015": 0,
+  "count_free_1": 0,
+  "best": []
+ },
+ {
+  "seq": 27,
+  "bridge": "right_yaw_roll",
+  "other": "right_hip_yaw/F03_drive_cheek",
+  "center_mm": [
+   4.858948,
+   -7.5,
+   208.44795200000002
+  ],
+  "probes": 1600,
+  "count_free_015": 5,
+  "count_free_1": 3,
+  "best": [
+   {
+    "direction": [
+     -0.04286762478693558,
+     0.15009107710462274,
+     -0.9877423931970829
+    ],
+    "rotvec_per_mm": [
+     -0.003661279098585027,
+     0.0005392938968366751,
+     0.00790307233939917
+    ],
+    "first_collision": 3.0
+   },
+   {
+    "direction": [
+     0.16368531632314426,
+     0.043432225994552154,
+     -0.985556065866042
+    ],
+    "rotvec_per_mm": [
+     0.0005897287110888645,
+     0.0026187198398350776,
+     -0.017245635570615547
+    ],
+    "first_collision": 2.0
+   },
+   {
+    "direction": [
+     -0.08652769895983697,
+     0.08419073847377453,
+     -0.9926856888602537
+    ],
+    "rotvec_per_mm": [
+     -0.002873319505285963,
+     -0.0002880926967701918,
+     0.008235010173963846
+    ],
+    "first_collision": 2.0
+   },
+   {
+    "direction": [
+     -0.6172794387804549,
+     0.2376460075989949,
+     -0.7499936463271839
+    ],
+    "rotvec_per_mm": [
+     0.0007176396465050645,
+     -0.013891181785961847,
+     0.032015460969256095
+    ],
+    "first_collision": 1.0
+   }
+  ]
+ },
+ {
+  "seq": 28,
+  "bridge": "right_roll_pitch",
+  "other": "right_hip_pitch/F02_moving_fork",
+  "center_mm": [
+   31.438948,
+   -92.0,
+   141.247952
+  ],
+  "probes": 1600,
+  "count_free_015": 0,
+  "count_free_1": 0,
+  "best": []
+ }
+]

@@ -1,0 +1,930 @@
+{
+  "left_thigh": {
+    "tag": "R42",
+    "windows": 3,
+    "removed_mm3": 921.4779464800291,
+    "percent_removed": 4.702088490969321,
+    "min_ratio": 0.9506498188657063,
+    "min_by_grid": [
+      0.9506498188657063,
+      0.9625073324733808,
+      0.9546947233598821
+    ],
+    "sha256": "a1d8631872a1ec8d8f04d251cc5b6e5da9ac581317577ecd74a2083ac9671797",
+    "method": "SIMP 3D HEX8, filtered column densities, OC",
+    "restored": 0.0,
+    "restored_mm3": 0.0,
+    "blank_volume_mm3": 19597.205544935827,
+    "old_volume_mm3": 19597.205544935827,
+    "volume_mm3": 18675.727627668857,
+    "grids_mm": [
+      1.07,
+      1.21,
+      0.97
+    ],
+    "cases": 13,
+    "iterations": 48,
+    "screening_iterations": 38,
+    "gradient_test": {
+      "adjoint": 0.007005952350102923,
+      "central": 0.007005928736036893
+    },
+    "domain_cells": 17056,
+    "variables": 1572,
+    "protected": {
+      "same_load_nodes_and_vectors": true,
+      "bc_signature_by_h": {
+        "1.07": "c6d840cc3b7b9bce0980c9949fd7715dadd487e71394705e89d09289f04bb134",
+        "1.21": "86ed2be030b655848dc392879f6e10b8094d4b893445d8e95b02b3191a30a4c6",
+        "0.97": "13a35d85725a0567e0dc620e67bd39c629b27e97460b4204eb709f347a463917"
+      },
+      "original_vertices": 3927,
+      "removed_old_vertices": 0,
+      "max_retained_vertex_shift_mm": 0.0,
+      "export_extra_volume_mm3": 0.0,
+      "plate_edge_clearance_mm": 3.169999999999976,
+      "anchors_clearance_mm": 19.598751769783764,
+      "y_abs_removed_min_mm": 125.59999820143544,
+      "connector_slots": 3,
+      "inspection_ports": 2
+    },
+    "print_to_assembly": [
+      [
+        1.0000000000000007,
+        -4.0287886926359e-09,
+        6.357168607787033e-09,
+        -66.00966645108731
+      ],
+      [
+        6.357168806378734e-09,
+        -1.34512554292729e-09,
+        -1.0000000000000007,
+        128.60000587489418
+      ],
+      [
+        4.028788325074802e-09,
+        1.0000000000000013,
+        -1.3451243107550236e-09,
+        90.11414322358354
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "plate_aabb_error_mm": 0.0,
+    "export_check": {
+      "watertight": true,
+      "is_volume": true,
+      "component_count": 1,
+      "tunnel_increase": 3,
+      "removed_components": 3,
+      "volume_error_mm3": 2.9213059519861417e-05
+    },
+    "alternatives": [
+      {
+        "tag": "R25",
+        "windows": 3,
+        "removed_mm3": 701.4633388337807,
+        "percent_removed": 3.5794049168150304,
+        "min_ratio": 0.9669324900500994,
+        "min_by_grid": [
+          0.9669324900500994,
+          0.9748246287567666,
+          0.9686351911560938
+        ],
+        "sha256": "e3c0c2bf249be18f984070f91e0752a148e5f5f6a4384f40059939afd7f5131f"
+      },
+      {
+        "tag": "R32",
+        "windows": 3,
+        "removed_mm3": 792.5059900519423,
+        "percent_removed": 4.0439744750074125,
+        "min_ratio": 0.9603760016115762,
+        "min_by_grid": [
+          0.9603760016115762,
+          0.969375674440115,
+          0.9607119275870382
+        ],
+        "sha256": "14a238dcd9bb113565aa8eef6d1adff08d120a096e8180a39d48197b03926b1e"
+      },
+      {
+        "tag": "R42",
+        "windows": 3,
+        "removed_mm3": 921.4779464800291,
+        "percent_removed": 4.702088490969321,
+        "min_ratio": 0.9506498188657063,
+        "min_by_grid": [
+          0.9506498188657063,
+          0.9625073324733808,
+          0.9546947233598821
+        ],
+        "sha256": "a1d8631872a1ec8d8f04d251cc5b6e5da9ac581317577ecd74a2083ac9671797"
+      },
+      {
+        "tag": "R60",
+        "windows": 4,
+        "removed_mm3": 1184.383615064786,
+        "percent_removed": 6.043635212933949,
+        "min_ratio": 0.930346343725582,
+        "min_by_grid": [
+          0.930346343725582,
+          0.946213471033515,
+          0.9304140685002478
+        ],
+        "sha256": "d0a6e83841d5efaa420e6ec428964546eb2f986cd7a6681f18d3638586436739"
+      },
+      {
+        "tag": "R70",
+        "windows": 4,
+        "removed_mm3": 1301.72390550091,
+        "percent_removed": 6.64239553193487,
+        "min_ratio": 0.9198750127938333,
+        "min_by_grid": [
+          0.9198750127938333,
+          0.9378023327780569,
+          0.9204969831551202
+        ],
+        "sha256": "b1a71e75a45122e01ee3144c2caa205adff25d462546c65b4423b4956e7e183f"
+      }
+    ],
+    "P6F_sha256": "a0deed1affad00d88d81b01cdd2a9a716110b7f2be2211d0a86d774e34042b32"
+  },
+  "left_shin": {
+    "tag": "R60",
+    "windows": 2,
+    "removed_mm3": 1365.2133900296965,
+    "percent_removed": 3.6695648914463947,
+    "min_ratio": 0.9541810638185633,
+    "min_by_grid": [
+      0.9586804844399398,
+      0.9624416150468489,
+      0.9541810638185633
+    ],
+    "sha256": "e5b3d1780714b21a63d54369f9924039088bde9a31b335cd1178f8cb8e01404b",
+    "method": "SIMP 3D HEX8, filtered column densities, OC",
+    "restored": 0.0,
+    "restored_mm3": 0.0,
+    "blank_volume_mm3": 37203.68573429381,
+    "old_volume_mm3": 37203.68573429381,
+    "volume_mm3": 35838.472400465456,
+    "grids_mm": [
+      1.49,
+      1.39,
+      1.27
+    ],
+    "cases": 8,
+    "iterations": 48,
+    "screening_iterations": 38,
+    "gradient_test": {
+      "adjoint": -0.007402044750941422,
+      "central": -0.007402044210902403
+    },
+    "domain_cells": 11244,
+    "variables": 301,
+    "protected": {
+      "same_load_nodes_and_vectors": true,
+      "bc_signature_by_h": {
+        "1.49": "0dbfd83ebe2721105a2608d8464642d237842005c1f80b14a2fb4792aca53b7e",
+        "1.39": "c84c623997eb9755697dadef5844c1433ea2434cd1b7615048cd17312e439091",
+        "1.27": "c61bd7ea69b0283c171897d449f641cfa15e48c7dc60786b56e7a8a56e120105"
+      },
+      "original_vertices": 2354,
+      "removed_old_vertices": 10,
+      "max_retained_vertex_shift_mm": 0.0,
+      "export_extra_volume_mm3": 3.439947083430452e-05,
+      "knee_counterbore_clearance_mm": 8.5319344847995,
+      "ankle_counterbore_clearance_bound_mm": 14.795054240982314
+    },
+    "print_to_assembly": [
+      [
+        -1.0000000000000004,
+        8.475682998471748e-09,
+        -9.998866845401598e-09,
+        -14.459831680213096
+      ],
+      [
+        8.475682944624828e-09,
+        1.0,
+        4.661324484776713e-10,
+        53.99999975890486
+      ],
+      [
+        9.99886670081494e-09,
+        4.661326506486091e-10,
+        -1.0000000000000002,
+        86.63271303068424
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "plate_aabb_error_mm": 0.0,
+    "export_check": {
+      "watertight": true,
+      "is_volume": true,
+      "component_count": 1,
+      "tunnel_increase": 2,
+      "removed_components": 2,
+      "volume_error_mm3": 5.620134356831841e-05
+    },
+    "alternatives": [
+      {
+        "tag": "R50",
+        "windows": 2,
+        "removed_mm3": 1126.586623577496,
+        "percent_removed": 3.0281586389679265,
+        "min_ratio": 0.9622077387654074,
+        "min_by_grid": [
+          0.9648655235248683,
+          0.9685026555660669,
+          0.9622077387654074
+        ],
+        "sha256": "93bcdc92634bf01849edd79c501aba9b5bf8b6936da9ee1900c369e5521f2e9b"
+      },
+      {
+        "tag": "R55",
+        "windows": 2,
+        "removed_mm3": 1238.951037852066,
+        "percent_removed": 3.3301835917563922,
+        "min_ratio": 0.9585460231130821,
+        "min_by_grid": [
+          0.9623381107497729,
+          0.9655616546247073,
+          0.9585460231130821
+        ],
+        "sha256": "47982d77a8e36159250c60f06b5464df9ba93d37a555a5c1a3e894a8bd6980a1"
+      },
+      {
+        "tag": "R60",
+        "windows": 2,
+        "removed_mm3": 1365.2133900296965,
+        "percent_removed": 3.6695648914463947,
+        "min_ratio": 0.9541810638185633,
+        "min_by_grid": [
+          0.9586804844399398,
+          0.9624416150468489,
+          0.9541810638185633
+        ],
+        "sha256": "e5b3d1780714b21a63d54369f9924039088bde9a31b335cd1178f8cb8e01404b"
+      },
+      {
+        "tag": "R65",
+        "windows": 2,
+        "removed_mm3": 1494.8562017366505,
+        "percent_removed": 4.018032547669637,
+        "min_ratio": 0.949541105760235,
+        "min_by_grid": [
+          0.9552415510960267,
+          0.9573354333925201,
+          0.949541105760235
+        ],
+        "sha256": "de686b2e95825723194f2560caf246f5c223af784785c043a495123e9e687176"
+      },
+      {
+        "tag": "R78",
+        "windows": 2,
+        "removed_mm3": 1904.7985758466662,
+        "percent_removed": 5.119919003322972,
+        "min_ratio": 0.9269322488081292,
+        "min_by_grid": [
+          0.9311547638246068,
+          0.9359538394813938,
+          0.9269322488081292
+        ],
+        "sha256": "15c5764814fc6336185e897dd0952a2357e311d2d6802390ffcc21fde8d07946"
+      }
+    ],
+    "P6F_sha256": "625dd23781c9c070c5a8e7ee0ff4ed10761e75b346b5f0ba858dd78adfc09576"
+  },
+  "left_foot": {
+    "tag": "R14",
+    "windows": 2,
+    "removed_mm3": 818.0429193746451,
+    "percent_removed": 2.6562796092547436,
+    "min_ratio": 0.9558907365918604,
+    "min_by_grid": [
+      0.9576305819141815,
+      0.9558907365918604,
+      0.9561874889757825
+    ],
+    "sha256": "6ff6ab74a57048dac58ff3f603feb36e0622d092323712ba10268c64df991bfd",
+    "method": "SIMP 3D HEX8, filtered column densities, OC",
+    "restored": 0.0,
+    "restored_mm3": 0.0,
+    "blank_volume_mm3": 30796.56661612361,
+    "old_volume_mm3": 30796.56661612361,
+    "volume_mm3": 29978.52371174154,
+    "grids_mm": [
+      1.41,
+      1.33,
+      1.19
+    ],
+    "cases": 12,
+    "iterations": 48,
+    "screening_iterations": 38,
+    "gradient_test": {
+      "adjoint": 0.017064614100875324,
+      "central": 0.017064608818229132
+    },
+    "domain_cells": 12426,
+    "variables": 1083,
+    "protected": {
+      "same_load_nodes_and_vectors": true,
+      "bc_signature_by_h": {
+        "1.41": "2088b6d2a3edb1f9a0cb983c2e7b6626fe886862eca79c1b85de29dcd96e194e",
+        "1.33": "f1b967ea53dce0a0ca5d786be4ab4d3ba0eefe39e9b3c01bb1647680769db3b2",
+        "1.19": "936de9d59e8e448ddc9a92b5a37a8d26b138273aea114bdb12113fd94ed05522"
+      },
+      "original_vertices": 1378,
+      "removed_old_vertices": 0,
+      "max_retained_vertex_shift_mm": 0.0,
+      "export_extra_volume_mm3": 0.0,
+      "sole_contact_count": 50,
+      "sole_max_abs_distance_change_mm": 1.4049826558766354e-14,
+      "sole_sphere_clearance_bound_mm": 5.825711188670249,
+      "counterbore_clearance_mm": 23.88845176995713,
+      "rim_mm": 5.8719760480159415
+    },
+    "print_to_assembly": [
+      [
+        0.9999999999999997,
+        1.2197983344550263e-08,
+        2.0400587930917662e-10,
+        -77.49255032408425
+      ],
+      [
+        1.2197983301206928e-08,
+        -0.9999999999999998,
+        -1.1581537757261466e-09,
+        107.40475991720444
+      ],
+      [
+        2.0400586657103887e-10,
+        1.1581537781255809e-09,
+        -0.9999999999999993,
+        16.047948689853282
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "plate_aabb_error_mm": 0.0,
+    "export_check": {
+      "watertight": true,
+      "is_volume": true,
+      "component_count": 1,
+      "tunnel_increase": 2,
+      "removed_components": 2,
+      "volume_error_mm3": 1.4992575529504393e-05
+    },
+    "alternatives": [
+      {
+        "tag": "R12",
+        "windows": 1,
+        "removed_mm3": 467.14524974730324,
+        "percent_removed": 1.516874447629913,
+        "min_ratio": 0.9740856894406005,
+        "min_by_grid": [
+          0.9762332134699774,
+          0.9758413056855599,
+          0.9740856894406005
+        ],
+        "sha256": "674772fcee074fc4a428a4317fadb46a9fb4570f3baf023ba82f36d4250e7a8a"
+      },
+      {
+        "tag": "R14",
+        "windows": 2,
+        "removed_mm3": 818.0429193746451,
+        "percent_removed": 2.6562796092547436,
+        "min_ratio": 0.9558907365918604,
+        "min_by_grid": [
+          0.9576305819141815,
+          0.9558907365918604,
+          0.9561874889757825
+        ],
+        "sha256": "6ff6ab74a57048dac58ff3f603feb36e0622d092323712ba10268c64df991bfd"
+      },
+      {
+        "tag": "R15",
+        "windows": 2,
+        "removed_mm3": 953.7109839072133,
+        "percent_removed": 3.0968094456603996,
+        "min_ratio": 0.9453545474396571,
+        "min_by_grid": [
+          0.9531840771407873,
+          0.9468497905382894,
+          0.9453545474396571
+        ],
+        "sha256": "062bb7b9dfc7223bfbcb7416d14f30bb967d864dec4e60bb10a8d8899aa9bdf7"
+      },
+      {
+        "tag": "R22",
+        "windows": 2,
+        "removed_mm3": 1238.8799198758195,
+        "percent_removed": 4.02278583622111,
+        "min_ratio": 0.9203089143800386,
+        "min_by_grid": [
+          0.930821710644341,
+          0.9318713216855149,
+          0.9203089143800386
+        ],
+        "sha256": "0e477689751c146d4aff2c4f08db7e7b74fc5dd5a287a3b217ca576bb63c4994"
+      },
+      {
+        "tag": "Rs21",
+        "windows": 1,
+        "removed_mm3": 698.3689518158287,
+        "percent_removed": 2.267684448467694,
+        "min_ratio": 0.9580246483292872,
+        "min_by_grid": [
+          0.9610024829782478,
+          0.9627190854625344,
+          0.9580246483292872
+        ],
+        "sha256": "566d75f705d2db26f55dad3ad82b3d41f576aa8ac4aa3da632607bd19025ea28"
+      }
+    ],
+    "P6F_sha256": "f0ac3b63868938d235d2b07d0845e9b627591faa85e2ab5be6ae25629b4b1bda",
+    "heldout_cases": 5,
+    "heldout_min_by_case": {
+      "toe": 0.9736498941829969,
+      "heel": 0.9998395954076106,
+      "roll": 0.9979458172833529,
+      "pitch": 0.9775034384810025,
+      "yaw": 0.9741550029161474
+    }
+  },
+  "right_thigh": {
+    "tag": "R42",
+    "windows": 3,
+    "removed_mm3": 921.4779464377747,
+    "percent_removed": 4.702087784767864,
+    "min_ratio": 0.9506498188657063,
+    "min_by_grid": [
+      0.9506498188657063,
+      0.9625073324733808,
+      0.9546947233598821
+    ],
+    "sha256": "ec9c42e1ae357ebb9fe553e46e62fbeb5616b98750ff9f2fc1333d2437e34783",
+    "method": "SIMP 3D HEX8, filtered column densities, OC",
+    "restored": 0.0,
+    "restored_mm3": 0.0,
+    "blank_volume_mm3": 19597.20848732021,
+    "old_volume_mm3": 19597.20848732021,
+    "volume_mm3": 18675.73057049101,
+    "grids_mm": [
+      1.07,
+      1.21,
+      0.97
+    ],
+    "cases": 13,
+    "iterations": 48,
+    "screening_iterations": 38,
+    "gradient_test": {
+      "adjoint": 0.007005952350102923,
+      "central": 0.007005928736036893
+    },
+    "domain_cells": 17056,
+    "variables": 1572,
+    "protected": {
+      "same_load_nodes_and_vectors": true,
+      "bc_signature_by_h": {
+        "1.07": "c6d840cc3b7b9bce0980c9949fd7715dadd487e71394705e89d09289f04bb134",
+        "1.21": "86ed2be030b655848dc392879f6e10b8094d4b893445d8e95b02b3191a30a4c6",
+        "0.97": "13a35d85725a0567e0dc620e67bd39c629b27e97460b4204eb709f347a463917"
+      },
+      "original_vertices": 3927,
+      "removed_old_vertices": 0,
+      "max_retained_vertex_shift_mm": 0.0,
+      "export_extra_volume_mm3": 0.0,
+      "plate_edge_clearance_mm": 3.169999999999976,
+      "anchors_clearance_mm": 19.598751769783764,
+      "y_abs_removed_min_mm": 125.59999820216714,
+      "connector_slots": 3,
+      "inspection_ports": 2
+    },
+    "print_to_assembly": [
+      [
+        0.9999999999999999,
+        4.0176143499219666e-09,
+        6.342430483407638e-09,
+        -66.0096667342714
+      ],
+      [
+        -6.342430498818765e-09,
+        -1.3395656718732195e-09,
+        1.0000000000000002,
+        -128.60000578127313
+      ],
+      [
+        4.017614318548028e-09,
+        -1.0,
+        -1.339565474317947e-09,
+        160.3728178455227
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "plate_aabb_error_mm": 0.0,
+    "export_check": {
+      "watertight": true,
+      "is_volume": true,
+      "component_count": 1,
+      "tunnel_increase": 3,
+      "removed_components": 3,
+      "volume_error_mm3": 2.960857398193184e-05
+    },
+    "alternatives": [
+      {
+        "tag": "R25",
+        "windows": 3,
+        "removed_mm3": 701.4633387988116,
+        "percent_removed": 3.5794043792138686,
+        "min_ratio": 0.9669324900500994,
+        "min_by_grid": [
+          0.9669324900500994,
+          0.9748246287567666,
+          0.9686351911560938
+        ],
+        "sha256": "34deac8931822316c5cc9fbe923dbc081c9c4c961d4950afb08b46231e5bd9e3"
+      },
+      {
+        "tag": "R32",
+        "windows": 3,
+        "removed_mm3": 792.5059900137716,
+        "percent_removed": 4.04397386763803,
+        "min_ratio": 0.9603760016115762,
+        "min_by_grid": [
+          0.9603760016115762,
+          0.969375674440115,
+          0.9607119275870382
+        ],
+        "sha256": "e89792cd3dde226191eb7fbf685b472d11fbd2952bd216b456d3613bc0a429ab"
+      },
+      {
+        "tag": "R42",
+        "windows": 3,
+        "removed_mm3": 921.4779464377747,
+        "percent_removed": 4.702087784767864,
+        "min_ratio": 0.9506498188657063,
+        "min_by_grid": [
+          0.9506498188657063,
+          0.9625073324733808,
+          0.9546947233598821
+        ],
+        "sha256": "ec9c42e1ae357ebb9fe553e46e62fbeb5616b98750ff9f2fc1333d2437e34783"
+      },
+      {
+        "tag": "R60",
+        "windows": 4,
+        "removed_mm3": 1184.383615012835,
+        "percent_removed": 6.043634305259114,
+        "min_ratio": 0.930346343725582,
+        "min_by_grid": [
+          0.930346343725582,
+          0.946213471033515,
+          0.9304140685002478
+        ],
+        "sha256": "1436e01f00fcab349fd47e165c1171d4eb5f1b978a7421606e89267c9bd55cff"
+      },
+      {
+        "tag": "R70",
+        "windows": 4,
+        "removed_mm3": 1301.8545489407652,
+        "percent_removed": 6.64306117773402,
+        "min_ratio": 0.9198750127938333,
+        "min_by_grid": [
+          0.9198750127938333,
+          0.9378023327780569,
+          0.9204956767109647
+        ],
+        "sha256": "c52bd6d9a116ac2429fec0050a654e6262009fbff95581123580cb8f54fe3cb4"
+      }
+    ],
+    "P6F_sha256": "f8842b681a667004816b7733ee91e77c9cb6ff6b786838e52bf55b81fa29a151"
+  },
+  "right_shin": {
+    "tag": "R60",
+    "windows": 2,
+    "removed_mm3": 1365.3643033181047,
+    "percent_removed": 3.6699788338483543,
+    "min_ratio": 0.9544376779974869,
+    "min_by_grid": [
+      0.9586804844399398,
+      0.9624387231320601,
+      0.9544376779974869
+    ],
+    "sha256": "6b452c0c5a185090f6b6caf1f9610e789b9f0b0a42216d591926ec7b857979b4",
+    "method": "SIMP 3D HEX8, filtered column densities, OC",
+    "restored": 0.0,
+    "restored_mm3": 0.0,
+    "blank_volume_mm3": 37203.601577352376,
+    "old_volume_mm3": 37203.601577352376,
+    "volume_mm3": 35838.237303879476,
+    "grids_mm": [
+      1.49,
+      1.39,
+      1.27
+    ],
+    "cases": 8,
+    "iterations": 48,
+    "screening_iterations": 38,
+    "gradient_test": {
+      "adjoint": -0.007402044750941422,
+      "central": -0.007402044210902403
+    },
+    "domain_cells": 11244,
+    "variables": 301,
+    "protected": {
+      "same_load_nodes_and_vectors": true,
+      "bc_signature_by_h": {
+        "1.49": "0dbfd83ebe2721105a2608d8464642d237842005c1f80b14a2fb4792aca53b7e",
+        "1.39": "c84c623997eb9755697dadef5844c1433ea2434cd1b7615048cd17312e439091",
+        "1.27": "c61bd7ea69b0283c171897d449f641cfa15e48c7dc60786b56e7a8a56e120105"
+      },
+      "original_vertices": 2338,
+      "removed_old_vertices": 9,
+      "max_retained_vertex_shift_mm": 0.0,
+      "export_extra_volume_mm3": 1.2554304969850008e-05,
+      "knee_counterbore_clearance_mm": 8.5319344847995,
+      "ankle_counterbore_clearance_bound_mm": 14.79503335844699
+    },
+    "print_to_assembly": [
+      [
+        -0.9999999999999994,
+        -8.474855955948713e-09,
+        -9.968924274887482e-09,
+        -14.4598312283685
+      ],
+      [
+        -8.474856639968486e-09,
+        0.9999999999999997,
+        -4.834600677182142e-10,
+        -107.45007300140985
+      ],
+      [
+        9.96892474186609e-09,
+        -4.834599707752031e-10,
+        -0.9999999999999999,
+        86.62795231544055
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "plate_aabb_error_mm": 0.0,
+    "export_check": {
+      "watertight": true,
+      "is_volume": true,
+      "component_count": 1,
+      "tunnel_increase": 2,
+      "removed_components": 2,
+      "volume_error_mm3": 2.9845204608136555e-05
+    },
+    "alternatives": [
+      {
+        "tag": "R50",
+        "windows": 2,
+        "removed_mm3": 1126.7205368979658,
+        "percent_removed": 3.028525436053091,
+        "min_ratio": 0.9623059520578674,
+        "min_by_grid": [
+          0.9648655235248683,
+          0.9684999808711551,
+          0.9623059520578674
+        ],
+        "sha256": "03e5267693f2bde3dfc587de28a3911cc75fa3dbcd9c9e95b5d51fb2226d15d3"
+      },
+      {
+        "tag": "R55",
+        "windows": 2,
+        "removed_mm3": 1239.093706112046,
+        "percent_removed": 3.330574604546733,
+        "min_ratio": 0.9586830106456921,
+        "min_by_grid": [
+          0.9623381107497729,
+          0.9655585981157391,
+          0.9586830106456921
+        ],
+        "sha256": "bc3a85d7961dcc3d8b608e95bffc453052d22b72067955785cf7dfc4eaa9ea83"
+      },
+      {
+        "tag": "R60",
+        "windows": 2,
+        "removed_mm3": 1365.3643033181047,
+        "percent_removed": 3.6699788338483543,
+        "min_ratio": 0.9544376779974869,
+        "min_by_grid": [
+          0.9586804844399398,
+          0.9624387231320601,
+          0.9544376779974869
+        ],
+        "sha256": "6b452c0c5a185090f6b6caf1f9610e789b9f0b0a42216d591926ec7b857979b4"
+      },
+      {
+        "tag": "R65",
+        "windows": 2,
+        "removed_mm3": 1495.0119190556047,
+        "percent_removed": 4.0184601911382964,
+        "min_ratio": 0.9497617823728015,
+        "min_by_grid": [
+          0.9552415510960267,
+          0.9573363652152664,
+          0.9497617823728015
+        ],
+        "sha256": "1cf82a9f2cf2338c290ef028d4792461310c98838734d4954cbf9cec9f649da3"
+      },
+      {
+        "tag": "R78",
+        "windows": 2,
+        "removed_mm3": 1904.950888179491,
+        "percent_removed": 5.120339987027294,
+        "min_ratio": 0.9274388244571207,
+        "min_by_grid": [
+          0.9311547638246068,
+          0.9359554410995474,
+          0.9274388244571207
+        ],
+        "sha256": "42af8a38d0ad98c55df5b966d7e4652300776b6cd5b9e116a33d58ce5f19c1ec"
+      }
+    ],
+    "P6F_sha256": "a622c5cd8ea78c5d89e30e44f8f14504d639b48c2ff60f63b6882ec8313ec53a"
+  },
+  "right_foot": {
+    "tag": "R14",
+    "windows": 2,
+    "removed_mm3": 818.0429193746447,
+    "percent_removed": 2.6565817476137443,
+    "min_ratio": 0.9558907001366566,
+    "min_by_grid": [
+      0.9576305819141815,
+      0.9558907001366566,
+      0.9561874889757825
+    ],
+    "sha256": "052a1d1468b0ab0723af5847821cc24f332230def52e82c41f356c0073913219",
+    "method": "SIMP 3D HEX8, filtered column densities, OC",
+    "restored": 0.0,
+    "restored_mm3": 0.0,
+    "blank_volume_mm3": 30793.06406096654,
+    "old_volume_mm3": 30793.06406096654,
+    "volume_mm3": 29975.021058523693,
+    "grids_mm": [
+      1.41,
+      1.33,
+      1.19
+    ],
+    "cases": 12,
+    "iterations": 48,
+    "screening_iterations": 38,
+    "gradient_test": {
+      "adjoint": 0.017064614100875324,
+      "central": 0.017064608818229132
+    },
+    "domain_cells": 12426,
+    "variables": 1083,
+    "protected": {
+      "same_load_nodes_and_vectors": true,
+      "bc_signature_by_h": {
+        "1.41": "2088b6d2a3edb1f9a0cb983c2e7b6626fe886862eca79c1b85de29dcd96e194e",
+        "1.33": "f1b967ea53dce0a0ca5d786be4ab4d3ba0eefe39e9b3c01bb1647680769db3b2",
+        "1.19": "936de9d59e8e448ddc9a92b5a37a8d26b138273aea114bdb12113fd94ed05522"
+      },
+      "original_vertices": 1378,
+      "removed_old_vertices": 0,
+      "max_retained_vertex_shift_mm": 0.0,
+      "export_extra_volume_mm3": 0.0,
+      "sole_contact_count": 50,
+      "sole_max_abs_distance_change_mm": 2.003623428914884e-14,
+      "sole_sphere_clearance_bound_mm": 5.8919058415111225,
+      "counterbore_clearance_mm": 23.88845176995713,
+      "rim_mm": 5.872009889895637
+    },
+    "print_to_assembly": [
+      [
+        1.0,
+        2.431379697990163e-09,
+        -1.0463686891020807e-09,
+        -77.46762979196221
+      ],
+      [
+        2.431379697102963e-09,
+        -0.9999999999999996,
+        6.586053100423449e-10,
+        -49.68199025464436
+      ],
+      [
+        -1.046368686106512e-09,
+        -6.586054940453901e-10,
+        -0.9999999999999996,
+        16.047948777726404
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "plate_aabb_error_mm": 0.0,
+    "export_check": {
+      "watertight": true,
+      "is_volume": true,
+      "component_count": 1,
+      "tunnel_increase": 2,
+      "removed_components": 2,
+      "volume_error_mm3": 8.30682013202022e-05
+    },
+    "alternatives": [
+      {
+        "tag": "R12",
+        "windows": 1,
+        "removed_mm3": 467.1452497473036,
+        "percent_removed": 1.517046984419649,
+        "min_ratio": 0.9740856894406005,
+        "min_by_grid": [
+          0.9762332134699774,
+          0.9758413700687385,
+          0.9740856894406005
+        ],
+        "sha256": "47261e5c05ada258f84e5b28d61ebb143c3f168ddf9dbd78ee871f02ac14a59a"
+      },
+      {
+        "tag": "R14",
+        "windows": 2,
+        "removed_mm3": 818.0429193746447,
+        "percent_removed": 2.6565817476137443,
+        "min_ratio": 0.9558907001366566,
+        "min_by_grid": [
+          0.9576305819141815,
+          0.9558907001366566,
+          0.9561874889757825
+        ],
+        "sha256": "052a1d1468b0ab0723af5847821cc24f332230def52e82c41f356c0073913219"
+      },
+      {
+        "tag": "R15",
+        "windows": 2,
+        "removed_mm3": 953.7109839072128,
+        "percent_removed": 3.0971616920582523,
+        "min_ratio": 0.9453545474396571,
+        "min_by_grid": [
+          0.9531840771407873,
+          0.9468496730404801,
+          0.9453545474396571
+        ],
+        "sha256": "16ea3e4655814779d2cffbd56920d35bfe7588711d80923f74a2444963119587"
+      },
+      {
+        "tag": "R22",
+        "windows": 2,
+        "removed_mm3": 1238.879919875818,
+        "percent_removed": 4.023243407745931,
+        "min_ratio": 0.9203089143800386,
+        "min_by_grid": [
+          0.930821710644341,
+          0.9318711608950678,
+          0.9203089143800386
+        ],
+        "sha256": "8c90a293ae8db78e3906bae1197ad25f6b2209fc726ea6eb86257088a66a4b3b"
+      },
+      {
+        "tag": "Rs21",
+        "windows": 1,
+        "removed_mm3": 698.3689518158287,
+        "percent_removed": 2.267942386094293,
+        "min_ratio": 0.9580246483292872,
+        "min_by_grid": [
+          0.9610024829782478,
+          0.9627192079458435,
+          0.9580246483292872
+        ],
+        "sha256": "ee71ec33d4e44ba7d27a5feb2e9ce3e10d9752c93327e9a0c8e713c8c1fb2978"
+      }
+    ],
+    "P6F_sha256": "3e5d60048b3ad09fdc1dbec7fc7fe67078886c84d4309820522aa6db0e1eeed2",
+    "heldout_cases": 5,
+    "heldout_min_by_case": {
+      "toe": 0.9736498122415997,
+      "heel": 0.9998395954076106,
+      "roll": 0.9979457987534543,
+      "pitch": 0.9775031572319659,
+      "yaw": 0.9741550029161474
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "check": 3,
+  "skips": [],
+  "first": {
+    "WALL-INNER": 83.22254,
+    "WALL-OUTER": 27.87693,
+    "SKIN": 142.50111
+  },
+  "total_g": 55.233799237054285,
+  "profile": "flat25",
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 4,
+    "material_diameter": 1.75,
+    "infill_line_distance": 3.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10,
+    "infill_pattern": "grid",
+    "infill_sparse_density": 25,
+    "infill_line_width": 0.4,
+    "support_enable": false,
+    "adhesion_type": "none"
+  },
+  "name": "rocker_R_yoke",
+  "sha256": "ca2cbc83cf6faabb8843c49b05c890549e6e1be119a35816b25ebeda70f4d43d",
+  "layers": 115,
+  "lengths": {
+    "WALL-INNER": 9627.797459999823,
+    "WALL-OUTER": 3265.2379599999986,
+    "SKIN": 1596.7488699999865,
+    "FILL": 3591.74741999997
+  },
+  "mass": 55.233799237054285,
+  "g1_moves_with_e": 74757,
+  "bounds_xy": [
+    [
+      46.2,
+      59.097
+    ],
+    [
+      173.8,
+      160.048
+    ]
+  ],
+  "supports_enabled": false,
+  "adhesion": "none",
+  "support_paths": 0
+}

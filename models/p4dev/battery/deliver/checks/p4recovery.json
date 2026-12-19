@@ -1,0 +1,301 @@
+{
+  "hashes": {
+    "xml": "966c8acb5e4e057f0edb849a9b24f450e67a60520e5f56c5b234ba04096876ab",
+    "hardware.npz": "4aab02ddc398c243ad67c14a1a44b86190c41c12057b2a88685262e1f0907b24",
+    "assets/F01_fixed_saddle.stl": "196a1501fd9c33b5ed1eff9a53f7524415f4467a1d2071bc00ed4ddd9d216a06",
+    "assets/F04_bearing_cover.stl": "f7898e5ecec14d320040f4aae2df9e73498c7a9994f776b94d3bd0d7dcad8c1a",
+    "assets/REF_MR105ZZ.stl": "a17d4e4e0e23b9cb79b657e7df3ec5646eefe1a4360d11a1303872d7132f787a",
+    "assets/REF_SM30BL_case.stl": "da4612ec68547367ddce4cb78b2e9836b0d52cff91e7f5d86ce2aefb3904e9c3",
+    "assets/F02_moving_fork.stl": "7e88bd169ef235e8de15d21b47a48bd3b26773439fab970485f2da6a530773d2",
+    "assets/F03_drive_cheek.stl": "2d82e9682f57a5d727cf56bb489eba878739bdfc8bbc92e96ad4744b056c5bdc",
+    "assets/REF_5x3p2x8_sleeve.stl": "5e747da57941f48351ddb38f844233532a26390662856b7982b00496862e8764",
+    "assets/REF_SM30BL_horn.stl": "a5f29573416b5a752ee0ebe79d5c5eea22c53697893e126b7c4023f0fd96a754",
+    "assets/trunk.stl": "27af59c5578207df6d15082202cab0497550026a3a8a9ed35f4d7943212b67a4",
+    "assets/body_L.stl": "be869fb389a2cd374e04b277f46cb83a977bf08d7b5a68e81a62d0cc828f873a",
+    "assets/body_R.stl": "9b54e5f79c537653aae536dda74f5d6d6467297566bc6fc9dbc8c0e8cbe0a9a4",
+    "assets/battery.stl": "d6af1af09a7031fed1158b8aec851b9e8c3e4568629c7543c6ec57beeb483102",
+    "assets/electronics.stl": "e904301cf32d2ec857c264f3164eeeddfba63b262f29f522db78bb65ed0a5a0f",
+    "assets/rear_tray.stl": "059d83e1b693841c4f98865f3c42b73ef39a71372951bf9fbf29a0f2d905ef64",
+    "assets/rocker_L_yoke.stl": "b94f041043e2191d1df033e251550bdf7a311be10acfd6dce22903b35ba9d5b7",
+    "assets/rocker_R_yoke.stl": "ab66d3cbf2f1aad23fd4083b0d07470744dfa8e648905c45442b5090d5b1899b",
+    "assets/rocker_L_front.stl": "980ae89de0ccf7f1369f904071cc290e6961ee86929f665d1034a4441cfa915e",
+    "assets/rocker_R_front.stl": "72ba9c05382db84e27e419bb5552e8704ded17849232402541d9b9cfda669667",
+    "assets/rocker_L_back.stl": "1cce5d331250f525f54e8ed19e6e99c936736d7ceb52e721d330a1d56aff11a2",
+    "assets/rocker_R_back.stl": "8e6a25eb221d5527bf4968c153a686fec7468cd209f2efba3c27eb765455fdd4",
+    "assets/left_yaw_roll.stl": "a32873ec1385955257c0ee56dcb0dfb5995ec3b7d022e226d59e406efd074d19",
+    "assets/left_roll_pitch.stl": "9ace416c5b7a091b5952d11fa6e5cce6b8c26374f45739be69f7c801fadb8655",
+    "assets/left_thigh.stl": "b55548879cc8f05e713370369f548bb57b5ec117c65c2ddf3407826c54af5ffc",
+    "assets/P3/left_shin.stl": "ea2d143a2981fbe810a397a5c563de95586bc6f78339814591a5a231441f5bbf",
+    "assets/P2/left_foot.stl": "df82b5e0866034407104438e46c6493f942a3c27ca61837f55d93afc60ddd1e5",
+    "assets/neck_rear.stl": "60e98f58d81b37a6aad724113fd8e0af465003b55a6d70146fb13dd45a9131ce",
+    "assets/neck_front.stl": "185d0026ca26048b02c500469264cb1443f46900ee95a591af92ea5883326385",
+    "assets/head_pitch_yaw.stl": "f4550d63bfcfa17e0ebcd2d696814f177f9d3c98bf79ce5ee17986b2f1e56e79",
+    "assets/head_yaw_roll.stl": "2dd80ead238d21a6b3813c945c9c4845a406f2022dbdd2acc71ff4e983e84a76",
+    "assets/head_carrier.stl": "ae00a58d1eb0a4ea8d0cc796f3bd23c31ba9a811ba137d946c4526b1d7e7440c",
+    "assets/head_R.stl": "533abc65a6c30585ba7398fa672e7f186a92941939a692fb259f078fdd7fea49",
+    "assets/head_L.stl": "c376ba5bcea763fdbfc81b95d7420288a33cd185406a7584f8697bc4dfc81b14",
+    "assets/face.stl": "c558630365156d56da112ae5ea0301b62d7d01562368a6a70e7b71ba8211a78b",
+    "assets/lower_bill.stl": "19d60821f6e8c9d1966f07e8890f0ec7fa40ba40d78e5804b6172ab1750ac2c6",
+    "assets/right_yaw_roll.stl": "71e43c74c3e7187cc7d34a4445d6fb7c1dd9b47e62e08441b7c60f5e781b880a",
+    "assets/right_roll_pitch.stl": "cf8f305c5830cb94be4822f6e441c0f1f977034aaf4c228c871812b15206cc6b",
+    "assets/right_thigh.stl": "6694dee15bde0a07887471644f1172ebf4020282ac74907ef90d65a470dc3c30",
+    "assets/P3/right_shin.stl": "f5b6f4fbf41a536196eb8bc73853da1209644813e272072baa1ee467ce5ff544",
+    "assets/P2/right_foot.stl": "1430da65b8a18edbfd0896e9851a076b2055a36c1bf523fe02601dd814790edd"
+  },
+  "records": {
+    "back": {
+      "file_sha256": "bce4848b386c6d6cf11a550723f624e89174acdf3a24eb3c2144cd3b33ff92be",
+      "sample_count": 9000,
+      "dt": 0.001,
+      "ground": {
+        "battery": {
+          "min_mm": 91.73149108089297,
+          "sample": 526,
+          "under_zero_samples": 0
+        },
+        "controller": {
+          "min_mm": 77.03546689603361,
+          "sample": 463,
+          "under_zero_samples": 0
+        },
+        "rear_tray": {
+          "min_mm": 71.75133914182824,
+          "sample": 495,
+          "under_zero_samples": 0
+        },
+        "bands": {
+          "min_mm": 70.22547053248346,
+          "sample": 495,
+          "under_zero_samples": 0
+        },
+        "pads": {
+          "min_mm": 75.24135550528506,
+          "sample": 495,
+          "under_zero_samples": 0
+        },
+        "exit": {
+          "min_mm": 88.17879048414545,
+          "sample": 557,
+          "under_zero_samples": 0
+        }
+      },
+      "hits": {},
+      "box_candidates": {
+        "rear_tray/left_yaw_roll": 9000,
+        "rear_tray/right_yaw_roll": 9000
+      }
+    },
+    "fb": {
+      "file_sha256": "1f40a4f02aebac3dae953ddf523233c1776b5e21fa3ac9a7b427879948d2580e",
+      "sample_count": 9000,
+      "dt": 0.001,
+      "ground": {
+        "battery": {
+          "min_mm": 91.67112345090541,
+          "sample": 74,
+          "under_zero_samples": 0
+        },
+        "controller": {
+          "min_mm": 77.09242471645138,
+          "sample": 163,
+          "under_zero_samples": 0
+        },
+        "rear_tray": {
+          "min_mm": 71.75178095138442,
+          "sample": 162,
+          "under_zero_samples": 0
+        },
+        "bands": {
+          "min_mm": 70.22441783268842,
+          "sample": 162,
+          "under_zero_samples": 0
+        },
+        "pads": {
+          "min_mm": 75.24024958140768,
+          "sample": 162,
+          "under_zero_samples": 0
+        },
+        "exit": {
+          "min_mm": 88.20854183027106,
+          "sample": 1474,
+          "under_zero_samples": 0
+        }
+      },
+      "hits": {},
+      "box_candidates": {
+        "rear_tray/left_yaw_roll": 9000,
+        "rear_tray/right_yaw_roll": 9000
+      }
+    },
+    "ff": {
+      "file_sha256": "0b53bcd1a6ce4693a40bf46de28724b3fd342e51edb4f15dd6d8e040eb1b2530",
+      "sample_count": 9000,
+      "dt": 0.001,
+      "ground": {
+        "battery": {
+          "min_mm": 100.8602766094393,
+          "sample": 1859,
+          "under_zero_samples": 0
+        },
+        "controller": {
+          "min_mm": 97.0774644050565,
+          "sample": 1859,
+          "under_zero_samples": 0
+        },
+        "rear_tray": {
+          "min_mm": 90.58710130319876,
+          "sample": 1859,
+          "under_zero_samples": 0
+        },
+        "bands": {
+          "min_mm": 89.53625693470114,
+          "sample": 1859,
+          "under_zero_samples": 0
+        },
+        "pads": {
+          "min_mm": 93.84510741637453,
+          "sample": 1859,
+          "under_zero_samples": 0
+        },
+        "exit": {
+          "min_mm": 89.05975401709873,
+          "sample": 3837,
+          "under_zero_samples": 0
+        }
+      },
+      "hits": {},
+      "box_candidates": {
+        "rear_tray/left_yaw_roll": 9000,
+        "rear_tray/right_yaw_roll": 9000
+      }
+    },
+    "fl": {
+      "file_sha256": "b25322d768747045906866827d060ca212b31bcf2a77df2b42485a56af8d95f6",
+      "sample_count": 9000,
+      "dt": 0.001,
+      "ground": {
+        "battery": {
+          "min_mm": 127.40263645229267,
+          "sample": 488,
+          "under_zero_samples": 0
+        },
+        "controller": {
+          "min_mm": 127.96873318170822,
+          "sample": 488,
+          "under_zero_samples": 0
+        },
+        "rear_tray": {
+          "min_mm": 107.97759783905772,
+          "sample": 488,
+          "under_zero_samples": 0
+        },
+        "bands": {
+          "min_mm": 129.16923273633495,
+          "sample": 488,
+          "under_zero_samples": 0
+        },
+        "pads": {
+          "min_mm": 126.0233077573163,
+          "sample": 488,
+          "under_zero_samples": 0
+        },
+        "exit": {
+          "min_mm": 142.1523426064689,
+          "sample": 773,
+          "under_zero_samples": 0
+        }
+      },
+      "hits": {},
+      "box_candidates": {
+        "rear_tray/left_yaw_roll": 9000,
+        "rear_tray/right_yaw_roll": 9000
+      }
+    },
+    "fr": {
+      "file_sha256": "25dd1f625c7522836e97cfa6fe48823021e4fa3a423bf8d164d12ff81140ba05",
+      "sample_count": 9000,
+      "dt": 0.001,
+      "ground": {
+        "battery": {
+          "min_mm": 127.57046443654103,
+          "sample": 505,
+          "under_zero_samples": 0
+        },
+        "controller": {
+          "min_mm": 128.12402496639766,
+          "sample": 505,
+          "under_zero_samples": 0
+        },
+        "rear_tray": {
+          "min_mm": 108.15184563624963,
+          "sample": 505,
+          "under_zero_samples": 0
+        },
+        "bands": {
+          "min_mm": 129.343194453042,
+          "sample": 505,
+          "under_zero_samples": 0
+        },
+        "pads": {
+          "min_mm": 126.18735980969603,
+          "sample": 505,
+          "under_zero_samples": 0
+        },
+        "exit": {
+          "min_mm": 142.20911810975755,
+          "sample": 810,
+          "under_zero_samples": 0
+        }
+      },
+      "hits": {},
+      "box_candidates": {
+        "rear_tray/left_yaw_roll": 9000,
+        "rear_tray/right_yaw_roll": 9000
+      }
+    },
+    "prone": {
+      "file_sha256": "a4e1f31fe5b1a82126d456bb71d6837be664fc01521eb9541477d597ce8263fb",
+      "sample_count": 9000,
+      "dt": 0.001,
+      "ground": {
+        "battery": {
+          "min_mm": 100.59882461639558,
+          "sample": 2093,
+          "under_zero_samples": 0
+        },
+        "controller": {
+          "min_mm": 95.86285382905635,
+          "sample": 2092,
+          "under_zero_samples": 0
+        },
+        "rear_tray": {
+          "min_mm": 89.38006974582056,
+          "sample": 2092,
+          "under_zero_samples": 0
+        },
+        "bands": {
+          "min_mm": 88.28822086414533,
+          "sample": 2092,
+          "under_zero_samples": 0
+        },
+        "pads": {
+          "min_mm": 92.70000583596854,
+          "sample": 2092,
+          "under_zero_samples": 0
+        },
+        "exit": {
+          "min_mm": 89.05744441380915,
+          "sample": 4009,
+          "under_zero_samples": 0
+        }
+      },
+      "hits": {},
+      "box_candidates": {
+        "rear_tray/left_yaw_roll": 9000,
+        "rear_tray/right_yaw_roll": 9000,
+        "rear_tray/left_ankle/rear_plugs": 29,
+        "rear_tray/right_ankle/rear_plugs": 29
+      }
+    }
+  }
+}

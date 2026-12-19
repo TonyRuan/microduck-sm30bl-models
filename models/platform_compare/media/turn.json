@@ -1,0 +1,32 @@
+{
+  "task": "turn",
+  "title": "基准控制器   /   左转",
+  "start_s": 0.0,
+  "end_s": 20.0,
+  "fps": 50,
+  "frames": 1000,
+  "speed": 1.0,
+  "cover_s": 9.52,
+  "load_scale_N": 100.0,
+  "cap_Nm": 0.980665,
+  "trajectories": {
+    "biped": {
+      "model_sha256": "87e80702585bed4892d14b92d3ddb01dfa6d01d67dbcb9c6f46428518e8024c6",
+      "trace_sha256": "9a87b8a0090d9e16f81200c06b6b411c6036c4771aecc298b409b80bdfc899b0",
+      "mass_kg": 2.3409060307146734,
+      "first_s": 0.0,
+      "last_s": 20.0,
+      "frames": 1001,
+      "n_actuators": 10
+    },
+    "quad": {
+      "model_sha256": "4cc48d3153bb239a66108e7d66303ca937c18510068a19723d076c47262bb5d0",
+      "trace_sha256": "384ad3a25ab2c30f66914ab27545964f08fd9acdb0042c9c0024a89652a13c53",
+      "mass_kg": 2.57747262024,
+      "first_s": 0.0,
+      "last_s": 20.0,
+      "frames": 1001,
+      "n_actuators": 12
+    }
+  }
+}

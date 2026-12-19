@@ -1,0 +1,239 @@
+{
+  "all_previous_single_axis_intervals_covered": true,
+  "regressions": [],
+  "axes": {
+    "left_hip_yaw": {
+      "previous_deg": [
+        -22,
+        20
+      ],
+      "smaller_deg": [
+        -22,
+        20
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "left_hip_roll": {
+      "previous_deg": [
+        -13,
+        22
+      ],
+      "smaller_deg": [
+        -14,
+        22
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "left_hip_pitch": {
+      "previous_deg": [
+        -54,
+        86
+      ],
+      "smaller_deg": [
+        -54,
+        86
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "left_knee": {
+      "previous_deg": [
+        -86,
+        50
+      ],
+      "smaller_deg": [
+        -86,
+        50
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "left_ankle": {
+      "previous_deg": [
+        -55,
+        74
+      ],
+      "smaller_deg": [
+        -55,
+        76
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "neck_pitch": {
+      "previous_deg": [
+        -18,
+        17
+      ],
+      "smaller_deg": [
+        -55,
+        17
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "head_pitch": {
+      "previous_deg": [
+        -55,
+        55
+      ],
+      "smaller_deg": [
+        -55,
+        55
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "head_yaw": {
+      "previous_deg": [
+        -10,
+        8
+      ],
+      "smaller_deg": [
+        -10,
+        8
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "head_roll": {
+      "previous_deg": [
+        -8,
+        11
+      ],
+      "smaller_deg": [
+        -8,
+        11
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "mouth": {
+      "previous_deg": [
+        0,
+        30
+      ],
+      "smaller_deg": [
+        0,
+        30
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "right_hip_yaw": {
+      "previous_deg": [
+        -20,
+        22
+      ],
+      "smaller_deg": [
+        -20,
+        22
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "right_hip_roll": {
+      "previous_deg": [
+        -13,
+        9
+      ],
+      "smaller_deg": [
+        -13,
+        11
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "right_hip_pitch": {
+      "previous_deg": [
+        -86,
+        54
+      ],
+      "smaller_deg": [
+        -86,
+        54
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "right_knee": {
+      "previous_deg": [
+        -50,
+        86
+      ],
+      "smaller_deg": [
+        -50,
+        86
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    },
+    "right_ankle": {
+      "previous_deg": [
+        -74,
+        55
+      ],
+      "smaller_deg": [
+        -76,
+        55
+      ],
+      "lost_negative_positive_deg": [
+        0,
+        0
+      ]
+    }
+  },
+  "same_seed_combined_poses": {
+    "2": {
+      "previous_collisions": 0,
+      "smaller_collisions": 0,
+      "n": 100
+    },
+    "4": {
+      "previous_collisions": 0,
+      "smaller_collisions": 0,
+      "n": 100
+    },
+    "8": {
+      "previous_collisions": 17,
+      "smaller_collisions": 14,
+      "n": 100
+    },
+    "12": {
+      "previous_collisions": 43,
+      "smaller_collisions": 33,
+      "n": 100
+    }
+  },
+  "note": "Rigid mechanical samples at 1° resolution and four joint-space amplitudes; a zero collision count among sampled poses is not a guarantee for every combination or unit."
+}

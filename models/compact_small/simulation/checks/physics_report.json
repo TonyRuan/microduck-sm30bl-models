@@ -1,0 +1,1230 @@
+{
+  "mujoco": "4.1.0",
+  "scene_sha256": "375d542b329c9ad12ce7997382cc4c5472a14dd26f49765af19865b5fce3db42",
+  "xml_and_asset_sha256": "98ea504dfc6af2dd0427a2f33732686406b59ddc921e8ab7ecde4e53acdf14f4",
+  "cad_configuration_sha256": "711d4833fa7b3ddb6d0ff735efbeef62658be292d805a69e96cb0288bab0e92d",
+  "kinematics_and_mass": {
+    "zero_fk": {
+      "max_anchor_mm": 1.1197031994296608e-13,
+      "max_axis_component": 0.0,
+      "max_link_rotation_component": 0.0,
+      "max_link_CoM_mm": 6.97640012527446e-08
+    },
+    "mixed_fk": {
+      "max_anchor_mm": 1.6716695876646222e-13,
+      "max_axis_component": 1.1102230246251565e-16,
+      "max_link_rotation_component": 5.551115123125783e-16,
+      "max_link_CoM_mm": 6.97640012527446e-08
+    },
+    "stand_fk": {
+      "max_anchor_mm": 4.237431361818797e-09,
+      "max_axis_component": 9.659190114419403e-12,
+      "max_link_rotation_component": 9.954880716776546e-12,
+      "max_link_CoM_mm": 7.291635914693766e-08
+    },
+    "mass_kg": 3.584136476690399,
+    "max_link_mass_error_kg": 4.800002062488318e-11,
+    "neutral_com_error_mm": 0.0006214432058284781,
+    "stand_com_error_mm": 0.0004637653517254544,
+    "stand_com_m": [
+      -0.03972205515066142,
+      0.0018046732410600967,
+      0.20887167555385472
+    ],
+    "min_principal_inertia_kg_m2": 1.9594526094569217e-05,
+    "visual_count": 161,
+    "worst_visual_aabb_error_mm": 7.189834221321689e-06,
+    "worst_visual": "face",
+    "keyframe_sole_xyz_m": {
+      "left": [
+        -0.037328846769738466,
+        0.07820388141800001,
+        -3.6837061179184616e-12
+      ],
+      "right": [
+        -0.03782799963673847,
+        -0.07938562196699998,
+        -3.6882788490011365e-12
+      ]
+    },
+    "joint_limits": {
+      "left_hip_yaw": {
+        "cad_deg": [
+          -22,
+          20
+        ],
+        "mjcf_deg": [
+          -22.0,
+          20.0
+        ]
+      },
+      "left_hip_roll": {
+        "cad_deg": [
+          -14,
+          22
+        ],
+        "mjcf_deg": [
+          -14.0,
+          22.0
+        ]
+      },
+      "left_hip_pitch": {
+        "cad_deg": [
+          -54,
+          86
+        ],
+        "mjcf_deg": [
+          -54.0,
+          86.0
+        ]
+      },
+      "left_knee": {
+        "cad_deg": [
+          -86,
+          50
+        ],
+        "mjcf_deg": [
+          -86.0,
+          50.0
+        ]
+      },
+      "left_ankle": {
+        "cad_deg": [
+          -55,
+          76
+        ],
+        "mjcf_deg": [
+          -55.0,
+          76.0
+        ]
+      },
+      "neck_pitch": {
+        "cad_deg": [
+          -55,
+          17
+        ],
+        "mjcf_deg": [
+          -55.0,
+          17.0
+        ]
+      },
+      "head_pitch": {
+        "cad_deg": [
+          -55,
+          55
+        ],
+        "mjcf_deg": [
+          -55.0,
+          55.0
+        ]
+      },
+      "head_yaw": {
+        "cad_deg": [
+          -10,
+          8
+        ],
+        "mjcf_deg": [
+          -10.0,
+          8.0
+        ]
+      },
+      "head_roll": {
+        "cad_deg": [
+          -8,
+          11
+        ],
+        "mjcf_deg": [
+          -8.0,
+          11.0
+        ]
+      },
+      "mouth": {
+        "cad_deg": [
+          0,
+          30
+        ],
+        "mjcf_deg": [
+          0.0,
+          30.0
+        ]
+      },
+      "right_hip_yaw": {
+        "cad_deg": [
+          -20,
+          22
+        ],
+        "mjcf_deg": [
+          -20.0,
+          22.0
+        ]
+      },
+      "right_hip_roll": {
+        "cad_deg": [
+          -13,
+          11
+        ],
+        "mjcf_deg": [
+          -13.0,
+          11.0
+        ]
+      },
+      "right_hip_pitch": {
+        "cad_deg": [
+          -86,
+          54
+        ],
+        "mjcf_deg": [
+          -86.0,
+          54.0
+        ]
+      },
+      "right_knee": {
+        "cad_deg": [
+          -50,
+          86
+        ],
+        "mjcf_deg": [
+          -50.0,
+          86.0
+        ]
+      },
+      "right_ankle": {
+        "cad_deg": [
+          -76,
+          55
+        ],
+        "mjcf_deg": [
+          -76.0,
+          55.0
+        ]
+      }
+    }
+  },
+  "collision_replay": {
+    "definition": "Self-contact only, contact.dist <= 1e-7 m, floor ignored. Forced joint-space FK including poses beyond conservative angular stops; named pair attribution is also reported. Regeneration used the released triangle collision detector.",
+    "combined_counts": {
+      "true_negative": 350,
+      "false_positive": 3,
+      "true_positive": 35,
+      "false_negative": 12
+    },
+    "inside_mjcf_limits_counts": {
+      "true_negative": 341,
+      "false_positive": 3,
+      "true_positive": 17
+    },
+    "groups_deg": {
+      "2": {
+        "true_negative": 100
+      },
+      "4": {
+        "true_negative": 100
+      },
+      "8": {
+        "true_negative": 84,
+        "false_positive": 2,
+        "true_positive": 14
+      },
+      "12": {
+        "true_positive": 21,
+        "false_negative": 12,
+        "true_negative": 66,
+        "false_positive": 1
+      }
+    },
+    "witness_case": {
+      "true_negative": {
+        "amp_deg": 2,
+        "case": 0,
+        "cad_pairs": [],
+        "sim_geom_pairs": [],
+        "inside_joint_limits": true
+      },
+      "false_positive": {
+        "amp_deg": 8,
+        "case": 9,
+        "cad_pairs": [],
+        "sim_geom_pairs": [
+          [
+            "local_bracket_247",
+            "local_mouth_REF_SM30BL_horn_00"
+          ]
+        ],
+        "inside_joint_limits": true
+      },
+      "true_positive": {
+        "amp_deg": 8,
+        "case": 29,
+        "cad_pairs": [
+          [
+            "mouth/REF_SM30BL_case",
+            "head_pitch_yaw"
+          ],
+          [
+            "mouth/REF_SM30BL_horn",
+            "head_pitch_yaw"
+          ]
+        ],
+        "sim_geom_pairs": [
+          [
+            "local_bracket_229",
+            "local_mouth_REF_SM30BL_case_03"
+          ],
+          [
+            "local_bracket_120",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_120",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_247",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_247",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_250",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_250",
+            "local_mouth_REF_SM30BL_horn_00"
+          ]
+        ],
+        "inside_joint_limits": true
+      },
+      "false_negative": {
+        "amp_deg": 12,
+        "case": 1,
+        "cad_pairs": [
+          [
+            "head_roll/F02_moving_fork",
+            "head_carrier"
+          ],
+          [
+            "head_yaw_roll",
+            "head_carrier"
+          ]
+        ],
+        "sim_geom_pairs": [],
+        "inside_joint_limits": false
+      }
+    },
+    "at_least_one_correct_rigid_body_pair": 35,
+    "first_cad_blocked_endpoints": {
+      "left_hip_yaw_-23": {
+        "cad": [
+          [
+            "left_hip_roll/F01_fixed_saddle",
+            "trunk"
+          ],
+          [
+            "left_hip_roll/rear_plugs",
+            "trunk"
+          ],
+          [
+            "left_knee/F03_drive_cheek",
+            "rear_tray"
+          ]
+        ],
+        "sim": []
+      },
+      "left_hip_yaw_21": {
+        "cad": [
+          [
+            "left_hip_yaw/F02_moving_fork",
+            "skin/body_L"
+          ],
+          [
+            "left_hip_roll/F01_fixed_saddle",
+            "trunk"
+          ],
+          [
+            "left_hip_roll/F03_drive_cheek",
+            "trunk"
+          ],
+          [
+            "left_hip_roll/REF_SM30BL_horn",
+            "trunk"
+          ]
+        ],
+        "sim": []
+      },
+      "left_hip_roll_-15": {
+        "cad": [
+          [
+            "left_hip_roll/F01_fixed_saddle",
+            "left_roll_pitch"
+          ]
+        ],
+        "sim": []
+      },
+      "left_hip_pitch_-55": {
+        "cad": [
+          [
+            "left_hip_pitch/F02_moving_fork",
+            "left_thigh"
+          ]
+        ],
+        "sim": []
+      },
+      "left_knee_51": {
+        "cad": [
+          [
+            "left_shin",
+            "left_thigh"
+          ]
+        ],
+        "sim": [
+          [
+            "col_left_thigh",
+            "col_left_shin"
+          ]
+        ]
+      },
+      "left_ankle_77": {
+        "cad": [
+          [
+            "left_ankle/F01_fixed_saddle",
+            "skin/left_foot"
+          ]
+        ],
+        "sim": []
+      },
+      "neck_pitch_18": {
+        "cad": [
+          [
+            "neck_pitch/F01_fixed_saddle",
+            "skin/body_R"
+          ],
+          [
+            "neck_pitch/rear_plugs",
+            "skin/body_R"
+          ]
+        ],
+        "sim": []
+      },
+      "head_yaw_-11": {
+        "cad": [
+          [
+            "head_roll/F03_drive_cheek",
+            "head_pitch_yaw"
+          ]
+        ],
+        "sim": []
+      },
+      "head_yaw_9": {
+        "cad": [
+          [
+            "mouth/REF_SM30BL_case",
+            "head_pitch_yaw"
+          ],
+          [
+            "mouth/REF_SM30BL_horn",
+            "head_pitch_yaw"
+          ],
+          [
+            "head_pitch_yaw",
+            "head_yaw_roll"
+          ]
+        ],
+        "sim": [
+          [
+            "local_bracket_229",
+            "local_mouth_REF_SM30BL_case_01"
+          ],
+          [
+            "local_bracket_229",
+            "local_mouth_REF_SM30BL_case_01"
+          ],
+          [
+            "local_bracket_229",
+            "local_mouth_REF_SM30BL_case_03"
+          ],
+          [
+            "local_bracket_229",
+            "local_mouth_REF_SM30BL_case_03"
+          ],
+          [
+            "local_bracket_120",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_246",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_246",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_246",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_246",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_247",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_248",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_248",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_248",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_249",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_249",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_250",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_250",
+            "local_mouth_REF_SM30BL_horn_00"
+          ]
+        ]
+      },
+      "head_roll_-9": {
+        "cad": [
+          [
+            "head_roll/F02_moving_fork",
+            "head_carrier"
+          ]
+        ],
+        "sim": []
+      },
+      "head_roll_12": {
+        "cad": [
+          [
+            "mouth/F03_drive_cheek",
+            "head_pitch_yaw"
+          ],
+          [
+            "mouth/REF_SM30BL_case",
+            "head_yaw_roll"
+          ],
+          [
+            "mouth/REF_SM30BL_horn",
+            "head_pitch_yaw"
+          ]
+        ],
+        "sim": [
+          [
+            "local_bracket_122",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_122",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_124",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_125",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_125",
+            "local_mouth_REF_SM30BL_horn_00"
+          ],
+          [
+            "local_bracket_125",
+            "local_mouth_F03_drive_cheek_06"
+          ],
+          [
+            "local_bracket_125",
+            "local_mouth_F03_drive_cheek_06"
+          ]
+        ]
+      },
+      "mouth_-1": {
+        "cad": [
+          [
+            "skin/head_R",
+            "skin/lower_bill"
+          ],
+          [
+            "skin/head_L",
+            "skin/lower_bill"
+          ]
+        ],
+        "sim": []
+      },
+      "right_hip_yaw_-21": {
+        "cad": [
+          [
+            "right_hip_yaw/F02_moving_fork",
+            "skin/body_R"
+          ],
+          [
+            "right_hip_roll/F01_fixed_saddle",
+            "trunk"
+          ],
+          [
+            "right_hip_roll/F03_drive_cheek",
+            "trunk"
+          ],
+          [
+            "right_hip_roll/REF_SM30BL_horn",
+            "trunk"
+          ]
+        ],
+        "sim": []
+      },
+      "right_hip_yaw_23": {
+        "cad": [
+          [
+            "right_hip_roll/F01_fixed_saddle",
+            "trunk"
+          ],
+          [
+            "right_hip_roll/rear_plugs",
+            "trunk"
+          ],
+          [
+            "right_knee/F03_drive_cheek",
+            "rear_tray"
+          ]
+        ],
+        "sim": []
+      },
+      "right_hip_roll_-14": {
+        "cad": [
+          [
+            "right_roll_pitch",
+            "skin/body_R"
+          ]
+        ],
+        "sim": []
+      },
+      "right_hip_roll_12": {
+        "cad": [
+          [
+            "right_hip_roll/F01_fixed_saddle",
+            "right_roll_pitch"
+          ],
+          [
+            "right_hip_roll/F02_moving_fork",
+            "right_yaw_roll"
+          ]
+        ],
+        "sim": []
+      },
+      "right_hip_pitch_55": {
+        "cad": [
+          [
+            "right_hip_pitch/F02_moving_fork",
+            "right_thigh"
+          ]
+        ],
+        "sim": []
+      },
+      "right_knee_-51": {
+        "cad": [
+          [
+            "right_shin",
+            "right_thigh"
+          ]
+        ],
+        "sim": [
+          [
+            "col_right_thigh",
+            "col_right_shin"
+          ]
+        ]
+      },
+      "right_ankle_-77": {
+        "cad": [
+          [
+            "right_ankle/F01_fixed_saddle",
+            "skin/right_foot"
+          ]
+        ],
+        "sim": []
+      }
+    }
+  },
+  "contact_footprints": {
+    "left": {
+      "pads": 12,
+      "bottom_height_range_mm": [
+        -4.043277865295458e-09,
+        -3.3303134555628944e-09
+      ],
+      "CAD_polygon_mm2": 4223.3500276757095,
+      "sim_polygon_mm2": 3826.8634023025197,
+      "area_fraction": 0.9061203493020934,
+      "largest_sampled_edge_support_loss_mm": 2.4807660396653546,
+      "most_outward_sampled_support_difference_mm": 0.0
+    },
+    "right": {
+      "pads": 12,
+      "bottom_height_range_mm": [
+        -4.043069698478341e-09,
+        -3.3305285612739155e-09
+      ],
+      "CAD_polygon_mm2": 4223.259591081914,
+      "sim_polygon_mm2": 3824.014547453821,
+      "area_fraction": 0.9054651898568673,
+      "largest_sampled_edge_support_loss_mm": 2.4339916583752057,
+      "most_outward_sampled_support_difference_mm": 0.0
+    }
+  },
+  "IMU": {
+    "rest_quaternion_error": 2.2377260457360605e-16,
+    "rest_specific_force_error_m_s2": 2.7238666078985535e-05,
+    "rest_gyro_rad_s": 0.00010064533727716324,
+    "moving_gyro_error_rad_s": 0.0,
+    "moving_local_vel_error_m_s": 0.0
+  },
+  "signed_response": {
+    "method": "Free base in free space; gravity/contacts off to isolate sign, 2 deg signed position commands, all 15 joints in both directions; observations at 120 ms.",
+    "joints": {
+      "left_hip_yaw": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.02525
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.02493
+        }
+      ],
+      "left_hip_roll": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.03141
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.03068
+        }
+      ],
+      "left_hip_pitch": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.04318
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.04402
+        }
+      ],
+      "left_knee": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.01797
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.01812
+        }
+      ],
+      "left_ankle": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.00854
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.00856
+        }
+      ],
+      "neck_pitch": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.24435,
+          "motion_deg_at_120ms": -2.39539
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.24435,
+          "motion_deg_at_120ms": 2.40836
+        }
+      ],
+      "head_pitch": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.24435,
+          "motion_deg_at_120ms": -2.15926
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.24435,
+          "motion_deg_at_120ms": 2.15611
+        }
+      ],
+      "head_yaw": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.24435,
+          "motion_deg_at_120ms": -2.102
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.24435,
+          "motion_deg_at_120ms": 2.10212
+        }
+      ],
+      "head_roll": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.24435,
+          "motion_deg_at_120ms": -2.03674
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.24435,
+          "motion_deg_at_120ms": 2.03674
+        }
+      ],
+      "mouth": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.24435,
+          "motion_deg_at_120ms": -1.97699
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.24435,
+          "motion_deg_at_120ms": 1.97699
+        }
+      ],
+      "right_hip_yaw": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.02522
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.02544
+        }
+      ],
+      "right_hip_roll": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.02945
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.03023
+        }
+      ],
+      "right_hip_pitch": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.04642
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.0457
+        }
+      ],
+      "right_knee": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.01813
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.01799
+        }
+      ],
+      "right_ankle": [
+        {
+          "target_delta_deg": -2,
+          "initial_torque_Nm": -0.41888,
+          "motion_deg_at_120ms": -2.00857
+        },
+        {
+          "target_delta_deg": 2,
+          "initial_torque_Nm": 0.41888,
+          "motion_deg_at_120ms": 2.00855
+        }
+      ]
+    }
+  },
+  "commissioning_10s": {
+    "jaw": {
+      "command_peaks_deg": {
+        "mouth": 24
+      },
+      "measured_peak_in_commanded_direction_deg": {
+        "mouth": 23.898845850744408
+      },
+      "max_15_axis_tracking_error_deg": 0.8182257688942425,
+      "max_disturbance_tilt_deg": 0.16025719181764683,
+      "max_torso_xy_drift_m": 0.0002770944065981002,
+      "peak_actuator_Nm": 0.571820000004,
+      "samples_at_50hz": 100,
+      "both_soles_above_1N_fraction": 1.0,
+      "CAD_contact_pose_count": 1,
+      "CAD_contacts_on_measured_50Hz_poses": [
+        {
+          "pair": [
+            "left_hip_roll/F01_fixed_saddle",
+            "trunk"
+          ],
+          "samples": 1,
+          "first_time_s": 0.002,
+          "max_relative_surface_travel_from_stand_mm": 2.159012348393182e-05
+        }
+      ]
+    },
+    "head_yaw": {
+      "command_peaks_deg": {
+        "head_yaw": 5
+      },
+      "measured_peak_in_commanded_direction_deg": {
+        "head_yaw": 4.982948488358574
+      },
+      "max_15_axis_tracking_error_deg": 0.20095550609520574,
+      "max_disturbance_tilt_deg": 0.2385245013230566,
+      "max_torso_xy_drift_m": 0.00040343745792551324,
+      "peak_actuator_Nm": 0.5716913981446965,
+      "samples_at_50hz": 100,
+      "both_soles_above_1N_fraction": 1.0,
+      "CAD_contact_pose_count": 0,
+      "CAD_contacts_on_measured_50Hz_poses": []
+    },
+    "nod": {
+      "command_peaks_deg": {
+        "head_pitch": 8,
+        "neck_pitch": -2
+      },
+      "measured_peak_in_commanded_direction_deg": {
+        "head_pitch": 9.491451060438095,
+        "neck_pitch": -4.6784540064430145
+      },
+      "max_15_axis_tracking_error_deg": 2.8353721835071726,
+      "max_disturbance_tilt_deg": 3.8051390340677114,
+      "max_torso_xy_drift_m": 0.006292956151302057,
+      "peak_actuator_Nm": 0.8346551888907978,
+      "samples_at_50hz": 100,
+      "both_soles_above_1N_fraction": 1.0,
+      "CAD_contact_pose_count": 0,
+      "CAD_contacts_on_measured_50Hz_poses": []
+    },
+    "head_roll": {
+      "command_peaks_deg": {
+        "head_roll": 4
+      },
+      "measured_peak_in_commanded_direction_deg": {
+        "head_roll": 3.979178069076243
+      },
+      "max_15_axis_tracking_error_deg": 0.7628327520002227,
+      "max_disturbance_tilt_deg": 1.3722071288899755,
+      "max_torso_xy_drift_m": 0.002318999695237174,
+      "peak_actuator_Nm": 0.6201382024733268,
+      "samples_at_50hz": 100,
+      "both_soles_above_1N_fraction": 1.0,
+      "CAD_contact_pose_count": 0,
+      "CAD_contacts_on_measured_50Hz_poses": []
+    },
+    "squat": {
+      "command_peaks_deg": {
+        "left_hip_pitch": 7,
+        "right_hip_pitch": -7,
+        "left_knee": 14,
+        "right_knee": -14,
+        "left_ankle": 7,
+        "right_ankle": -7
+      },
+      "measured_peak_in_commanded_direction_deg": {
+        "left_hip_pitch": 6.983536164334546,
+        "right_hip_pitch": -6.986227974568148,
+        "left_knee": 14.341682208987294,
+        "right_knee": -14.332585307354627,
+        "left_ankle": 7.261922514745821,
+        "right_ankle": -7.250370811730416
+      },
+      "max_15_axis_tracking_error_deg": 0.642171137281558,
+      "max_disturbance_tilt_deg": 0.1785935009231583,
+      "max_torso_xy_drift_m": 0.002945888050463087,
+      "peak_actuator_Nm": 0.6572171592131975,
+      "samples_at_50hz": 100,
+      "both_soles_above_1N_fraction": 1.0,
+      "CAD_contact_pose_count": 0,
+      "CAD_contacts_on_measured_50Hz_poses": []
+    }
+  },
+  "stand": {
+    "seconds": 8.0,
+    "free_base": true,
+    "actuation_disabled": false,
+    "weight_N": 35.1483719791359,
+    "peak_abs_torque_Nm": 0.571820000004,
+    "peak_abs_generalized_speed": 0.010832910773193798,
+    "first_fall_s": null,
+    "last_2s_bilateral_fraction": 1.0,
+    "last_2s_mean_ground_N": {
+      "left": 18.096090664692685,
+      "right": 17.052281307858717,
+      "other": 0.0
+    },
+    "samples_columns": [
+      "s",
+      "torso_z_m",
+      "tilt_from_stand_deg",
+      "torso_xy_drift_m",
+      "left_N",
+      "right_N",
+      "other_N"
+    ],
+    "samples": [
+      [
+        0.002,
+        0.18769,
+        0.0,
+        0.0,
+        17.7314,
+        16.6954,
+        0.0
+      ],
+      [
+        1.002,
+        0.18766,
+        0.005,
+        2e-05,
+        18.0957,
+        17.0527,
+        0.0
+      ],
+      [
+        2.002,
+        0.18766,
+        0.005,
+        2e-05,
+        18.0959,
+        17.0525,
+        0.0
+      ],
+      [
+        3.002,
+        0.18766,
+        0.004,
+        1e-05,
+        18.096,
+        17.0524,
+        0.0
+      ],
+      [
+        4.002,
+        0.18766,
+        0.004,
+        1e-05,
+        18.0961,
+        17.0523,
+        0.0
+      ],
+      [
+        5.002,
+        0.18766,
+        0.004,
+        1e-05,
+        18.0961,
+        17.0523,
+        0.0
+      ],
+      [
+        6.002,
+        0.18766,
+        0.004,
+        1e-05,
+        18.0961,
+        17.0523,
+        0.0
+      ],
+      [
+        7.002,
+        0.18766,
+        0.004,
+        1e-05,
+        18.0961,
+        17.0523,
+        0.0
+      ],
+      [
+        8.0,
+        0.18766,
+        0.004,
+        1e-05,
+        18.0961,
+        17.0523,
+        0.0
+      ]
+    ]
+  },
+  "actuation_disabled": {
+    "seconds": 8.0,
+    "free_base": true,
+    "actuation_disabled": true,
+    "weight_N": 35.1483719791359,
+    "peak_abs_torque_Nm": 0.0,
+    "peak_abs_generalized_speed": 16.2801830238274,
+    "first_fall_s": 0.2420000000000002,
+    "last_2s_bilateral_fraction": 1.0,
+    "last_2s_mean_ground_N": {
+      "left": 4.218090134536693,
+      "right": 4.0137808629569856,
+      "other": 26.893773045012466
+    },
+    "samples_columns": [
+      "s",
+      "torso_z_m",
+      "tilt_from_stand_deg",
+      "torso_xy_drift_m",
+      "left_N",
+      "right_N",
+      "other_N"
+    ],
+    "samples": [
+      [
+        0.002,
+        0.18766,
+        0.002,
+        0.0,
+        6.1484,
+        6.1487,
+        0.0
+      ],
+      [
+        1.002,
+        0.07557,
+        71.61,
+        0.16711,
+        3.9976,
+        3.9134,
+        27.1665
+      ],
+      [
+        2.002,
+        0.07564,
+        70.907,
+        0.16631,
+        4.1552,
+        4.0129,
+        26.9837
+      ],
+      [
+        3.002,
+        0.07577,
+        68.495,
+        0.1633,
+        4.3178,
+        4.1937,
+        26.6709
+      ],
+      [
+        4.002,
+        0.07564,
+        64.081,
+        0.15769,
+        4.4929,
+        4.3028,
+        26.1164
+      ],
+      [
+        5.002,
+        0.07525,
+        60.934,
+        0.1537,
+        4.1067,
+        3.9604,
+        27.0835
+      ],
+      [
+        6.002,
+        0.07522,
+        60.755,
+        0.15349,
+        4.1706,
+        3.9778,
+        26.9396
+      ],
+      [
+        7.002,
+        0.07517,
+        60.423,
+        0.1531,
+        4.1938,
+        4.0134,
+        26.9293
+      ],
+      [
+        8.0,
+        0.07502,
+        59.572,
+        0.15206,
+        4.2699,
+        4.0756,
+        26.7828
+      ]
+    ]
+  },
+  "criteria": {
+    "zero_anchors_axes_body_centres": true,
+    "root_world_origin": true,
+    "one_free_and_15_hinges": true,
+    "individual_link_masses": true,
+    "positive_physical_principal_inertias": true,
+    "actuators_mapped_one_to_one": true,
+    "actuators_rated_A2": true,
+    "joint_limits_within_cad_sweeps": true,
+    "161_visuals_link_membership_and_bounds": true,
+    "zero_total_mass_and_com": true,
+    "mixed_pose_fk": true,
+    "14deg_stand_key": true,
+    "planted_fk_and_com": true,
+    "sole_sites_on_ground": true,
+    "replay_labels_match_fabrication_release": true,
+    "two_flat_CAD_sole_contact_footprints": true,
+    "IMU_orientation_velocity_and_stationary_specific_force": true,
+    "all_15_actuators_both_signed_responses": true,
+    "five_free_base_action_trials": true,
+    "8s_double_support": true,
+    "standing_static_normal_force": true,
+    "active_finite_and_torque_limited": true,
+    "passive_finite_and_torque_limited": true
+  },
+  "all_required_checks_passed": true
+}

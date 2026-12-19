@@ -1,0 +1,213 @@
+{
+  "component_count": 161,
+  "step_solids_after_import": 161,
+  "step_dimensions_mm": [
+    259.110153198243,
+    271.2,
+    475.77345943962956
+  ],
+  "step_sha256": "d4dd59eabd3706e3594f76f7cbf1953b45e0e27ae9bc01e3469a146fe9de3e7a",
+  "production_print_types": 30,
+  "printed_parts_installed": 86,
+  "checked_production_and_fit_stls": 33,
+  "verified_print_hashes": [
+    {
+      "group": "joint",
+      "name": "F01_fixed_saddle",
+      "sha256": "6c4ba20e2f07e7a30db9aa3e86c95cbc91e1d892c6f0fd7ed2463ddf121b7140",
+      "layers": 181
+    },
+    {
+      "group": "joint",
+      "name": "F02_moving_fork",
+      "sha256": "161147e8b51ce3cd0b006a8c6f86df1e03bf0b8fd2d07776cad2530235876f6c",
+      "layers": 159
+    },
+    {
+      "group": "joint",
+      "name": "F03_drive_cheek",
+      "sha256": "b2259eba95ae9af5e703a09b894bfe52658e49adb653e08171607191d16a98b0",
+      "layers": 21
+    },
+    {
+      "group": "joint",
+      "name": "F04_bearing_cover",
+      "sha256": "2f13a30cdcdc52a74fb0b6224af3af8c9d21d5ef0fbff22cbd480353b09dadab",
+      "layers": 8
+    },
+    {
+      "group": "joint",
+      "name": "FIT_coupon",
+      "sha256": "f5b9b19ffa0c03946b06c19c2d0d4bfbcbd193ba323c178fedf1aaf49ef171d7",
+      "layers": 35
+    },
+    {
+      "group": "frame",
+      "name": "head_carrier",
+      "sha256": "5a2d3f3c0cf02a0d0f107d419d0cbe12491250ab9ab7a282833d4fb0e1838d16",
+      "layers": 117
+    },
+    {
+      "group": "frame",
+      "name": "head_pitch_yaw",
+      "sha256": "f3506ddd1846d4a318bc572c1d68e78648f912905d2df8a82c65ba92cc1424e0",
+      "layers": 322
+    },
+    {
+      "group": "frame",
+      "name": "head_yaw_roll",
+      "sha256": "fdea8a688b7f459522cd673c27b203da9325e2e03eaf8dfdeb72c81f66fb3cbc",
+      "layers": 218
+    },
+    {
+      "group": "frame",
+      "name": "left_roll_pitch",
+      "sha256": "e51e4bd2b7ab6459a3c27feddd46843574b01349a8c898c27e4b6a8bac587548",
+      "layers": 189
+    },
+    {
+      "group": "frame",
+      "name": "left_shin",
+      "sha256": "116c6b9d683b7c2b9e3a28f11f28946430426eab1a0c153eac652342fa5f692f",
+      "layers": 256
+    },
+    {
+      "group": "frame",
+      "name": "left_yaw_roll",
+      "sha256": "70e79ecbc5372b39ef5acf74a9b548ac74e3b83959d7cdf9e59bce3f2940451c",
+      "layers": 270
+    },
+    {
+      "group": "frame",
+      "name": "neck_front",
+      "sha256": "992988cf11c6f3ae12194fb37983227f5d8621a107fe51412d29cd791d02a5ab",
+      "layers": 26
+    },
+    {
+      "group": "frame",
+      "name": "neck_rear",
+      "sha256": "19fcef5ed56e5910aa32f58c608386c730de484ce5c9fe904e4504545d9cc1b3",
+      "layers": 26
+    },
+    {
+      "group": "frame",
+      "name": "right_roll_pitch",
+      "sha256": "7213452dbe2a58ff99c4b59386f3b415df5526d437dec7bd280503f1606c1600",
+      "layers": 194
+    },
+    {
+      "group": "frame",
+      "name": "right_shin",
+      "sha256": "b620b0d2a1867758174b03d0368344c99a01bdfe5c02f25bc5f55af58ff6085e",
+      "layers": 256
+    },
+    {
+      "group": "frame",
+      "name": "right_yaw_roll",
+      "sha256": "02d1c9bccc841b3f375e6108958d5b990c95341f518fa0fbd52c3e5d37e72c2f",
+      "layers": 260
+    },
+    {
+      "group": "frame",
+      "name": "trunk",
+      "sha256": "61f637767dc665b73d6de4bd4dd5e06480fc2d49c9730d8de5600ae71a31c3ab",
+      "layers": 379
+    },
+    {
+      "group": "thigh",
+      "name": "left_thigh",
+      "sha256": "ed2c9746c079d5bf0f14af3094618f75ee93551a6e754674bee9cbdd1c89fed7",
+      "layers": 233
+    },
+    {
+      "group": "thigh",
+      "name": "right_thigh",
+      "sha256": "95c3a99a29b69661f45133a3053bcdec40eb9320913d0ee57b1c2372655b5abe",
+      "layers": 233
+    },
+    {
+      "group": "skin",
+      "name": "body_L",
+      "sha256": "c7964c52a4ec759a9dc2f5cd78c9aba7d03949147fec99e1427628ab4caf3cd1",
+      "layers": 285
+    },
+    {
+      "group": "skin",
+      "name": "body_R",
+      "sha256": "a8bbc70659adf9c92e8dc9764bd3fe002354fddece0cc6869a9f52bf1cc68e1e",
+      "layers": 285
+    },
+    {
+      "group": "skin",
+      "name": "camera_blank",
+      "sha256": "97bacfeb020c70266a2d2ab243225f429ef69cbc12152e4f419b219a703b8db2",
+      "layers": 50
+    },
+    {
+      "group": "skin",
+      "name": "eye_ring",
+      "sha256": "2b1b5a5a18d0d11b5d90137f0806b51da6caaf1a686425a04c0d0bb32caa2d61",
+      "layers": 79
+    },
+    {
+      "group": "skin",
+      "name": "face",
+      "sha256": "a8cd5c4101ae2fd5862ea88b22fdba8e82366b6a6bea90b0786b021cbfe3b844",
+      "layers": 64
+    },
+    {
+      "group": "skin",
+      "name": "head_L",
+      "sha256": "4b760e6f73e99550e454571682bd155d05cd6bca04fe0ea2eddd6eb5b2d08b2f",
+      "layers": 412
+    },
+    {
+      "group": "skin",
+      "name": "head_R",
+      "sha256": "1ad18d33a1829eabbf7c3e40b9e677811906c70d3ff4710ceff945b67ecc9295",
+      "layers": 412
+    },
+    {
+      "group": "skin",
+      "name": "lamp_blank",
+      "sha256": "7b02287864ff25a30e296553a9dca0846e9d2a2487a1def3122c328b68ad4880",
+      "layers": 56
+    },
+    {
+      "group": "skin",
+      "name": "left_foot",
+      "sha256": "ff34d734a71cfe51f9821c5017c9f9fa416c70dbc6018f90a64643450eedf6d0",
+      "layers": 237
+    },
+    {
+      "group": "skin",
+      "name": "lower_bill",
+      "sha256": "f10ce306744e0ebcc1ca4818a0da2caf8448f5585a11fb78492e7b1d6a688462",
+      "layers": 266
+    },
+    {
+      "group": "skin",
+      "name": "right_foot",
+      "sha256": "be5f470cf12fd368e1a28cf7931bed34d5809a879f9714a67ba14fc7662da534",
+      "layers": 237
+    },
+    {
+      "group": "tray",
+      "name": "rear_tray",
+      "sha256": "2a51efa6c3aa1abfdc9491ea024a9e370dc45a39a42d40cc4ba7da3bf4d4670d",
+      "layers": 231
+    },
+    {
+      "group": "fit",
+      "name": "G1_ear_spacing",
+      "sha256": "5b2aa529ae9181b35670af11e612d660af6c38a8fae554d1fb8feef9c34cedd0",
+      "layers": 12
+    },
+    {
+      "group": "fit",
+      "name": "G2_horn_PCD",
+      "sha256": "fc399c4ba01bfc1c10dac0d2983eb203ac4c5ced6e045bac323368545d14e286",
+      "layers": 10
+    }
+  ]
+}

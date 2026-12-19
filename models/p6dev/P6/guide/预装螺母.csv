@@ -1,0 +1,16 @@
+﻿模组,F01 盘侧正视图右 fixed+,F01 盘侧正视图左 fixed-,F02 顶部 moving,端口预置普通M3,安装耳及从动轴普通M3,普通 M3 小计
+head_pitch,8 neck_rear,10 neck_front,1 head_pitch_yaw,12,5,17
+head_yaw,3 head_yaw_roll,留空,2 head_pitch_yaw,8,5,13
+head_roll,5 head_carrier,35 head_R,4 head_yaw_roll,12,5,17
+mouth,6 head_carrier,36 head_L,7 lower_bill,12,5,17
+neck_pitch,11 neck_front,9 neck_rear,34 trunk,12,5,17
+left_knee,留空,14 left_thigh,12 left_shin,8,5,13
+left_ankle,13 left_shin,留空,20 left_foot,8,5,13
+left_hip_pitch,15 left_thigh,留空,19 left_roll_pitch,8,5,13
+left_hip_roll,17 left_yaw_roll,留空,16 left_roll_pitch,8,5,13
+left_hip_yaw,32 body_L,30 trunk,18 left_yaw_roll,12,5,17
+right_knee,23 right_thigh,留空,21 right_shin,8,5,13
+right_ankle,留空,22 right_shin,29 right_foot,8,5,13
+right_hip_pitch,留空,24 right_thigh,28 right_roll_pitch,8,5,13
+right_hip_roll,留空,26 right_yaw_roll,25 right_roll_pitch,8,5,13
+right_hip_yaw,31 trunk,33 body_R,27 right_yaw_roll,12,5,17

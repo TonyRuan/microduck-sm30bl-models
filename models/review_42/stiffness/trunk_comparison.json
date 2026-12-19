@@ -1,0 +1,238 @@
+{
+  "method": "1.4 mm midpoint voxel tetrahedra, fixed left and right hip yaw faces; moving neck pitch interface. Original 97 quasi-static loads and matched distributed force tests. Isotropic solid, E 1500 MPa, nu 0.34.",
+  "pitch_mm": 1.4,
+  "n_service": 97,
+  "trials": {
+    "ports_open": {
+      "mesh_sha256": "759ff4391f63d7c6f7276dcec0d0c28c6ebb78fbde569239805d7939cb60f09c",
+      "volume_mm3": 102917.1,
+      "detached_voxels": 2,
+      "clamp_and_load_nodes": [
+        406,
+        208
+      ],
+      "distributed_vertical_20N_mm": 0.6186,
+      "distributed_lateral_10N_mm": 0.8649,
+      "rigid_center_xyz_10_10_20N_mm": [
+        0.07628506882353298,
+        0.8646920775320106,
+        0.6173670076184817
+      ],
+      "rigid_center_rotations_each_500Nmm_deg": [
+        0.393200435904235,
+        0.2051420811102602,
+        0.5427586998980422
+      ],
+      "service": {
+        "peak_xyz_shift_mm": {
+          "value": 0.20798265170558347,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            -0.04675403193036464,
+            0.04389848651062829,
+            -0.19784783746813275,
+            -0.000861905586153944,
+            0.0015913365023970728,
+            0.0003343390515928818
+          ],
+          "force_N_moment_Nmm": [
+            -2.8274,
+            0.0,
+            -11.34,
+            -98.2239,
+            -379.3641,
+            24.49
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 0.10544627382254866,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            -0.04675403193036464,
+            0.04389848651062829,
+            -0.19784783746813275,
+            -0.000861905586153944,
+            0.0015913365023970728,
+            0.0003343390515928818
+          ],
+          "force_N_moment_Nmm": [
+            -2.8274,
+            0.0,
+            -11.34,
+            -98.2239,
+            -379.3641,
+            24.49
+          ]
+        }
+      }
+    },
+    "before_ports": {
+      "mesh_sha256": "5fc6ea2e7dc5c32d4cdfe1b0f3b425165cc88eb4a4de3be08ff76d2061c2ccfa",
+      "volume_mm3": 106233.8,
+      "detached_voxels": 2,
+      "clamp_and_load_nodes": [
+        406,
+        208
+      ],
+      "distributed_vertical_20N_mm": 0.6073,
+      "distributed_lateral_10N_mm": 0.8612,
+      "rigid_center_xyz_10_10_20N_mm": [
+        0.07388256637568671,
+        0.8610226200042514,
+        0.6061292565306252
+      ],
+      "rigid_center_rotations_each_500Nmm_deg": [
+        0.3870164663819334,
+        0.19827983525436535,
+        0.5336249121200658
+      ],
+      "service": {
+        "peak_xyz_shift_mm": {
+          "value": 0.20464964611750297,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            -0.04490967238295416,
+            0.042427688497499415,
+            -0.19510123072711275,
+            -0.0008476780119746671,
+            0.0015920646182021705,
+            0.0003150061123753694
+          ],
+          "force_N_moment_Nmm": [
+            -2.8274,
+            0.0,
+            -11.34,
+            -98.2239,
+            -379.3641,
+            24.49
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 0.1049069390072931,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            -0.04490967238295416,
+            0.042427688497499415,
+            -0.19510123072711275,
+            -0.0008476780119746671,
+            0.0015920646182021705,
+            0.0003150061123753694
+          ],
+          "force_N_moment_Nmm": [
+            -2.8274,
+            0.0,
+            -11.34,
+            -98.2239,
+            -379.3641,
+            24.49
+          ]
+        }
+      }
+    },
+    "original": {
+      "mesh_sha256": "f85b693f9e8c431d8158d1c46eb702b1fb64ae652d40dc64d0c9bb840fc67663",
+      "volume_mm3": 107258.8,
+      "detached_voxels": 2,
+      "clamp_and_load_nodes": [
+        406,
+        208
+      ],
+      "distributed_vertical_20N_mm": 0.6028,
+      "distributed_lateral_10N_mm": 0.8094,
+      "rigid_center_xyz_10_10_20N_mm": [
+        0.07170337277634771,
+        0.8092189855369604,
+        0.6017190676036446
+      ],
+      "rigid_center_rotations_each_500Nmm_deg": [
+        0.3654322445470902,
+        0.19511444110618154,
+        0.49156040287761
+      ],
+      "service": {
+        "peak_xyz_shift_mm": {
+          "value": 0.20336096131281012,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            -0.04441952281061129,
+            0.03831960150609537,
+            -0.19471567661532002,
+            -0.0007972815902014718,
+            0.0016007022783909263,
+            0.00027705238931883234
+          ],
+          "force_N_moment_Nmm": [
+            -2.8274,
+            0.0,
+            -11.34,
+            -98.2239,
+            -379.3641,
+            24.49
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 0.10368262600239889,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            -0.04441952281061129,
+            0.03831960150609537,
+            -0.19471567661532002,
+            -0.0007972815902014718,
+            0.0016007022783909263,
+            0.00027705238931883234
+          ],
+          "force_N_moment_Nmm": [
+            -2.8274,
+            0.0,
+            -11.34,
+            -98.2239,
+            -379.3641,
+            24.49
+          ]
+        }
+      }
+    }
+  }
+}

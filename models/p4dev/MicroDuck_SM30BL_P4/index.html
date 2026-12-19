@@ -1,0 +1,113 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck P4 · SM30BL</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="index.html">MICRODUCK　/　P4</a><span>SM30BL　·　FDM</span></header><main><h1>MicroDuck P4 · SM30BL</h1>
+<p><strong>建议先打印量规、左踝和后托试装件。整机保留 15 轴和颈部支撑功能。无护杠主机适合作为平地强化学习原型。自主摔倒、爬起和跑跳尚未达到整机实打印放行条件。</strong></p>
+<p><a href="guide/index.html">首件和装配图</a> · <a href="battery/index.html">电池托</a> · <a href="structure/index.html">结构减重</a> · <a href="rails/index.html">护杠</a> · <a href="simulation/index.html">训练入口</a> · <a href="geom/index.html">几何复核</a></p>
+<video preload="metadata" poster="media/walk.png" controls playsinline src="media/walk.mp4"></video>
+<div class="numbers"><div>主机估算重量<b>3.394 kg</b></div><div>60 秒前进<b>4.495 m</b></div><div>峰值力矩余量<b>2.0%</b></div></div><h2>直接看运动</h2>
+<ul>
+<li><a href="media/chain.mp4">前倒、起身、接着走 17 秒</a>　带护杠，中途没有重置。前 9 秒为起身和保持，第 10.6 秒开始走，最后 6.4 秒间前移 0.386 m，27 次换脚。后倒也完成相同过渡，前移 0.388 m。</li>
+<li><a href="media/recover.mp4">前倒、后倒、仰卧、俯卧及侧倒失败</a>　各自从静止初态独立释放。仰卧和俯卧均有颈部越限。</li>
+<li><a href="media/walk.mp4">主机步行与足部慢放</a>　60 秒记录的节选。地面刻度间距 10 cm。<a href="results/walk.json">完整行走数据</a></li>
+<li><a href="media/balance.glb">主机 GLB</a> · <a href="media/trainer.glb">训练护杠版 GLB</a>　仅供装配查看，单位为米。打印请用毫米制的分盘或单件。</li>
+</ul>
+<h2>电池如何装</h2>
+<p>P3 把电池和电控合成 250 g 的配重。P4 按 <strong>235 g 电池、100 g 电控、10 g 绑带与绝缘垫</strong> 独立建模，另有 51.96 g 后托，旧配重已移除。腰梁和两侧各两块髋桥合计轻 15.84 g，但托架和载荷增加，整机从约 3296.56 g 增至 <strong>3393.51 g</strong>，净增 96.94 g。电池质量改为 200 或 300 g 时整机分别约 3358.51 和 3458.51 g，保持同形状估算。</p>
+<p>电池置于后托内侧，电控置于后侧。电池 79 mm 长边竖放，按机体前后、左右、上下计尺寸为 40 × 43 × 79 mm，中心在 CAD 坐标 (−65.5, 0, 170) mm。电控按 18 × 42 × 75 mm，中心在 (−97.5, 0, 170) mm。把两者对调，按同样 32 mm 中心距计算，绕横向轴的额外重力矩约为 (0.235 − 0.100) × 9.80665 × 0.032 = 0.042 N·m。这个数衡量静态配重变化，不能直接平摊为单个踝轴的收益。</p>
+<p><img src="battery/installation.png" alt="电池和电控位置" /></p>
+<p>尺寸参考 <a href="https://www.gaoneng.shop/products/gaoneng-gnb-3s-11.1v-4500mah-10c-xt60-li-ion-battery-made-with-molicel-21700-p45b">GNB 型号 GNB45003S10M 规格栏</a>，3S、4500 mAh、11.1 V、235±5 g。网页标题和规格区的串数有出入，按型号和实物复核。容量 3000–6000 mAh 不能推定外形或出线相同。电控空间只为预留，未提供通用电路板孔距。先使用两件空样块，检查真实插头转弯、绝缘、防松和抽出路径。按 0.7 mm 绑带核算，腰梁处仅剩 0.21 mm，宜采用约 0.5 mm 薄带。</p>
+<p><strong>供电尚未放行。</strong> <a href="https://www.molicel.com/wp-content/uploads/INR21700P45B_1.4_Product-Data-Sheet-of-INR-21700-P45B-80109.pdf">P45B 规格</a>单节充电上限为 4.2 V，3S 最高 12.6 V。<a href="https://ftservo.github.io/ftservo-wiki/products/models/sm-30bl-c001/main/">飞特型号页</a>的概览与详细工作电压分别列至 12.6 V 和 12 V。当前按 12 V 做机械仿真，未验证直连。15 颗舵机按每颗额定 1.3 A 简单相加为 19.5 A，堵转 3.8 A 的总和为 57 A，二者均非实测动态负载。10C × 4.5 Ah 为 45 A 的标称值，不能据此认定供电足够。实物需确认舵机版本、供电板及保护、电压上限、负载压降、连接器和线束的承载能力。本包未提供带电跌落或上电动作程序。</p>
+<h2>负担和余量</h2>
+<p><a href="results/comparison.json">原参数与新参数的对照记录</a>使用相同仿真步长、控制频率和转速衰减。下表统一从站立关键帧起步，包含 1.6 秒准备，持续 20 秒。P3 使用原模型，包含较轻的配重及原接触代理。后两行在同一 P4 主机上运行。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>模型与动作</th>
+<th style="text-align:right">质心前移</th>
+<th style="text-align:right">最吃力轴 P99 请求</th>
+<th style="text-align:right">绝对峰值请求</th>
+<th style="text-align:right">任一轴限幅</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P3 原参数</td>
+<td style="text-align:right">1.473 m</td>
+<td style="text-align:right">0.806 N·m</td>
+<td style="text-align:right">1.181 N·m</td>
+<td style="text-align:right">0.15%</td>
+</tr>
+<tr>
+<td>P4 沿用 P3 站姿和步态</td>
+<td style="text-align:right">1.027 m</td>
+<td style="text-align:right">1.167 N·m</td>
+<td style="text-align:right">1.569 N·m</td>
+<td style="text-align:right">6.24%</td>
+</tr>
+<tr>
+<td>P4 新站姿和步态</td>
+<td style="text-align:right">1.347 m</td>
+<td style="text-align:right">0.771 N·m</td>
+<td style="text-align:right">0.961 N·m</td>
+<td style="text-align:right">0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>新方案将躯干俯仰从 −12.7° 调为 −8.33°，髋膝相应调整，周期 0.36 秒。相比原 P3，20 秒前移距离减少约 8.6%，峰值请求下降约 18.7%。控制与站姿有明显作用，不能把改善都归给拓扑减重。躯干和髋桥按切片质量、紧固区保护和相对刚度筛选，最差单方向刚度保留约 94.2%，组合方向约 92.0%。有限元仅作相对排序，实物层间强度未知。</p>
+<p><strong>长测</strong>　主机 235 g 电池，从站姿过渡后连续运行至 60 秒，前移 4.495 m，横偏 14.3 mm，末端偏航 0.056°，317 个合格摆动事件、316 次换脚，未限幅。右踝 P99 为 0.776 N·m，将 0.981 N·m 作额定参考，P99 余量约 20.9%，瞬时峰值只剩 <strong>2.0%</strong>。若直接在新步态初姿启动，60 秒内出现 2 ms 限幅。P4 没有验证高冲击跑跳，不沿用 P3 的跳跃结果。</p>
+<p><strong>扰动</strong>　<a href="results/walk_tests.json">每版 15 组筛查</a>分别包括 1 组长测、5 组不同电池及 9 组输出和延迟变化。主机 15/15 通过步行条件。300 g 时有 7 ms 限幅，输出系数降至 75% 并随机延迟 0–6 ms 时，限幅占比达 5.18%–5.58%。带护杠版仅 3/15 通过，235 g 标称可走 20 秒，60 秒横偏约 23.5 cm，超过 14 cm 阈值。护杠用于专门研究恢复，不建议常装行走。有限测试组不表示实机成功率。</p>
+<h2>倒地恢复为什么还要单独验证</h2>
+<video preload="metadata" poster="media/ff.png" controls playsinline src="media/chain.mp4"></video>
+<p>护杠把前后包络从约 244 mm 增至 444 mm，宽度含紧固件约 302 mm，净增 306.84 g，总重约 3700.35 g。相同恢复控制器去掉护杠，4 个前后初态均未能站稳。加装后，从站姿关节角整体旋转至表中姿态，最低点距地 2 mm，静止释放。试验不含行走跌倒瞬间的动量。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>条件</th>
+<th style="text-align:right">回到保持</th>
+<th style="text-align:right">额定及转速限幅累计</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前倒 +28°</td>
+<td style="text-align:right">6.32 s</td>
+<td style="text-align:right">228 ms</td>
+<td>末秒站稳，可接续步行</td>
+</tr>
+<tr>
+<td>后倒 −41°</td>
+<td style="text-align:right">5.76 s</td>
+<td style="text-align:right">130 ms</td>
+<td>末秒站稳，可接续步行</td>
+</tr>
+<tr>
+<td>仰卧 −90°</td>
+<td style="text-align:right">4.22 s</td>
+<td style="text-align:right">775 ms</td>
+<td>站稳，颈超 0.169°</td>
+</tr>
+<tr>
+<td>俯卧 +90°</td>
+<td style="text-align:right">6.56 s</td>
+<td style="text-align:right">1105 ms</td>
+<td>站稳，颈超 0.135°，头部有触地冲击</td>
+</tr>
+<tr>
+<td>侧倾 ±43° 或 ±47°</td>
+<td style="text-align:right">未成功</td>
+<td style="text-align:right">详见记录</td>
+<td>未恢复</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="recovery/index.html">恢复控制与 74 组验证</a>中，69 组末秒站稳，29 组还满足输出、速度与全关节角度容差 0.01°。16 组延迟测试都站稳，均存在不同程度的角度越限。仰卧动作修正前有 201 帧头壳与躯壳相交，现已替换。最终 4 组前后、2 组侧倒、2 组步行和 2 组衔接轨迹按 1 ms 检查，记录共 168,000 帧，含衔接动作中的重复前缀，跨连杆三角面相交帧为 0。结果不涵盖 74 组中的所有扰动轨迹。角度和接地超限仍独立保留在 <a href="checks/">检查报告</a>。</p>
+<p><a href="results/ablation.json">重力补偿对照</a>中，颈俯仰带动约 1.007 kg 的运动组合。平躺、保持初始关节角且头部无支撑时，重力矩约 1.173 N·m，超过额定参考约 19.6%。<a href="experiment/index.html">理想扭簧实验</a>将通过全部检查的组数提高至 52/74，未减少站立失败，且仰卧冲击增加。该实验没有扭簧实物及安装座，打印版未加助力。</p>
+<h2>打印顺序与交付范围</h2>
+<ol>
+<li><a href="plates/00_fit.3mf">三件量规</a>先核对实物舵机、舵盘、轴承和螺母。然后按<a href="guide/module.html">单轴图解</a>打印 <a href="plates/01_ankle.3mf">01 盘</a> 加 <a href="print/left_foot.stl">左脚掌</a>。单侧舵盘的另一面有轴承、隔套和压盖支撑。</li>
+<li>确认尺寸后，按<a href="battery/index.html">电池托页</a>打印空样块、<a href="plates/04_core.3mf">04 盘</a>及双髋试件，断电检查线束、装入与抽出。装配路径 37 段、44,830 个非贴合姿态已查可视刚性件，实际公差、工具、紧固和线束需验证。</li>
+<li><a href="guide/index.html">整机装配手册</a>含五金清单、预装与实称表。主机共 83 件，PETG 净重约 1116.56 g，计入量规、支撑与外沿约 1625 g，另计两个空样块。可用 220 × 220 mm 热床，按层打印，0.4 mm 喷嘴、0.20 mm 层高。看<a href="%E5%88%86%E7%9B%98%E5%9B%BE.png">分盘图</a>及<a href="%E5%88%86%E7%9B%98%E6%B8%85%E5%8D%95.csv">切片参数</a>，05 盘三次，其余各一次，首件复用。3MF 保存摆放位置，需在切片器中核对参数及禁印区。STL 与 3MF 是两种取件方式，避免重复打印。</li>
+<li><a href="rails/index.html">可拆护杠</a>另计，首选只试左横撑。长弧件建议连续可用面积至少 230 × 230 mm。未验证冲击、疲劳和电池防护，不能做真机摔落实验。</li>
+<li><a href="simulation/index.html">Gymnasium 和 PPO</a>含两套仿真、控制器、零动作回放、随机化训练和权重。默认演示沿用参考控制器。短训权重须继续验证。实测后先回填重量、零位、摩擦、延迟、输出曲线和电源数据。</li>
+</ol>
+<p>基于 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics MicroDuck</a> 的 SM30BL 改型，保留上游署名。模型按 <a href="licenses/UPSTREAM_MODELS.md">CC BY-NC-SA 4.0</a> 非商业、相同方式共享，代码许可见 <a href="licenses/UPSTREAM_APACHE_2_0.txt">Apache 2.0</a>。本版改动覆盖关节支撑、腰梁、髋桥、后托、可拆护杠、质量惯量、接触、反馈和训练程序。</p>
+</main></html>

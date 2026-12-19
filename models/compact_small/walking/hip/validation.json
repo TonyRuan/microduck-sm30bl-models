@@ -1,0 +1,117 @@
+{
+  "hip_yaw_sweep": {
+    "left": {
+      "joint": "left_hip_yaw",
+      "range_deg": [
+        -22,
+        20
+      ],
+      "sample_interval_deg": 0.1,
+      "max_hinge_radius_mm": 30.861126722500718,
+      "interpolation_motion_bound_mm": 0.026931412754582024,
+      "continuous_nominal_clearance_lower_bound_mm": 1.2157400420094011,
+      "before": {
+        "samples": 425,
+        "contacts": [
+          {
+            "yaw_deg": -21.9,
+            "surface_mm": [
+              -8.022281930880625,
+              7.321391398046196,
+              149.69851717084308
+            ]
+          },
+          {
+            "yaw_deg": -21.8,
+            "surface_mm": [
+              -8.064461923091423,
+              7.343910200149709,
+              149.69851717084308
+            ]
+          },
+          {
+            "yaw_deg": 1e-05,
+            "surface_mm": [
+              -16.111050539271616,
+              11.45205381644228,
+              140.59996398893728
+            ]
+          }
+        ],
+        "min_distance_mm": 0.0,
+        "max_distance_mm": 0.35241560478366907
+      },
+      "after": {
+        "samples": 425,
+        "contacts": [],
+        "min_distance_mm": 1.2426714547639832,
+        "max_distance_mm": 1.4235931551180583
+      }
+    },
+    "right": {
+      "joint": "right_hip_yaw",
+      "range_deg": [
+        -20,
+        22
+      ],
+      "sample_interval_deg": 0.1,
+      "max_hinge_radius_mm": 30.861126722500718,
+      "interpolation_motion_bound_mm": 0.026931412754582024,
+      "continuous_nominal_clearance_lower_bound_mm": 1.2117310212559178,
+      "before": {
+        "samples": 425,
+        "contacts": [
+          {
+            "yaw_deg": 21.6,
+            "surface_mm": [
+              -8.148703678301773,
+              -7.389168486452772,
+              149.69851717084308
+            ]
+          },
+          {
+            "yaw_deg": 21.700000000000003,
+            "surface_mm": [
+              -8.10660254835436,
+              -7.366502585892002,
+              149.69851717084308
+            ]
+          },
+          {
+            "yaw_deg": 21.800000000000004,
+            "surface_mm": [
+              -8.064461923091422,
+              -7.343910200149705,
+              149.69851717084308
+            ]
+          },
+          {
+            "yaw_deg": 21.900000000000006,
+            "surface_mm": [
+              -8.022281930880625,
+              -7.321391398046194,
+              149.69851717084308
+            ]
+          }
+        ],
+        "min_distance_mm": 0.0,
+        "max_distance_mm": 0.35108726254754236
+      },
+      "after": {
+        "samples": 425,
+        "contacts": [],
+        "min_distance_mm": 1.2386624340105,
+        "max_distance_mm": 1.4249319596836327
+      }
+    }
+  },
+  "release_400_poses": {
+    "samples": 400,
+    "before_clear": 353,
+    "after_clear": 353,
+    "new_pairs": 0,
+    "lost_unrelated": 0,
+    "removed_pair_pose_counts": {}
+  },
+  "scope": "All dimensions nominal CAD. Continuous bound is for each hip saddle against the fixed trunk only. Other part pairs use discrete complete-body checks."
+}

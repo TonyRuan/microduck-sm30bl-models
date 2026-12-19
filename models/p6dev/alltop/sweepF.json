@@ -1,0 +1,218 @@
+[
+ {
+  "joint": "left_hip_yaw",
+  "pair": [
+   "trunk",
+   "left_hip_roll/rear_plugs"
+  ],
+  "step": 0.1,
+  "mind": 0.0,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": -21.900000000071152
+ },
+ {
+  "joint": "left_hip_pitch",
+  "pair": [
+   "left_hip_pitch/F02_moving_fork",
+   "left_hip_pitch/F01_fixed_saddle"
+  ],
+  "step": 0.1,
+  "mind": 0.0441386583500898,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 85.9999999991335
+ },
+ {
+  "joint": "left_hip_pitch",
+  "pair": [
+   "left_hip_pitch/F02_moving_fork",
+   "left_thigh"
+  ],
+  "step": 0.1,
+  "mind": 0.0099992377662943,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": -54.00000000017545
+ },
+ {
+  "joint": "left_knee",
+  "pair": [
+   "left_knee/F01_fixed_saddle",
+   "left_knee/F02_moving_fork"
+  ],
+  "step": 0.1,
+  "mind": 0.04413865835012132,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": -85.9999999991335
+ },
+ {
+  "joint": "neck_pitch",
+  "pair": [
+   "neck_pitch/F02_moving_fork",
+   "neck_front"
+  ],
+  "step": 0.1,
+  "mind": 0.009996467024578237,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": -55.000000000178694
+ },
+ {
+  "joint": "neck_pitch",
+  "pair": [
+   "body_R",
+   "neck_pitch/F01_fixed_saddle"
+  ],
+  "step": 0.1,
+  "mind": 0.25357394184173093,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 17.00000000005523
+ },
+ {
+  "joint": "head_yaw",
+  "pair": [
+   "head_pitch_yaw",
+   "head_roll/F03_drive_cheek"
+  ],
+  "step": 0.1,
+  "mind": 0.01581877113681555,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": -10.00000000003249
+ },
+ {
+  "joint": "head_yaw",
+  "pair": [
+   "head_pitch_yaw",
+   "head_yaw_roll"
+  ],
+  "step": 0.1,
+  "mind": 0.05786028214953782,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 8.000000000025992
+ },
+ {
+  "joint": "head_roll",
+  "pair": [
+   "head_roll/F02_moving_fork",
+   "head_carrier"
+  ],
+  "step": 0.1,
+  "mind": 0.35420075461138106,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": -8.000000000025992
+ },
+ {
+  "joint": "head_roll",
+  "pair": [
+   "head_yaw_roll",
+   "mouth/REF_SM30BL_case"
+  ],
+  "step": 0.1,
+  "mind": 0.20241386272685152,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 11.000000000035739
+ },
+ {
+  "joint": "head_roll",
+  "pair": [
+   "head_yaw_roll",
+   "head_carrier"
+  ],
+  "step": 0.1,
+  "mind": 0.872058742294135,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": -8.000000000025992
+ },
+ {
+  "joint": "mouth",
+  "pair": [
+   "head_R",
+   "lower_bill"
+  ],
+  "step": 0.1,
+  "mind": 0.4396398629246634,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 13.100000000042561
+ },
+ {
+  "joint": "mouth",
+  "pair": [
+   "head_L",
+   "lower_bill"
+  ],
+  "step": 0.1,
+  "mind": 0.43697475414016623,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 13.100000000042561
+ },
+ {
+  "joint": "right_hip_yaw",
+  "pair": [
+   "trunk",
+   "right_hip_roll/rear_plugs"
+  ],
+  "step": 0.1,
+  "mind": 0.0,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 14.30000000004646
+ },
+ {
+  "joint": "right_hip_roll",
+  "pair": [
+   "right_yaw_roll",
+   "right_hip_roll/F02_moving_fork"
+  ],
+  "step": 0.1,
+  "mind": 0.3282166956130556,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 11.000000000035739
+ },
+ {
+  "joint": "right_hip_pitch",
+  "pair": [
+   "right_hip_pitch/F02_moving_fork",
+   "right_hip_pitch/F01_fixed_saddle"
+  ],
+  "step": 0.1,
+  "mind": 0.0441386583500898,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": -85.9999999991335
+ },
+ {
+  "joint": "right_hip_pitch",
+  "pair": [
+   "right_hip_pitch/F02_moving_fork",
+   "right_thigh"
+  ],
+  "step": 0.1,
+  "mind": 0.0099992377662943,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 54.00000000017545
+ },
+ {
+  "joint": "right_knee",
+  "pair": [
+   "right_knee/F01_fixed_saddle",
+   "right_knee/F02_moving_fork"
+  ],
+  "step": 0.1,
+  "mind": 0.04413865835012132,
+  "colliding_count": 0,
+  "first_last": [],
+  "nearest": 85.9999999991335
+ }
+]

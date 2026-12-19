@@ -1,0 +1,117 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C 版可拆卸训练护杠</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="../index.html">MICRODUCK　/　P4</a><span>SM30BL　·　FDM</span></header><main><h1>C 版可拆卸训练护杠</h1>
+<p>用途是让机身前后倒下时沿弧面滚动，帮助练习恢复姿态。<strong>建议先打左横撑试装，确认接口合适再打大弧板。</strong> 两套护杠使机身前后包络达到约 444 mm，最外侧螺钉头间宽约 302 mm，装机净增约 307 g。卸下后要换回短螺钉。护杠会改变质量、惯量和触地方式，装和拆应分别使用匹配的控制策略。</p>
+<p><img src="01_overview.png" alt="左右护杠及构件方向" /></p>
+<h2>要打印的六个文件</h2>
+<p>只打印 <strong>print/</strong> 下这六个 STL，各一件，单位 mm，倍率 100%。L 和 R 按机器鸭自身方向。所有文件已经摆好打印朝向，不需要手动镜像或让切片器自动转正。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>批次</th>
+<th>文件</th>
+<th>包络尺寸 mm</th>
+<th style="text-align:right">PETG 净重 g</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>rocker_L_yoke.stl</td>
+<td>128 × 100.5 × 23</td>
+<td style="text-align:right">55.25</td>
+</tr>
+<tr>
+<td>2</td>
+<td>rocker_L_front.stl</td>
+<td>217.30 × 218.12 × 9</td>
+<td style="text-align:right">42.88</td>
+</tr>
+<tr>
+<td>3</td>
+<td>rocker_R_yoke.stl</td>
+<td>128 × 100.5 × 23</td>
+<td style="text-align:right">55.23</td>
+</tr>
+<tr>
+<td>4</td>
+<td>rocker_L_back.stl</td>
+<td>217.30 × 217.30 × 9</td>
+<td style="text-align:right">40.92</td>
+</tr>
+<tr>
+<td>5</td>
+<td>rocker_R_front.stl</td>
+<td>217.30 × 218.12 × 9</td>
+<td style="text-align:right">42.88</td>
+</tr>
+<tr>
+<td>6</td>
+<td>rocker_R_back.stl</td>
+<td>217.30 × 217.30 × 9</td>
+<td style="text-align:right">40.91</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>第 1 批确认机壳的三个孔位、铝套和工具进入方向。第 2 批确认定位凸台、螺母空间和弧板翘曲。通过后再打其余件。严禁只装半侧就通电尝试起身。</li>
+<li><strong>长弧板推荐连续可用面积至少 230 × 230 mm</strong>。扣除夹子、擦嘴线、刷头、禁印区后再量。最大件居中后最窄处每边余约 5.94 mm，可加 3 至 4 mm 附着边，仍留约 2 mm 余量。测试切片的名义床面为 220 × 220 mm，前弧板裸件每边仅余 0.94 mm，未加裙边或附着边。若实机余量不足、边缘温度不稳或无法避开擦嘴区，建议换大热床打印该件。不要缩放、随意切断弧面或令边界侵入禁印区。</li>
+<li>使用干燥 PETG。净重基准为 0.4 mm 喷嘴及线宽，层高 0.2 mm，1.75 mm 线材，网格填充。横撑 4 道壁、顶底各 4 层、25% 填充。弧板 3 道壁、顶底各 3 层、15% 填充。基准切片均关闭支撑和附着边。弧板 7 mm 主体大平面朝下，定位凸台在上，横撑保持原朝向。检查横孔顶部桥接和长边翘曲，试装前清理毛刺及象脚。</li>
+<li>所列约 278.07 g 是净挤出估计，按 1.27 g/cm³ 换算。启用附着边需另加耗料。切片通过代表有连续层和有效路径，无法判断层间结合或冲击强度。</li>
+</ul>
+<h2>需要另购的金属件</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>规格</th>
+<th style="text-align:right">总数量</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M3×25 圆头内六角螺钉</td>
+<td style="text-align:right">6</td>
+<td>替换前脸外列 M3×8 共 4 颗、后托上孔 M3×14 共 2 颗</td>
+</tr>
+<tr>
+<td>M3×20 圆头内六角螺钉</td>
+<td style="text-align:right">12</td>
+<td>4 片弧板各 3 颗</td>
+</tr>
+<tr>
+<td>M3 六角螺母，对边 5.5、厚 2.4</td>
+<td style="text-align:right">12</td>
+<td>横撑内侧</td>
+</tr>
+<tr>
+<td>铝合金中空隔套，外径 5.5、内径 3.2、长度 10</td>
+<td style="text-align:right">4</td>
+<td>前脸外列</td>
+</tr>
+<tr>
+<td>铝合金中空隔套，外径 5.5、内径 3.2、长度 6</td>
+<td style="text-align:right">2</td>
+<td>后托上孔</td>
+</tr>
+</tbody>
+</table></div>
+<p>螺钉长度均不计头部。模型头部直径 5.7、高 1.65 mm，后孔工具通道直径 7 mm，宜用细杆直头内六角。隔套应能滑入原沉孔且端面平整。不要把沉头螺钉、长螺柱或大直径垫片替换进这套夹持长度。保留原后托螺母和其他未涉及的原机固件。</p>
+<h2>安装顺序</h2>
+<ol>
+<li>断电、取下电池，支稳机体。先按本体说明完成两侧机壳与后托安装。一次只更换一侧的 3 颗原螺钉，后托先用其余孔定位，防止螺母掉出。</li>
+<li>以左侧为例，髋偏航固定座上靠鸭嘴的一面有两列孔，只动靠左外侧的一列，装入两只 10 mm 隔套。后托两个螺钉只换偏后、偏上的那颗，装入 6 mm 隔套。隔套应贴住原螺钉头下方的平面。</li>
+<li>从侧面把横撑推到位。前端稍向前让开隔套，再贴回去。先轻旋入前脸 2 颗 M3×25，再从后部通道穿入第 3 颗 M3×25。三处应同时贴合，无需靠拧紧强拉对齐。确认无错牙、插入深度与原来一致后逐点锁紧。安装弧板前先检查后托和机壳没有松动。</li>
+</ol>
+<p><img src="02_mount.png" alt="横撑三个安装点和夹持剖面" /></p>
+<ol start="4">
+<li>每片弧板的凸台朝内，卡入相应横撑凹槽。将下排两只螺母从下向上送入，上排一只从上向下送入，从外侧穿 M3×20，扶住螺母后锁紧。左前弧内侧的下方螺母旁有斜撑，须上下送入。每个螺母应完全贴平，螺钉余长约 1.6 mm。</li>
+<li>安装另一侧，检查两侧板件均无翘曲。用手缓慢检查髋、膝、头颈活动，复核电池托和走线。确认连杆不会碰弧板后，再悬挂减载、低速试转。首次自起试验使用软垫和保护绳，逐步减少人工支撑。</li>
+</ol>
+<p><img src="03_wings.png" alt="弧板的定位凸台、螺钉和螺母" /></p>
+<h2>哪些地方尚待验证</h2>
+<ul>
+<li>弧板是试验件，<strong>没有真实跌落或耐久试验</strong>。径向静载分析已显示，前端承力时固定点反力可能明显放大。硬摔、侧摔、夹板偏扭、打印层剥离和螺钉松动仍可能损坏机壳。请勿把它用于无保护自由落体试验。</li>
+<li>在平地承重站姿下检查四片弧板能否离地。模拟恢复站姿的几条记录中，稳定时最小离地约 35 mm。若弧板先于脚底触地，先检查左右方向、腿长、机身俯仰角和舵机零位。</li>
+<li>试装或试验时出现发白、裂纹、层间分离、晃动、螺母压陷或舵机异响即停机。每次试起后复查固定点、机壳及电池托。</li>
+<li>cad/ 中的六个零件和 bolts_L、bolts_R 使用整机坐标，供碰撞检查。五金是外形占位件，不能打印替代。详细假设、惯量和校核方法见 <a href="validation.html">验证记录</a>。</li>
+</ul>
+</main></html>

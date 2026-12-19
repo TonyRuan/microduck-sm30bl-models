@@ -1,0 +1,160 @@
+{
+  "kind": "biped",
+  "seed": 31,
+  "steps": 8192,
+  "obs_dim": 55,
+  "acts": 10,
+  "files": {
+    "pilot.py": "555f3b05f8f5f1b17d45d40c0a84fa9d86d554b5b4e6c6807c96f69005281b94",
+    "scene.xml": "87e80702585bed4892d14b92d3ddb01dfa6d01d67dbcb9c6f46428518e8024c6",
+    "gait.json": "3530b43e240daa086e1cee58975b50cdf7fd5961cb8e1144d4bf1956c4404720",
+    "walk_limits_deg.json": "4b01eb92afffa339191ae90cb01bd6e40a147fe894e64cc02e777d07998c35dc"
+  },
+  "weights": "cca3dd2470035fdb097286977ae315183a7750242780e281afb65dac73835383",
+  "episodes": {
+    "walk": {
+      "seconds": 20.0,
+      "dx_m": 1.5881424619217739,
+      "dy_m": 0.06070823285336023,
+      "peak_heading_error_deg": 6.894198661979892,
+      "peak_tilt_deg": 6.879899561732416,
+      "max_cap_pct": 2.3,
+      "max_rms_Nm": 0.4717808252700781,
+      "action_rms_deg": 0.06681990623474121,
+      "forward_swings": [
+        59,
+        60
+      ],
+      "passed": true,
+      "return_sum": 799.5517213877212,
+      "fell": false,
+      "outside_frames": 0
+    },
+    "start0": {
+      "seconds": 20.0,
+      "dx_m": 1.5881768435729977,
+      "dy_m": 0.06205746909607274,
+      "peak_heading_error_deg": 6.935743083020767,
+      "peak_tilt_deg": 6.872160795683411,
+      "max_cap_pct": 2.36,
+      "max_rms_Nm": 0.47155654389576884,
+      "action_rms_deg": 0.0668065994977951,
+      "forward_swings": [
+        59,
+        60
+      ],
+      "passed": true,
+      "return_sum": 799.3585444199732,
+      "fell": false,
+      "outside_frames": 0
+    },
+    "start1": {
+      "seconds": 20.0,
+      "dx_m": 1.5893753121275411,
+      "dy_m": 0.06365591828448587,
+      "peak_heading_error_deg": 6.926123880184721,
+      "peak_tilt_deg": 6.869640462540187,
+      "max_cap_pct": 2.32,
+      "max_rms_Nm": 0.47175135476806696,
+      "action_rms_deg": 0.06685901433229446,
+      "forward_swings": [
+        59,
+        60
+      ],
+      "passed": true,
+      "return_sum": 799.5315900110979,
+      "fell": false,
+      "outside_frames": 0
+    },
+    "lag10": {
+      "seconds": 20.0,
+      "dx_m": 1.6364523203920238,
+      "dy_m": 0.11319050160696438,
+      "peak_heading_error_deg": 7.592174395116233,
+      "peak_tilt_deg": 6.932940707920485,
+      "max_cap_pct": 5.185,
+      "max_rms_Nm": 0.48099759525605773,
+      "action_rms_deg": 0.06923212110996246,
+      "forward_swings": [
+        59,
+        60
+      ],
+      "passed": true,
+      "return_sum": 790.2329062423752,
+      "fell": false,
+      "outside_frames": 0
+    },
+    "weak90": {
+      "seconds": 20.0,
+      "dx_m": 1.573490137948892,
+      "dy_m": 0.05925516142382588,
+      "peak_heading_error_deg": 6.902462125329914,
+      "peak_tilt_deg": 6.8238357416825055,
+      "max_cap_pct": 8.105,
+      "max_rms_Nm": 0.4691704693576033,
+      "action_rms_deg": 0.06709401309490204,
+      "forward_swings": [
+        59,
+        60
+      ],
+      "passed": true,
+      "return_sum": 791.2913510672315,
+      "fell": false,
+      "outside_frames": 0
+    },
+    "push": {
+      "seconds": 20.0,
+      "dx_m": 1.5929970049241622,
+      "dy_m": 0.060938559863782306,
+      "peak_heading_error_deg": 6.894198661979892,
+      "peak_tilt_deg": 6.879899561732416,
+      "max_cap_pct": 2.55,
+      "max_rms_Nm": 0.47207829793222683,
+      "action_rms_deg": 0.06697773188352585,
+      "forward_swings": [
+        59,
+        60
+      ],
+      "passed": true,
+      "return_sum": 798.5114158532803,
+      "fell": false,
+      "outside_frames": 0
+    },
+    "push_r": {
+      "seconds": 20.0,
+      "dx_m": 1.5899938914719118,
+      "dy_m": 0.06200431841514385,
+      "peak_heading_error_deg": 6.894198661979892,
+      "peak_tilt_deg": 6.879899561732416,
+      "max_cap_pct": 2.225,
+      "max_rms_Nm": 0.4723122090039765,
+      "action_rms_deg": 0.06689015030860901,
+      "forward_swings": [
+        59,
+        60
+      ],
+      "passed": true,
+      "return_sum": 799.3552560182692,
+      "fell": false,
+      "outside_frames": 0
+    },
+    "floor": {
+      "seconds": 20.0,
+      "dx_m": 1.5072921339685372,
+      "dy_m": -0.1735134778364512,
+      "peak_heading_error_deg": 7.13389875273913,
+      "peak_tilt_deg": 6.646817696211281,
+      "max_cap_pct": 17.67,
+      "max_rms_Nm": 0.5355409906458479,
+      "action_rms_deg": 0.06379759311676025,
+      "forward_swings": [
+        60,
+        61
+      ],
+      "passed": true,
+      "return_sum": 828.2370661288137,
+      "fell": false,
+      "outside_frames": 0
+    }
+  }
+}

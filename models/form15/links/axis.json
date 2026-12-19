@@ -1,0 +1,924 @@
+{
+ "samples": {
+  "neutral": 1,
+  "left_hip_yaw": 42,
+  "left_hip_roll": 36,
+  "left_hip_pitch": 140,
+  "left_knee": 136,
+  "left_ankle": 131,
+  "right_hip_yaw": 42,
+  "right_hip_roll": 24,
+  "right_hip_pitch": 140,
+  "right_knee": 136,
+  "right_ankle": 131
+ },
+ "scans": [
+  {
+   "d_mm": 0,
+   "ax_mm": -6,
+   "hits": {}
+  },
+  {
+   "d_mm": 0,
+   "ax_mm": -4,
+   "hits": {}
+  },
+  {
+   "d_mm": 0,
+   "ax_mm": -2,
+   "hits": {}
+  },
+  {
+   "d_mm": 0,
+   "ax_mm": 0,
+   "hits": {}
+  },
+  {
+   "d_mm": 0,
+   "ax_mm": 2,
+   "hits": {
+    "left_knee": {
+     "left_ankle/F01_fixed_saddle & left_thigh": [
+      50.0
+     ]
+    },
+    "right_knee": {
+     "right_ankle/F01_fixed_saddle & right_thigh": [
+      -50.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 0,
+   "ax_mm": 4,
+   "hits": {
+    "left_knee": {
+     "left_ankle/F01_fixed_saddle & left_thigh": [
+      48.0,
+      49.0,
+      50.0
+     ]
+    },
+    "right_knee": {
+     "right_ankle/F01_fixed_saddle & right_thigh": [
+      -50.0,
+      -49.0,
+      -48.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 2,
+   "ax_mm": -6,
+   "hits": {}
+  },
+  {
+   "d_mm": 2,
+   "ax_mm": -4,
+   "hits": {}
+  },
+  {
+   "d_mm": 2,
+   "ax_mm": -2,
+   "hits": {}
+  },
+  {
+   "d_mm": 2,
+   "ax_mm": 0,
+   "hits": {}
+  },
+  {
+   "d_mm": 2,
+   "ax_mm": 2,
+   "hits": {
+    "left_knee": {
+     "left_ankle/F01_fixed_saddle & left_thigh": [
+      50.0
+     ]
+    },
+    "right_knee": {
+     "right_ankle/F01_fixed_saddle & right_thigh": [
+      -50.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 2,
+   "ax_mm": 4,
+   "hits": {
+    "left_knee": {
+     "left_ankle/F01_fixed_saddle & left_thigh": [
+      48.0,
+      49.0,
+      50.0
+     ]
+    },
+    "right_knee": {
+     "right_ankle/F01_fixed_saddle & right_thigh": [
+      -50.0,
+      -49.0,
+      -48.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 4,
+   "ax_mm": -6,
+   "hits": {}
+  },
+  {
+   "d_mm": 4,
+   "ax_mm": -4,
+   "hits": {}
+  },
+  {
+   "d_mm": 4,
+   "ax_mm": -2,
+   "hits": {}
+  },
+  {
+   "d_mm": 4,
+   "ax_mm": 0,
+   "hits": {}
+  },
+  {
+   "d_mm": 4,
+   "ax_mm": 2,
+   "hits": {}
+  },
+  {
+   "d_mm": 4,
+   "ax_mm": 4,
+   "hits": {}
+  },
+  {
+   "d_mm": 6,
+   "ax_mm": -6,
+   "hits": {}
+  },
+  {
+   "d_mm": 6,
+   "ax_mm": -4,
+   "hits": {}
+  },
+  {
+   "d_mm": 6,
+   "ax_mm": -2,
+   "hits": {}
+  },
+  {
+   "d_mm": 6,
+   "ax_mm": 0,
+   "hits": {}
+  },
+  {
+   "d_mm": 6,
+   "ax_mm": 2,
+   "hits": {}
+  },
+  {
+   "d_mm": 6,
+   "ax_mm": 4,
+   "hits": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": -6,
+   "hits": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": -4,
+   "hits": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": -2,
+   "hits": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": 0,
+   "hits": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": 2,
+   "hits": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": 4,
+   "hits": {}
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": -6,
+   "hits": {}
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": -4,
+   "hits": {}
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": -2,
+   "hits": {}
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": 0,
+   "hits": {}
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": 2,
+   "hits": {}
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": 4,
+   "hits": {}
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": -6,
+   "hits": {}
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": -4,
+   "hits": {}
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": -2,
+   "hits": {}
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": 0,
+   "hits": {}
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": 2,
+   "hits": {}
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": 4,
+   "hits": {}
+  },
+  {
+   "d_mm": 14,
+   "ax_mm": -6,
+   "hits": {}
+  },
+  {
+   "d_mm": 14,
+   "ax_mm": -4,
+   "hits": {}
+  },
+  {
+   "d_mm": 14,
+   "ax_mm": -2,
+   "hits": {}
+  },
+  {
+   "d_mm": 14,
+   "ax_mm": 0,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      81.0,
+      82.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/rear_plugs & rear_tray": [
+      -82.0,
+      -81.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 14,
+   "ax_mm": 2,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      81.0,
+      82.0,
+      83.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/rear_plugs & rear_tray": [
+      -83.0,
+      -82.0,
+      -81.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 14,
+   "ax_mm": 4,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      80.0,
+      81.0,
+      82.0,
+      83.0,
+      84.0,
+      85.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/rear_plugs & rear_tray": [
+      -85.0,
+      -84.0,
+      -83.0,
+      -82.0,
+      -81.0,
+      -80.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 16,
+   "ax_mm": -6,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 16,
+   "ax_mm": -4,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 16,
+   "ax_mm": -2,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 16,
+   "ax_mm": 0,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      81.0,
+      82.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -82.0,
+      -81.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 16,
+   "ax_mm": 2,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      81.0,
+      82.0,
+      83.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -83.0,
+      -82.0,
+      -81.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 16,
+   "ax_mm": 4,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      80.0,
+      81.0,
+      82.0,
+      83.0,
+      84.0,
+      85.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -85.0,
+      -84.0,
+      -83.0,
+      -82.0,
+      -81.0,
+      -80.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 18,
+   "ax_mm": -6,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 18,
+   "ax_mm": -4,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 18,
+   "ax_mm": -2,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 18,
+   "ax_mm": 0,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      81.0,
+      82.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -82.0,
+      -81.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 18,
+   "ax_mm": 2,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      81.0,
+      82.0,
+      83.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -83.0,
+      -82.0,
+      -81.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 18,
+   "ax_mm": 4,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & cargo_and_nuts": [
+      38.0,
+      39.0
+     ],
+     "left_ankle/rear_plugs & rear_tray": [
+      80.0,
+      81.0,
+      82.0,
+      83.0,
+      84.0,
+      85.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -85.0,
+      -84.0,
+      -83.0,
+      -82.0,
+      -81.0,
+      -80.0
+     ],
+     "right_ankle/rear_plugs & cargo_and_nuts": [
+      -39.0,
+      -38.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 20,
+   "ax_mm": -6,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      32.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      83.0,
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0,
+      -83.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -32.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 20,
+   "ax_mm": -4,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      32.0,
+      33.0,
+      34.0,
+      35.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      83.0,
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0,
+      -83.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -35.0,
+      -34.0,
+      -33.0,
+      -32.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 20,
+   "ax_mm": -2,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      32.0,
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      83.0,
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0,
+      -83.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -37.0,
+      -36.0,
+      -35.0,
+      -34.0,
+      -33.0,
+      -32.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 20,
+   "ax_mm": 0,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      32.0,
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      81.0,
+      82.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      83.0,
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0,
+      -83.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -82.0,
+      -81.0,
+      -40.0,
+      -39.0,
+      -38.0,
+      -37.0,
+      -36.0,
+      -35.0,
+      -34.0,
+      -33.0,
+      -32.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 20,
+   "ax_mm": 2,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      33.0,
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0,
+      43.0,
+      81.0,
+      82.0,
+      83.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      83.0,
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0,
+      -83.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -83.0,
+      -82.0,
+      -81.0,
+      -43.0,
+      -42.0,
+      -41.0,
+      -40.0,
+      -39.0,
+      -38.0,
+      -37.0,
+      -36.0,
+      -35.0,
+      -34.0,
+      -33.0
+     ]
+    }
+   }
+  },
+  {
+   "d_mm": 20,
+   "ax_mm": 4,
+   "hits": {
+    "left_hip_pitch": {
+     "left_ankle/rear_plugs & rear_tray": [
+      34.0,
+      35.0,
+      36.0,
+      37.0,
+      38.0,
+      39.0,
+      40.0,
+      41.0,
+      42.0,
+      43.0,
+      44.0,
+      45.0,
+      46.0,
+      80.0,
+      81.0,
+      82.0,
+      83.0,
+      84.0,
+      85.0
+     ],
+     "left_ankle/rear_plugs & cargo_and_nuts": [
+      38.0,
+      39.0
+     ],
+     "left_ankle/REF_SM30BL_case & skin/body_L": [
+      83.0,
+      84.0,
+      85.0,
+      86.0
+     ]
+    },
+    "right_hip_pitch": {
+     "right_ankle/REF_SM30BL_case & skin/body_R": [
+      -86.0,
+      -85.0,
+      -84.0,
+      -83.0
+     ],
+     "right_ankle/rear_plugs & rear_tray": [
+      -85.0,
+      -84.0,
+      -83.0,
+      -82.0,
+      -81.0,
+      -80.0,
+      -46.0,
+      -45.0,
+      -44.0,
+      -43.0,
+      -42.0,
+      -41.0,
+      -40.0,
+      -39.0,
+      -38.0,
+      -37.0,
+      -36.0,
+      -35.0,
+      -34.0
+     ],
+     "right_ankle/rear_plugs & cargo_and_nuts": [
+      -39.0,
+      -38.0
+     ]
+    }
+   }
+  }
+ ]
+}

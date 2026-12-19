@@ -1,0 +1,201 @@
+{
+  "order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "mouth",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "interval_deg": 1,
+  "one_at_a_time": {
+    "left_hip_yaw": {
+      "n": 43,
+      "hits": 1,
+      "first": {
+        "angles_deg": [
+          20.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pairs": [
+          [
+            "left_hip_roll/F03_drive_cheek",
+            "trunk"
+          ]
+        ]
+      },
+      "pairs": {
+        "left_hip_roll/F03_drive_cheek + trunk": 1
+      }
+    },
+    "left_hip_roll": {
+      "n": 37,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "left_hip_pitch": {
+      "n": 141,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "left_knee": {
+      "n": 137,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "left_ankle": {
+      "n": 132,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "neck_pitch": {
+      "n": 73,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "head_pitch": {
+      "n": 111,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "head_yaw": {
+      "n": 19,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "head_roll": {
+      "n": 20,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "mouth": {
+      "n": 31,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "right_hip_yaw": {
+      "n": 43,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "right_hip_roll": {
+      "n": 25,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "right_hip_pitch": {
+      "n": 141,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "right_knee": {
+      "n": 137,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    },
+    "right_ankle": {
+      "n": 132,
+      "hits": 0,
+      "first": null,
+      "pairs": {}
+    }
+  },
+  "single_samples": 1222,
+  "single_hits": 1,
+  "seed": 7860,
+  "combined": {
+    "n": 256,
+    "hits": 189,
+    "first": {
+      "angles_deg": [
+        17.470834549042934,
+        18.48469716873335,
+        -12.86326869070766,
+        20.109540478743586,
+        -44.444845068640504,
+        -8.956870458427396,
+        18.304319590491144,
+        -4.34077009074683,
+        7.590728733725099,
+        24.357832316911363,
+        1.3483830161023014,
+        2.6313946003686164,
+        -63.76549298015533,
+        85.4389496469197,
+        35.96134429348
+      ],
+      "pairs": [
+        [
+          "left_hip_roll/F02_moving_fork",
+          "trunk"
+        ],
+        [
+          "left_hip_roll/F03_drive_cheek",
+          "trunk"
+        ],
+        [
+          "mouth/F02_moving_fork",
+          "head_yaw_roll"
+        ],
+        [
+          "mouth/F03_drive_cheek",
+          "head_yaw_roll"
+        ],
+        [
+          "left_roll_pitch",
+          "skin/body_L"
+        ]
+      ]
+    },
+    "pairs": {
+      "left_hip_roll/F03_drive_cheek + trunk": 45,
+      "mouth/F03_drive_cheek + head_yaw_roll": 42,
+      "left_roll_pitch + skin/body_L": 35,
+      "mouth/F02_moving_fork + head_yaw_roll": 31,
+      "right_knee/F03_drive_cheek + skin/body_R": 31,
+      "left_hip_roll/rear_plugs + trunk": 31,
+      "right_hip_roll/rear_plugs + trunk": 30,
+      "left_knee/F03_drive_cheek + skin/body_L": 30,
+      "mouth/REF_SM30BL_horn + head_pitch_yaw": 28,
+      "left_knee/F03_drive_cheek + rear_tray": 28,
+      "right_knee/F03_drive_cheek + rear_tray": 26,
+      "left_knee/REF_SM30BL_horn + skin/body_L": 24
+    }
+  },
+  "scope": "Uniform in joint coordinates, independent of gravity and control. External moving pairs only. No continuous guarantee."
+}

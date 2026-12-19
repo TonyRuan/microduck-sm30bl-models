@@ -1,0 +1,34 @@
+{
+  "method": "Both feet flat at the selected stance. Reactions are nonnegative vertical normal forces located within each measured sole, inset by 2mm. Linear program maximizes one foot’s share, exactly balancing total weight and gravity moment about the ground, while keeping all 15 static joint torques <=90% rated. The result requires actively redistributed ground reactions. No sensed or dynamic transfer demonstrated.",
+  "stance_deg": 14.0,
+  "by_servo": {
+    "A2": {
+      "left": {
+        "feasible": true,
+        "fraction": 0.6821,
+        "share_other_foot": 0.3179,
+        "peak_rated_fraction": 0.8256
+      },
+      "right": {
+        "feasible": true,
+        "fraction": 0.6592,
+        "share_other_foot": 0.3408,
+        "peak_rated_fraction": 0.7994
+      }
+    },
+    "A1_limited": {
+      "left": {
+        "feasible": true,
+        "fraction": 0.6815,
+        "share_other_foot": 0.3185,
+        "peak_rated_fraction": 0.9
+      },
+      "right": {
+        "feasible": true,
+        "fraction": 0.6588,
+        "share_other_foot": 0.3412,
+        "peak_rated_fraction": 0.9
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+ "sha": {
+  "trunk": "ba06df61f962d8c8bdeac94cc18ee6c187fce0a31a629876b85095b5cb06af87",
+  "F02_moving_fork": "6803e2dea3c5517fe4b439b73b2cb72cd80958bab37793271a56d0d991b19c31",
+  "F01_fixed_saddle": "ce9d1c74ca2d18cbbae4b8eacb32ee82403cd065fe3ceeefc0a8ad4c2014c7ec",
+  "F03_drive_cheek": "8dc8ef4e7093759740ac8d0f966fc3cd76be0fe4790cf3c93cf752a8449ee778",
+  "F04_bearing_cover": "65223793556b300e9df1f146e9bc516449b5fc906f8bae0a3dedc5c8bc2aa5d7"
+ },
+ "results": {
+  "left_hip_yaw/F02_moving_fork": {
+   "samples": 421,
+   "hits": 0,
+   "example": null
+  },
+  "left_hip_yaw/F03_drive_cheek": {
+   "samples": 421,
+   "hits": 0,
+   "example": null
+  },
+  "left_hip_roll/F01_fixed_saddle": {
+   "samples": 421,
+   "hits": 0,
+   "example": null
+  },
+  "left_hip_roll/F04_bearing_cover": {
+   "samples": 421,
+   "hits": 0,
+   "example": null
+  },
+  "left_hip_roll/F02_moving_fork": {
+   "samples": 6205,
+   "hits": 0,
+   "example": null
+  },
+  "left_hip_roll/F03_drive_cheek": {
+   "samples": 6205,
+   "hits": 0,
+   "example": null
+  },
+  "left_hip_pitch/F02_moving_fork": {
+   "samples": 6205,
+   "hits": 0,
+   "example": null
+  },
+  "left_hip_pitch/F03_drive_cheek": {
+   "samples": 6205,
+   "hits": 0,
+   "example": null
+  },
+  "right_hip_yaw/F02_moving_fork": {
+   "samples": 421,
+   "hits": 0,
+   "example": null
+  },
+  "right_hip_yaw/F03_drive_cheek": {
+   "samples": 421,
+   "hits": 0,
+   "example": null
+  },
+  "right_hip_roll/F01_fixed_saddle": {
+   "samples": 421,
+   "hits": 0,
+   "example": null
+  },
+  "right_hip_roll/F04_bearing_cover": {
+   "samples": 421,
+   "hits": 0,
+   "example": null
+  },
+  "right_hip_roll/F02_moving_fork": {
+   "samples": 4165,
+   "hits": 0,
+   "example": null
+  },
+  "right_hip_roll/F03_drive_cheek": {
+   "samples": 4165,
+   "hits": 0,
+   "example": null
+  },
+  "right_hip_pitch/F02_moving_fork": {
+   "samples": 4165,
+   "hits": 0,
+   "example": null
+  },
+  "right_hip_pitch/F03_drive_cheek": {
+   "samples": 4165,
+   "hits": 0,
+   "example": null
+  }
+ }
+}

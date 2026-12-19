@@ -1,0 +1,34 @@
+{
+  "head_R": {
+    "relative_pose_pairs_sampled": 39,
+    "local_relief_cm3": 0.0134,
+    "replay_gaps": [
+      {
+        "yaw_deg": -5.769967883990704,
+        "roll_deg": 10.134008875939136,
+        "gap_mm": 0.5895
+      },
+      {
+        "yaw_deg": -4.244272231188244,
+        "roll_deg": 10.32032896021892,
+        "gap_mm": 0.6491
+      },
+      {
+        "yaw_deg": -8.974840854895078,
+        "roll_deg": 7.6781303153298275,
+        "gap_mm": 0.5894
+      }
+    ]
+  },
+  "head_L": {
+    "relative_pose_pairs_sampled": 37,
+    "local_relief_cm3": 0.0073,
+    "replay_gaps": [
+      {
+        "yaw_deg": 7.4369256662224785,
+        "roll_deg": -7.610100687050757,
+        "gap_mm": 0.59
+      }
+    ]
+  }
+}

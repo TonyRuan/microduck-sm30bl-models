@@ -1,0 +1,34 @@
+{
+  "name": "wing",
+  "sha256": "fbdd1112da8cd0372f99e7236ecf35dbe1cd52017d5092ca00e24f2ddefe0546",
+  "stock_sha256": "58cef72d4ef61268daf7bb0f7b8d670df85d4c9e4d2f172edea4c93415c8cacd",
+  "parameters": [
+    28,
+    31,
+    30,
+    4
+  ],
+  "volume_before_mm3": 36682.13855723098,
+  "volume_after_mm3": 32426.982294286852,
+  "removed_ml": 4.255156389270381,
+  "area_before_mm2": 35814.45382115719,
+  "area_after_mm2": 32755.55661759934,
+  "area_windows_mm2": 1997.8224116072472,
+  "percent_volume_removed": 11.60007719460397,
+  "closed_solid": true,
+  "solid_count": 1,
+  "removed_aabb_mm": [
+    [
+      98.14999999999998,
+      -54.499999999999986,
+      328.1928662141502
+    ],
+    [
+      126.15,
+      54.50000000000003,
+      330.64999404895553
+    ]
+  ],
+  "checked_samples": 148000,
+  "removed_zone_min_ground_gap_lower_bound_mm": 11.116804087440926
+}

@@ -1,0 +1,134 @@
+{
+  "sha256": "bdff4f5053cb8456f216e9398f5ad71a348c134bb4c651732ebff4da67514e24",
+  "matching_P5": true,
+  "holes": [
+    {
+      "joint": "left_hip_roll",
+      "index": 1,
+      "center": [
+        2.038947999999996,
+        31.47078103544747,
+        165.76323593170494
+      ],
+      "pass_gauge_diam_mm": {
+        "3.0": true,
+        "3.15": true,
+        "3.2": false,
+        "3.25": false,
+        "3.3": false
+      }
+    },
+    {
+      "joint": "left_hip_roll",
+      "index": 2,
+      "center": [
+        14.038947999999996,
+        31.47078103544747,
+        165.76323593170494
+      ],
+      "pass_gauge_diam_mm": {
+        "3.0": true,
+        "3.15": true,
+        "3.2": true,
+        "3.25": false,
+        "3.3": false
+      }
+    },
+    {
+      "joint": "left_hip_roll",
+      "index": 3,
+      "center": [
+        2.038947999999996,
+        41.26300914166512,
+        163.73536297813982
+      ],
+      "pass_gauge_diam_mm": {
+        "3.0": true,
+        "3.15": true,
+        "3.2": true,
+        "3.25": false,
+        "3.3": false
+      }
+    },
+    {
+      "joint": "left_hip_roll",
+      "index": 4,
+      "center": [
+        14.038947999999996,
+        41.26300914166512,
+        163.73536297813982
+      ],
+      "pass_gauge_diam_mm": {
+        "3.0": true,
+        "3.15": true,
+        "3.2": false,
+        "3.25": false,
+        "3.3": false
+      }
+    },
+    {
+      "joint": "left_hip_pitch",
+      "index": 1,
+      "center": [
+        31.438948,
+        98.0,
+        146.247952
+      ],
+      "pass_gauge_diam_mm": {
+        "3.0": true,
+        "3.15": true,
+        "3.2": true,
+        "3.25": true,
+        "3.3": false
+      }
+    },
+    {
+      "joint": "left_hip_pitch",
+      "index": 2,
+      "center": [
+        31.438948,
+        86.0,
+        146.247952
+      ],
+      "pass_gauge_diam_mm": {
+        "3.0": true,
+        "3.15": true,
+        "3.2": true,
+        "3.25": false,
+        "3.3": false
+      }
+    },
+    {
+      "joint": "left_hip_pitch",
+      "index": 3,
+      "center": [
+        31.438948,
+        98.0,
+        136.247952
+      ],
+      "pass_gauge_diam_mm": {
+        "3.0": true,
+        "3.15": true,
+        "3.2": true,
+        "3.25": false,
+        "3.3": false
+      }
+    },
+    {
+      "joint": "left_hip_pitch",
+      "index": 4,
+      "center": [
+        31.438948,
+        86.0,
+        136.247952
+      ],
+      "pass_gauge_diam_mm": {
+        "3.0": true,
+        "3.15": true,
+        "3.2": true,
+        "3.25": false,
+        "3.3": false
+      }
+    }
+  ]
+}

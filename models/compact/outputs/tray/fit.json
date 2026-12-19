@@ -1,0 +1,21 @@
+{
+  "sample_cargo_xyz_mm": [
+    28,
+    58,
+    90
+  ],
+  "sample_cargo_min_mm": [
+    -76.8,
+    -29.0,
+    118.15
+  ],
+  "neutral_overlap_mm3": {
+    "tray": {},
+    "sample_cargo": {},
+    "tray_screw_envelopes": {}
+  },
+  "internal_mm3": {
+    "cargo_to_tray": 0.0,
+    "screws_to_tray": 0.0
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "neutral_overlaps_mm3": {},
+  "sweep_increment_degrees": 1,
+  "single_module_sweep_with_fasteners_plug_allowance": {
+    "-1": {
+      "first_collision_deg": -95,
+      "clear_through_deg": -94,
+      "pairs": {
+        "rear_plug_allowance/J02_moving_spine": 0.8887
+      }
+    },
+    "1": {
+      "first_collision_deg": 95,
+      "clear_through_deg": 94,
+      "pairs": {
+        "rear_plug_allowance/J02_moving_spine": 0.8887
+      }
+    }
+  },
+  "plug_keepout_mm_each": [
+    7,
+    14,
+    16
+  ],
+  "positive_intersection_threshold_mm3": 0.008
+}

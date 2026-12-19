@@ -1,0 +1,367 @@
+{
+  "scope": "Short forward-command training task execution test. Held-out policy retained double support throughout. No stepping demonstrated. Training seed and code permit repetition; only the balance policy is distributed.",
+  "training": {
+    "task": "track",
+    "episode_seconds": 8.0,
+    "perturbations": true,
+    "cad_guard": false,
+    "action_order": [
+      "left_hip_yaw",
+      "left_hip_roll",
+      "left_hip_pitch",
+      "left_knee",
+      "left_ankle",
+      "neck_pitch",
+      "head_pitch",
+      "head_yaw",
+      "head_roll",
+      "mouth",
+      "right_hip_yaw",
+      "right_hip_roll",
+      "right_hip_pitch",
+      "right_knee",
+      "right_ankle"
+    ],
+    "obs_size": 62,
+    "physics_timestep_s": 0.002,
+    "policy_timestep_s": 0.02,
+    "model_xml_sha256": {
+      "robot.xml": "e92410a8769f502b5f988a5b88022ef748b2ce616c7cb3a22b13d47bed1697bd",
+      "scene.xml": "375d542b329c9ad12ce7997382cc4c5472a14dd26f49765af19865b5fce3db42"
+    },
+    "versions": {
+      "mujoco": "4.1.0",
+      "gymnasium": "1.4.0",
+      "stable_baselines3": "2.9.2",
+      "torch": "2.15.0"
+    },
+    "seed": 17,
+    "requested_steps": 32768,
+    "actual_steps": 32768,
+    "total_policy_transitions": 32768,
+    "resumed_policy_sha256": null,
+    "ppo_epochs_completed": 1280,
+    "optimizer_gradient_steps": 2560,
+    "elapsed_s": 30.74,
+    "parameter_l2_change_first_tensor": 0.1105781,
+    "rollout_steps": 128,
+    "batch_size": 64,
+    "epochs": 5,
+    "gamma": 0.99,
+    "gae_lambda": 0.95
+  },
+  "evaluation": {
+    "task": "track",
+    "episode_seconds": 8.0,
+    "perturbations": true,
+    "cad_guard": false,
+    "action_order": [
+      "left_hip_yaw",
+      "left_hip_roll",
+      "left_hip_pitch",
+      "left_knee",
+      "left_ankle",
+      "neck_pitch",
+      "head_pitch",
+      "head_yaw",
+      "head_roll",
+      "mouth",
+      "right_hip_yaw",
+      "right_hip_roll",
+      "right_hip_pitch",
+      "right_knee",
+      "right_ankle"
+    ],
+    "obs_size": 62,
+    "physics_timestep_s": 0.002,
+    "policy_timestep_s": 0.02,
+    "model_xml_sha256": {
+      "robot.xml": "e92410a8769f502b5f988a5b88022ef748b2ce616c7cb3a22b13d47bed1697bd",
+      "scene.xml": "375d542b329c9ad12ce7997382cc4c5472a14dd26f49765af19865b5fce3db42"
+    },
+    "versions": {
+      "mujoco": "4.1.0",
+      "gymnasium": "1.4.0",
+      "stable_baselines3": "2.9.2",
+      "torch": "2.15.0"
+    },
+    "controllers": {
+      "zero": [
+        {
+          "seed": 91,
+          "control_steps": 400,
+          "seconds": 8.0,
+          "reached_horizon": true,
+          "reason": "time_limit",
+          "cad_contact_pairs": [],
+          "return_sum": 197.26335,
+          "reward_per_step": 0.49316,
+          "com_delta_xyz_m": [
+            0.0019,
+            5e-05,
+            -8e-05
+          ],
+          "avg_forward_m_s": 0.00024,
+          "forward_command_m_s": 0.05,
+          "forward_speed_rmse_m_s": 0.05017,
+          "both_soles_fraction": 1.0,
+          "single_sole_fractions": [
+            0.0,
+            0.0
+          ],
+          "contact_flag_switches": [
+            0,
+            0
+          ],
+          "contact_mean_slip_m_s": 4e-05,
+          "max_tilt_error_deg": 1.5309,
+          "peak_actuator_abs_nm": 0.67737
+        },
+        {
+          "seed": 92,
+          "control_steps": 400,
+          "seconds": 8.0,
+          "reached_horizon": true,
+          "reason": "time_limit",
+          "cad_contact_pairs": [],
+          "return_sum": 195.28591,
+          "reward_per_step": 0.48821,
+          "com_delta_xyz_m": [
+            -0.0,
+            -3e-05,
+            -3e-05
+          ],
+          "avg_forward_m_s": -0.0,
+          "forward_command_m_s": 0.05,
+          "forward_speed_rmse_m_s": 0.05003,
+          "both_soles_fraction": 1.0,
+          "single_sole_fractions": [
+            0.0,
+            0.0
+          ],
+          "contact_flag_switches": [
+            0,
+            0
+          ],
+          "contact_mean_slip_m_s": 1e-05,
+          "max_tilt_error_deg": 0.364,
+          "peak_actuator_abs_nm": 0.60461
+        },
+        {
+          "seed": 93,
+          "control_steps": 400,
+          "seconds": 8.0,
+          "reached_horizon": true,
+          "reason": "time_limit",
+          "cad_contact_pairs": [],
+          "return_sum": 197.75961,
+          "reward_per_step": 0.4944,
+          "com_delta_xyz_m": [
+            0.00089,
+            2e-05,
+            -5e-05
+          ],
+          "avg_forward_m_s": 0.00011,
+          "forward_command_m_s": 0.05,
+          "forward_speed_rmse_m_s": 0.05054,
+          "both_soles_fraction": 1.0,
+          "single_sole_fractions": [
+            0.0,
+            0.0
+          ],
+          "contact_flag_switches": [
+            0,
+            0
+          ],
+          "contact_mean_slip_m_s": 5e-05,
+          "max_tilt_error_deg": 2.1428,
+          "peak_actuator_abs_nm": 0.65228
+        }
+      ],
+      "random": [
+        {
+          "seed": 91,
+          "control_steps": 70,
+          "seconds": 1.4,
+          "reached_horizon": false,
+          "reason": "excessive_tilt",
+          "cad_contact_pairs": [],
+          "return_sum": 34.25772,
+          "reward_per_step": 0.4894,
+          "com_delta_xyz_m": [
+            0.10443,
+            -0.0078,
+            -0.05181
+          ],
+          "avg_forward_m_s": 0.07459,
+          "forward_command_m_s": 0.05,
+          "forward_speed_rmse_m_s": 0.09632,
+          "both_soles_fraction": 0.9857,
+          "single_sole_fractions": [
+            0.0143,
+            0.0
+          ],
+          "contact_flag_switches": [
+            0,
+            2
+          ],
+          "contact_mean_slip_m_s": 0.02652,
+          "max_tilt_error_deg": 51.9077,
+          "peak_actuator_abs_nm": 0.98067
+        },
+        {
+          "seed": 92,
+          "control_steps": 74,
+          "seconds": 1.48,
+          "reached_horizon": false,
+          "reason": "excessive_tilt",
+          "cad_contact_pairs": [],
+          "return_sum": 19.7399,
+          "reward_per_step": 0.26676,
+          "com_delta_xyz_m": [
+            -0.17583,
+            0.00039,
+            -0.04739
+          ],
+          "avg_forward_m_s": -0.1188,
+          "forward_command_m_s": 0.05,
+          "forward_speed_rmse_m_s": 0.23055,
+          "both_soles_fraction": 0.973,
+          "single_sole_fractions": [
+            0.0135,
+            0.0135
+          ],
+          "contact_flag_switches": [
+            2,
+            2
+          ],
+          "contact_mean_slip_m_s": 0.03713,
+          "max_tilt_error_deg": 50.1215,
+          "peak_actuator_abs_nm": 0.98067
+        },
+        {
+          "seed": 93,
+          "control_steps": 34,
+          "seconds": 0.68,
+          "reached_horizon": false,
+          "reason": "excessive_tilt",
+          "cad_contact_pairs": [],
+          "return_sum": 11.0077,
+          "reward_per_step": 0.32376,
+          "com_delta_xyz_m": [
+            0.11494,
+            -0.00187,
+            -0.04454
+          ],
+          "avg_forward_m_s": 0.16903,
+          "forward_command_m_s": 0.05,
+          "forward_speed_rmse_m_s": 0.1761,
+          "both_soles_fraction": 1.0,
+          "single_sole_fractions": [
+            0.0,
+            0.0
+          ],
+          "contact_flag_switches": [
+            0,
+            0
+          ],
+          "contact_mean_slip_m_s": 0.03393,
+          "max_tilt_error_deg": 52.0071,
+          "peak_actuator_abs_nm": 0.98067
+        }
+      ],
+      "ppo": [
+        {
+          "seed": 91,
+          "control_steps": 400,
+          "seconds": 8.0,
+          "reached_horizon": true,
+          "reason": "time_limit",
+          "cad_contact_pairs": [],
+          "return_sum": 194.08283,
+          "reward_per_step": 0.48521,
+          "com_delta_xyz_m": [
+            0.0077,
+            -0.00027,
+            0.00166
+          ],
+          "avg_forward_m_s": 0.00096,
+          "forward_command_m_s": 0.05,
+          "forward_speed_rmse_m_s": 0.05023,
+          "both_soles_fraction": 1.0,
+          "single_sole_fractions": [
+            0.0,
+            0.0
+          ],
+          "contact_flag_switches": [
+            0,
+            0
+          ],
+          "contact_mean_slip_m_s": 0.00027,
+          "max_tilt_error_deg": 5.2216,
+          "peak_actuator_abs_nm": 0.87739
+        },
+        {
+          "seed": 92,
+          "control_steps": 400,
+          "seconds": 8.0,
+          "reached_horizon": true,
+          "reason": "time_limit",
+          "cad_contact_pairs": [],
+          "return_sum": 191.51228,
+          "reward_per_step": 0.47878,
+          "com_delta_xyz_m": [
+            0.00722,
+            -0.00039,
+            0.00166
+          ],
+          "avg_forward_m_s": 0.0009,
+          "forward_command_m_s": 0.05,
+          "forward_speed_rmse_m_s": 0.04962,
+          "both_soles_fraction": 1.0,
+          "single_sole_fractions": [
+            0.0,
+            0.0
+          ],
+          "contact_flag_switches": [
+            0,
+            0
+          ],
+          "contact_mean_slip_m_s": 0.00022,
+          "max_tilt_error_deg": 4.8439,
+          "peak_actuator_abs_nm": 0.90341
+        },
+        {
+          "seed": 93,
+          "control_steps": 400,
+          "seconds": 8.0,
+          "reached_horizon": true,
+          "reason": "time_limit",
+          "cad_contact_pairs": [],
+          "return_sum": 194.41386,
+          "reward_per_step": 0.48603,
+          "com_delta_xyz_m": [
+            0.00609,
+            -0.00032,
+            0.00168
+          ],
+          "avg_forward_m_s": 0.00076,
+          "forward_command_m_s": 0.05,
+          "forward_speed_rmse_m_s": 0.0507,
+          "both_soles_fraction": 1.0,
+          "single_sole_fractions": [
+            0.0,
+            0.0
+          ],
+          "contact_flag_switches": [
+            0,
+            0
+          ],
+          "contact_mean_slip_m_s": 0.00027,
+          "max_tilt_error_deg": 4.8573,
+          "peak_actuator_abs_nm": 0.89085
+        }
+      ]
+    }
+  }
+}

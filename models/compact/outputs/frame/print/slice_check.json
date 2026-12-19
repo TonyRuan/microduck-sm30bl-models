@@ -1,0 +1,259 @@
+{
+  "engine": "CuraEngine 5.11.0-alpha.0, @mosaicslicer/curaengine 0.0.3",
+  "definition_tags": [
+    "5.8.1",
+    "5.11.0"
+  ],
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 5,
+    "material_diameter": 1.75,
+    "infill_line_distance": 1.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10
+  },
+  "category": "frame",
+  "recoveries": [],
+  "parts": [
+    {
+      "name": "head_carrier",
+      "sha256": "5a2d3f3c0cf02a0d0f107d419d0cbe12491250ab9ab7a282833d4fb0e1838d16",
+      "layers": 117,
+      "g1_moves_with_e": 48492,
+      "bounds_xy": [
+        [
+          70.791,
+          65.135
+        ],
+        [
+          148.983,
+          155.416
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 100
+    },
+    {
+      "name": "head_pitch_yaw",
+      "sha256": "f3506ddd1846d4a318bc572c1d68e78648f912905d2df8a82c65ba92cc1424e0",
+      "layers": 322,
+      "g1_moves_with_e": 87253,
+      "bounds_xy": [
+        [
+          83.787,
+          86.473
+        ],
+        [
+          134.871,
+          129.626
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 313
+    },
+    {
+      "name": "head_yaw_roll",
+      "sha256": "fdea8a688b7f459522cd673c27b203da9325e2e03eaf8dfdeb72c81f66fb3cbc",
+      "layers": 218,
+      "g1_moves_with_e": 109338,
+      "bounds_xy": [
+        [
+          74.052,
+          52.096
+        ],
+        [
+          146.006,
+          168.588
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 203
+    },
+    {
+      "name": "left_roll_pitch",
+      "sha256": "e51e4bd2b7ab6459a3c27feddd46843574b01349a8c898c27e4b6a8bac587548",
+      "layers": 189,
+      "g1_moves_with_e": 71166,
+      "bounds_xy": [
+        [
+          81.643,
+          63.164
+        ],
+        [
+          136.418,
+          154.347
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 172
+    },
+    {
+      "name": "left_shin",
+      "sha256": "116c6b9d683b7c2b9e3a28f11f28946430426eab1a0c153eac652342fa5f692f",
+      "layers": 256,
+      "g1_moves_with_e": 57659,
+      "bounds_xy": [
+        [
+          86.66,
+          90.1
+        ],
+        [
+          135.223,
+          128.9
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 246
+    },
+    {
+      "name": "left_yaw_roll",
+      "sha256": "70e79ecbc5372b39ef5acf74a9b548ac74e3b83959d7cdf9e59bce3f2940451c",
+      "layers": 270,
+      "g1_moves_with_e": 147649,
+      "bounds_xy": [
+        [
+          52.194,
+          80.901
+        ],
+        [
+          168.194,
+          139.409
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 245
+    },
+    {
+      "name": "neck_front",
+      "sha256": "992988cf11c6f3ae12194fb37983227f5d8621a107fe51412d29cd791d02a5ab",
+      "layers": 26,
+      "g1_moves_with_e": 27253,
+      "bounds_xy": [
+        [
+          61.63,
+          96.65
+        ],
+        [
+          158.371,
+          123.35
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 3
+    },
+    {
+      "name": "neck_rear",
+      "sha256": "19fcef5ed56e5910aa32f58c608386c730de484ce5c9fe904e4504545d9cc1b3",
+      "layers": 26,
+      "g1_moves_with_e": 27274,
+      "bounds_xy": [
+        [
+          61.63,
+          96.65
+        ],
+        [
+          158.371,
+          123.35
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 3
+    },
+    {
+      "name": "right_roll_pitch",
+      "sha256": "7213452dbe2a58ff99c4b59386f3b415df5526d437dec7bd280503f1606c1600",
+      "layers": 194,
+      "g1_moves_with_e": 79965,
+      "bounds_xy": [
+        [
+          80.665,
+          64.909
+        ],
+        [
+          138.562,
+          155.345
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 185
+    },
+    {
+      "name": "right_shin",
+      "sha256": "b620b0d2a1867758174b03d0368344c99a01bdfe5c02f25bc5f55af58ff6085e",
+      "layers": 256,
+      "g1_moves_with_e": 54965,
+      "bounds_xy": [
+        [
+          89.445,
+          91.1
+        ],
+        [
+          134.553,
+          129.9
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 246
+    },
+    {
+      "name": "right_yaw_roll",
+      "sha256": "02d1c9bccc841b3f375e6108958d5b990c95341f518fa0fbd52c3e5d37e72c2f",
+      "layers": 260,
+      "g1_moves_with_e": 131632,
+      "bounds_xy": [
+        [
+          52.185,
+          80.815
+        ],
+        [
+          168.203,
+          133.13
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 238
+    },
+    {
+      "name": "trunk",
+      "sha256": "61f637767dc665b73d6de4bd4dd5e06480fc2d49c9730d8de5600ae71a31c3ab",
+      "layers": 379,
+      "g1_moves_with_e": 289783,
+      "bounds_xy": [
+        [
+          62.555,
+          54.013
+        ],
+        [
+          156.095,
+          166.121
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 369
+    }
+  ]
+}

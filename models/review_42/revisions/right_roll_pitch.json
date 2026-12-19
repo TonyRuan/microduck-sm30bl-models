@@ -1,0 +1,63 @@
+{
+  "name": "right_roll_pitch",
+  "sweeps": [
+    [
+      [
+        "right_hip_pitch/REF_SM30BL_case",
+        "right_hip_pitch/fixed_hardware",
+        "right_hip_pitch/F01_fixed_saddle"
+      ],
+      "right_hip_pitch",
+      [
+        -30,
+        20
+      ],
+      0.88,
+      0.25
+    ],
+    [
+      [
+        "right_hip_roll/F01_fixed_saddle"
+      ],
+      "right_hip_roll",
+      [
+        -11,
+        13
+      ],
+      0.84,
+      0.25
+    ]
+  ],
+  "stock_volume_mm3": 30483.11907398413,
+  "new_volume_mm3": 30422.102737316527,
+  "reduction_percent": 0.20016434840381958,
+  "removed_islands_mm3": [
+    0.010799503839926635
+  ],
+  "local_to_print": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      -132.14794921875
+    ],
+    [
+      -0.2640988,
+      0.96449563,
+      0.0,
+      107.17187557443566
+    ],
+    [
+      -0.96449563,
+      -0.2640988,
+      0.0,
+      24.672705718935738
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

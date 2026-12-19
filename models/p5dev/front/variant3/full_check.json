@@ -1,0 +1,99 @@
+{
+  "mujoco": "4.1.0",
+  "sha256": {
+    "balance.xml": "224364f4f088e4fbb669a7cd530452726d83d257e4e44d74111acf2d45ce2b20",
+    "front_policy.py": "4688292ebd77e366deac991871eeae6c818b3ee30b103ec75873c1c05605c131",
+    "prone.npy": "1b7e700b03ba753af1d376117180a8325efab37cfca6b69428a8e50dbb4ea0b4",
+    "ff.npy": "77749d4834cf4747823bf1f024620f74f2081c37710b00041bd23aa97f2ce08b"
+  },
+  "trials": [
+    {
+      "initial": "prone",
+      "selected": "prone",
+      "stable_last_second": true,
+      "free_settle": {
+        "active_peak_rad_s": 4.6471806563098,
+        "absolute_peak_rad_s": 12.63561022850726,
+        "angle_excess_deg": 0.06739701092528776,
+        "motor_peak_Nm": 0.980665,
+        "peak_5ms_head_neck_N": 67.41685734677414,
+        "passive_joint_limit_reaction": {
+          "mouth": {
+            "peak_Nm": 0.2342922558056078,
+            "ms_above_001_Nm": 1894,
+            "peak_over_deg": 0.06739701092528776
+          }
+        }
+      },
+      "active": {
+        "active_peak_rad_s": 7.629881155704688,
+        "absolute_peak_rad_s": 8.1816120298955,
+        "angle_excess_deg": 0.06354485886876972,
+        "motor_peak_Nm": 0.980665,
+        "peak_5ms_head_neck_N": 83.24508913093682,
+        "passive_joint_limit_reaction": {
+          "left_hip_pitch": {
+            "peak_Nm": 0.37367757377002286,
+            "ms_above_001_Nm": 128,
+            "peak_over_deg": 0.05087059631417774
+          },
+          "neck_pitch": {
+            "peak_Nm": 0.9849709418466452,
+            "ms_above_001_Nm": 307,
+            "peak_over_deg": 0.06354485886876972
+          },
+          "mouth": {
+            "peak_Nm": 0.000425265834036982,
+            "ms_above_001_Nm": 0,
+            "peak_over_deg": 0.005032392822896602
+          },
+          "right_hip_pitch": {
+            "peak_Nm": 0.43275636350685526,
+            "ms_above_001_Nm": 107,
+            "peak_over_deg": 0.053734188469833154
+          }
+        }
+      },
+      "command_rate_max_deg_s": 340.00000000000017
+    },
+    {
+      "initial": "ff",
+      "selected": "ff",
+      "stable_last_second": true,
+      "free_settle": {
+        "active_peak_rad_s": 5.182645992705993,
+        "absolute_peak_rad_s": 15.655164181271703,
+        "angle_excess_deg": 0.10182981183503091,
+        "motor_peak_Nm": 0.980665,
+        "peak_5ms_head_neck_N": 451.1440779507553,
+        "passive_joint_limit_reaction": {
+          "mouth": {
+            "peak_Nm": 0.5841599475066209,
+            "ms_above_001_Nm": 1857,
+            "peak_over_deg": 0.10182981183503091
+          }
+        }
+      },
+      "active": {
+        "active_peak_rad_s": 7.639253607386062,
+        "absolute_peak_rad_s": 7.6460785358877565,
+        "angle_excess_deg": 0.0537451430886029,
+        "motor_peak_Nm": 0.980665,
+        "peak_5ms_head_neck_N": 45.2386795650218,
+        "passive_joint_limit_reaction": {
+          "neck_pitch": {
+            "peak_Nm": 0.7181059699495952,
+            "ms_above_001_Nm": 377,
+            "peak_over_deg": 0.0537451430886029
+          },
+          "mouth": {
+            "peak_Nm": 0.0004650272631342081,
+            "ms_above_001_Nm": 0,
+            "peak_over_deg": 0.005030875977613886
+          }
+        }
+      },
+      "command_rate_max_deg_s": 340.0
+    }
+  ]
+}

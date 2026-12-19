@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P4 首件包 · SM30BL</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="index.html">MICRODUCK　/　P4</a><span>SM30BL　·　FDM</span></header><main><h1>P4 首件包 · SM30BL</h1>
+<p><strong>先打 00 盘。</strong> 后续每一项都可单独停下来试装。这个包只用于验证接口、装入与电池空间。所有装机件均与 P4 完整版同版，可复用。</p>
+<p>建议 PETG，0.4 mm 喷嘴与线宽，0.20 mm 层高，单位 mm，缩放 100%，保持原朝向，按层打印。整盘约需可用 220 × 220 mm 热床，需预览每层及支撑、外沿和擦嘴禁区。3MF 只含摆放，以下参数由切片器设置。整盘与分件 STL 二选一。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>只取这些</th>
+<th>墙数 / 顶底各层 / 网格填充</th>
+<th>支撑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="plates/00_fit.3mf">00 量规三件</a></td>
+<td>5 / 4 / 35%</td>
+<td>无</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="plates/01_ankle.3mf">01 单轴和左小腿</a></td>
+<td>5 / 4 / 35%</td>
+<td>全域 50°，10 圈附着边</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="print/left_foot.stl">左脚掌一件</a></td>
+<td>4 / 4 / 25%</td>
+<td>无</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="battery/gauges/">两个空样块</a></td>
+<td>3 / 3 / 15%</td>
+<td>无，开口朝上</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="plates/04_core.3mf">04 腰梁和空后托</a></td>
+<td>5 / 4 / 35%</td>
+<td>全域 50°，10 圈附着边</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="guide/index.html">左踝五金与步骤</a> · <a href="guide/module.html">单轴装入图</a> · <a href="battery/index.html">电池后托图解</a></p>
+<ul>
+<li>00 三件共约 11.9 g。量规通过后再打印左踝。舵盘孔距、安装耳、轴承试孔、隔套及旋转间隙以手上实物为准。单轴装配用的反面支撑也要装齐。</li>
+<li>电池按 40 × 43 × 79 mm，电控按 18 × 42 × 75 mm。先量实物和插头，断电使用样块检查装入、取出、绑带和出线。后托预置四颗 M3 普通六角螺母，正式固定另用四颗 M3×14 低圆头螺钉。此包先验后托内部空间，最终锁到躯壳还需完整版左右外壳。电池与电控的空样块不承担载荷。</li>
+<li>04 盘已经包含后托，print 与 battery/print 中的后托为同一件。量规与样块均不装机。后续使用整机包时扣除已完成的件，02 盘去掉左脚掌后重新切片。</li>
+</ul>
+<p>该版只完成数字验证。未实测电源、跌倒或冲击。仿真扭簧不含实物。基于 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics MicroDuck</a> 修改了 SM30BL 双侧支撑、左踝、腰梁和电池后托。模型遵循 <a href="licenses/UPSTREAM_MODELS.md">CC BY-NC-SA 4.0</a>，代码许可见 <a href="licenses/UPSTREAM_APACHE_2_0.txt">Apache 2.0</a>。</p>
+</main></html>

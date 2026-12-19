@@ -1,0 +1,262 @@
+{
+  "ports": 36,
+  "total_port_bolts": 144,
+  "unique_interface_claims": true,
+  "all_parent_child_connections_present": true,
+  "hole_centerline_samples": 432,
+  "land_samples": 1152,
+  "records": [
+    {
+      "joint": "neck_pitch",
+      "port": "fixed-",
+      "receiver": "neck_rear",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "head_pitch",
+      "port": "fixed+",
+      "receiver": "neck_rear",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "neck_pitch",
+      "port": "fixed+",
+      "receiver": "neck_front",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "head_pitch",
+      "port": "fixed-",
+      "receiver": "neck_front",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_hip_yaw",
+      "port": "fixed-",
+      "receiver": "trunk",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_hip_yaw",
+      "port": "fixed+",
+      "receiver": "trunk",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "neck_pitch",
+      "port": "moving",
+      "receiver": "trunk",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "head_pitch",
+      "port": "moving",
+      "receiver": "head_pitch_yaw",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "head_yaw",
+      "port": "moving",
+      "receiver": "head_pitch_yaw",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "head_yaw",
+      "port": "fixed+",
+      "receiver": "head_yaw_roll",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "head_roll",
+      "port": "moving",
+      "receiver": "head_yaw_roll",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "head_roll",
+      "port": "fixed+",
+      "receiver": "head_carrier",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "mouth",
+      "port": "fixed+",
+      "receiver": "head_carrier",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_hip_yaw",
+      "port": "moving",
+      "receiver": "left_yaw_roll",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_hip_roll",
+      "port": "fixed+",
+      "receiver": "left_yaw_roll",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_hip_yaw",
+      "port": "moving",
+      "receiver": "right_yaw_roll",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_hip_roll",
+      "port": "fixed-",
+      "receiver": "right_yaw_roll",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_hip_roll",
+      "port": "moving",
+      "receiver": "left_roll_pitch",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_hip_pitch",
+      "port": "moving",
+      "receiver": "left_roll_pitch",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_hip_roll",
+      "port": "moving",
+      "receiver": "right_roll_pitch",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_hip_pitch",
+      "port": "moving",
+      "receiver": "right_roll_pitch",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_knee",
+      "port": "moving",
+      "receiver": "left_shin",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_ankle",
+      "port": "fixed+",
+      "receiver": "left_shin",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_knee",
+      "port": "moving",
+      "receiver": "right_shin",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_ankle",
+      "port": "fixed-",
+      "receiver": "right_shin",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_hip_yaw",
+      "port": "fixed+",
+      "receiver": "body_L",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_hip_yaw",
+      "port": "fixed-",
+      "receiver": "body_R",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "head_roll",
+      "port": "fixed-",
+      "receiver": "head_R",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "mouth",
+      "port": "fixed-",
+      "receiver": "head_L",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_ankle",
+      "port": "moving",
+      "receiver": "left_foot",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_ankle",
+      "port": "moving",
+      "receiver": "right_foot",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "mouth",
+      "port": "moving",
+      "receiver": "lower_bill",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_hip_pitch",
+      "port": "fixed+",
+      "receiver": "left_thigh",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "left_knee",
+      "port": "fixed-",
+      "receiver": "left_thigh",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_hip_pitch",
+      "port": "fixed-",
+      "receiver": "right_thigh",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    },
+    {
+      "joint": "right_knee",
+      "port": "fixed+",
+      "receiver": "right_thigh",
+      "obstructed_center_samples": 0,
+      "missing_annular_samples": 0
+    }
+  ]
+}

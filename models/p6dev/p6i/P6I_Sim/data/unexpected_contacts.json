@@ -1,0 +1,41 @@
+{
+ "nominal": {},
+ "blind": {
+  "body_L <> left_roll_pitch": 4,
+  "rear_tray <> left_ankle/rear_plugs": 1
+ },
+ "range": {
+  "body_L <> left_roll_pitch": 10,
+  "left_hip_yaw/REF_SM30BL_case <> left_hip_pitch/F01_fixed_saddle": 3,
+  "left_hip_pitch/F01_fixed_saddle <> left_hip_yaw/fixed_hardware": 3,
+  "rear_tray <> left_ankle/rear_plugs": 9,
+  "head_roll/F02_moving_fork <> head_carrier": 1,
+  "head_yaw_roll <> head_carrier": 1
+ },
+ "98": {},
+ "95": {},
+ "90": {},
+ "85": {
+  "rear_tray <> left_ankle/rear_plugs": 6,
+  "body_L <> head_R": 2,
+  "body_R <> head_R": 1,
+  "body_L <> left_roll_pitch": 3
+ },
+ "80": {
+  "rear_tray <> left_ankle/rear_plugs": 5,
+  "body_L <> left_knee/REF_SM30BL_case": 1
+ },
+ "99": {},
+ "97": {},
+ "96": {
+  "body_L <> left_roll_pitch": 1
+ },
+ "sensitivity": {
+  "left_hip_pitch/F01_fixed_saddle <> left_shin": 8,
+  "left_thigh <> left_shin": 8,
+  "right_hip_pitch/F01_fixed_saddle <> right_shin": 8,
+  "right_thigh <> right_shin": 8,
+  "left_shin <> left_hip_pitch/fixed_positive_port_heads": 8,
+  "right_shin <> right_hip_pitch/fixed_negative_port_heads": 8
+ }
+}

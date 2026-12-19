@@ -1,0 +1,63 @@
+{
+  "poses": 44830,
+  "segments": 37,
+  "steps_affected": {
+    "7": [
+      "lower_bill"
+    ],
+    "8": [
+      "lower_bill"
+    ],
+    "9": [
+      "lower_bill"
+    ],
+    "10": [
+      "lower_bill"
+    ],
+    "32": [
+      "body_L"
+    ],
+    "33": [
+      "body_L",
+      "body_R"
+    ],
+    "34": [
+      "body_L",
+      "body_R",
+      "lower_bill"
+    ],
+    "35": [
+      "body_L",
+      "body_R",
+      "head_R",
+      "lower_bill"
+    ],
+    "36": [
+      "body_L",
+      "body_R",
+      "head_L",
+      "head_R",
+      "lower_bill"
+    ],
+    "37": [
+      "body_L",
+      "body_R",
+      "face",
+      "head_L",
+      "head_R",
+      "lower_bill"
+    ]
+  },
+  "samples_affected": 12430,
+  "intersections": 0,
+  "images": 37,
+  "sha256": {
+    "seat.xml": "7715517ebe3f2d55c952eceb9d58943d3fcaa25ec888535316ddabc5853566d5",
+    "assets/head_L.stl": "9813aba8cf49cb8910226c3c87747d3973ad9f3e373b80ab2cd8354833220960",
+    "assets/head_R.stl": "8079368080ee9c312150225641b8e199c6f0d9bd1b9d2e947d1d1ae41dd005b3",
+    "assets/body_L.stl": "7bc4a11827992fc58b62a100fc92c7ff2aed34289a84b15032a555ada35c4d77",
+    "assets/body_R.stl": "b99b6208b78da72bb334de314b150067a989003872688d61455041c4fde9b6e2",
+    "assets/lower_bill.stl": "ac82fa030241028a82bf03e046d891458c29fc972530c03d6712ec6c622e8ee4",
+    "assets/face.stl": "ab512bb814d10843bddbb83a6a5dae1ce71f1d2b731002221ae4d1201833eb7c"
+  }
+}

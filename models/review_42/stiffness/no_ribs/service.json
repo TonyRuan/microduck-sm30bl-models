@@ -1,0 +1,482 @@
+{
+  "method": "Apply identical 97 nominal interface forces and moments per side from the original quasi-static motion audit. This isolates geometry effect; these are not dynamic or revised weight tests.",
+  "loads_sha256": "c906f0479112ef6413c3107560aa963f413f77e6a73767a76e54cbf7166747a3",
+  "trials": [
+    {
+      "name": "left_yaw_roll",
+      "pitch_mm": 1.4,
+      "cases": 97,
+      "before": {
+        "peak_xyz_shift_mm": {
+          "value": 0.6959312615336568,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.1745786730871769,
+            0.5658230102377566,
+            0.36563223157762126,
+            0.017682297490194378,
+            -0.0032589266205005794,
+            -0.000751150730162771
+          ],
+          "force_N_moment_Nmm": [
+            2.6593,
+            0.0,
+            10.666,
+            337.9615,
+            210.7241,
+            -84.2633
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 1.0310828429786318,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.1745786730871769,
+            0.5658230102377566,
+            0.36563223157762126,
+            0.017682297490194378,
+            -0.0032589266205005794,
+            -0.000751150730162771
+          ],
+          "force_N_moment_Nmm": [
+            2.6593,
+            0.0,
+            10.666,
+            337.9615,
+            210.7241,
+            -84.2633
+          ]
+        }
+      },
+      "after": {
+        "peak_xyz_shift_mm": {
+          "value": 0.8536113606005339,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.2906172419192117,
+            0.672032771225938,
+            0.43882334491677993,
+            0.019652069807535623,
+            -0.0027793250231395897,
+            -0.003917604534228576
+          ],
+          "force_N_moment_Nmm": [
+            2.6593,
+            0.0,
+            10.666,
+            337.9615,
+            210.7241,
+            -84.2633
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 1.1591265019766708,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.2906172419192117,
+            0.672032771225938,
+            0.43882334491677993,
+            0.019652069807535623,
+            -0.0027793250231395897,
+            -0.003917604534228576
+          ],
+          "force_N_moment_Nmm": [
+            2.6593,
+            0.0,
+            10.666,
+            337.9615,
+            210.7241,
+            -84.2633
+          ]
+        }
+      },
+      "peak_xyz_shift_mm_change_pct": 22.657424343805154,
+      "peak_rotation_deg_change_pct": 12.418367725733992
+    },
+    {
+      "name": "right_yaw_roll",
+      "pitch_mm": 1.4,
+      "cases": 97,
+      "before": {
+        "peak_xyz_shift_mm": {
+          "value": 0.6383865282189419,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.11635850208732047,
+            -0.5535921756301283,
+            0.2958610509758425,
+            -0.015489594261236996,
+            -0.0009026075225259152,
+            0.001573171759030812
+          ],
+          "force_N_moment_Nmm": [
+            2.3943,
+            0.0,
+            9.6031,
+            -326.5405,
+            187.9106,
+            81.4157
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 0.8935517000390106,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.11635850208732047,
+            -0.5535921756301283,
+            0.2958610509758425,
+            -0.015489594261236996,
+            -0.0009026075225259152,
+            0.001573171759030812
+          ],
+          "force_N_moment_Nmm": [
+            2.3943,
+            0.0,
+            9.6031,
+            -326.5405,
+            187.9106,
+            81.4157
+          ]
+        }
+      },
+      "after": {
+        "peak_xyz_shift_mm": {
+          "value": 0.829370093114166,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.20909966138247735,
+            -0.7018333196472205,
+            0.38930974094529924,
+            -0.01794902912919912,
+            -0.00015661749599687246,
+            0.004559905647006715
+          ],
+          "force_N_moment_Nmm": [
+            2.3943,
+            0.0,
+            9.6031,
+            -326.5405,
+            187.9106,
+            81.4157
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 1.0668791890353344,
+          "index": 66,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": -8.0,
+            "neck_pitch": 2.0
+          },
+          "local_port_response_mm_rad": [
+            0.19239704870831123,
+            -0.6886436969219856,
+            0.3685900201489158,
+            -0.01785065681689457,
+            0.0009002193028039087,
+            0.005221944934074463
+          ],
+          "force_N_moment_Nmm": [
+            2.3943,
+            0.0,
+            9.6031,
+            -326.5405,
+            306.6453,
+            81.4157
+          ]
+        }
+      },
+      "peak_xyz_shift_mm_change_pct": 29.916603257286155,
+      "peak_rotation_deg_change_pct": 19.397589304430475
+    },
+    {
+      "name": "left_yaw_roll",
+      "pitch_mm": 1.05,
+      "cases": 97,
+      "before": {
+        "peak_xyz_shift_mm": {
+          "value": 0.7520345357549629,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.1910801855769081,
+            0.6108640138958135,
+            0.3948283958572034,
+            0.019352920911851805,
+            -0.003414389517853185,
+            -0.001050337953264433
+          ],
+          "force_N_moment_Nmm": [
+            2.6593,
+            0.0,
+            10.666,
+            337.9615,
+            210.7241,
+            -84.2633
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 1.1275728084791843,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.1910801855769081,
+            0.6108640138958135,
+            0.3948283958572034,
+            0.019352920911851805,
+            -0.003414389517853185,
+            -0.001050337953264433
+          ],
+          "force_N_moment_Nmm": [
+            2.6593,
+            0.0,
+            10.666,
+            337.9615,
+            210.7241,
+            -84.2633
+          ]
+        }
+      },
+      "after": {
+        "peak_xyz_shift_mm": {
+          "value": 0.9196261077964532,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.3153159223810352,
+            0.723045598640672,
+            0.47275057855089186,
+            0.02140574414135243,
+            -0.0030037720185810985,
+            -0.004303112288274612
+          ],
+          "force_N_moment_Nmm": [
+            2.6593,
+            0.0,
+            10.666,
+            337.9615,
+            210.7241,
+            -84.2633
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 1.2627777984649367,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.3153159223810352,
+            0.723045598640672,
+            0.47275057855089186,
+            0.02140574414135243,
+            -0.0030037720185810985,
+            -0.004303112288274612
+          ],
+          "force_N_moment_Nmm": [
+            2.6593,
+            0.0,
+            10.666,
+            337.9615,
+            210.7241,
+            -84.2633
+          ]
+        }
+      },
+      "peak_xyz_shift_mm_change_pct": 22.28508985604578,
+      "peak_rotation_deg_change_pct": 11.990799083574055
+    },
+    {
+      "name": "right_yaw_roll",
+      "pitch_mm": 1.05,
+      "cases": 97,
+      "before": {
+        "peak_xyz_shift_mm": {
+          "value": 0.6241616341024173,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.11489219477047219,
+            -0.5455630606691841,
+            0.2806037702873856,
+            -0.016393357056337887,
+            -0.0008344399187813323,
+            0.0015459686565023807
+          ],
+          "force_N_moment_Nmm": [
+            2.3943,
+            0.0,
+            9.6031,
+            -326.5405,
+            187.9106,
+            81.4157
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 0.9446481936886065,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.11489219477047219,
+            -0.5455630606691841,
+            0.2806037702873856,
+            -0.016393357056337887,
+            -0.0008344399187813323,
+            0.0015459686565023807
+          ],
+          "force_N_moment_Nmm": [
+            2.3943,
+            0.0,
+            9.6031,
+            -326.5405,
+            187.9106,
+            81.4157
+          ]
+        }
+      },
+      "after": {
+        "peak_xyz_shift_mm": {
+          "value": 0.7916442141850949,
+          "index": 58,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": 8.0,
+            "neck_pitch": -2.0
+          },
+          "local_port_response_mm_rad": [
+            0.21028115751360402,
+            -0.6718969951869794,
+            0.36199008896126345,
+            -0.018507326910570443,
+            -0.00034265837549852103,
+            0.004210473534236039
+          ],
+          "force_N_moment_Nmm": [
+            2.3943,
+            0.0,
+            9.6031,
+            -326.5405,
+            187.9106,
+            81.4157
+          ]
+        },
+        "peak_rotation_deg": {
+          "value": 1.0919413299579126,
+          "index": 66,
+          "action": "点头",
+          "angles_deg": {
+            "left_ankle": 14.0,
+            "right_ankle": -14.0,
+            "head_pitch": -8.0,
+            "neck_pitch": 2.0
+          },
+          "local_port_response_mm_rad": [
+            0.19322161620612324,
+            -0.6543076781664042,
+            0.337718788534991,
+            -0.018382651332855344,
+            0.0007877614872422307,
+            0.004966269975000961
+          ],
+          "force_N_moment_Nmm": [
+            2.3943,
+            0.0,
+            9.6031,
+            -326.5405,
+            306.6453,
+            81.4157
+          ]
+        }
+      },
+      "peak_xyz_shift_mm_change_pct": 26.833206485612937,
+      "peak_rotation_deg_change_pct": 15.59238002606711
+    }
+  ]
+}

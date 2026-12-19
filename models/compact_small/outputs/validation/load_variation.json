@@ -1,0 +1,327 @@
+{
+  "nominal": {
+    "cargo_g": 250,
+    "fastener_allowance_g_per_motor": 14,
+    "cargo_com_shift_forward_mm": 0,
+    "servos": {
+      "A2": {
+        "mass_kg": 3.584136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 37.759,
+            "max_rated_fraction": 0.5831
+          },
+          "张嘴": {
+            "min_margin_mm": 37.539,
+            "max_rated_fraction": 0.5831
+          },
+          "左右转头": {
+            "min_margin_mm": 37.454,
+            "max_rated_fraction": 0.5889
+          },
+          "点头": {
+            "min_margin_mm": 34.346,
+            "max_rated_fraction": 0.6487
+          },
+          "歪头": {
+            "min_margin_mm": 37.725,
+            "max_rated_fraction": 0.5839
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 34.839,
+            "max_rated_fraction": 0.6592
+          }
+        }
+      },
+      "A1_limited": {
+        "mass_kg": 3.494136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 37.775,
+            "max_rated_fraction": 0.7107
+          },
+          "张嘴": {
+            "min_margin_mm": 37.55,
+            "max_rated_fraction": 0.7107
+          },
+          "左右转头": {
+            "min_margin_mm": 37.469,
+            "max_rated_fraction": 0.7177
+          },
+          "点头": {
+            "min_margin_mm": 34.346,
+            "max_rated_fraction": 0.791
+          },
+          "歪头": {
+            "min_margin_mm": 37.742,
+            "max_rated_fraction": 0.7117
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 34.86,
+            "max_rated_fraction": 0.8035
+          }
+        }
+      }
+    }
+  },
+  "higher_hardware": {
+    "cargo_g": 250,
+    "fastener_allowance_g_per_motor": 20,
+    "cargo_com_shift_forward_mm": 0,
+    "servos": {
+      "A2": {
+        "mass_kg": 3.674136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 37.806,
+            "max_rated_fraction": 0.5989
+          },
+          "张嘴": {
+            "min_margin_mm": 37.591,
+            "max_rated_fraction": 0.5989
+          },
+          "左右转头": {
+            "min_margin_mm": 37.502,
+            "max_rated_fraction": 0.6049
+          },
+          "点头": {
+            "min_margin_mm": 34.406,
+            "max_rated_fraction": 0.666
+          },
+          "歪头": {
+            "min_margin_mm": 37.772,
+            "max_rated_fraction": 0.5998
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 34.884,
+            "max_rated_fraction": 0.6768
+          }
+        }
+      },
+      "A1_limited": {
+        "mass_kg": 3.584136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 37.823,
+            "max_rated_fraction": 0.7305
+          },
+          "张嘴": {
+            "min_margin_mm": 37.603,
+            "max_rated_fraction": 0.7305
+          },
+          "左右转头": {
+            "min_margin_mm": 37.518,
+            "max_rated_fraction": 0.7378
+          },
+          "点头": {
+            "min_margin_mm": 34.408,
+            "max_rated_fraction": 0.8127
+          },
+          "歪头": {
+            "min_margin_mm": 37.79,
+            "max_rated_fraction": 0.7315
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 34.905,
+            "max_rated_fraction": 0.8256
+          }
+        }
+      }
+    }
+  },
+  "forward_cargo": {
+    "cargo_g": 250,
+    "fastener_allowance_g_per_motor": 14,
+    "cargo_com_shift_forward_mm": 10,
+    "servos": {
+      "A2": {
+        "mass_kg": 3.584136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 38.435,
+            "max_rated_fraction": 0.5956
+          },
+          "张嘴": {
+            "min_margin_mm": 38.216,
+            "max_rated_fraction": 0.5956
+          },
+          "左右转头": {
+            "min_margin_mm": 38.131,
+            "max_rated_fraction": 0.6014
+          },
+          "点头": {
+            "min_margin_mm": 35.023,
+            "max_rated_fraction": 0.6612
+          },
+          "歪头": {
+            "min_margin_mm": 38.402,
+            "max_rated_fraction": 0.5964
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 35.515,
+            "max_rated_fraction": 0.6717
+          }
+        }
+      },
+      "A1_limited": {
+        "mass_kg": 3.494136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 38.469,
+            "max_rated_fraction": 0.7264
+          },
+          "张嘴": {
+            "min_margin_mm": 38.244,
+            "max_rated_fraction": 0.7264
+          },
+          "左右转头": {
+            "min_margin_mm": 38.164,
+            "max_rated_fraction": 0.7333
+          },
+          "点头": {
+            "min_margin_mm": 35.04,
+            "max_rated_fraction": 0.8067
+          },
+          "歪头": {
+            "min_margin_mm": 38.436,
+            "max_rated_fraction": 0.7274
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 35.554,
+            "max_rated_fraction": 0.8192
+          }
+        }
+      }
+    }
+  },
+  "forward_heavier_hardware": {
+    "cargo_g": 250,
+    "fastener_allowance_g_per_motor": 20,
+    "cargo_com_shift_forward_mm": 10,
+    "servos": {
+      "A2": {
+        "mass_kg": 3.674136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 38.466,
+            "max_rated_fraction": 0.6114
+          },
+          "张嘴": {
+            "min_margin_mm": 38.252,
+            "max_rated_fraction": 0.6114
+          },
+          "左右转头": {
+            "min_margin_mm": 38.162,
+            "max_rated_fraction": 0.6174
+          },
+          "点头": {
+            "min_margin_mm": 35.066,
+            "max_rated_fraction": 0.6785
+          },
+          "歪头": {
+            "min_margin_mm": 38.432,
+            "max_rated_fraction": 0.6123
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 35.544,
+            "max_rated_fraction": 0.6893
+          }
+        }
+      },
+      "A1_limited": {
+        "mass_kg": 3.584136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 38.5,
+            "max_rated_fraction": 0.7462
+          },
+          "张嘴": {
+            "min_margin_mm": 38.28,
+            "max_rated_fraction": 0.7462
+          },
+          "左右转头": {
+            "min_margin_mm": 38.195,
+            "max_rated_fraction": 0.7534
+          },
+          "点头": {
+            "min_margin_mm": 35.084,
+            "max_rated_fraction": 0.8283
+          },
+          "歪头": {
+            "min_margin_mm": 38.467,
+            "max_rated_fraction": 0.7472
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 35.582,
+            "max_rated_fraction": 0.8412
+          }
+        }
+      }
+    }
+  },
+  "no_electronics": {
+    "cargo_g": 0,
+    "fastener_allowance_g_per_motor": 14,
+    "cargo_com_shift_forward_mm": 0,
+    "servos": {
+      "A2": {
+        "mass_kg": 3.334136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 38.587,
+            "max_rated_fraction": 0.5958
+          },
+          "张嘴": {
+            "min_margin_mm": 38.587,
+            "max_rated_fraction": 0.5958
+          },
+          "左右转头": {
+            "min_margin_mm": 38.258,
+            "max_rated_fraction": 0.6016
+          },
+          "点头": {
+            "min_margin_mm": 34.766,
+            "max_rated_fraction": 0.6616
+          },
+          "歪头": {
+            "min_margin_mm": 38.551,
+            "max_rated_fraction": 0.5967
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 38.132,
+            "max_rated_fraction": 0.6654
+          }
+        }
+      },
+      "A1_limited": {
+        "mass_kg": 3.244136476689659,
+        "actions": {
+          "静站": {
+            "min_margin_mm": 38.478,
+            "max_rated_fraction": 0.7266
+          },
+          "张嘴": {
+            "min_margin_mm": 38.478,
+            "max_rated_fraction": 0.7266
+          },
+          "左右转头": {
+            "min_margin_mm": 38.147,
+            "max_rated_fraction": 0.7336
+          },
+          "点头": {
+            "min_margin_mm": 34.634,
+            "max_rated_fraction": 0.8071
+          },
+          "歪头": {
+            "min_margin_mm": 38.442,
+            "max_rated_fraction": 0.7277
+          },
+          "双腿屈伸": {
+            "min_margin_mm": 38.246,
+            "max_rated_fraction": 0.8114
+          }
+        }
+      }
+    }
+  }
+}

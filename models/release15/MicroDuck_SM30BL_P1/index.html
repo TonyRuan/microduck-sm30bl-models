@@ -1,0 +1,99 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck P1　SM30BL 打印与装配</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#153134;font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+nav{background:#122e32;color:#fff}nav div,main,footer{margin:auto;width:min(1080px,94vw)}nav div{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;padding:20px 0}nav a{color:#e9f7f3;text-decoration:none;font-size:.96rem}nav a:first-child{font-weight:700;font-size:1.3rem;margin-right:auto;letter-spacing:.025em;color:#94dfd5}
+main{background:#fff;border:1px solid #e1e9e5;border-radius:16px;margin-top:30px;padding:clamp(16px,4vw,52px)}h1,h2,h3{line-height:1.35;letter-spacing:-.02em}h1{font-size:clamp(27px,3vw,42px);margin-top:0}h2{border-top:1px solid #d8e3df;padding-top:25px;margin-top:40px;font-size:1.5rem}h3{font-size:1.15rem;color:#1a5952}p,li{overflow-wrap:anywhere}li{margin:10px 0}li::marker{color:#00796c;font-weight:600}
+a{color:#006d63;text-underline-offset:4px;text-decoration-color:#85b6ae}a:hover{color:#be4b25}img,video{display:block;margin:16px auto;max-width:100%;height:auto;border-radius:12px}video{background:#112b2e;width:100%}
+table{width:100%;border-collapse:collapse;font-size:.935rem;line-height:1.5}th,td{border-bottom:1px solid #dce6df;padding:12px 14px;text-align:left;min-width:5em}th{background:#ecf4f0;white-space:nowrap}tbody tr:nth-child(even){background:#f7f9f8}.scroll{overflow:auto}code,pre{font:14px/1.7 ui-monospace,monospace;background:#f0f5f2;color:#0a5149}pre{overflow:auto;padding:18px}footer{padding:18px 0 60px;font-size:14px;color:#45605d}.runs{padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:10px}.runs label{padding:14px 16px;border:1px solid #d1ded9;border-radius:10px;display:flex;align-items:center;gap:16px}.runs input{width:21px;height:21px;accent-color:#006b61}.runs label:has(:checked){background:#e1f3ed}small{font-size:.83rem;color:#486761}summary{cursor:pointer}strong{color:#103c38}
+@media print{body,main{background:white;border:none;margin:0;width:100%;padding:0}body{font-size:10pt}nav,footer,video{display:none}h2{break-after:avoid}img,table,figure,tr{break-inside:avoid}img{max-height:70vh}a{color:#123;text-decoration:none}}
+</style><body><nav><div><a href="./index.html">MicroDuck  /  P1</a><a href="./index.html#plates">打印</a><a href="./guide/module.html">装一轴</a><a href="./guide/hips.html">双髋</a><a href="./guide/README.html">总装</a><a href="./guide/pictures.html">分步图</a><a href="./验证报告.html">验证与仿真</a></div></nav><main><h1>MicroDuck P1　SM30BL 打印与装配</h1>
+<p><strong>推荐按下面的顺序分批打印一台工程样机。</strong> 15 颗 SM30BL 直驱，保留 5 轴头颈与活动喙，左右腿各 5 轴。每根轴都有对侧从动支撑，两个脚踝也有。以 PETG、0.4 mm 喷嘴、220 × 220 mm 热床为基准。</p>
+<p><a href="plates/00_fit.3mf">第 00 盘 · 配合量规</a>　<a href="%E5%88%86%E7%9B%98%E5%9B%BE.png">分盘图</a>　<a href="guide/%E4%BA%94%E9%87%91%E6%B8%85%E5%8D%95.csv">五金清单</a>　<a href="guide/README.html">装配手册</a>　<a href="guide/assembly.mp4">装配视频</a>　<a href="%E9%AA%8C%E8%AF%81%E6%8A%A5%E5%91%8A.html">仿真与验证</a></p>
+<p><img loading="lazy" src="preview.png" alt="P1 装配姿态，两张视图均来自本版机械零件" /></p>
+<p><a href="assembly.glb">可旋转的装配模型</a> 含 158 个可视零件。上图为同一台样机的两个视角，颜色仅作示意。行走初始姿态的外廓约为前后 209、左右 257、高 475 mm。视图省略了线束、实际电控、电池和紧固螺钉。尺寸随姿态变化。</p>
+<h2>从 12 克的量规开始</h2>
+<ol>
+<li><strong>先打印 <a href="plates/00_fit.3mf">00</a>，约 12 g。</strong> 对照 <a href="https://www.feetechrc.com/Data/feetechrc/upload/file/20260622/6391773557722774916658958.pdf">飞特 SM-30BL-C001 A/2 图纸，第 7–8 页</a> 和自己的实物。机身宽 28 mm，耳孔中心距 9.8 × 48.4 mm，金属盘外径 23 mm，4 个 M3 螺纹孔的节圆直径 16.5 mm。G1、G2 都应四孔同时对正。FIT 试片的二缺口孔对应正式轴承座 Ø10.15 mm。试装 MR105ZZ、螺母槽与铜嵌件。轴承平正、固定后不松旷、转动无卡滞再继续。若耳孔或舵盘版本不同，暂停批打。整机按比例缩放会破坏其余孔距。</li>
+<li><strong>再打印 <a href="plates/01_ankle.3mf">01</a> 和 <a href="plates/02_feet.3mf">02</a>，先装左踝。</strong> 前三盘合计约 163 g。取四个 F 件、左小腿和左脚共六件，按<a href="guide/module.html">单轴图解</a>和<a href="guide/README.html">左踝说明</a>装入。02 另有右脚和面板，收好备用。若想先省料，只取 02 中的左脚，之后补打另两件。先转开空叉再放舵机。F03 应同时贴平舵盘和叉顶，轴承、套筒和舵盘同轴，插头和小腿均不擦碰。</li>
+<li><strong>打印 <a href="plates/03_hips.3mf">03</a>、<a href="plates/04_core.3mf">04</a> 和一盘 <a href="plates/05_joints4.3mf">05</a>，先试双髋。</strong> 用 4 套模组、4 块桥和腰梁完成<a href="guide/hips.html">双髋试装</a>。带真实插头，手托住机身，按规定倾角回正，不用螺钉强拉。同步按<a href="guide/shell.html">后托说明</a>核实电池和控制器的空间。若有偏载、夹线、翘曲或螺纹啮合不足，先解决首件配合。</li>
+<li><strong>再补两盘 05，然后各打一盘 06–12。</strong> 05 全程合计三盘。整机 27 种、83 件，三件量规另计。首批合格件已含在整机数量内。按<a href="guide/%E9%A2%84%E8%A3%85%E8%9E%BA%E6%AF%8D.csv">螺母预装表</a>分组装配，注意左右膝各两颗螺钉从侧面送入，先放后托再合躯壳。外壳局部名义装入间隙仅约 0.16 mm，看<a href="guide/shell_fit.png">四壳清理图</a>。头壳装入时下喙保持张开 20°，面板最后锁。</li>
+</ol>
+<h2 id="plates">打印进度　<span id="done">0 / 15</span></h2><p>每格代表一次打印。勾选后可打印本页保留记录，浏览器允许时也会在此设备保存。</p><div class="runs"><label><input type="checkbox" id="p0"><span><a href="plates/00_fit.3mf" download>00　量规</a><br><small>3 件　约 12 g<br>5墙 · 4层 · 35% · 无支撑</small></span></label><label><input type="checkbox" id="p1"><span><a href="plates/01_ankle.3mf" download>01　单轴与左小腿</a><br><small>5 件　约 51 g<br>5墙 · 4层 · 35% · 支撑</small></span></label><label><input type="checkbox" id="p2"><span><a href="plates/02_feet.3mf" download>02　左右脚掌与面板</a><br><small>3 件　约 100 g<br>4墙 · 4层 · 25% · 无支撑</small></span></label><label><input type="checkbox" id="p3"><span><a href="plates/03_hips.3mf" download>03　左右髋桥</a><br><small>4 件　约 252 g<br>5墙 · 4层 · 66.7% · 支撑</small></span></label><label><input type="checkbox" id="p4"><span><a href="plates/04_core.3mf" download>04　腰梁与后托</a><br><small>2 件　约 211 g<br>5墙 · 4层 · 35% · 支撑</small></span></label><label><input type="checkbox" id="p5"><span><a href="plates/05_joints4.3mf" download>05 · 1/3　四套单轴件</a><br><small>16 件　约 117 g<br>5墙 · 4层 · 35% · 支撑</small></span></label><label><input type="checkbox" id="p6"><span><a href="plates/05_joints4.3mf" download>05 · 2/3　四套单轴件</a><br><small>16 件　约 117 g<br>5墙 · 4层 · 35% · 支撑</small></span></label><label><input type="checkbox" id="p7"><span><a href="plates/05_joints4.3mf" download>05 · 3/3　四套单轴件</a><br><small>16 件　约 117 g<br>5墙 · 4层 · 35% · 支撑</small></span></label><label><input type="checkbox" id="p8"><span><a href="plates/06_joints2.3mf" download>06　两套单轴件</a><br><small>8 件　约 58 g<br>5墙 · 4层 · 35% · 支撑</small></span></label><label><input type="checkbox" id="p9"><span><a href="plates/07_legs.3mf" download>07　大腿与右小腿</a><br><small>3 件　约 79 g<br>5墙 · 4层 · 35% · 支撑</small></span></label><label><input type="checkbox" id="p10"><span><a href="plates/08_neck.3mf" download>08　头部内架与颈杆</a><br><small>5 件　约 143 g<br>5墙 · 4层 · 35% · 支撑</small></span></label><label><input type="checkbox" id="p11"><span><a href="plates/09_body.3mf" download>09　躯壳</a><br><small>2 件　约 87 g<br>4墙 · 4层 · 15% · 支撑</small></span></label><label><input type="checkbox" id="p12"><span><a href="plates/10_bill.3mf" download>10　活动下喙</a><br><small>1 件　约 47 g<br>2墙 · 3层 · 12% · 支撑</small></span></label><label><input type="checkbox" id="p13"><span><a href="plates/11_head_L.3mf" download>11　左头壳</a><br><small>1 件　约 99 g<br>2墙 · 3层 · 12% · 支撑</small></span></label><label><input type="checkbox" id="p14"><span><a href="plates/12_head_R.3mf" download>12　右头壳</a><br><small>1 件　约 107 g<br>2墙 · 3层 · 12% · 支撑</small></span></label></div><script>
+let boxes=Array.from(document.querySelectorAll('.runs input'))
+function update(){document.getElementById('done').textContent=boxes.filter(b=>b.checked).length+' / 15'}
+for(const box of boxes){const k='microduck-P1-1212-'+box.id
+try{box.checked=localStorage.getItem(k)==='1'}catch(e){}
+box.addEventListener('change',()=>{update();try{localStorage.setItem(k,box.checked?'1':'0')}catch(e){}})}
+update()
+</script><h2>切片设置</h2>
+<p><strong>只选一种取件方式。</strong> 优先导入 plates 里的 3MF，保留独立物体和原摆位，单位毫米，比例 100%，按层同时打印。也可以用 print 里的单件 STL 另行排盘，gauges 仅供试装。3MF 包含几何和摆位，请在自己切片器内设置工艺、机型、温度和速度。simulation/assets 包含碰撞代理和装配坐标网格，不能拿来打印。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>盘号</th>
+<th style="text-align:right">墙数</th>
+<th style="text-align:right">顶层与底层各</th>
+<th style="text-align:right">网格填充</th>
+<th>支撑和附着</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">35%</td>
+<td>关闭</td>
+</tr>
+<tr>
+<td>01、04、05、06、07、08</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">35%</td>
+<td>全域 50°，10 圈 Brim</td>
+</tr>
+<tr>
+<td>02</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">25%</td>
+<td>关闭</td>
+</tr>
+<tr>
+<td>03</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">66.7%</td>
+<td>全域 50°，10 圈 Brim</td>
+</tr>
+<tr>
+<td>09</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">15%</td>
+<td>全域 50°，10 圈 Brim</td>
+</tr>
+<tr>
+<td>10、11、12</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">12%</td>
+<td>全域 50°，10 圈 Brim</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>PETG 线径 1.75 mm，线宽 0.40 mm，首层及其余层高均 0.20 mm。试切按密度 1.27 g/cm³。用自己已校准的材料预设。试切含量规、支撑及附着边约 <strong>1.60 kg</strong>，建议备足 2 kg。实际用量随切片器、支撑和材料变化。</li>
+<li>全盘最高约 93 mm。检查热床禁区、擦嘴线、支撑底和附着边，特别留意 11、12 两个头壳盘。空间不足时拆盘，保持朝向。支撑必须能从轴承窝、螺母窝、叉内及壳内开口拆出。预览切层，检查空中起印、薄壁消失和连接处断线。</li>
+<li>先校准挤出量和首层外扩。清掉毛边与支撑，保留孔座、承力壁、叉顶和两侧喙支点。若热熔嵌件使薄壁鼓包、开裂或空转，停用该件。未生成可直接驱动打印机的 G-code。</li>
+</ul>
+<p><a href="%E5%88%86%E7%9B%98%E6%B8%85%E5%8D%95.csv">逐盘参数和次数</a>　<a href="%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">单件数量和尺寸</a>　<a href="guide/%E8%A3%85%E9%85%8D%E9%A1%BA%E5%BA%8F.csv">装配顺序与视频时间点</a>　<a href="guide/pictures.html">37 段装入图</a></p>
+<p><img loading="lazy" src="%E5%88%86%E7%9B%98%E5%9B%BE.png" alt="分盘与参数" /></p>
+<h2>从装配到上机</h2>
+<ul>
+<li>在<a href="guide/%E5%AE%9E%E7%A7%B0%E8%AE%B0%E5%BD%95.csv">实称记录</a>记录净重。估重 <strong>3.321 kg</strong>，含 250 g 电控、电池及附属件预算。后托参考包络为前后 28、左右 58、上下 90 mm。需要把自己的插头、带扣与线束弯曲空间算进去。实物重量或重心有明显变化时，先更新惯量和配平，再跑验证。</li>
+<li><a href="guide/%E8%88%B5%E6%9C%BA%E6%A0%87%E5%AE%9A%E8%AE%B0%E5%BD%95.csv">舵机标定记录</a>供记录总线 ID、零位、转向和机械行程。表中角度为仿真坐标，不能直接下发。先做断电配合，再承托空载逐轴低速检查，最后做有防跌保护的站立和小步试验。确认供电、实际出力、发热、回差、延迟与线束运动后再提高强度。</li>
+<li><a href="walk.mp4">行走回放</a> 和 <a href="feet.mp4">足端慢放</a> 为浮动机身仿真。本版用于首台装配、平地行走验证和残差强化学习。跑跳、用喙承重撑起整机、跌落冲击、疲劳寿命及长时温升尚未实测。<strong>仿真可行不能替代实物试装。</strong></li>
+</ul>
+<h2>来源和许可</h2>
+<p>基于 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics MicroDuck</a> 改制，变更舵机接口、双侧支撑、桥架、壳体、质量惯量、参考姿态与控制。改制模型沿用 <a href="licenses/UPSTREAM_MODELS.md">CC BY-NC-SA 4.0</a>，限非商业使用。上游代码许可见 <a href="licenses/UPSTREAM_APACHE_2_0.txt">Apache 2.0</a>。</p>
+</main><footer>SM30BL　/　P1　　 工程样机　 ·　 毫米　 ·　 100%　　 <a href="./guide/五金清单.csv">五金清单</a>　 <a href="./分盘图.png">分盘图</a></footer></body></html>

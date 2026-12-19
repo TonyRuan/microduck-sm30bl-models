@@ -1,0 +1,114 @@
+{
+ "ff": {
+  "source": "fit600_7",
+  "rise_start": 100,
+  "turn_start": 100,
+  "end": 240,
+  "initial": [
+   -0.4694715627858908,
+   0.0,
+   0.882947592858927
+  ],
+  "landing": 1,
+  "choice": null,
+  "final_reference": "ff"
+ },
+ "fb": {
+  "source": "fit600_7",
+  "rise_start": 394,
+  "turn_start": 225,
+  "end": 534,
+  "initial": [
+   0.6560590289905072,
+   0.0,
+   0.754709580222772
+  ],
+  "landing": 1,
+  "choice": 2,
+  "final_reference": "fb"
+ },
+ "prone": {
+  "source": "fit600_0",
+  "rise_start": 100,
+  "turn_start": 100,
+  "end": 240,
+  "initial": [
+   -1.0,
+   0.0,
+   2.220446049250313e-16
+  ],
+  "landing": null,
+  "choice": null,
+  "final_reference": "left"
+ },
+ "back": {
+  "source": "fit600_7",
+  "rise_start": 241,
+  "turn_start": 100,
+  "end": 381,
+  "initial": [
+   1.0,
+   0.0,
+   2.220446049250313e-16
+  ],
+  "landing": 0,
+  "choice": 302,
+  "final_reference": "back"
+ },
+ "fl": {
+  "source": "fit600_7",
+  "rise_start": 391,
+  "turn_start": 225,
+  "end": 531,
+  "initial": [
+   0.20791169081775931,
+   -0.7153718685265791,
+   0.6670950595995231
+  ],
+  "landing": 1,
+  "choice": 46,
+  "final_reference": "fl"
+ },
+ "fr": {
+  "source": "fb",
+  "rise_start": 360,
+  "turn_start": 212,
+  "end": 500,
+  "initial": [
+   0.20791169081775931,
+   0.7153718685265791,
+   0.6670950595995231
+  ],
+  "landing": null,
+  "choice": null,
+  "final_reference": "fr"
+ },
+ "left": {
+  "source": "fb",
+  "rise_start": 365,
+  "turn_start": 225,
+  "end": 505,
+  "initial": [
+   -0.0,
+   -1.0,
+   2.220446049250313e-16
+  ],
+  "landing": null,
+  "choice": null,
+  "final_reference": "left"
+ },
+ "right": {
+  "source": "fit600_0",
+  "rise_start": 361,
+  "turn_start": 212,
+  "end": 501,
+  "initial": [
+   -0.0,
+   1.0,
+   2.220446049250313e-16
+  ],
+  "landing": 1,
+  "choice": null,
+  "final_reference": "ff"
+ }
+}

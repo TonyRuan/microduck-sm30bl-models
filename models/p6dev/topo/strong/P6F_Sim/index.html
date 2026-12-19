@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck P6F · 六件拓扑优化外壳 · 仿真与检查</title><style>*{box-sizing:border-box}body{font:16px/1.8 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1060px;margin:0 auto;padding:30px 4vw 60px;color:#173538;background:#fbfcf9}h1,h2,h3{line-height:1.36;color:#073f40}h1{font-size:clamp(25px,4vw,36px);border-top:5px solid #006b62;padding-top:18px}h2{margin-top:36px}p{margin:14px 0}a{color:#007267;text-underline-offset:.17em}img{max-width:100%;height:auto;border-radius:9px}table{border-collapse:collapse;display:block;overflow:auto;max-width:100%;font-size:15px}th,td{border:1px solid #d0dfd9;padding:.52em .8em}th{color:#fff;background:#104949;text-align:left}tr:nth-child(even){background:#edf3f1}pre{padding:1em;background:#edf3f1;overflow:auto}h1+p strong{color:#ad4618}code{overflow-wrap:anywhere}</style><body><h1>MicroDuck P6F · 六件拓扑优化外壳 · 仿真与检查</h1>
+<p><strong>仿真用，禁止直接发送至实机。</strong> <a href="review.html">计算、装配与限制</a> · <a href="data/results.json">统计</a> · <a href="data/results.csv">120 组记录</a> · <a href="rl/selftest.json">Gymnasium 自检</a> · <a href="data/change.json">质量与对位</a></p>
+<p><a href="overlay.png">旧孔对照图</a> · <a href="density.html">六件密度演化</a> · <a href="study/index.html">SIMP 数据与代码</a></p>
+<p>优先用 <a href="P6/simulation/seat.xml">seat.xml</a> 和 <a href="run.py">运行入口</a>，保留 P6B 的三处弹性承力面。加载器和止挡程序见 P6/probe/seat.py。单独加载 XML 不能代替控制器及止挡逻辑。balance.xml 是另一套无新版承力面的对照配置。仿真资产为装配坐标，勿作为打印输入。电池名义质量 235 g。</p>
+<p>复用原参考动作与闭环自救。重新计算两套机型的显示网格、质量、转动惯量和站姿预载，重新建立 seat 的相邻连杆检查区间。原接触代理保持不变。标准、常规和扩展三组各自复用之前的测试序列。附带全部评估和几何日志，下载包仅保留标准八姿势的逐毫秒轨迹。可按下列命令在副本中重新生成，复算会覆盖同名文件。原 P6C 程序和数据没有改动。</p>
+<h2>运行</h2>
+<p>使用 Python 3.12 和包内依赖版本。动力学及 Gymnasium 用仿真依赖，CAD 复核另需 geom 依赖，可分两个环境。加速库可选，编译失败可直接使用默认 Python 路径。</p>
+<pre><code class="language-sh">python -m pip install -r P6/geom/requirements.txt
+python checks/accelerate.py
+for s in nominal blind range
+do
+  python run.py new &quot;$s&quot; --jobs 4
+  python checks/audit.py &quot;out/${s}_new&quot; --jobs 4
+done
+python report.py
+python rl/selftest.py --jobs 3 --out rl/selftest.json
+</code></pre>
+<p><a href="rl/duck_env.py">Gymnasium 环境</a>的参考模式已回放八种起身和 8 秒行走，行走前进约 0.400 m。直接动作和残差接口已做基础检查。可选训练脚本 rl/train.py 另需安装 stable-baselines3 和 torch。本次未训练新的神经网络。</p>
+<p><a href="study/index.html">结构筛查记录</a>含几何生成和相对刚度计算代码，作为原项目的补充，仿真本身不依赖它们。基于 Pollen Robotics MicroDuck，见<a href="P6/licenses/UPSTREAM_MODELS.md">上游许可</a>。</p>
+</body></html>

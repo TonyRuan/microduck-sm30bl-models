@@ -1,0 +1,41 @@
+{
+  "tag": "S44",
+  "size": 1.45,
+  "tets": 27155,
+  "nodes": 7948,
+  "fixed_nodes": 192,
+  "cases": {
+    "ears_x": {
+      "compliance_mm": 0.09752890566018099,
+      "max_disp_mm": 0.18422616884850715
+    },
+    "ears_y": {
+      "compliance_mm": 0.3939219552965327,
+      "max_disp_mm": 0.8790739837710972
+    },
+    "ears_z": {
+      "compliance_mm": 0.4082310958538824,
+      "max_disp_mm": 0.760211405740394
+    },
+    "bearing_x": {
+      "compliance_mm": 0.1384502744799218,
+      "max_disp_mm": 0.3018449026319328
+    },
+    "bearing_y": {
+      "compliance_mm": 0.3069767478278652,
+      "max_disp_mm": 0.579370672300096
+    },
+    "bearing_z": {
+      "compliance_mm": 0.33656964482921864,
+      "max_disp_mm": 0.5781797969930711
+    },
+    "torque_x": {
+      "compliance_mm": 0.14469231813051112,
+      "max_disp_mm": 0.38133686039878784
+    },
+    "torque_z": {
+      "compliance_mm": 0.33367646058786526,
+      "max_disp_mm": 0.6750966977886849
+    }
+  }
+}

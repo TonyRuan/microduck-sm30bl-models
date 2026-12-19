@@ -1,0 +1,94 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>P3 小腿、踝和脚掌复核</title><style>*{box-sizing:border-box}body{font:16px/1.8 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;background:#f3f5f1;color:#122f32;margin:0}main{max-width:1040px;padding:32px clamp(15px,4vw,58px) 52px;background:#fff;margin:auto}h1{font-size:clamp(25px,4vw,41px);line-height:1.26;margin:15px 0 21px}h2{margin:42px 0 14px;line-height:1.45;border-top:1px solid #dbe7df;padding-top:20px;font-size:24px}a{color:#006d63;text-decoration-thickness:1px;text-underline-offset:4px}img,video{width:100%;display:block;border-radius:10px}figure{margin:18px 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px;border-bottom:1px solid #e2eae5}th{color:white;background:#174344;text-align:left}tr:nth-child(even){background:#f1f7f5}li{margin-bottom:12px}section{display:grid;grid-template-columns:1fr 1fr;gap:12px}pre{overflow:auto;background:#edf3f2;padding:14px;font-size:14px}nav{font:600 13px/1.6 system-ui;color:#467471;letter-spacing:1px}strong{color:#094c47}figure{overflow:auto}main>p:first-of-type{font-size:18px} @media(max-width:650px){section{grid-template-columns:1fr}table{min-width:480px}svg{min-width:560px}} img{max-height:950px;object-fit:contain} video{background:#183e42} td{vertical-align:top} </style><main><nav><a href="../index.html">← P3 整机</a></nav><h1>P3 小腿、踝和脚掌复核</h1>
+<p><strong>建议先打左侧一套试装。</strong> P3 在膝下连板、踝座前壁和外侧转角补料，保持膝轴、踝轴及舵机朝向与 P2 相同。两侧整踝相对 P1 各内收 10 mm，脚底至踝轴从约 40.05 降至 31.5 mm。脚跟从踝后 18 mm 起坡，到后缘 28.53 mm 处抬高 0.8 mm。保留单边输出对面的 MR105ZZ 轴承及隔套。</p>
+<p><strong>最值得检查的是脚掌内侧受力同时向外推的动作。</strong> 该工况下小腿相对刚度从 P2 的约 76% 恢复至 P1 的约 90%。其余 37 个选定工况均高于 P1。这个结果只描述小腿的弹性变形，不能换算成舵机力矩余量或可跳高度。</p>
+<h2>首件打印与试装</h2>
+<figure><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>左件</th>
+<th>右件</th>
+<th>对应切片设置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>小腿</td>
+<td>30.877 g</td>
+<td>30.868 g</td>
+<td>5 圈墙、35% 网格、全域 50° 支撑、10 圈 Brim</td>
+</tr>
+<tr>
+<td>脚掌</td>
+<td>20.376 g</td>
+<td>20.374 g</td>
+<td>4 圈墙、25% 网格、无支撑</td>
+</tr>
+</tbody>
+</table></figure>
+<p>采用 CuraEngine 实际切片的挤出量估重，PETG 按 1.27 g/cm³，0.4 mm 喷嘴、0.2 mm 层高、顶底各 4 层。上表为不含支撑与附着边的净重。左右共四件约 102.49 g，比 P2 增加 10.57 g，比 P1 减少 16.27 g。耗材、打印误差及清理程度均会改变实称结果。</p>
+<ol>
+<li>保持随包打印朝向。清除小腿通孔及凹槽内的支撑、孔缘和首层外扩，检查四个膝端与四个踝端的承压面。确认 Ø3.41 mm 通孔和 Ø6.22 mm 螺钉头通道畅通。试装后，实物螺钉头应落在承压面上，不能偏顶沉孔侧壁。</li>
+<li>脚掌四孔间距 10 × 12 mm，通孔 Ø3.4 mm，沉台 Ø6.6 mm 朝地面。用 M3×8 低圆头，头径至多 5.7、高至多 1.65 mm。孔座厚 3.5 mm，装妥后头部应距主底平面约 2.35 mm。斜跟朝后，脚掌平放不应摇晃。首件验证完成后按整机顺序装配。</li>
+<li><strong>第 14、23 步先侧送第 3、4 孔，再装第 1、2 孔。</strong> 以机器鸭自身前、左、上为 +X、+Y、+Z。螺尖朝后，保持平行于孔轴侧向平移，到孔口前约 2 mm 再向后对准。右膝第 23 步第 4 孔需从内下方向外上方送入，方向为 (0, −0.86603, +0.50000)。四处详见<a href="%E8%86%9D%E9%83%A8%E4%BE%A7%E5%90%91%E9%80%81%E9%92%89.csv">膝部侧向送钉表</a>。</li>
+<li>在有承托、断电的状态下慢慢扫过计划行程，检查插头、线束、轴承偏磨和孔座翘起。若有硬点，先拆开找干涉处。实物贴合后再承托做小角度空载试动，并逐步加载，特别关注脚掌内缘偏载时小腿转角与螺孔的发白、压陷及永久变形。刚度复核未覆盖跌落和跑跳冲击。</li>
+</ol>
+<h2>装入路径与局部间隙</h2>
+<ul>
+<li><a href="assembly.json">总装记录</a>覆盖 37 段装入路径、52,787 个离散位置。单对最大模型交叠约 0.00000275 mm³，低于 0.0001 mm³ 的数值筛查阈值。第 12–14、20–23、29 步没有检出实体交叠。152 个螺钉位置中 4 个采用侧送。144 个端口螺钉按直径 2.32、伸出 40 mm 的工具细杆检查。未校核手指、批头柄和实际操作角度。</li>
+<li><a href="left_local.json">左侧</a>与<a href="right_local.json">右侧</a>记录 CAD、打印件哈希和双侧 24 孔检验。以内外半径 1.72、3.25 mm、轴向 0.025–3.48 mm 的承压环带检查缺料，另以半径 1.68 mm 的通孔和半径 3.05 mm、距孔口 3.51–120 mm 的送钉空间检查侵占，均低于 0.001 mm³。脚掌沉台边缘距外轮廓最小 18.83 mm。</li>
+<li>以左侧等效角计，膝部 −53° 至 −7°、踝部 −10° 至 +16°，每 0.25° 检查一次。小腿至踝固定五金、舵机壳、膝 F03 的最小间距分别约 0.449、0.543、0.752 mm。小腿与踝 F01、膝 F02 安装面及螺钉头压紧面按贴合处理。脚掌至踝 F01 最小 4.114 mm，至同侧 F03 约 1.395 mm。见<a href="left_interface.json">左脚</a>与<a href="right_interface.json">右脚</a>，两表使用踝关节局部位置，整组横移不改变脚与踝之间的关系。</li>
+<li><a href="ankle_plugs.json">后插头与短线段</a>额外检查每个踝的两只 7 × 16 × 14 mm 插头包络。沿连接器拔出方向平移 12 mm，扫掠体距小腿至少 7.00 mm，距其余相邻件至少 4.49 mm，剔除配合的插座本体。另以约 Ø4.2 mm 线束从插头端面向内引出，中心线弯曲半径 10 mm，向上转 90° 后延伸 20 mm。以 0.5° 步进检查同侧相邻件，示例短线段间距至少 10.3 mm。此为局部空间探测，须按实际线束弯曲半径、对侧腿及全程运动复核。</li>
+</ul>
+<h2>小腿相对刚度</h2>
+<p>下表为同工况刚度相对 P1 的倍数，范围取左右两侧、两档体素网格的最小与最大值。脚掌高度降低同时缩短了水平力的力臂，因此部分增益来自布局。P3 与 P2 的端口、力臂相同，可直接比较补强效果。</p>
+<figure><table>
+<thead>
+<tr>
+<th>给定载荷</th>
+<th>P2 / P1</th>
+<th>P3 / P1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>足中附近，向上 40 N</td>
+<td>0.984–0.991</td>
+<td>1.135–1.156</td>
+</tr>
+<tr>
+<td>脚跟，向上 40 N 加向前 12 N</td>
+<td>0.905–0.917</td>
+<td>1.069–1.080</td>
+</tr>
+<tr>
+<td>内缘，向上 40 N 加向外 12 N</td>
+<td>0.761–0.765</td>
+<td><strong>0.899–0.906</strong></td>
+</tr>
+<tr>
+<td>单独绕踝俯仰轴 0.98 N·m</td>
+<td>1.780–1.857</td>
+<td>2.037–2.127</td>
+</tr>
+<tr>
+<td>踝轴正下方，单独前向 12 N</td>
+<td>2.417–2.455</td>
+<td>2.808–2.838</td>
+</tr>
+<tr>
+<td>踝轴正下方，单独向外 12 N</td>
+<td>3.130–3.253</td>
+<td>3.839–3.960</td>
+</tr>
+<tr>
+<td>端口任意六维载荷中的最弱组合</td>
+<td>0.624–0.642</td>
+<td>0.714–0.723</td>
+</tr>
+</tbody>
+</table></figure>
+<p><a href="%E5%88%9A%E5%BA%A6%E5%AF%B9%E7%85%A7.csv">完整对照表</a>有 38 个工况 × 2 个侧别 × 2 档网格。7 个着力点分别施加向上 40 N，再分别叠加前、后、内、外 12 N，共 35 项，另加表中 3 个单独载荷。右侧实体先镜像到左侧坐标再独立求解。X 由踝轴向前为正，Y 由脚掌四孔中心向外为正。力从名义底平面等效至踝端孔组中心，力臂为 (X − 19.5, Y, −H − 10) mm，H 在 P1 取 40.047952 mm、P2 和 P3 取 31.5 mm。</p>
+<p>采用八节点线弹性体素，固定膝端螺钉孔环，踝端孔环刚性耦合。设端口刚度矩阵为 K，合力和力矩组成的列向量为 w，表中等效功为 wᵀ K⁻¹ w。相对刚度取基准等效功除以待测等效功。任意组合由两组刚度矩阵的最小广义特征值给出，不限于可由单点地面反力产生的载荷。四套计算中，P3 对 P2 的 38 项均有改善，其中内缘向外偏载提高 17.4%–18.7%。计算记录见左侧 <a href="shin_1.4.json">1.4 mm</a>、<a href="shin_1.8.json">1.8 mm</a>，右侧 <a href="right_reflected_1.4.json">1.4 mm</a>、<a href="right_reflected_1.8.json">1.8 mm</a>。</p>
+<p><strong>适用范围。</strong> 切片用于质量估计。静力计算单独使用等效均质实心材料，弹性模量 1500 MPa、泊松比 0.34，用于比较几何差别。它未模拟打印墙和填充结构、层间方向、预紧、连接滑移、塑性、疲劳与冲击。给定的力和力矩均为比较输入，未测得打印件承载极限或舵机连续输出能力。</p>
+</main></html>

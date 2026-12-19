@@ -1,0 +1,1088 @@
+[
+  {
+    "mode": "XYZ",
+    "scale": 1.0,
+    "hit_joint_pairs": 0,
+    "hit_part_pairs": 0,
+    "pairs": []
+  },
+  {
+    "mode": "XYZ",
+    "scale": 0.99,
+    "hit_joint_pairs": 0,
+    "hit_part_pairs": 0,
+    "pairs": []
+  },
+  {
+    "mode": "XYZ",
+    "scale": 0.98,
+    "hit_joint_pairs": 0,
+    "hit_part_pairs": 0,
+    "pairs": []
+  },
+  {
+    "mode": "XYZ",
+    "scale": 0.97,
+    "hit_joint_pairs": 0,
+    "hit_part_pairs": 0,
+    "pairs": []
+  },
+  {
+    "mode": "XYZ",
+    "scale": 0.96,
+    "hit_joint_pairs": 2,
+    "hit_part_pairs": 2,
+    "pairs": [
+      {
+        "joints": [
+          "left_hip_pitch",
+          "left_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 0.201897
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_hip_pitch",
+          "right_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_positive_port_heads"
+            ],
+            "volume_mm3": 0.201899
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "XYZ",
+    "scale": 0.95,
+    "hit_joint_pairs": 4,
+    "hit_part_pairs": 4,
+    "pairs": [
+      {
+        "joints": [
+          "left_hip_pitch",
+          "left_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 2.16772
+          }
+        ]
+      },
+      {
+        "joints": [
+          "left_knee",
+          "left_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 11.65061
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_hip_pitch",
+          "right_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_positive_port_heads"
+            ],
+            "volume_mm3": 2.16774
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_knee",
+          "right_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 11.65061
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "XYZ",
+    "scale": 0.9,
+    "hit_joint_pairs": 9,
+    "hit_part_pairs": 14,
+    "pairs": [
+      {
+        "joints": [
+          "left_hip_yaw",
+          "right_hip_yaw"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_yaw/moving_port_heads",
+              "right_hip_yaw/moving_port_heads"
+            ],
+            "volume_mm3": 163.21506
+          }
+        ]
+      },
+      {
+        "joints": [
+          "left_hip_pitch",
+          "left_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 4.959731
+          }
+        ]
+      },
+      {
+        "joints": [
+          "left_knee",
+          "left_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 40.379062
+          },
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/REF_SM30BL_case"
+            ],
+            "volume_mm3": 11.501343
+          }
+        ]
+      },
+      {
+        "joints": [
+          "neck_pitch",
+          "head_pitch"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "neck_pitch/F01_fixed_saddle",
+              "head_pitch/F01_fixed_saddle"
+            ],
+            "volume_mm3": 219.220824
+          }
+        ]
+      },
+      {
+        "joints": [
+          "neck_pitch",
+          "right_hip_yaw"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "neck_pitch/F01_fixed_saddle",
+              "right_hip_yaw/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 0.393373
+          }
+        ]
+      },
+      {
+        "joints": [
+          "head_yaw",
+          "mouth"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "head_yaw/F01_fixed_saddle",
+              "mouth/F03_drive_cheek"
+            ],
+            "volume_mm3": 83.576669
+          },
+          {
+            "pair": [
+              "head_yaw/REF_SM30BL_case",
+              "mouth/F03_drive_cheek"
+            ],
+            "volume_mm3": 1.395371
+          },
+          {
+            "pair": [
+              "head_yaw/F02_moving_fork",
+              "mouth/F03_drive_cheek"
+            ],
+            "volume_mm3": 0.001028
+          }
+        ]
+      },
+      {
+        "joints": [
+          "head_roll",
+          "mouth"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "head_roll/F03_drive_cheek",
+              "mouth/REF_SM30BL_case"
+            ],
+            "volume_mm3": 76.280939
+          },
+          {
+            "pair": [
+              "head_roll/F02_moving_fork",
+              "mouth/REF_SM30BL_case"
+            ],
+            "volume_mm3": 3.330306
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_hip_pitch",
+          "right_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_positive_port_heads"
+            ],
+            "volume_mm3": 4.959777
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_knee",
+          "right_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 40.379101
+          },
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/REF_SM30BL_case"
+            ],
+            "volume_mm3": 11.50135
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "XYZ",
+    "scale": 0.85,
+    "hit_joint_pairs": 11,
+    "hit_part_pairs": 36,
+    "pairs": [
+      {
+        "joints": [
+          "left_hip_roll",
+          "left_hip_pitch"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_roll/fixed_positive_port_heads",
+              "left_hip_pitch/F03_drive_cheek"
+            ],
+            "volume_mm3": 13.373831
+          }
+        ]
+      },
+      {
+        "joints": [
+          "left_hip_roll",
+          "right_hip_roll"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_roll/F01_fixed_saddle",
+              "right_hip_roll/F01_fixed_saddle"
+            ],
+            "volume_mm3": 0.093021
+          }
+        ]
+      },
+      {
+        "joints": [
+          "left_hip_pitch",
+          "left_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/F01_fixed_saddle"
+            ],
+            "volume_mm3": 276.287408
+          },
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 4.959731
+          },
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_hardware"
+            ],
+            "volume_mm3": 0.337845
+          }
+        ]
+      },
+      {
+        "joints": [
+          "left_knee",
+          "left_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_knee/F02_moving_fork",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 183.574063
+          },
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/REF_SM30BL_case"
+            ],
+            "volume_mm3": 54.383444
+          },
+          {
+            "pair": [
+              "left_knee/F02_moving_fork",
+              "left_ankle/REF_SM30BL_case"
+            ],
+            "volume_mm3": 40.740192
+          },
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 9.141561
+          },
+          {
+            "pair": [
+              "left_knee/F02_moving_fork",
+              "left_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 8.388102
+          },
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 1.135251
+          },
+          {
+            "pair": [
+              "left_knee/moving_hardware",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 1.062232
+          }
+        ]
+      },
+      {
+        "joints": [
+          "neck_pitch",
+          "head_pitch"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "neck_pitch/F01_fixed_saddle",
+              "head_pitch/F01_fixed_saddle"
+            ],
+            "volume_mm3": 590.917046
+          },
+          {
+            "pair": [
+              "neck_pitch/REF_SM30BL_case",
+              "head_pitch/REF_SM30BL_case"
+            ],
+            "volume_mm3": 131.574362
+          },
+          {
+            "pair": [
+              "neck_pitch/fixed_hardware",
+              "head_pitch/fixed_hardware"
+            ],
+            "volume_mm3": 15.646839
+          }
+        ]
+      },
+      {
+        "joints": [
+          "neck_pitch",
+          "right_hip_yaw"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "neck_pitch/F01_fixed_saddle",
+              "right_hip_yaw/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 13.560719
+          }
+        ]
+      },
+      {
+        "joints": [
+          "head_yaw",
+          "mouth"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "head_yaw/F01_fixed_saddle",
+              "mouth/F03_drive_cheek"
+            ],
+            "volume_mm3": 387.941804
+          },
+          {
+            "pair": [
+              "head_yaw/REF_SM30BL_case",
+              "mouth/F03_drive_cheek"
+            ],
+            "volume_mm3": 151.983765
+          },
+          {
+            "pair": [
+              "head_yaw/F01_fixed_saddle",
+              "mouth/REF_SM30BL_horn"
+            ],
+            "volume_mm3": 116.056753
+          },
+          {
+            "pair": [
+              "head_yaw/REF_SM30BL_case",
+              "mouth/REF_SM30BL_horn"
+            ],
+            "volume_mm3": 7.905929
+          },
+          {
+            "pair": [
+              "head_yaw/REF_SM30BL_case",
+              "mouth/moving_hardware"
+            ],
+            "volume_mm3": 5.850299
+          },
+          {
+            "pair": [
+              "head_yaw/F02_moving_fork",
+              "mouth/F03_drive_cheek"
+            ],
+            "volume_mm3": 2.938744
+          }
+        ]
+      },
+      {
+        "joints": [
+          "head_roll",
+          "mouth"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "head_roll/F03_drive_cheek",
+              "mouth/REF_SM30BL_case"
+            ],
+            "volume_mm3": 257.028168
+          },
+          {
+            "pair": [
+              "head_roll/F02_moving_fork",
+              "mouth/REF_SM30BL_case"
+            ],
+            "volume_mm3": 69.283562
+          },
+          {
+            "pair": [
+              "head_roll/F02_moving_fork",
+              "mouth/fixed_hardware"
+            ],
+            "volume_mm3": 57.420397
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_hip_roll",
+          "right_hip_pitch"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_hip_roll/fixed_negative_port_heads",
+              "right_hip_pitch/F03_drive_cheek"
+            ],
+            "volume_mm3": 13.373743
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_hip_pitch",
+          "right_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/F01_fixed_saddle"
+            ],
+            "volume_mm3": 276.287409
+          },
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_positive_port_heads"
+            ],
+            "volume_mm3": 4.959777
+          },
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_hardware"
+            ],
+            "volume_mm3": 0.337845
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_knee",
+          "right_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_knee/F02_moving_fork",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 183.574016
+          },
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/REF_SM30BL_case"
+            ],
+            "volume_mm3": 54.383449
+          },
+          {
+            "pair": [
+              "right_knee/F02_moving_fork",
+              "right_ankle/REF_SM30BL_case"
+            ],
+            "volume_mm3": 40.740192
+          },
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 9.141562
+          },
+          {
+            "pair": [
+              "right_knee/F02_moving_fork",
+              "right_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 8.388102
+          },
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 1.135251
+          },
+          {
+            "pair": [
+              "right_knee/moving_hardware",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 1.062232
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "XZ",
+    "scale": 1.0,
+    "hit_joint_pairs": 0,
+    "hit_part_pairs": 0,
+    "pairs": []
+  },
+  {
+    "mode": "XZ",
+    "scale": 0.99,
+    "hit_joint_pairs": 0,
+    "hit_part_pairs": 0,
+    "pairs": []
+  },
+  {
+    "mode": "XZ",
+    "scale": 0.98,
+    "hit_joint_pairs": 0,
+    "hit_part_pairs": 0,
+    "pairs": []
+  },
+  {
+    "mode": "XZ",
+    "scale": 0.97,
+    "hit_joint_pairs": 0,
+    "hit_part_pairs": 0,
+    "pairs": []
+  },
+  {
+    "mode": "XZ",
+    "scale": 0.96,
+    "hit_joint_pairs": 2,
+    "hit_part_pairs": 2,
+    "pairs": [
+      {
+        "joints": [
+          "left_hip_pitch",
+          "left_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 0.201897
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_hip_pitch",
+          "right_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_positive_port_heads"
+            ],
+            "volume_mm3": 0.201899
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "XZ",
+    "scale": 0.95,
+    "hit_joint_pairs": 4,
+    "hit_part_pairs": 4,
+    "pairs": [
+      {
+        "joints": [
+          "left_hip_pitch",
+          "left_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 2.16772
+          }
+        ]
+      },
+      {
+        "joints": [
+          "left_knee",
+          "left_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 4.775195
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_hip_pitch",
+          "right_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_positive_port_heads"
+            ],
+            "volume_mm3": 2.16774
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_knee",
+          "right_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 4.775195
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "XZ",
+    "scale": 0.9,
+    "hit_joint_pairs": 5,
+    "hit_part_pairs": 7,
+    "pairs": [
+      {
+        "joints": [
+          "left_hip_pitch",
+          "left_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 4.959731
+          }
+        ]
+      },
+      {
+        "joints": [
+          "left_knee",
+          "left_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 20.932766
+          },
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 13.359086
+          }
+        ]
+      },
+      {
+        "joints": [
+          "neck_pitch",
+          "head_pitch"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "neck_pitch/F01_fixed_saddle",
+              "head_pitch/F01_fixed_saddle"
+            ],
+            "volume_mm3": 219.220824
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_hip_pitch",
+          "right_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_positive_port_heads"
+            ],
+            "volume_mm3": 4.959777
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_knee",
+          "right_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 20.932903
+          },
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 13.359095
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "XZ",
+    "scale": 0.85,
+    "hit_joint_pairs": 5,
+    "hit_part_pairs": 21,
+    "pairs": [
+      {
+        "joints": [
+          "left_hip_pitch",
+          "left_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/F01_fixed_saddle"
+            ],
+            "volume_mm3": 276.287408
+          },
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_negative_port_heads"
+            ],
+            "volume_mm3": 4.959731
+          },
+          {
+            "pair": [
+              "left_hip_pitch/F01_fixed_saddle",
+              "left_knee/fixed_hardware"
+            ],
+            "volume_mm3": 0.337845
+          }
+        ]
+      },
+      {
+        "joints": [
+          "left_knee",
+          "left_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "left_knee/F02_moving_fork",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 169.770566
+          },
+          {
+            "pair": [
+              "left_knee/F02_moving_fork",
+              "left_ankle/REF_SM30BL_case"
+            ],
+            "volume_mm3": 47.125879
+          },
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 26.333355
+          },
+          {
+            "pair": [
+              "left_knee/F02_moving_fork",
+              "left_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 7.858468
+          },
+          {
+            "pair": [
+              "left_knee/moving_port_heads",
+              "left_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 3.479559
+          },
+          {
+            "pair": [
+              "left_knee/moving_hardware",
+              "left_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 2.873174
+          }
+        ]
+      },
+      {
+        "joints": [
+          "neck_pitch",
+          "head_pitch"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "neck_pitch/F01_fixed_saddle",
+              "head_pitch/F01_fixed_saddle"
+            ],
+            "volume_mm3": 590.917046
+          },
+          {
+            "pair": [
+              "neck_pitch/REF_SM30BL_case",
+              "head_pitch/REF_SM30BL_case"
+            ],
+            "volume_mm3": 131.574362
+          },
+          {
+            "pair": [
+              "neck_pitch/fixed_hardware",
+              "head_pitch/fixed_hardware"
+            ],
+            "volume_mm3": 15.646839
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_hip_pitch",
+          "right_knee"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/F01_fixed_saddle"
+            ],
+            "volume_mm3": 276.287409
+          },
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_positive_port_heads"
+            ],
+            "volume_mm3": 4.959777
+          },
+          {
+            "pair": [
+              "right_hip_pitch/F01_fixed_saddle",
+              "right_knee/fixed_hardware"
+            ],
+            "volume_mm3": 0.337845
+          }
+        ]
+      },
+      {
+        "joints": [
+          "right_knee",
+          "right_ankle"
+        ],
+        "contacts": [
+          {
+            "pair": [
+              "right_knee/F02_moving_fork",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 169.770519
+          },
+          {
+            "pair": [
+              "right_knee/F02_moving_fork",
+              "right_ankle/REF_SM30BL_case"
+            ],
+            "volume_mm3": 47.125879
+          },
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 26.333417
+          },
+          {
+            "pair": [
+              "right_knee/F02_moving_fork",
+              "right_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 7.858468
+          },
+          {
+            "pair": [
+              "right_knee/moving_port_heads",
+              "right_ankle/fixed_hardware"
+            ],
+            "volume_mm3": 3.479559
+          },
+          {
+            "pair": [
+              "right_knee/moving_hardware",
+              "right_ankle/F01_fixed_saddle"
+            ],
+            "volume_mm3": 2.873174
+          }
+        ]
+      }
+    ]
+  }
+]

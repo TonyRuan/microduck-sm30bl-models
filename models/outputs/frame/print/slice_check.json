@@ -1,0 +1,278 @@
+{
+  "engine": "CuraEngine 5.11.0-alpha.0, @mosaicslicer/curaengine 0.0.3",
+  "definition_tags": [
+    "5.8.1",
+    "5.11.0"
+  ],
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 5,
+    "material_diameter": 1.75,
+    "infill_line_distance": 1.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10
+  },
+  "category": "frame",
+  "recoveries": [],
+  "parts": [
+    {
+      "name": "head_cheek_bridge",
+      "layers": 232,
+      "g1_moves_with_e": 122657,
+      "bounds_xy": [
+        [
+          77.45,
+          80.2
+        ],
+        [
+          141.55,
+          139.8
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 215,
+      "sha256": "3d470ba322cfe4f292e581fdfba1ba2aa7958782dce3941e969ac69a340e235c"
+    },
+    {
+      "name": "left_hip_spacer",
+      "layers": 80,
+      "g1_moves_with_e": 43181,
+      "bounds_xy": [
+        [
+          98.7,
+          98.7
+        ],
+        [
+          121.3,
+          121.3
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "413b0f62233acbd7928f0e074b58a6ced4ec461742034151584faa5576f2a01a"
+    },
+    {
+      "name": "left_shin_spacer",
+      "layers": 70,
+      "g1_moves_with_e": 42401,
+      "bounds_xy": [
+        [
+          98.7,
+          98.7
+        ],
+        [
+          121.3,
+          121.3
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "8f56d14130c3b965b86080da61e43d3f9005aec6414496fe1e5d2e8419fc8c07"
+    },
+    {
+      "name": "left_thigh_spacer",
+      "layers": 70,
+      "g1_moves_with_e": 42521,
+      "bounds_xy": [
+        [
+          98.7,
+          98.7
+        ],
+        [
+          121.3,
+          121.3
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "9d87568b37df86a8e1e26a499cc2f93a5ba9be72d2ba3faefb14e5ce12abcea9"
+    },
+    {
+      "name": "left_yaw_to_roll",
+      "layers": 115,
+      "g1_moves_with_e": 67995,
+      "bounds_xy": [
+        [
+          72.95,
+          71.95
+        ],
+        [
+          145.729,
+          148.05
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 97,
+      "sha256": "86fe4c2484ec9ea70dfafb04f797d416d628fb412344d6038175615b1e50a483"
+    },
+    {
+      "name": "neck_spacer",
+      "layers": 70,
+      "g1_moves_with_e": 42521,
+      "bounds_xy": [
+        [
+          98.7,
+          98.7
+        ],
+        [
+          121.3,
+          121.3
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "469a9c7c57d70a435ddb9dda82ce0ae4d728b4abfb42eecb21f651d247f67a6f"
+    },
+    {
+      "name": "pitch_to_head_yaw",
+      "layers": 282,
+      "g1_moves_with_e": 213578,
+      "bounds_xy": [
+        [
+          67.7,
+          69.438
+        ],
+        [
+          151.3,
+          151.548
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 221,
+      "sha256": "b85523ec15c804f9833883813584005a5a5d7495fdd6707ef15bfb21d66b0387"
+    },
+    {
+      "name": "right_hip_spacer",
+      "layers": 80,
+      "g1_moves_with_e": 43181,
+      "bounds_xy": [
+        [
+          98.7,
+          98.7
+        ],
+        [
+          121.3,
+          121.3
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "a0b164c8bbfd77b84c3432ce6dea45bfca4686881611d7a0db38cb1d05698a97"
+    },
+    {
+      "name": "right_shin_spacer",
+      "layers": 70,
+      "g1_moves_with_e": 42401,
+      "bounds_xy": [
+        [
+          98.7,
+          98.7
+        ],
+        [
+          121.3,
+          121.3
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "368a46f686ae500709e68b1cb37cba3eae3fe7e83840045a1011ccd25dd5b91a"
+    },
+    {
+      "name": "right_thigh_spacer",
+      "layers": 70,
+      "g1_moves_with_e": 42521,
+      "bounds_xy": [
+        [
+          98.7,
+          98.7
+        ],
+        [
+          121.3,
+          121.3
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0,
+      "sha256": "73c1ff2e58ca38957beda9fbe1c56f205adc4fd7598c1f426b25b7be68ca1ac7"
+    },
+    {
+      "name": "right_yaw_to_roll",
+      "layers": 115,
+      "g1_moves_with_e": 67942,
+      "bounds_xy": [
+        [
+          72.95,
+          71.95
+        ],
+        [
+          145.729,
+          148.05
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 97,
+      "sha256": "5ee2976b15fa6c9f83b787fcff9abbc75d57fc359f0676247a13d89622c74d7a"
+    },
+    {
+      "name": "trunk_bridge",
+      "layers": 282,
+      "g1_moves_with_e": 419093,
+      "bounds_xy": [
+        [
+          8.454,
+          33.7
+        ],
+        [
+          211.55,
+          186.293
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 265,
+      "sha256": "2060a88be6a1de4ae6bc07bb096d9f93ee70d43b6706452d0a848949b43b74ac"
+    },
+    {
+      "name": "yaw_to_head_roll",
+      "layers": 287,
+      "g1_moves_with_e": 121565,
+      "bounds_xy": [
+        [
+          89.7,
+          76.602
+        ],
+        [
+          131.3,
+          142.436
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 270,
+      "sha256": "bbf6fcf01884b6edcb6bca01dcfa832dcbc59231e61cc914bef941c8e63dd64e"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck P2　低踝步行试验版</title><style>*{box-sizing:border-box}body{font:16px/1.8 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;background:#f3f5f1;color:#122f32;margin:0}main{max-width:1040px;padding:32px clamp(15px,4vw,58px) 52px;background:#fff;margin:auto}h1{font-size:clamp(25px,4vw,41px);line-height:1.26;margin:15px 0 21px}h2{margin:42px 0 14px;line-height:1.45;border-top:1px solid #dbe7df;padding-top:20px;font-size:24px}a{color:#006d63;text-decoration-thickness:1px;text-underline-offset:4px}img,video{width:100%;display:block;border-radius:10px}figure{margin:18px 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px;border-bottom:1px solid #e2eae5}th{color:white;background:#174344;text-align:left}tr:nth-child(even){background:#f1f7f5}li{margin-bottom:12px}section{display:grid;grid-template-columns:1fr 1fr;gap:12px}pre{overflow:auto;background:#edf3f2;padding:14px;font-size:14px}nav{font:600 13px/1.6 system-ui;color:#467471;letter-spacing:1px}strong{color:#094c47}figure{overflow:auto}main>p:first-of-type{font-size:18px} @media(max-width:650px){section{grid-template-columns:1fr}table{min-width:480px}svg{min-width:560px}}</style><main><nav>SM30BL　/　15 轴　　·　　2026.12.12</nav><h1>MicroDuck P2　低踝步行试验版</h1>
+<p><strong>建议先验证单腿，暂缓整机批打。</strong> 两个踝模组各向内收 10 mm，左右脚跟做浅斜面。平地时踝部受到的制动冲击明显减小。双脚离地后的质心升幅仍在毫米级，快速步态和小腿扭转是两个尚未解决的问题。下列结果来自仿真和切片估算，未做实物试验。</p>
+<p><a href="P2.glb">整机模型 GLB</a>　<a href="walk.mp4">步行 20 秒</a>　<a href="feet.mp4">双踝四倍慢放</a>　<a href="%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">打印清单</a>　<a href="simulation/index.html">仿真说明</a></p>
+<p><img src="ankles.png" alt="同一比例和视角，左侧 P1，右侧 P2" /></p>
+<p>左边是 P1，右边是 P2。橙色脚掌和青绿色小腿是新增的四个替换件。图中省略线束和紧固件。P2 保留 15 颗 SM30BL、双侧轴支撑、颈俯仰、头部三轴和活动下喙。头颈的触地支撑力、撑起身体与操作能力尚未实证。</p>
+<section><video controls muted playsinline preload="none" src="walk.mp4" poster="walk.png"></video><video controls muted playsinline preload="none" src="feet.mp4" poster="feet.png"></video></section><h2>走路时省下了多少力</h2>
+<figure><table>
+<thead>
+<tr>
+<th>平地同周期 340 ms，各跑 20 秒</th>
+<th style="text-align:right">P1 上一版</th>
+<th style="text-align:right">P2 配套步态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>整机估重，含 250 g 电子件预留</td>
+<td style="text-align:right">3320.71 g</td>
+<td style="text-align:right">3293.87 g</td>
+</tr>
+<tr>
+<td>踝轴离地高度</td>
+<td style="text-align:right">40.05 mm</td>
+<td style="text-align:right">31.50 mm</td>
+</tr>
+<tr>
+<td>左右脚底参考点间距</td>
+<td style="text-align:right">157.59 mm</td>
+<td style="text-align:right">137.59 mm</td>
+</tr>
+<tr>
+<td>初始整机质心高度</td>
+<td style="text-align:right">222.13 mm</td>
+<td style="text-align:right">215.64 mm</td>
+</tr>
+<tr>
+<td>前进距离 / 有效左右交替</td>
+<td style="text-align:right">1.588 m / 105 次</td>
+<td style="text-align:right">1.633 m / 105 次</td>
+</tr>
+<tr>
+<td>前迈时抬脚净空中位数</td>
+<td style="text-align:right">5.06 mm</td>
+<td style="text-align:right">5.54 mm</td>
+</tr>
+<tr>
+<td>最大单轴实际力矩均方根</td>
+<td style="text-align:right">0.396 N·m，右膝</td>
+<td style="text-align:right">0.360 N·m，右踝</td>
+</tr>
+<tr>
+<td>各轴请求绝对值第 99 百分位的最大值</td>
+<td style="text-align:right">1.315 N·m</td>
+<td style="text-align:right">0.814 N·m</td>
+</tr>
+<tr>
+<td>全程最大力矩请求</td>
+<td style="text-align:right">1.843 N·m</td>
+<td style="text-align:right">1.255 N·m</td>
+</tr>
+<tr>
+<td>至少一个轴达到限幅</td>
+<td style="text-align:right">1051 ms，5.255%</td>
+<td style="text-align:right">61 ms，0.305%</td>
+</tr>
+<tr>
+<td>至少一只踝达到限幅</td>
+<td style="text-align:right">904 ms</td>
+<td style="text-align:right">16 ms</td>
+</tr>
+<tr>
+<td>双膝最大力矩请求</td>
+<td style="text-align:right">1.146 N·m</td>
+<td style="text-align:right">1.179 N·m</td>
+</tr>
+<tr>
+<td>按法向冲量加权的滑速</td>
+<td style="text-align:right">13.92 mm/s</td>
+<td style="text-align:right">7.51 mm/s</td>
+</tr>
+<tr>
+<td>单位前进距离的关节正机械功</td>
+<td style="text-align:right">16.94 J/m</td>
+<td style="text-align:right">14.54 J/m</td>
+</tr>
+</tbody>
+</table></figure>
+<p><a href="checks/p1_p1.json">上一版记录</a>与<a href="checks/balance_tuned.json">本版记录</a>均按每毫秒计数，多轴同时限幅只算一次。限幅指位置控制器算出的力矩超过输出上限，实际输出被截住。正机械功来自各轴正功率积分，不代表电池耗电。最重单轴的均方根降了 9.1%，仍不能据此判断热裕量。</p>
+<p><strong>P1 的踝主要在刹车。</strong> 两版的踝限幅都发生在负功阶段。P1 每 110 次初触中有 109 次在 15 ms 内触发踝限幅，P2 为 11 次。初触竖速中位数从 0.289 降到 0.151 m/s。全程首触力峰值对仿真接触参数敏感，不宜直接拿来给零件定载。<a href="impact/index.html">触地逐次记录和复算</a></p>
+<p><img src="impact/impact.png" alt="触地后的踝负担" /></p>
+<h2>单换零件有多少用</h2>
+<ul>
+<li>同一套 P1 控制参数下，低平脚单独降高会把整机限幅抬到 6.60%。低平脚接地位置再向内偏 6 mm，限幅为 1.68%，但最重单轴均方根仍有 0.398 N·m。改成完整 P2 后若继续使用 P1 参数，3.94 秒触及右踝角度边界。反过来把 P2 步态放到 P1，限幅升至 11.205%。<a href="checks/%E4%BA%A4%E5%8F%89%E5%AF%B9%E7%85%A7.csv">交叉测试表</a></li>
+<li>只偏置浅跟脚掌 10 mm 的候选更轻，配 P2 步态也能达到 0.265% 限幅，但会让地面受力中心相对踝支撑再偏 10 mm。若竖向力为 40 N，这一偏移单独贡献 0.40 N·m 的横向弯矩分量。P2 将受力点连同踝模组一起移动，保留原叉架相对脚底的位置，代价是小腿要承受偏置。未验证偏置脚的孔座寿命。</li>
+<li>另给 P1、P2 各做 12 轮、每轮 35 次步态候选评分。两边用相同的初始参数库、损失函数、周期和时间预算，各取末轮排名前八的不同参数，重新跑 20 秒。两边各 6 组完成，成功组的限幅中位数分别为 1.560% 和 0.585%，最大单轴均方根中位数 0.378 和 0.366 N·m，前进 1.563 和 1.577 m。这组复试说明结构有助于减轻冲击，持续负担的改善约 3.2%。种子库来自此前的低脚搜索，对新构型可能有利。样本量小，不能把两版默认步态的全部差值归给机械改动。<a href="checks/%E7%AD%89%E9%A2%84%E7%AE%97%E5%A4%8D%E8%AF%95.csv">等预算复试</a></li>
+<li>也筛过缩短腿段、收窄髋距、改变踝前后位置和重新分配载荷。固定原控制器的短时粗筛中，腿段缩短 12% 后，4 秒位移从约 0.216 m 降到 0.08 m，最重单轴均方根从 0.413 升至约 0.52 N·m。此阶段只变动力学参数，未重建对应实体。它用于筛选方向，无法排除全新连杆布局有更高上限。<a href="checks/trials/screen.csv">初筛</a>　<a href="checks/trials/second.csv">追加粗筛</a></li>
+</ul>
+<h2>还有多少余量</h2>
+<p><a href="https://ftservo.github.io/ftservo-wiki/products/models/sm-30bl-c001/main/">飞特 SM-30BL-C001 规格</a>及 <a href="https://www.feetechrc.com/Data/feetechrc/upload/file/20260622/6391773557722774916658958.pdf">A/2 规格书，第 3–4 页</a>给出 12 V 额定力矩 10 kgf·cm，约 0.981 N·m，空载约 73 rpm。30 kgf·cm 是堵转值。步行用 0.980665 N·m 对称恒定上限，未校准电池压降、回差、温升或实际制动能力。</p>
+<p><strong>P2 在第 99 百分位口径下剩约 17%，最大需求时余量为零。</strong> 膝部最大请求还略有上升。若要求平地 20 秒全机限幅占比低于 1%，本次 2.5 个百分点一档的降额试验中，降 5% 仍通过，降 7.5% 已到 1.10%。这只是一个便于比较的目标。把可用力矩降 20% 后，P2 仍走完 1.635 m，但限幅升到 5.23%，接近 P1 满额水平。继续降到 75% 时，P1 第 9.08 秒越界，P2 走满 20 秒但限幅升至 9.755%。<a href="checks/%E9%99%8D%E9%A2%9D.csv">34 组降额测试</a></p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" role="img" aria-label="同一上限下的 P1 与 P2 限幅比例" style="width:100%;font-size:15px;fill:#254245"><path d="M68 228.0h656" stroke="#dde7e5"/><text x="55" y="233.0" text-anchor="end">0%</text><path d="M68 190.0h656" stroke="#dde7e5"/><text x="55" y="195.0" text-anchor="end">5%</text><path d="M68 152.0h656" stroke="#dde7e5"/><text x="55" y="157.0" text-anchor="end">10%</text><path d="M68 114.0h656" stroke="#dde7e5"/><text x="55" y="119.0" text-anchor="end">15%</text><path d="M68 76.0h656" stroke="#dde7e5"/><text x="55" y="81.0" text-anchor="end">20%</text><path d="M68 38.0h656" stroke="#dde7e5"/><text x="55" y="43.0" text-anchor="end">25%</text><text x="68" y="253" text-anchor="middle">100%</text><text x="140" y="253" text-anchor="middle">97.5%</text><text x="212" y="253" text-anchor="middle">95%</text><text x="284" y="253" text-anchor="middle">92.5%</text><text x="356" y="253" text-anchor="middle">90%</text><text x="428" y="253" text-anchor="middle">87.5%</text><text x="500" y="253" text-anchor="middle">85%</text><text x="572" y="253" text-anchor="middle">82.5%</text><text x="644" y="253" text-anchor="middle">80%</text><text x="716" y="253" text-anchor="middle">77.5%</text><polyline fill="none" stroke="#b64d1e" stroke-width="3" points="68,188.062 140,179.17000000000002 212,169.936 284,161.424 356,149.226 428,132.96200000000002 500,117.192 572,92.834 644,73.37800000000001 716,48.678000000000026"/><circle r="4.2" cx="68" cy="188.062" fill="#b64d1e"><title>P1 · 额定值 100% · 限幅 5.255%</title></circle><circle r="4.2" cx="140" cy="179.17000000000002" fill="#b64d1e"><title>P1 · 额定值 97.5% · 限幅 6.425%</title></circle><circle r="4.2" cx="212" cy="169.936" fill="#b64d1e"><title>P1 · 额定值 95% · 限幅 7.640%</title></circle><circle r="4.2" cx="284" cy="161.424" fill="#b64d1e"><title>P1 · 额定值 92.5% · 限幅 8.760%</title></circle><circle r="4.2" cx="356" cy="149.226" fill="#b64d1e"><title>P1 · 额定值 90% · 限幅 10.365%</title></circle><circle r="4.2" cx="428" cy="132.96200000000002" fill="#b64d1e"><title>P1 · 额定值 87.5% · 限幅 12.505%</title></circle><circle r="4.2" cx="500" cy="117.192" fill="#b64d1e"><title>P1 · 额定值 85% · 限幅 14.580%</title></circle><circle r="4.2" cx="572" cy="92.834" fill="#b64d1e"><title>P1 · 额定值 82.5% · 限幅 17.785%</title></circle><circle r="4.2" cx="644" cy="73.37800000000001" fill="#b64d1e"><title>P1 · 额定值 80% · 限幅 20.345%</title></circle><circle r="4.2" cx="716" cy="48.678000000000026" fill="#b64d1e"><title>P1 · 额定值 77.5% · 限幅 23.595%</title></circle><text x="735" y="52.678000000000026" fill="#b64d1e" font-weight="700">P1</text><polyline fill="none" stroke="#00796e" stroke-width="3" points="68,225.682 140,224.504 212,222.262 284,219.602 356,216.106 428,211.812 500,206.37800000000001 572,199.5 644,188.252 716,171.19"/><circle r="4.2" cx="68" cy="225.682" fill="#00796e"><title>P2 · 额定值 100% · 限幅 0.305%</title></circle><circle r="4.2" cx="140" cy="224.504" fill="#00796e"><title>P2 · 额定值 97.5% · 限幅 0.460%</title></circle><circle r="4.2" cx="212" cy="222.262" fill="#00796e"><title>P2 · 额定值 95% · 限幅 0.755%</title></circle><circle r="4.2" cx="284" cy="219.602" fill="#00796e"><title>P2 · 额定值 92.5% · 限幅 1.105%</title></circle><circle r="4.2" cx="356" cy="216.106" fill="#00796e"><title>P2 · 额定值 90% · 限幅 1.565%</title></circle><circle r="4.2" cx="428" cy="211.812" fill="#00796e"><title>P2 · 额定值 87.5% · 限幅 2.130%</title></circle><circle r="4.2" cx="500" cy="206.37800000000001" fill="#00796e"><title>P2 · 额定值 85% · 限幅 2.845%</title></circle><circle r="4.2" cx="572" cy="199.5" fill="#00796e"><title>P2 · 额定值 82.5% · 限幅 3.750%</title></circle><circle r="4.2" cx="644" cy="188.252" fill="#00796e"><title>P2 · 额定值 80% · 限幅 5.230%</title></circle><circle r="4.2" cx="716" cy="171.19" fill="#00796e"><title>P2 · 额定值 77.5% · 限幅 7.475%</title></circle><text x="735" y="175.19" fill="#00796e" font-weight="700">P2</text><text x="390" y="280" text-anchor="middle">可用力矩占额定值的比例</text><text x="68" y="21" font-weight="600">整机至少一轴达到上限的时间占比</text></svg></figure>
+<figure><table>
+<thead>
+<tr>
+<th>额外测试</th>
+<th>观察</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60 秒，默认参数</td>
+<td>前进 5.124 m，横移 −0.165 m，限幅 0.103%。仍有航向漂移</td>
+</tr>
+<tr>
+<td>固定增加 10 ms 延迟</td>
+<td>60 秒前进 5.168 m，横移 +0.357 m</td>
+</tr>
+<tr>
+<td>每控制帧随机加 0–5 / 0–10 ms 延迟</td>
+<td>分别 20/20、18/20 走满 60 秒。后一组两次左踝越界</td>
+</tr>
+<tr>
+<td>足底接触时间常数改为 6 ms</td>
+<td>20 秒只走 1.301 m，限幅回到 5.36%。需要用真实脚底标定</td>
+</tr>
+<tr>
+<td>只将周期从 340 调至 335、330、325、320 ms</td>
+<td>四档均在 20 秒内越过行走角度框。越界表示离开已测工作区，未必撞到实物硬限位</td>
+</tr>
+<tr>
+<td>320 ms 重新配步态</td>
+<td>20 秒前进 1.653 m，横移 +8 mm，116 次交替，限幅 0.25%。延长到 39.46 秒越过右踝边界。加 10 ms 延迟，13.70 秒越过左踝边界</td>
+</tr>
+</tbody>
+</table></figure>
+<p><a href="checks/%E5%B9%B2%E6%89%B0.csv">67 组干扰测试</a>　<a href="checks/%E5%91%A8%E6%9C%9F.csv">只改周期</a>　<a href="checks/run80_record.json">快步复试</a>　<a href="checks/run80_long.json">快步长测</a></p>
+<h2>跑跳的限制</h2>
+<p><strong>这次没有验证出稳定跑步，也没有验证出厘米级原地起跳。</strong> 常规步态的两脚总法向力同时低于 0.1 N 的最长连续记录仅 1 ms，不能当作跑步腾空。起跳单独搜索，机身自由，无外推力。按转速限制主动输出，并把制动力矩封顶在额定值。</p>
+<figure><table>
+<thead>
+<tr>
+<th>双脚离地后的质心升幅</th>
+<th style="text-align:right">P1</th>
+<th style="text-align:right">P2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>沿用 120°/s 的指令变化率</td>
+<td style="text-align:right">无有效腾空</td>
+<td style="text-align:right">无有效腾空</td>
+</tr>
+<tr>
+<td>放宽到 240°/s，每 20 ms 保持目标位置</td>
+<td style="text-align:right">1.67 mm</td>
+<td style="text-align:right">1.55 mm</td>
+</tr>
+<tr>
+<td>240°/s，目标之间线性插值</td>
+<td style="text-align:right">0.45 mm</td>
+<td style="text-align:right">0.23 mm</td>
+</tr>
+</tbody>
+</table></figure>
+<p>P2 的脚底净空从 P1 的 1.66 mm 增到 2.13 mm，但身体没有跳得更高。P2 离地竖速约 0.179 m/s。质心再升 10 mm 需要约 0.443 m/s，以 P2 质量计，竖直动能需从约 0.053 J 提到约 0.323 J。仅减轻几十克难以补足这一差距。膝部加理想扭簧的同预算复试也只得到 1.37 mm。<a href="jump/index.html">跳跃仿真口径与复验脚本</a></p>
+<p><strong>另一个值得研究的方向是让两只脚回收落地能量。</strong> 在每侧加 28 g、19 mm 压缩行程的理想被动弹性滑板后，先轻跳，落地压簧再蹬，第二跳质心再升 6.66 mm，两脚净空 4.70 mm。相同指令、等质量等静高锁住滑板后仅 0.81 mm。连续三轮二次起跳为 6.65、6.39 和 6.39 mm，合计水平移动 127 mm。它需要放宽指令变化率，站高增加约 17.6 mm，仍有限幅。理想导轨、接触点和阻尼未做实物验证，不含在 P2 打印件里。<a href="elastic/index.html">弹性脚原理试验</a></p>
+<h2>打样顺序</h2>
+<ol>
+<li>先印<a href="gauges/00_fit.3mf">量规盘</a>，按 <a href="https://www.feetechrc.com/Data/feetechrc/upload/file/20260622/6391773557722774916658958.pdf">SM-30BL-C001 A/2 图纸第 7–8 页</a>核对实物。机身宽 28 mm，耳孔中心距 9.8 × 48.4 mm，Ø23 圆舵盘上四个 M3 孔的节圆 Ø16.5 mm。试配 MR105ZZ、螺母槽和嵌件。不同批次接口可能有差别。不要全局缩放。</li>
+<li><strong>最省料的首件是<a href="trial_parts/left_shin.stl">左小腿</a>和<a href="trial_parts/left_foot.stl">左脚掌</a>，两件净重约 46 g。</strong> 复用 P1 双侧支撑。新装单踝还要 <a href="print/F01_fixed_saddle.stl">F01</a>、<a href="print/F02_moving_fork.stl">F02</a>、<a href="print/F03_drive_cheek.stl">F03</a>、<a href="print/F04_bearing_cover.stl">F04</a> 各一个及<a href="hardware/%E4%BA%94%E9%87%91%E6%B8%85%E5%8D%95.csv">配套五金</a>。完整单腿需按清单补齐其他关节。旧 P1 盘 01、02、07 里的脚掌和小腿不用于 P2。</li>
+<li>沿用文件朝向，单位 mm。两盘 3MF 仅带几何，切片时手动设 PETG、0.4 mm 喷嘴与线宽、0.20 mm 层高、顶底各 4 层、1.75 mm 丝。按密度 1.27 g/cm³ 估重。<a href="trial_parts/P2_1_shin.3mf">小腿盘</a>用 5 墙、35% 网格、全域 50° 支撑、10 圈 Brim。<a href="trial_parts/P2_2_foot.3mf">脚掌盘</a>用 4 墙、25% 网格、安装平面贴床、无支撑、无 Brim。两盘共 4 件，切片含支撑附着约 96.7 g。单件独立切片用于惯量，整盘估重会略有差别。已回读 3MF 并核对几何。整机清单中的 83 件含这四件，量规另计。</li>
+<li>先按<a href="hardware/%E9%A2%84%E8%A3%85%E8%9E%BA%E6%AF%8D.csv">预装螺母</a>及<a href="hardware/%E8%A3%85%E9%85%8D%E9%A1%BA%E5%BA%8F.csv">装配顺序</a>干装。右膝第 23 步第 4 孔的<a href="hardware/%E8%86%9D%E9%83%A8%E4%BE%A7%E5%90%91%E9%80%81%E9%92%89.csv">侧送方向</a>有变化。四个脚底低圆头均须沉入底面。小腿至踝固定五金名义最小间距仅约 0.45 mm。检查飞边、线束、转动卡点和轴承偏磨。名义装配用 37 段移动、52,787 个位置、152 个螺钉位置筛查。第 11 步是补锁，无相对移动。</li>
+<li>先在承托下检查偏载、孔座压陷、永久扭转及冷却后的翘曲。均质实心近似下，新小腿中央竖向刚度保留 98%–99%，最弱组合载荷的相对刚度只剩 62%–64%。该数值不代表纯扭转强度或断裂载荷。真实层间、填充、跌落冲击和疲劳尚未验证。<a href="hardware/index.html">几何与力学复核</a></li>
+</ol>
+<p><img src="preview.png" alt="P2 站姿双视角" /></p>
+<p>本包沿用 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics MicroDuck</a> 的上游许可。改制范围包括 SM30BL 双侧支撑、桥架与足部、打印件、质量惯量和控制。改制模型按 <a href="licenses/UPSTREAM_MODELS.md">CC BY-NC-SA 4.0</a> 非商业使用，上游代码见 <a href="licenses/UPSTREAM_APACHE_2_0.txt">Apache 2.0</a>。</p>
+</main></html>

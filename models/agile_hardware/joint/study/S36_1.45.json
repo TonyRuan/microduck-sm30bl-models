@@ -1,0 +1,41 @@
+{
+  "tag": "S36",
+  "size": 1.45,
+  "tets": 27858,
+  "nodes": 8084,
+  "fixed_nodes": 196,
+  "cases": {
+    "ears_x": {
+      "compliance_mm": 0.09772298908667716,
+      "max_disp_mm": 0.1843406044191106
+    },
+    "ears_y": {
+      "compliance_mm": 0.39559578549939006,
+      "max_disp_mm": 0.8831989125522689
+    },
+    "ears_z": {
+      "compliance_mm": 0.4080083932149803,
+      "max_disp_mm": 0.7606701905061493
+    },
+    "bearing_x": {
+      "compliance_mm": 0.13799121869053108,
+      "max_disp_mm": 0.30113581498538067
+    },
+    "bearing_y": {
+      "compliance_mm": 0.3090415517243384,
+      "max_disp_mm": 0.581867926717444
+    },
+    "bearing_z": {
+      "compliance_mm": 0.3382514799735863,
+      "max_disp_mm": 0.5801245729860988
+    },
+    "torque_x": {
+      "compliance_mm": 0.1452715892944574,
+      "max_disp_mm": 0.38372045442118835
+    },
+    "torque_z": {
+      "compliance_mm": 0.3336067548628251,
+      "max_disp_mm": 0.6762632993504164
+    }
+  }
+}

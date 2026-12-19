@@ -1,0 +1,24 @@
+full 3.3110407636343098 [[ 49.78135882 107.1525129 ]
+ [ 49.781447   107.15272573]]
+0 [28.42 29.6 ] [-0.465  0.438] [-0.38   0.356]
+5 [23.42 24.6 ] [-0.385  0.36 ] [-0.381  0.355]
+10 [18.42 19.6 ] [-0.305  0.283] [-0.382  0.354]
+15 [13.42 14.6 ] [-0.225  0.205] [-0.383  0.353]
+20 [8.42 9.6 ] [-0.144  0.128] [-0.384  0.352]
+25 [3.42 4.6 ] [-0.064  0.051] [-0.386  0.35 ]
+pod 2.5764552340416804 [[ 49.8202885  107.07962331]
+ [ 49.8211314  107.07973773]]
+0 [28.38 29.56] [-0.282  0.29 ] [-0.297  0.293]
+5 [23.38 24.56] [-0.221  0.229] [-0.297  0.293]
+10 [18.38 19.56] [-0.159  0.168] [-0.297  0.293]
+15 [13.38 14.56] [-0.098  0.107] [-0.297  0.293]
+20 [8.38 9.56] [-0.037  0.046] [-0.297  0.293]
+25 [3.38 4.56] [ 0.025 -0.015] [-0.298  0.292]
+{'side': 'left', 'inward_shift_mm': 0, 'intersect_or_touch': ['moving_port_heads']}
+{'side': 'left', 'inward_shift_mm': 0.5, 'intersect_or_touch': ['moving_port_heads', 'moving_port_shanks']}
+{'side': 'left', 'inward_shift_mm': 1, 'intersect_or_touch': ['moving_port_heads', 'moving_port_shanks']}
+{'side': 'left', 'inward_shift_mm': 2, 'intersect_or_touch': ['moving_port_heads', 'moving_port_shanks']}
+{'side': 'left', 'inward_shift_mm': 5, 'intersect_or_touch': ['moving_port_heads', 'moving_port_shanks']}
+{'side': 'left', 'inward_shift_mm': 10, 'intersect_or_touch': ['F02_moving_fork', 'moving_port_heads', 'moving_port_shanks']}
+{'side': 'left', 'inward_shift_mm': 15, 'intersect_or_touch': ['F02_moving_fork', 'REF_SM30BL_case', 'moving_port_heads', 'moving_port_shanks']}
+{'side': 'left', 'inward_shift_mm': 20, 'intersect_or_touch': ['F01_fixed_saddle', 'F02_moving_fork', 'REF_SM30BL_case']}

@@ -1,0 +1,182 @@
+{
+  "ports": 25,
+  "holes": 100,
+  "checks": [
+    {
+      "link": "neck_rear",
+      "port": "neck_pitch/fixed-",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "neck_rear",
+      "port": "head_pitch/fixed+",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "neck_front",
+      "port": "neck_pitch/fixed+",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "neck_front",
+      "port": "head_pitch/fixed-",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "trunk",
+      "port": "left_hip_yaw/fixed-",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "trunk",
+      "port": "right_hip_yaw/fixed+",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "trunk",
+      "port": "neck_pitch/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "head_pitch_yaw",
+      "port": "head_pitch/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "head_pitch_yaw",
+      "port": "head_yaw/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "head_yaw_roll",
+      "port": "head_yaw/fixed+",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "head_yaw_roll",
+      "port": "head_roll/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "head_carrier",
+      "port": "head_roll/fixed+",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "head_carrier",
+      "port": "mouth/fixed+",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "left_yaw_roll",
+      "port": "left_hip_yaw/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "left_yaw_roll",
+      "port": "left_hip_roll/fixed+",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "right_yaw_roll",
+      "port": "right_hip_yaw/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "right_yaw_roll",
+      "port": "right_hip_roll/fixed-",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "left_roll_pitch",
+      "port": "left_hip_roll/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "left_roll_pitch",
+      "port": "left_hip_pitch/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "right_roll_pitch",
+      "port": "right_hip_roll/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "right_roll_pitch",
+      "port": "right_hip_pitch/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "left_shin",
+      "port": "left_knee/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "left_shin",
+      "port": "left_ankle/fixed+",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "right_shin",
+      "port": "right_knee/moving",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    },
+    {
+      "link": "right_shin",
+      "port": "right_ankle/fixed-",
+      "bores_open": true,
+      "material_samples": 64,
+      "expected": 64
+    }
+  ],
+  "model": "4 hole centerlines checked at 0.25/1.75/3.25mm through 3.5mm pad. Eight azimuths x 2 axial stations checked at 2.5mm radius per M3 head land."
+}

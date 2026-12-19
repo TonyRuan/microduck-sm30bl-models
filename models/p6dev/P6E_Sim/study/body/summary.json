@@ -1,0 +1,238 @@
+{
+ "L": {
+  "optimizer": {
+   "side": "L",
+   "dx": 1.0,
+   "iterations": 44,
+   "radius": 3.7,
+   "fraction": 0.32,
+   "active_voxels": 7051,
+   "all_voxels": 28011,
+   "variables": 2792,
+   "gradient_check": {
+    "predicted": -0.03919937764498832,
+    "centered_FD": -0.039198824565822576,
+    "relative_error": 1.4109585475325534e-05
+   },
+   "columns": [
+    "iteration",
+    "p",
+    "volume_fraction",
+    "objective",
+    "delta_next",
+    "tray_0",
+    "tray_1",
+    "tray_2",
+    "front_0",
+    "front_1",
+    "front_2",
+    "opposed_0",
+    "opposed_1",
+    "opposed_2"
+   ]
+  },
+  "steps_1_16_44": [
+   [
+    1,
+    1.5,
+    0.32000000000000006,
+    1.9741403192063454,
+    0.15
+   ],
+   [
+    16,
+    3.0,
+    0.3199999999999739,
+    1.0003402898840972,
+    0.11261524310497573
+   ],
+   [
+    44,
+    3.0,
+    0.3200000000000036,
+    1.0003351557268931,
+    0.030245919578399394
+   ]
+  ],
+  "geometry": {
+   "sha256": "c25e1ac4dd28f9a8f63110781342412e671a792cd804ad7e31b2371165625a05",
+   "old_mm3": 27779.08493099088,
+   "new_mm3": 23801.45904508009,
+   "removed_pct": 14.318779383093627,
+   "bounds": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     127.330322265625,
+     69.50907897949219,
+     52.150428771972656
+    ]
+   ],
+   "watertight": true,
+   "volumes": 1,
+   "genus_change": 3,
+   "added_mm3": 0.0008611067959793992,
+   "physical_isovalue": 0.5,
+   "active_fraction": 0.32,
+   "edge_margin": 2.6,
+   "smoothing": 2.6
+  },
+  "battery_exposure": [
+   {
+    "axis": "z",
+    "overlap_pack_mm2": 188.53434323880248,
+    "unblocked_mm2": 0.0
+   },
+   {
+    "axis": "x",
+    "overlap_pack_mm2": 182.1704198475903,
+    "unblocked_mm2": 0.0
+   },
+   {
+    "axis": "y",
+    "overlap_pack_mm2": 0.0,
+    "unblocked_mm2": 0.0
+   }
+  ],
+  "min_relative_static": {
+   "P6D": 0.9732701714278856,
+   "SIMP": 0.9994171984733661
+  },
+  "slice": {
+   "P6B_FDM": {
+    "sliced_g": 28.679397664159815,
+    "filament_g": 40.54661926179955
+   },
+   "P6D_FDM": {
+    "sliced_g": 25.842005518245056,
+    "filament_g": 42.366074815904966
+   },
+   "P6E_FDM": {
+    "sliced_g": 24.849708556786144,
+    "filament_g": 41.990563931939086
+   }
+  }
+ },
+ "R": {
+  "optimizer": {
+   "side": "R",
+   "dx": 1.0,
+   "iterations": 44,
+   "radius": 3.7,
+   "fraction": 0.32,
+   "active_voxels": 7252,
+   "all_voxels": 27384,
+   "variables": 2835,
+   "gradient_check": {
+    "predicted": -0.32901963848292337,
+    "centered_FD": -0.3290199587158149,
+    "relative_error": 9.73293209285464e-07
+   },
+   "columns": [
+    "iteration",
+    "p",
+    "volume_fraction",
+    "objective",
+    "delta_next",
+    "tray_0",
+    "tray_1",
+    "tray_2",
+    "opposed_0",
+    "opposed_1",
+    "opposed_2"
+   ]
+  },
+  "steps_1_16_44": [
+   [
+    1,
+    1.5,
+    0.32000000000000006,
+    2.0209841561086264,
+    0.15
+   ],
+   [
+    16,
+    3.0,
+    0.31999999999997736,
+    1.0005890884317628,
+    0.0998706454356254
+   ],
+   [
+    44,
+    3.0,
+    0.32,
+    1.0005789529041824,
+    0.02166493969277572
+   ]
+  ],
+  "geometry": {
+   "sha256": "df7f45c2b017d8dcc68b0b83bb25aaddcdd0780147a83ef79f69718969c70afa",
+   "old_mm3": 27393.4612505986,
+   "new_mm3": 23518.874998854037,
+   "removed_pct": 14.144201115366162,
+   "bounds": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     115.47581481933594,
+     69.49038696289062,
+     52.14348602294922
+    ]
+   ],
+   "watertight": true,
+   "volumes": 1,
+   "genus_change": 4,
+   "added_mm3": 0.0003030876583883096,
+   "physical_isovalue": 0.5,
+   "active_fraction": 0.32,
+   "edge_margin": 2.6,
+   "smoothing": 2.6
+  },
+  "battery_exposure": [
+   {
+    "axis": "z",
+    "overlap_pack_mm2": 187.7833053059142,
+    "unblocked_mm2": 0.0
+   },
+   {
+    "axis": "y",
+    "overlap_pack_mm2": 0.0,
+    "unblocked_mm2": 0.0
+   },
+   {
+    "axis": "z",
+    "overlap_pack_mm2": 0.0,
+    "unblocked_mm2": 0.0
+   },
+   {
+    "axis": "x",
+    "overlap_pack_mm2": 37.41248571614143,
+    "unblocked_mm2": 0.0
+   }
+  ],
+  "min_relative_static": {
+   "P6D": 0.9703289028974137,
+   "SIMP": 0.9993720000030164
+  },
+  "slice": {
+   "P6B_FDM": {
+    "sliced_g": 28.344803493914867,
+    "filament_g": 38.43729828235471
+   },
+   "P6D_FDM": {
+    "sliced_g": 25.52166061377536,
+    "filament_g": 40.3045627045174
+   },
+   "P6E_FDM": {
+    "sliced_g": 24.756624242735434,
+    "filament_g": 38.560283819314336
+   }
+  }
+ }
+}

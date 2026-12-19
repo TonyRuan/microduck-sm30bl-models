@@ -1,0 +1,94 @@
+{
+  "simple_full_control": {
+    "rates": [
+      {
+        "ratio": 1,
+        "assumed_efficiency": 1,
+        "max_rms": 0.5014563887001837,
+        "axis": "left_knee",
+        "peak_rotation": 6.493387597978979,
+        "ankle_speed_drive": 3.1751920106955915,
+        "ankle_speed_brake": 6.493387597978979
+      },
+      {
+        "ratio": 1.2,
+        "assumed_efficiency": 0.9,
+        "max_rms": 0.5014563887001837,
+        "axis": "left_knee",
+        "peak_rotation": 7.792065117574774,
+        "ankle_speed_drive": 3.8102304128347098,
+        "ankle_speed_brake": 7.792065117574774
+      },
+      {
+        "ratio": 1.25,
+        "assumed_efficiency": 0.9,
+        "max_rms": 0.5014563887001837,
+        "axis": "left_knee",
+        "peak_rotation": 8.116734497473724,
+        "ankle_speed_drive": 3.9689900133694893,
+        "ankle_speed_brake": 8.116734497473724
+      },
+      {
+        "ratio": 1.4,
+        "assumed_efficiency": 0.9,
+        "max_rms": 0.5014563887001837,
+        "axis": "left_knee",
+        "peak_rotation": 9.09074263717057,
+        "ankle_speed_drive": 4.4452688149738275,
+        "ankle_speed_brake": 9.09074263717057
+      }
+    ],
+    "floor_rms": 0.5014563887001852,
+    "next_axis": "left_knee",
+    "other_hit_pct": 1.825,
+    "peak_axis": "left_ankle",
+    "peak_power_W": -6.367837948772055,
+    "peak_speed_time_s": 1.405
+  },
+  "balance_tuned": {
+    "rates": [
+      {
+        "ratio": 1,
+        "assumed_efficiency": 1,
+        "max_rms": 0.4009380010803793,
+        "axis": "right_ankle",
+        "peak_rotation": 6.5494422393873215,
+        "ankle_speed_drive": 2.5073654523816216,
+        "ankle_speed_brake": 6.5494422393873215
+      },
+      {
+        "ratio": 1.2,
+        "assumed_efficiency": 0.9,
+        "max_rms": 0.37123888988924175,
+        "axis": "right_ankle",
+        "peak_rotation": 7.8593306872647855,
+        "ankle_speed_drive": 3.0088385428579456,
+        "ankle_speed_brake": 7.8593306872647855
+      },
+      {
+        "ratio": 1.25,
+        "assumed_efficiency": 0.9,
+        "max_rms": 0.3691037022704389,
+        "axis": "left_knee",
+        "peak_rotation": 8.186802799234151,
+        "ankle_speed_drive": 3.134206815477027,
+        "ankle_speed_brake": 8.186802799234151
+      },
+      {
+        "ratio": 1.4,
+        "assumed_efficiency": 0.9,
+        "max_rms": 0.3691037022704389,
+        "axis": "left_knee",
+        "peak_rotation": 9.16921913514225,
+        "ankle_speed_drive": 3.51031163333427,
+        "ankle_speed_brake": 9.16921913514225
+      }
+    ],
+    "floor_rms": 0.3691037022704388,
+    "next_axis": "left_knee",
+    "other_hit_pct": 0.06,
+    "peak_axis": "left_ankle",
+    "peak_power_W": -6.422808773688768,
+    "peak_speed_time_s": 17.726
+  }
+}

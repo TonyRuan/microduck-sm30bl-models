@@ -1,0 +1,119 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>双髋与腰梁</title><style>*{box-sizing:border-box}body{font:16px/1.8 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1060px;margin:0 auto;padding:30px 4vw 60px;color:#173538;background:#fbfcf9}h1,h2,h3{line-height:1.36;color:#073f40}h1{font-size:clamp(25px,4vw,36px);border-top:5px solid #006b62;padding-top:18px}h2{margin-top:36px}p{margin:14px 0}a{color:#007267;text-underline-offset:.17em}img{max-width:100%;height:auto;border-radius:9px}table{border-collapse:collapse;display:block;overflow:auto;max-width:100%;font-size:15px}th,td{border:1px solid #d0dfd9;padding:.52em .8em}th{color:#fff;background:#104949;text-align:left}tr:nth-child(even){background:#edf3f1}pre{padding:1em;background:#edf3f1;overflow:auto}h1+p strong{color:#ad4618}code{overflow-wrap:anywhere}</style><body><h1>双髋与腰梁</h1>
+<p><a href="index.html">总装</a> · <a href="pictures.html">分步图</a> · <a href="%E8%A3%85%E9%85%8D%E9%A1%BA%E5%BA%8F.csv">逐步方向</a></p>
+<p>橙色为对接件，绿色与它一起移动。按 <a href="../%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">P6D 打印件清单</a> 选择左右件，再查<a href="../hips/index.html">两块俯仰桥的净距</a>。</p>
+<table>
+<thead>
+<tr>
+<th>试装范围</th>
+<th>使用零件</th>
+<th style="text-align:right">打印件累计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单侧第 16–18 或 25–27 步</td>
+<td>偏航和横滚各一套，同侧 roll_pitch 与 yaw_roll 各一</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>双侧接腰梁</td>
+<td>补齐另一侧，加一根 trunk</td>
+<td style="text-align:right">21</td>
+</tr>
+<tr>
+<td>双侧俯仰桥的活动间隙</td>
+<td>两侧各加一套俯仰模组，按第 19、28 步对接，装齐对应五金</td>
+<td style="text-align:right">29</td>
+</tr>
+<tr>
+<td>俯仰时与大腿的相对位置</td>
+<td>另加左右大腿各一，先按第 15、24 步接俯仰固定座</td>
+<td style="text-align:right">31</td>
+</tr>
+</tbody>
+</table>
+<p>以上为局部试装。检查通过后拆回复用，正式顺序从<a href="%E8%A3%85%E9%85%8D%E9%A1%BA%E5%BA%8F.csv">总装表</a>查阅。带膝、小腿及脚掌的组合动作仍需在整机上复查。</p>
+<h2>双髋的四个动作</h2>
+<p>整机 +X 朝喙，+Y 朝鸭子左侧，+Z 向上。以下说的是<strong>装入</strong>方向。左右侧的外侧分别是 +Y 和 −Y。可拿着组件一起转动便于操作，保持相对方向。安装桥以前先把孔口首层外扩和沉头过高的问题处理好。</p>
+<table>
+<thead>
+<tr>
+<th>左 / 右步骤</th>
+<th>持稳哪个模组</th>
+<th>移动哪些零件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 / 25</td>
+<td>横滚 hip_roll</td>
+<td>俯仰桥 roll_pitch 从上方略偏外侧靠近，每下移 10 mm 同时向内约 2.07 mm，贴到 F02。锁好四颗再继续</td>
+</tr>
+<tr>
+<td>17 / 26</td>
+<td>已装俯仰桥的横滚组</td>
+<td>偏航桥 yaw_roll 从背面向前滑入 10 mm 时，同时向内 0.85 mm、向下 0.66 mm。留意上一步螺钉头，接 F01</td>
+</tr>
+<tr>
+<td>18 / 27</td>
+<td>偏航 hip_yaw</td>
+<td>将横滚和两桥作为一组从下方倾斜靠近。按下图回正，接偏航 F02。F03 已装在位</td>
+</tr>
+<tr>
+<td>19 / 28</td>
+<td>大腿和俯仰组</td>
+<td>把已连接的偏航、横滚、两桥从前上方送向俯仰轴，每向下 2 mm 同时向后 1 mm，接俯仰 F02</td>
+</tr>
+</tbody>
+</table>
+<p><img src="step_17.png" alt="左髋桥从后方靠近" /></p>
+<p><strong>倾斜合拢的手势</strong>　保持偏航模组不动，令横滚组整体绕前后方向的轴倾斜 11°，使其靠鸭子外侧的边缘略高。先从下方竖直向上靠近。距到位还差约 4.4 mm 时，边上移边回正，整个过程再向内收约 0.53 mm。允许接合面在最后贴住，驱动板侧边不应承受挤压力。遇阻先退出检查支撑、安装方向和螺头。</p>
+<p><img src="step_18.png" alt="左侧倾斜合拢" /></p>
+<p>用于复核的数学定义如下。左侧 s = 1，右侧 s = −1。取装配体最终位置，绕通过 (4.86, 18s, 175) 的 +X 平行轴按右手定则转动 s × min(2.5q, 11) 度，再平移 (0, 0.12s × min(q, 4.4), −q) mm。装入时 q 从 51 减至 0。这个旋转中心是计算参考，操作时无需在此打孔或增加机构。</p>
+<h2>第 30、31 步沿三段直线接腰梁</h2>
+<p>两腿都保持装配零位，单独托住每条腿。手持的整组始终与最终姿态平行。表中数值表示距最终位置还差多少毫米。<strong>从表头第一行逐行移到最后一行，三方向同时收拢。</strong> 正负按鸭子自己的前、左、上为正，q 是路径插值参数。</p>
+<table>
+<thead>
+<tr>
+<th>位置</th>
+<th style="text-align:right">q</th>
+<th>30 固定左腿，只移腰梁</th>
+<th>31 固定右腿，移左腿连同腰梁</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起点</td>
+<td style="text-align:right">120</td>
+<td>后 48，右 60，上 90</td>
+<td>后 48，左 60，上 90</td>
+</tr>
+<tr>
+<td>第一处转向</td>
+<td style="text-align:right">10</td>
+<td>后 4，右 5，上 7.5</td>
+<td>后 4，左 5，上 7.5</td>
+</tr>
+<tr>
+<td>第二处转向</td>
+<td style="text-align:right">5</td>
+<td>后 2，右 3.5，上 2.5</td>
+<td>后 2，左 3.5，上 2.5</td>
+</tr>
+<tr>
+<td>落座</td>
+<td style="text-align:right">0</td>
+<td>接左偏航 fixed−</td>
+<td>接右偏航 fixed+</td>
+</tr>
+</tbody>
+</table>
+<p>最后两段最要紧。第一段接近后，让腰梁<strong>前进 2、向该侧移 1.5、下降 5</strong>，再<strong>前进 2、向该侧移 3.5、下降 2.5</strong>。逐侧对齐四孔并贴平后起扣。避免借另一条腿作杠杆。两腿合完，先放后托再合躯壳，见<a href="shell.html">托架与外壳</a>。</p>
+<p><img src="step_31.png" alt="第二条腿接腰梁" /></p>
+<h2>首件检查</h2>
+<ul>
+<li>18、27 倾斜合拢时，重点看偏航桥窗口与偏航 F03 边缘。沉头螺钉应齐平，桥口不得卡住驱动板。</li>
+<li>30、31 检查腰梁与偏航桥、横滚 F01 的距离，重点看左偏航桥切口、腰梁根部和各螺钉座。安装面贴合前先确认线束、插头和螺母完全就位。若有局部发白、裂纹、孔位偏移或轴承偏载，停止装配。</li>
+<li>图中可视网格按 <a href="%E5%90%88%E6%8B%A2%E6%A3%80%E6%9F%A5.csv">装入采样记录</a> 做过离散复核。工具、实际插头、线束和紧固件几何仍需试装。清理支撑和毛刺，保留承力截面。</li>
+</ul>
+</body></html>

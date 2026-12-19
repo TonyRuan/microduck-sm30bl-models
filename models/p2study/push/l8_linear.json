@@ -1,0 +1,262 @@
+{
+  "kg": 3.2792265575538586,
+  "score": -548.0576056596395,
+  "drift_mm": 280.2075352273873,
+  "end_mm": 272.41300559424315,
+  "max_tilt_deg": 90.57940143897945,
+  "end_tilt_deg": 80.42988771278135,
+  "end_v_m_s": 2.921404591295961e-05,
+  "out_deg": 4.860629892150903,
+  "worst_axis": "neck_pitch",
+  "speed_rad_s": 9.154585276435123,
+  "drive_speed_rad_s": 5.930599462818474,
+  "other_contacts": 2201,
+  "jump": {
+    "start_ms": 1643,
+    "flight_ms": 13,
+    "takeoff_m_s": 0.1447677279089777,
+    "rise_mm": 0.9708210738768597,
+    "clearance_mm": 47.438989330277806,
+    "apex_vs_stand_mm": -135.08626197250305,
+    "ballistic_error_mm": 0.06031286103087299
+  },
+  "n_flights": 11,
+  "events": [
+    {
+      "start_ms": 259,
+      "flight_ms": 40,
+      "takeoff_m_s": 0.06116106891469064,
+      "rise_mm": 0.16104771391392547,
+      "clearance_mm": 1.4125549959922712,
+      "apex_vs_stand_mm": 7.457054566544996,
+      "ballistic_error_mm": 0.19086508420444823
+    },
+    {
+      "start_ms": 1461,
+      "flight_ms": 1,
+      "takeoff_m_s": -0.4817053840831345,
+      "rise_mm": 0.0,
+      "clearance_mm": 0.07207984393014025,
+      "apex_vs_stand_mm": -43.482708829382155,
+      "ballistic_error_mm": 0.0
+    },
+    {
+      "start_ms": 1537,
+      "flight_ms": 1,
+      "takeoff_m_s": -1.0134354434479096,
+      "rise_mm": 0.0,
+      "clearance_mm": 0.1569191190233729,
+      "apex_vs_stand_mm": -98.93048706030419,
+      "ballistic_error_mm": 0.0
+    },
+    {
+      "start_ms": 1540,
+      "flight_ms": 2,
+      "takeoff_m_s": -1.0377843859172546,
+      "rise_mm": 0.0,
+      "clearance_mm": 0.17142023269403617,
+      "apex_vs_stand_mm": -102.02109502624762,
+      "ballistic_error_mm": 0.004793509874077867
+    },
+    {
+      "start_ms": 1545,
+      "flight_ms": 1,
+      "takeoff_m_s": -1.0791557586392215,
+      "rise_mm": 0.0,
+      "clearance_mm": 0.16699444355243453,
+      "apex_vs_stand_mm": -107.33760424883877,
+      "ballistic_error_mm": 0.0
+    },
+    {
+      "start_ms": 1549,
+      "flight_ms": 1,
+      "takeoff_m_s": -1.111591112823063,
+      "rise_mm": 0.0,
+      "clearance_mm": 0.18907161531157846,
+      "apex_vs_stand_mm": -111.73722531002402,
+      "ballistic_error_mm": 0.0
+    },
+    {
+      "start_ms": 1552,
+      "flight_ms": 1,
+      "takeoff_m_s": -1.1364073316855419,
+      "rise_mm": 0.0,
+      "clearance_mm": 0.18584766667627262,
+      "apex_vs_stand_mm": -115.12366115621465,
+      "ballistic_error_mm": 0.0
+    },
+    {
+      "start_ms": 1557,
+      "flight_ms": 2,
+      "takeoff_m_s": -1.1764571910237884,
+      "rise_mm": 0.0,
+      "clearance_mm": 0.20269702526751893,
+      "apex_vs_stand_mm": -120.92896193504511,
+      "ballistic_error_mm": 0.004753896902545539
+    },
+    {
+      "start_ms": 1643,
+      "flight_ms": 13,
+      "takeoff_m_s": 0.1447677279089777,
+      "rise_mm": 0.9708210738768597,
+      "clearance_mm": 47.438989330277806,
+      "apex_vs_stand_mm": -135.08626197250305,
+      "ballistic_error_mm": 0.06031286103087299
+    },
+    {
+      "start_ms": 1666,
+      "flight_ms": 5,
+      "takeoff_m_s": 0.011873026342852906,
+      "rise_mm": 0.0020494462865949803,
+      "clearance_mm": 49.359918284843154,
+      "apex_vs_stand_mm": -134.85744102705237,
+      "ballistic_error_mm": 0.019694779674524314
+    },
+    {
+      "start_ms": 1683,
+      "flight_ms": 2,
+      "takeoff_m_s": -0.0712383136592911,
+      "rise_mm": 0.0,
+      "clearance_mm": 48.02539538385436,
+      "apex_vs_stand_mm": -135.5566523277089,
+      "ballistic_error_mm": 0.004911481841843335
+    }
+  ],
+  "axes": {
+    "left_hip_yaw": {
+      "range_deg": [
+        -8.01076122367911,
+        0.008962505730263241
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 39,
+      "max_speed": 6.0581368469355805
+    },
+    "left_hip_roll": {
+      "range_deg": [
+        -1.55353596917501,
+        0.8463218016013162
+      ],
+      "peak_Nm": 0.4784870867585769,
+      "sat_ms": 0,
+      "max_speed": 1.419994515872407
+    },
+    "left_hip_pitch": {
+      "range_deg": [
+        -31.399621705880335,
+        -18.96923441347746
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 43,
+      "max_speed": 5.651654633163023
+    },
+    "left_knee": {
+      "range_deg": [
+        -42.12660731849385,
+        -29.730060789758223
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 18,
+      "max_speed": 6.58818242678456
+    },
+    "left_ankle": {
+      "range_deg": [
+        2.1417772413834055,
+        9.532404650349553
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 49,
+      "max_speed": 4.190549232040464
+    },
+    "neck_pitch": {
+      "range_deg": [
+        -12.958368395802035,
+        10.860629892150904
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 614,
+      "max_speed": 7.260909335256787
+    },
+    "head_pitch": {
+      "range_deg": [
+        -19.005751747187237,
+        4.316147017054475
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 147,
+      "max_speed": 9.154585276435123
+    },
+    "head_yaw": {
+      "range_deg": [
+        -0.8665179745104273,
+        1.3922446956710703
+      ],
+      "peak_Nm": 0.2506324382109336,
+      "sat_ms": 0,
+      "max_speed": 1.330447409974028
+    },
+    "head_roll": {
+      "range_deg": [
+        -2.1220248655816802,
+        0.2530478313493301
+      ],
+      "peak_Nm": 0.277848419772177,
+      "sat_ms": 0,
+      "max_speed": 1.2408747500497304
+    },
+    "mouth": {
+      "range_deg": [
+        -0.1042402199969117,
+        0.2771470367891933
+      ],
+      "peak_Nm": 0.11854754796700022,
+      "sat_ms": 0,
+      "max_speed": 0.6822062680125716
+    },
+    "right_hip_yaw": {
+      "range_deg": [
+        -0.08739610692680706,
+        8.250170265273065
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 44,
+      "max_speed": 5.81268063690771
+    },
+    "right_hip_roll": {
+      "range_deg": [
+        -0.57857751215139,
+        1.18725479982422
+      ],
+      "peak_Nm": 0.48604893909040636,
+      "sat_ms": 0,
+      "max_speed": 1.4248084092545796
+    },
+    "right_hip_pitch": {
+      "range_deg": [
+        17.916444311386954,
+        31.40578654708356
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 47,
+      "max_speed": 5.855580857417381
+    },
+    "right_knee": {
+      "range_deg": [
+        29.73866290189857,
+        42.08582430902211
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 14,
+      "max_speed": 4.251262647051154
+    },
+    "right_ankle": {
+      "range_deg": [
+        -9.6545541425615,
+        -2.1072009044289977
+      ],
+      "peak_Nm": 0.980665,
+      "sat_ms": 46,
+      "max_speed": 4.183497208262796
+    }
+  }
+}

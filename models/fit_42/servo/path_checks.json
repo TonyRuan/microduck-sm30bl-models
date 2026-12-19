@@ -1,0 +1,109 @@
+{
+  "original_overlap_at_11mm_mm3": {
+    "0": 186.1507882626663,
+    "60": 174.71614569254163,
+    "84": 40.873762633745294,
+    "86": 27.268295048626737
+  },
+  "old_blocked_angles_0_25deg": 689,
+  "old_tested_angles": 689,
+  "fork_start_deg_84": {
+    "servo_insertion": {
+      "tested": 601,
+      "min_gap_mm": 0.50598,
+      "minimum_at": 6.300000000000001,
+      "lower_bound_mm": 0.45598
+    },
+    "below_M3_head_driver_vs_fork_mm": 2.6611006798101084,
+    "above_D6_8_nut_vs_fork_mm": 6.522627421410985,
+    "above_D6_8_nut_vs_motor_mm": 1.5258789005656581e-06,
+    "below_M3_path_vs_saddle_except_entry_mm": 0.050000381469729405,
+    "below_M3_path_vs_other_hardware_mm": 4.573895302173311,
+    "rotation_to_neutral_against_F01": {
+      "tested": 841,
+      "min_gap_mm": 0.17872,
+      "minimum_at": 76.9,
+      "lower_bound_mm": 0.15494
+    },
+    "rotation_to_neutral_against_F04": {
+      "tested": 841,
+      "min_gap_mm": 0.4,
+      "minimum_at": 5.0,
+      "lower_bound_mm": 0.37622
+    },
+    "rotation_to_neutral_against_fixed_fasteners": {
+      "tested": 841,
+      "min_gap_mm": 2.25,
+      "minimum_at": 5.0,
+      "lower_bound_mm": 2.22622
+    },
+    "rotation_to_neutral_against_casing": {
+      "tested": 841,
+      "min_gap_mm": 1.09163,
+      "minimum_at": 54.6,
+      "lower_bound_mm": 1.06786
+    },
+    "rotation_to_neutral_against_plugs": {
+      "tested": 841,
+      "min_gap_mm": 3.37164,
+      "minimum_at": 84.0,
+      "lower_bound_mm": 3.34786
+    }
+  },
+  "fork_start_deg_-84": {
+    "servo_insertion": {
+      "tested": 601,
+      "min_gap_mm": 0.50598,
+      "minimum_at": 6.300000000000001,
+      "lower_bound_mm": 0.45598
+    },
+    "below_M3_head_driver_vs_fork_mm": 2.6611006798101084,
+    "above_D6_8_nut_vs_fork_mm": 6.522627421410983,
+    "above_D6_8_nut_vs_motor_mm": 1.5258789005656581e-06,
+    "below_M3_path_vs_saddle_except_entry_mm": 0.050000381469729405,
+    "below_M3_path_vs_other_hardware_mm": 4.573895302173311,
+    "rotation_to_neutral_against_F01": {
+      "tested": 841,
+      "min_gap_mm": 0.17872,
+      "minimum_at": -76.9,
+      "lower_bound_mm": 0.15494
+    },
+    "rotation_to_neutral_against_F04": {
+      "tested": 841,
+      "min_gap_mm": 0.4,
+      "minimum_at": -5.0,
+      "lower_bound_mm": 0.37622
+    },
+    "rotation_to_neutral_against_fixed_fasteners": {
+      "tested": 841,
+      "min_gap_mm": 2.25,
+      "minimum_at": -5.0,
+      "lower_bound_mm": 2.22622
+    },
+    "rotation_to_neutral_against_casing": {
+      "tested": 841,
+      "min_gap_mm": 1.09163,
+      "minimum_at": -54.6,
+      "lower_bound_mm": 1.06786
+    },
+    "rotation_to_neutral_against_plugs": {
+      "tested": 841,
+      "min_gap_mm": 3.37164,
+      "minimum_at": -84.0,
+      "lower_bound_mm": 3.34786
+    }
+  },
+  "port_nuts_count_F02": 4,
+  "port_nuts_count_F01": 8,
+  "nominal_head_gaps": {
+    "fork_screw_to_case": 0.6000000238418579,
+    "F04_to_fork": 0.39999961853027344
+  },
+  "plug_insertion": {
+    "tested": 161,
+    "min_gap_mm": 4.49173,
+    "minimum_at": -7.0,
+    "lower_bound_mm": 4.36673
+  },
+  "motor_vs_saddle_side_nuts": 1.1000003814697266
+}

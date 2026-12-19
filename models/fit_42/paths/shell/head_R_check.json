@@ -1,0 +1,41 @@
+{
+  "seq": 35,
+  "pitch_lateral_mm": 0.1,
+  "range_lateral_mm": [
+    0.025,
+    179.925
+  ],
+  "candidates": [
+    "head_pitch/moving_port_heads",
+    "head_yaw/F01_fixed_saddle",
+    "head_yaw/F02_moving_fork",
+    "head_yaw/F03_drive_cheek",
+    "head_yaw/F04_bearing_cover",
+    "head_yaw/REF_5x3p2x8_sleeve",
+    "head_yaw/REF_MR105ZZ",
+    "head_yaw/REF_SM30BL_case",
+    "head_yaw/REF_SM30BL_shaft",
+    "head_yaw/REF_SM30BL_horn",
+    "head_yaw/fixed_hardware",
+    "head_yaw/moving_hardware",
+    "head_yaw/rear_plugs",
+    "head_roll/F01_fixed_saddle",
+    "head_roll/F02_moving_fork",
+    "head_roll/F03_drive_cheek",
+    "head_roll/F04_bearing_cover",
+    "head_roll/REF_5x3p2x8_sleeve",
+    "head_roll/REF_MR105ZZ",
+    "head_roll/REF_SM30BL_case",
+    "head_roll/REF_SM30BL_shaft",
+    "head_roll/REF_SM30BL_horn",
+    "head_roll/fixed_hardware",
+    "head_roll/moving_hardware",
+    "head_roll/rear_plugs",
+    "head_roll/fixed_positive_port_heads",
+    "head_pitch_yaw",
+    "head_yaw_roll",
+    "head_carrier",
+    "skin/lower_bill"
+  ],
+  "contacts": {}
+}

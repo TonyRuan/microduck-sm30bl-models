@@ -1,0 +1,343 @@
+{
+  "101": {
+    "observed": {
+      "checked": 255,
+      "hits": 0,
+      "first_hit": null
+    },
+    "left": {
+      "checked": 421,
+      "hits": 0,
+      "first_hit": null,
+      "min_gap_mm": 0.6599934527540996,
+      "worst_pair": [
+        20.0,
+        0.0
+      ],
+      "lower_bound": 0.629427900942008,
+      "actual_grid": {
+        "horn": {
+          "checked": 6205,
+          "hits": 0,
+          "first_hit": null
+        },
+        "cheek": {
+          "checked": 1591,
+          "hits": 241,
+          "first_hit": [
+            20.0,
+            0.0
+          ]
+        },
+        "fork": {
+          "checked": 1591,
+          "hits": 109,
+          "first_hit": [
+            15.0,
+            14.0
+          ]
+        },
+        "screws": {
+          "checked": 1591,
+          "hits": 0,
+          "first_hit": null
+        },
+        "case": {
+          "checked": 43,
+          "hits": 0,
+          "first_hit": null
+        }
+      }
+    },
+    "right": {
+      "checked": 421,
+      "hits": 0,
+      "first_hit": null,
+      "min_gap_mm": 0.6599946194613022,
+      "worst_pair": [
+        -20.0,
+        0.0
+      ],
+      "lower_bound": 0.6294290676492106,
+      "actual_grid": {
+        "horn": {
+          "checked": 4165,
+          "hits": 0,
+          "first_hit": null
+        },
+        "cheek": {
+          "checked": 1075,
+          "hits": 90,
+          "first_hit": [
+            -20.0,
+            -13.0
+          ]
+        },
+        "fork": {
+          "checked": 1075,
+          "hits": 3,
+          "first_hit": [
+            -18.0,
+            -13.0
+          ]
+        },
+        "screws": {
+          "checked": 1075,
+          "hits": 0,
+          "first_hit": null
+        },
+        "case": {
+          "checked": 43,
+          "hits": 0,
+          "first_hit": null
+        }
+      }
+    }
+  },
+  "101ipr": {
+    "observed": {
+      "checked": 255,
+      "hits": 0,
+      "first_hit": null
+    },
+    "left": {
+      "checked": 421,
+      "hits": 0,
+      "first_hit": null,
+      "min_gap_mm": 0.6599975930830283,
+      "worst_pair": [
+        20.0,
+        0.0
+      ],
+      "lower_bound": 0.6294320412709367
+    },
+    "right": {
+      "checked": 421,
+      "hits": 0,
+      "first_hit": null,
+      "min_gap_mm": 0.6599973600283828,
+      "worst_pair": [
+        -20.0,
+        0.0
+      ],
+      "lower_bound": 0.6294318082162912
+    }
+  },
+  "F": {
+    "observed": {
+      "checked": 255,
+      "hits": 0,
+      "first_hit": null
+    },
+    "left": {
+      "checked": 421,
+      "hits": 41,
+      "first_hit": [
+        16.0,
+        0.0
+      ],
+      "min_gap_mm": 0.0,
+      "worst_pair": [
+        16.0,
+        0.0
+      ],
+      "lower_bound": -0.030565551812091668,
+      "actual_grid": {
+        "horn": {
+          "checked": 6205,
+          "hits": 72,
+          "first_hit": [
+            20.0,
+            -14.0
+          ]
+        },
+        "cheek": {
+          "checked": 1591,
+          "hits": 255,
+          "first_hit": [
+            20.0,
+            -14.0
+          ]
+        },
+        "fork": {
+          "checked": 1591,
+          "hits": 109,
+          "first_hit": [
+            15.0,
+            14.0
+          ]
+        },
+        "screws": {
+          "checked": 1591,
+          "hits": 0,
+          "first_hit": null
+        },
+        "case": {
+          "checked": 43,
+          "hits": 0,
+          "first_hit": null
+        }
+      }
+    },
+    "right": {
+      "checked": 421,
+      "hits": 41,
+      "first_hit": [
+        -20.0,
+        0.0
+      ],
+      "min_gap_mm": 0.0,
+      "worst_pair": [
+        -20.0,
+        0.0
+      ],
+      "lower_bound": -0.030565551812091668,
+      "actual_grid": {
+        "horn": {
+          "checked": 4165,
+          "hits": 1,
+          "first_hit": [
+            -20.0,
+            0.0
+          ]
+        },
+        "cheek": {
+          "checked": 1075,
+          "hits": 90,
+          "first_hit": [
+            -20.0,
+            -13.0
+          ]
+        },
+        "fork": {
+          "checked": 1075,
+          "hits": 3,
+          "first_hit": [
+            -18.0,
+            -13.0
+          ]
+        },
+        "screws": {
+          "checked": 1075,
+          "hits": 0,
+          "first_hit": null
+        },
+        "case": {
+          "checked": 43,
+          "hits": 0,
+          "first_hit": null
+        }
+      }
+    }
+  },
+  "100": {
+    "observed": {
+      "checked": 255,
+      "hits": 255,
+      "first_hit": [
+        12.77576493737643,
+        -0.2233703177348436
+      ]
+    },
+    "left": {
+      "checked": 421,
+      "hits": 117,
+      "first_hit": [
+        8.400000000000002,
+        0.0
+      ],
+      "min_gap_mm": 0.0,
+      "worst_pair": [
+        8.400000000000002,
+        0.0
+      ],
+      "lower_bound": -0.030565551812091668,
+      "actual_grid": {
+        "horn": {
+          "checked": 6205,
+          "hits": 1020,
+          "first_hit": [
+            13.0,
+            -14.0
+          ]
+        },
+        "cheek": {
+          "checked": 1591,
+          "hits": 255,
+          "first_hit": [
+            20.0,
+            -14.0
+          ]
+        },
+        "fork": {
+          "checked": 1591,
+          "hits": 109,
+          "first_hit": [
+            15.0,
+            14.0
+          ]
+        },
+        "screws": {
+          "checked": 1591,
+          "hits": 0,
+          "first_hit": null
+        },
+        "case": {
+          "checked": 43,
+          "hits": 0,
+          "first_hit": null
+        }
+      }
+    },
+    "right": {
+      "checked": 421,
+      "hits": 118,
+      "first_hit": [
+        -20.0,
+        0.0
+      ],
+      "min_gap_mm": 0.0,
+      "worst_pair": [
+        -20.0,
+        0.0
+      ],
+      "lower_bound": -0.030565551812091668,
+      "actual_grid": {
+        "horn": {
+          "checked": 4165,
+          "hits": 659,
+          "first_hit": [
+            -20.0,
+            -13.0
+          ]
+        },
+        "cheek": {
+          "checked": 1075,
+          "hits": 90,
+          "first_hit": [
+            -20.0,
+            -13.0
+          ]
+        },
+        "fork": {
+          "checked": 1075,
+          "hits": 3,
+          "first_hit": [
+            -18.0,
+            -13.0
+          ]
+        },
+        "screws": {
+          "checked": 1075,
+          "hits": 0,
+          "first_hit": null
+        },
+        "case": {
+          "checked": 43,
+          "hits": 0,
+          "first_hit": null
+        }
+      }
+    }
+  }
+}

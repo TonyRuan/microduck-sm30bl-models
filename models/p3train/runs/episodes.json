@@ -1,0 +1,324 @@
+[
+ {
+  "name": "sequence",
+  "initial": "stand",
+  "ppo": false,
+  "frames": 650,
+  "commands": {
+   "30": "walk",
+   "280": "hop",
+   "530": "walk",
+   "620": "stand"
+  },
+  "impulse_velocity": null,
+  "events": [
+   [
+    30,
+    "walk"
+   ],
+   [
+    280,
+    "settle"
+   ],
+   [
+    309,
+    "stand"
+   ],
+   [
+    330,
+    "hop"
+   ],
+   [
+    482,
+    "settle"
+   ],
+   [
+    501,
+    "stand"
+   ],
+   [
+    530,
+    "walk"
+   ],
+   [
+    620,
+    "settle"
+   ]
+  ],
+  "end": "settle",
+  "down": null,
+  "height": 0.20531815361820616,
+  "dx": 0.40871691672737487,
+  "hop_skipped": false,
+  "slew_deg_s": 120.00000000000001,
+  "peak_5ms_N": 99.62793833794503,
+  "sat_ms": 106
+ },
+ {
+  "name": "sequence_ppo",
+  "initial": "stand",
+  "ppo": true,
+  "frames": 650,
+  "commands": {
+   "30": "walk",
+   "280": "hop",
+   "530": "walk",
+   "620": "stand"
+  },
+  "impulse_velocity": null,
+  "events": [
+   [
+    30,
+    "walk"
+   ],
+   [
+    280,
+    "settle"
+   ],
+   [
+    309,
+    "stand"
+   ],
+   [
+    330,
+    "hop"
+   ],
+   [
+    482,
+    "settle"
+   ],
+   [
+    501,
+    "stand"
+   ],
+   [
+    530,
+    "walk"
+   ],
+   [
+    620,
+    "settle"
+   ]
+  ],
+  "end": "settle",
+  "down": null,
+  "height": 0.20537741240002683,
+  "dx": 0.40611253328618074,
+  "hop_skipped": false,
+  "slew_deg_s": 120.00000000000001,
+  "peak_5ms_N": 97.09320177174297,
+  "sat_ms": 159
+ },
+ {
+  "name": "ff",
+  "initial": "ff",
+  "ppo": false,
+  "frames": 155,
+  "commands": {},
+  "impulse_velocity": null,
+  "events": [
+   [
+    0,
+    "brace"
+   ],
+   [
+    24,
+    "wait"
+   ],
+   [
+    79,
+    "down"
+   ]
+  ],
+  "end": "down",
+  "down": "prone",
+  "height": 0.07329109915779046,
+  "dx": 0.04391562376948277,
+  "hop_skipped": false,
+  "slew_deg_s": 120.00000000000001,
+  "peak_5ms_N": 320.71909467097373,
+  "sat_ms": 2707
+ },
+ {
+  "name": "fb",
+  "initial": "fb",
+  "ppo": false,
+  "frames": 155,
+  "commands": {},
+  "impulse_velocity": null,
+  "events": [
+   [
+    0,
+    "brace"
+   ],
+   [
+    24,
+    "wait"
+   ],
+   [
+    79,
+    "down"
+   ]
+  ],
+  "end": "down",
+  "down": "back",
+  "height": 0.07457053838132087,
+  "dx": -0.20327550599071165,
+  "hop_skipped": false,
+  "slew_deg_s": 120.00000000000001,
+  "peak_5ms_N": 332.20070771503816,
+  "sat_ms": 2774
+ },
+ {
+  "name": "fl",
+  "initial": "fl",
+  "ppo": false,
+  "frames": 155,
+  "commands": {},
+  "impulse_velocity": null,
+  "events": [
+   [
+    0,
+    "brace"
+   ],
+   [
+    24,
+    "wait"
+   ],
+   [
+    81,
+    "down"
+   ]
+  ],
+  "end": "down",
+  "down": "left",
+  "height": 0.11992666428702829,
+  "dx": 0.027824224824556612,
+  "hop_skipped": false,
+  "slew_deg_s": 120.00000000000001,
+  "peak_5ms_N": 372.7396450735139,
+  "sat_ms": 492
+ },
+ {
+  "name": "fr",
+  "initial": "fr",
+  "ppo": false,
+  "frames": 155,
+  "commands": {},
+  "impulse_velocity": null,
+  "events": [
+   [
+    0,
+    "brace"
+   ],
+   [
+    24,
+    "wait"
+   ],
+   [
+    91,
+    "down"
+   ]
+  ],
+  "end": "down",
+  "down": "back",
+  "height": 0.07457052586551369,
+  "dx": -0.10590149159889575,
+  "hop_skipped": false,
+  "slew_deg_s": 120.00000000000001,
+  "peak_5ms_N": 335.9099002945381,
+  "sat_ms": 2681
+ },
+ {
+  "name": "balance",
+  "initial": "stand",
+  "ppo": false,
+  "frames": 305,
+  "commands": {
+   "128": "walk",
+   "268": "stand"
+  },
+  "impulse_velocity": [
+   35,
+   -0.222
+  ],
+  "events": [
+   [
+    35,
+    "reflex"
+   ],
+   [
+    99,
+    "settle"
+   ],
+   [
+    118,
+    "stand"
+   ],
+   [
+    139,
+    "walk"
+   ],
+   [
+    268,
+    "settle"
+   ],
+   [
+    298,
+    "stand"
+   ]
+  ],
+  "end": "stand",
+  "down": null,
+  "height": 0.20504546775667581,
+  "dx": 0.12080526939840393,
+  "hop_skipped": false,
+  "slew_deg_s": 120.00000000000001,
+  "peak_5ms_N": 79.89542517329707,
+  "sat_ms": 33
+ },
+ {
+  "name": "trip",
+  "initial": "stand",
+  "ppo": false,
+  "frames": 310,
+  "commands": {
+   "25": "walk",
+   "246": "hop"
+  },
+  "impulse_velocity": [
+   160,
+   0.68
+  ],
+  "events": [
+   [
+    25,
+    "walk"
+   ],
+   [
+    165,
+    "reflex"
+   ],
+   [
+    173,
+    "brace"
+   ],
+   [
+    197,
+    "wait"
+   ],
+   [
+    252,
+    "down"
+   ]
+  ],
+  "end": "down",
+  "down": "prone",
+  "height": 0.07305003117306091,
+  "dx": 0.389321990969883,
+  "hop_skipped": false,
+  "slew_deg_s": 120.00000000000001,
+  "peak_5ms_N": 629.559133774411,
+  "sat_ms": 2928
+ }
+]

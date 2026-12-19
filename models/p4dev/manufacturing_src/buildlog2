@@ -1,0 +1,17 @@
+checked 00_fit
+checked 01_ankle
+checked 02_feet
+checked 03_hips
+checked 04_core
+checked 05_joints4
+checked 06_joints2
+checked 07_legs
+checked 08_neck
+checked 09_body
+checked 10_bill
+checked 11_head_L
+checked 12_head_R
+04_core grid35 mass 142.928 total 281.2 465 [[52.069, 6.314], [164.256, 215.7]] {'SKIRT': 464.337, 'SUPPORT': 112.02863000000002, 'WALL-INNER': 72.72370999999998, 'WALL-OUTER': 28.67852000000005, 'SKIN': 68.5815399999999} []
+03_hips hip67 mass 170.983 total 235.9 197 [[22.164, 16.503], [197.434, 200.185]] {'SKIRT': 705.51427, 'SUPPORT': 248.60631, 'WALL-INNER': 58.6815499999999, 'WALL-OUTER': 16.377140000000168, 'SKIN': 100.38145999999983} []
+{'plates': 13, 'runs': 15, 'net_solo_g': 1116.5589103786465, 'net_group_g': 1116.7646028978872, 'filament_with_gauges_g': 1624.9051770746732, 'start_3_g': 133.2856330016047, 'min_distance_bed_mm': 8.122047424316406, 'min_distance_mm': 12.200000762939453, 'max_height_mm': np.float64(92.9948501586914)}
+section [(37.0, 'head_pitch_yaw'), (96.7, 'body_L'), (96.7, 'body_R'), (183.3, 'F04_bearing_cover'), (328.7, 'neck_front'), (328.7, 'neck_rear'), (365.7, 'G2_horn_PCD'), (404.9, 'left_roll_pitch')] [587.4923513570528, 622.7014846577163]

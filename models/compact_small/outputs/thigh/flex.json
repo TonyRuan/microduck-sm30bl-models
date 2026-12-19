@@ -1,0 +1,59 @@
+{
+  "model": "isotropic fully dense linear model; E=1500 MPa, nu=0.34 assumed, not a measured material; fix all DOFs on four hip bolt lands. Distribute vertical 20 N or lateral 10 N over four knee bolt lands. Free rotation of the servos, bolt compliance/slip, print-layer adhesion, impact and fatigue not represented. Use only as comparison of cheek stiffness.",
+  "meshes": [
+    {
+      "target_edge_mm": 2.0,
+      "tetrahedra": 24346,
+      "nodes": 7491,
+      "fixed_patch_nodes": 177,
+      "load_patch_nodes": 172,
+      "results": [
+        {
+          "case": "vertical_20N",
+          "mean_load_patch_displacement_mm": [
+            0.0157,
+            -0.0041,
+            0.2227
+          ],
+          "peak_displacement_mm": 0.4058
+        },
+        {
+          "case": "lateral_10N",
+          "mean_load_patch_displacement_mm": [
+            -0.0015,
+            0.0767,
+            -0.0021
+          ],
+          "peak_displacement_mm": 0.1382
+        }
+      ]
+    },
+    {
+      "target_edge_mm": 1.5,
+      "tetrahedra": 45930,
+      "nodes": 13009,
+      "fixed_patch_nodes": 246,
+      "load_patch_nodes": 243,
+      "results": [
+        {
+          "case": "vertical_20N",
+          "mean_load_patch_displacement_mm": [
+            0.0202,
+            -0.0045,
+            0.2389
+          ],
+          "peak_displacement_mm": 0.4288
+        },
+        {
+          "case": "lateral_10N",
+          "mean_load_patch_displacement_mm": [
+            -0.0016,
+            0.0846,
+            -0.0023
+          ],
+          "peak_displacement_mm": 0.1458
+        }
+      ]
+    }
+  ]
+}

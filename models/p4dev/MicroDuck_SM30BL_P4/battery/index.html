@@ -1,0 +1,118 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P4 后托与电池试装</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="../index.html">MICRODUCK　/　P4</a><span>SM30BL　·　FDM</span></header><main><h1>P4 后托与电池试装</h1>
+<p>先用空样块检查插拔、走线和绑带。电控板、插头、出线位置和软垫需按实物核对。<strong>只做断电试装，实机滚翻与带电跌落尚未验证。</strong></p>
+<p><img src="installation.png" alt="深蓝电控、橙色电池、青色后托及安装示意" /></p>
+<p>左图按安装后的前后顺序拆开显示。橙色电池靠近机身，深蓝色电控靠近尾部。右图示意如何用两条浅黄色绑带固定，省略线束、外护架和大部分内部件。</p>
+<h2>准备与打印</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>用途</th>
+<th style="text-align:right">数量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="print/rear_tray.stl">后托</a></td>
+<td>已包含在主机 04 盘，同一件只需打一次</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td><a href="gauges/mock_battery_40x43x79.stl">电池空样块</a></td>
+<td>40 × 43 × 79 mm，约 21.45 g</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td><a href="gauges/mock_controller_18x42x75.stl">电控空样块</a></td>
+<td>18 × 42 × 75 mm，约 14.20 g</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td><a href="reference/">装配参考</a></td>
+<td>全局坐标下的托架、包络、绑带、垫片及走线空间，不送打印</td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>后托使用原姿态、毫米、100% 尺度。参考切片用 PETG、0.4 mm 喷嘴和线宽、0.20 mm 层高、5 墙、顶底各 4 层、35% 网格、全域支撑 50°、10 圈外沿。预计 460 层，净 51.96 g，含支撑和外沿共 130.22 g。重点检查内侧上板、两侧桁架、四个安装耳及槽内的支撑能否完整拆出。</p>
+<p>空样块用同样喷嘴与层高，3 墙、顶底各 3 层、15% 网格、无支撑，开口朝上。两件均有 1.2 mm 薄壁。打印后测量外形，去掉象脚、支撑残留和毛刺。后侧菱形孔可穿细绳以便抽出。空样块只测尺寸，不能当作配重代替真实负载。</p>
+<h2>选件与间隙</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>对象</th>
+<th style="text-align:right">设计包络 XYZ，mm</th>
+<th style="text-align:right">设定质心 XYZ，mm</th>
+<th style="text-align:right">质量，g</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>电池本体</td>
+<td style="text-align:right">40 × 43 × 79</td>
+<td style="text-align:right">−65.5, 0, 170</td>
+<td style="text-align:right">235</td>
+</tr>
+<tr>
+<td>有绝缘外壳的电控总成</td>
+<td style="text-align:right">18 × 42 × 75</td>
+<td style="text-align:right">−97.5, 0, 170</td>
+<td style="text-align:right">100</td>
+</tr>
+<tr>
+<td>后托</td>
+<td style="text-align:right">85.00 × 81.78 × 92.09</td>
+<td style="text-align:right">−65.52, 0, 176.10</td>
+<td style="text-align:right">51.96</td>
+</tr>
+<tr>
+<td>软垫和绑带</td>
+<td style="text-align:right">参见参考模型</td>
+<td style="text-align:right">−77, 0, 170</td>
+<td style="text-align:right">10，暂估</td>
+</tr>
+</tbody>
+</table></div>
+<p>合计 <strong>396.96 g</strong>，未重复计算主机的螺钉、螺母。X 正向朝头部，Z 正向朝上。电池采用 <a href="https://www.gaoneng.shop/products/gaoneng-gnb-3s-11.1v-4500mah-10c-xt60-li-ion-battery-made-with-molicel-21700-p45b">GNB 3S 4500 mAh P45B 厂商规格</a>，型号 GNB45003S10M，标称 11.1 V，XT60。尺寸仅针对电池主体。电控为预留包络，外壳、接插座、紧固件、绝缘保护均需纳入实测。电源转换、峰值电流、散热及接插件位置需单独确认。</p>
+<p>使用两条约 360–400 mm 长、9 mm 宽的柔性贴合绑带。中心位于 Y = ±15.2 mm，单层厚度宜约 0.5 mm，模型按 0.7 mm 校验。前面只走单层，重叠段放在后面。前侧过厚会抵住腰梁。避开金属扣、大硬扣和突出棱角。软垫用可裁剪的绝缘缓冲材料，按实测余量选择厚度。下表为装好后的占位，未计材料压缩和制造公差。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th style="text-align:right">模型垫厚，mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>电池前 / 侧 / 上下</td>
+<td style="text-align:right">1.0 / 1.4 / 1.5</td>
+</tr>
+<tr>
+<td>电池与电控之间</td>
+<td style="text-align:right">3.0</td>
+</tr>
+<tr>
+<td>电控后 / 侧 / 上下</td>
+<td style="text-align:right">2.8 / 1.9 / 3.5</td>
+</tr>
+</tbody>
+</table></div>
+<h2>装配顺序</h2>
+<ol>
+<li>清理印件。检查两侧安装耳的四组孔，XZ 中心为 (−57.333, 211.556) 和 (−36.533, 176.089) mm，两侧压紧面 Y = ±40.889 mm，耳厚约 3.5 mm。预置四颗 M3 六角螺母，对边 5.5 mm，厚 2.4 mm。先试穿绑带，留上、下端敞开，空出装载通道。</li>
+<li>两半躯壳尚未合拢时，从机身后方向前平推后托。保持螺母就位和绑带平整，先合左壳再合右壳，对角锁紧四颗 M3。未带外护架时对应原 M3 × 14 低头螺钉。选装外护架时按其清单逐侧更换后上螺钉及隔套，保持其余紧固点定位。螺钉尖端不得顶到托体或绑带。</li>
+<li>从后部开口向前滑入电池空样块，底面开槽对准走线槽。检查线材能否先从槽尾导入，再随电池向前移动。加前、侧及上下软垫，复查通道。电池与电控之间加平整隔垫，最后推入电控空样块，后侧补垫后在尾部闭合绑带。不得借螺钉和绑带强行挤入。</li>
+<li>轻晃确认没有滑移，再做一次相反顺序的拆卸。模拟走线并手动缓慢摆动髋、腿和颈部，检查所有方向的挤压、拉扯、摩擦及拔出空间。若有任一碰撞、外壳夹线、绑带折叠或压痕，停在空样阶段。更换为实物前重新核对裸包尺寸之外的所有凸起。</li>
+</ol>
+<p><img src="harness.png" alt="绑带后视与走线槽" /></p>
+<p>右图下方橙棕色小方块用于标示出线所需的空间。托底开口沿 X 从 −108.25 延伸至 −48 mm，宽 17.4 mm，向机尾敞开。假设线束从底面中部引出，预留 X = −75 至 −56、Y = ±7、Z = 116 至 130.5 mm 的 19 × 14 × 14.5 mm 通道。该空间只模拟穿线，未验证 XT60 本体、平衡插头和弯折段。先将插头放在槽外，利用开口从后侧引入线束。根据实际端头位置另做应力释放和绝缘防磨，插头与余线应固定在护架内侧、避开活动铰链和落地面。若出线方向、最小弯曲空间或固定位置不符，需改托后再试，不能硬折线材。</p>
+<h2>已做的计算检查</h2>
+<ul>
+<li><a href="checks/solid_audit.json">网格与装入</a>核对主机腰梁、左右壳、螺母、护架 C 版、后托、绑带、软垫和出线占位的装配位置。逐对核查的后托组件实体交叠体积未见超过 0.001 mm³。对电池、电控及走线占位分别沿 X 平移 150 mm，每 0.1 mm 采样，未发现刚性件阻挡。此过程按绑带松开、软垫留出通道处理。绑带与腰梁最小名义间隙只有 <strong>0.21 mm</strong>，后托与腰梁约 0.90 mm。需用实物确认。</li>
+<li><a href="checks/fit.json">间隙</a>显示未加软垫的电池和电控沿装入路线到托架最近分别约 1.0、1.9 mm。电池和电控在后托凸包内侧分别约 4.25、3.81 mm，针对刚性平面估算。镂空架不能挡住小凸物和线束拉扯。</li>
+<li><a href="checks/p4recovery.json">带护架的 P4 起身记录</a>包括两次侧倒和四次前后倒地或卧姿测试。已用修订后的仰卧起身轨迹重新检查其中 9,000 帧。共逐帧检查 54,000 个姿态，后托、电池、电控、绑带、垫片和预留走线区与活动件未检出三角面相交。对理想水平面，电池最低离地 91.67 mm，电控 77.06 mm，后托 71.75 mm，绑带 70.22 mm，出线预留区 88.21 mm。记录附轨迹和模型哈希，仅适用于这些带护架的轨迹，不表示每次都能起身。</li>
+<li><a href="checks/dynamic.json">旧动作复核</a>将新后托、电池与电控代入 P3 R1 的步行、跳跃和起身等 6 条记录，共 48,221 帧。抽查的三件与原模型运动件未发现新增交叠。此项不含真实线束、软物变形及其他部件彼此的碰撞。P4 动作结果以主机测试为准。</li>
+<li><a href="checks/stiffness_1.0.json">局部静力估算</a>将四个安装耳压紧面完全固定，用 E = 1500 MPa、泊松比 0.34 的均匀线弹性材料。在底板分布加载 345 g，1.0、1.25、1.5 mm 三种网格下最大位移约 0.10–0.18 mm。后缘左右共同承受 40 N 向前推力时约 0.56–0.58 mm，单边同样载荷约 0.97–1.47 mm。这些是分别施加的静载，未包括托架自重、螺钉和外壳柔度、层间缺陷或碰撞冲击。不能据此推算允许跌落高度。</li>
+<li><a href="checks/slicing.json">切片数据</a>、<a href="checks/mockups.json">样块切片</a>与<a href="checks/summary.json">质量、坐标和惯量</a>供复现。实际机上应以拆支撑后的称重和组装后质心为准。</li>
+</ul>
+</main></html>

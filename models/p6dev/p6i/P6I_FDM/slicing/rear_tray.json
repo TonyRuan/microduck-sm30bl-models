@@ -1,0 +1,119 @@
+{
+ "check": 3,
+ "skips": [],
+ "first": {
+  "SKIRT": 227.92739,
+  "SUPPORT": 49.97440999999998,
+  "WALL-INNER": 51.514670000000024,
+  "WALL-OUTER": 23.101380000000006,
+  "SKIN": 11.57371999999998
+ },
+ "total_g": 126.02572948836416,
+ "profile": "grid35",
+ "settings": {
+  "layer_height": 0.2,
+  "layer_height_0": 0.2,
+  "machine_width": 220,
+  "machine_depth": 220,
+  "machine_height": 250,
+  "machine_nozzle_size": 0.4,
+  "line_width": 0.4,
+  "wall_line_width": 0.4,
+  "wall_line_count": 5,
+  "material_diameter": 1.75,
+  "infill_line_distance": 2.2857142857142856,
+  "top_layers": 4,
+  "bottom_layers": 4,
+  "machine_center_is_zero": false,
+  "center_object": true,
+  "support_type": "everywhere",
+  "support_angle": 50,
+  "brim_line_count": 10,
+  "infill_pattern": "grid",
+  "infill_sparse_density": 35,
+  "infill_line_width": 0.4,
+  "support_enable": true,
+  "adhesion_type": "brim"
+ },
+ "name": "rear_tray",
+ "sha256": "d3f23ebdd0f8101dc2a1c040f88bd22c9d9fe181a05cc38aad056f87eccf4d28",
+ "layers": 460,
+ "lengths": {
+  "SKIRT": 227.92739,
+  "SUPPORT": 25074.775509996714,
+  "WALL-INNER": 9112.036080000144,
+  "WALL-OUTER": 4114.612250000013,
+  "SKIN": 2282.7124900000003,
+  "FILL": 444.1644499999971
+ },
+ "mass": 48.73336097954235,
+ "g1_moves_with_e": 398069,
+ "bounds_xy": [
+  [
+   66.846,
+   62.31
+  ],
+  [
+   155.161,
+   157.7
+  ]
+ ],
+ "supports_enabled": true,
+ "adhesion": "brim",
+ "support_paths": 435,
+ "moments": {
+  "centroid_mm": [
+   47.685250270291895,
+   40.971967143799816,
+   47.96194410281119
+  ],
+  "unit_inertia_m2": [
+   [
+    0.0014437116603335908,
+    -2.9534871519560963e-06,
+    -8.237634332870765e-05
+   ],
+   [
+    -2.9534871519560963e-06,
+    0.001371673976580953,
+    -5.693531358950167e-06
+   ],
+   [
+    -8.237634332870765e-05,
+    -5.693531358950167e-06,
+    0.0011187999325428524
+   ]
+  ],
+  "segments": 120686,
+  "box": [
+   [
+    -2.3209354083064682e-07,
+    5.290837066240783e-07,
+    -6.484214054580661e-08
+   ],
+   [
+    85.00257110595703,
+    81.77780151367188,
+    92.09144592285156
+   ]
+  ],
+  "depositionBounds": [
+   [
+    0.19728543693173606,
+    0.07490102137779786,
+    0.09999993515785946
+   ],
+   [
+    84.80128543693175,
+    81.69690102137778,
+    91.89999993515787
+   ]
+  ],
+  "boundErr": [
+   -0.002,
+   -0.003,
+   -0.046
+  ],
+  "filament_mm": 15953.525270000071
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "middle",
+  "sha256": "88477e3e907f1ad13db4fd19e8f067a30128712dbb80e02ab5656da2b7d7c47e",
+  "stock_sha256": "58cef72d4ef61268daf7bb0f7b8d670df85d4c9e4d2f172edea4c93415c8cacd",
+  "parameters": [
+    24,
+    32,
+    30,
+    7
+  ],
+  "volume_before_mm3": 36682.13855723098,
+  "volume_after_mm3": 32165.08691233218,
+  "removed_ml": 4.517051503853399,
+  "area_before_mm2": 35814.45382115719,
+  "area_after_mm2": 32178.63481466077,
+  "area_windows_mm2": 2129.484479847886,
+  "percent_volume_removed": 12.314035335769633,
+  "closed_solid": true,
+  "solid_count": 1,
+  "removed_aabb_mm": [
+    [
+      100.14999999999996,
+      -55.0,
+      328.2029219052418
+    ],
+    [
+      124.15,
+      55.00000000000003,
+      330.64999403654014
+    ]
+  ],
+  "checked_samples": 148000,
+  "removed_zone_min_ground_gap_lower_bound_mm": 12.319778882522655
+}

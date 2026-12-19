@@ -1,0 +1,28 @@
+﻿路径,件名,本轮修改,数量,X mm,Y mm,Z mm,壁线条数,顶层,底层,网格填充 %,支撑,附着,单件 g,合计 g,SHA256
+print/head_carrier.stl,头部承架,沿用 vol3 试配包,1,83.99,84.016,26.667,5,4,4,35,全域 50°,brim,33.1886,33.1886,83535fdb4b4f155d913ae6e22ee3f2fc709a1a72621ede62bf013bd1d0d56095
+print/trunk.stl,腰梁,沿用 vol3 试配包,1,105.032,103.002,92.995,5,4,4,35,全域 50°,brim,87.1513,87.1513,62c3b7c255b8b44d1be536f97150bc9f6c38f52b81ebb1a0f76b0170aeb497bc
+print/rear_tray.stl,后托,沿用 vol3 试配包,1,85.003,81.778,92.091,5,4,4,35,全域 50°,brim,48.7334,48.7334,d3f23ebdd0f8101dc2a1c040f88bd22c9d9fe181a05cc38aad056f87eccf4d28
+print/head_pitch_yaw.stl,头部俯仰偏航桥,沿用 vol3 试配包,1,70.139,41.911,43.928,5,4,4,35,全域 50°,brim,13.2235,13.2235,8493879ed278094804ab3f146e9a713bbe323a2b0494a44c6cb37693e4213d00
+print/head_yaw_roll.stl,头部偏航横滚桥,沿用 vol3 试配包,1,107.826,48.649,62.515,5,4,4,35,全域 50°,brim,34.8608,34.8608,834e86c0acec63b819984932e4e88adb67a510bf6c1d691c052d5eb916d52c91
+print/neck_front.stl,颈前杆,沿用 vol3 试配包,1,87.584,19.1,13.981,5,4,4,35,全域 50°,brim,5.2695,5.2695,0de11d062bb67fe7b7e69f8fa566ae9f931e62adb64be38b8bd40fa9cd9f7562
+print/neck_rear.stl,颈后杆,沿用 vol3 试配包,1,82.141,19.1,13.088,5,4,4,35,全域 50°,brim,4.9832,4.9832,e7bba85bec7fe20bbf8c55b95cca8ee9fe076d724c116b4e20107bdfb641f478
+print/F01_fixed_saddle.stl,F01 固定座,沿用 vol3 试配包,15,39.0,56.0,36.2,5,4,4,35,全域 50°,brim,10.9134,163.7008,ef5272ea4bda249da76e379c8eaf409fc97c144aec131dacbb0527b68be36ab9
+print/F02_moving_fork.stl,F02 活动叉,沿用 vol3 试配包,15,25.8,62.3,31.8,5,4,4,35,全域 50°,brim,7.8432,117.6478,6cb74710c8777975f3be7d7ee159717a6a2195038bebda8968a3ac030b5c0177
+print/F03_drive_cheek.stl,F03 驱动板,沿用 vol3 试配包,15,24.294,36.15,4.3,5,4,4,35,全域 50°,brim,2.329,34.9352,47787f543ef2169f206abacd959e5974f630bcfdad2c70bc66dce5865c0ae819
+print/F04_bearing_cover.stl,F04 轴承压盖,沿用 vol3 试配包,15,24.8,14.595,1.7,5,4,4,35,全域 50°,brim,0.3642,5.4634,2f13a30cdcdc52a74fb0b6224af3af8c9d21d5ef0fbff22cbd480353b09dadab
+print/left_yaw_roll.stl,左髋偏航横滚桥,沿用 vol3 试配包,1,111.61,80.036,38.188,5,4,4,66.67,全域 50°,brim,48.5231,48.5231,8d85c0e371fc4bd717e30a8865e660e0ed4381d03345216201d0775558675ae9
+print/right_yaw_roll.stl,右髋偏航横滚桥,沿用 vol3 试配包,1,109.786,68.137,38.183,5,4,4,66.67,全域 50°,brim,50.6365,50.6365,d135a120ad9bdd4f27c6b793657f57f845b089485e756b3d1e65d9954823475c
+print/left_roll_pitch.stl,左髋横滚俯仰桥,沿用 vol3 试配包,1,38.776,81.087,39.346,5,4,4,66.67,全域 50°,brim,23.2337,23.2337,e7e7f98d4a61f099d0e0a1579d6753cec2baf46cff1752ac4db057095a361d6b
+print/right_roll_pitch.stl,右髋横滚俯仰桥,沿用 vol3 试配包,1,39.991,81.087,38.91,5,4,4,66.67,全域 50°,brim,26.9464,26.9464,97317f946d897f5e7a28b0cd342e1a797c840e7b206b97ee0898efddc34ddac8
+print/left_thigh.stl,左大腿,沿用 vol3 试配包,1,91.501,70.259,46.6,5,4,4,35,全域 50°,brim,20.3128,20.3128,9914168ed4cf4cbf636bacff5e23080064422ee3474cadb99d9d35f1566eb364
+print/right_thigh.stl,右大腿,沿用 vol3 试配包,1,91.501,70.259,46.6,5,4,4,35,全域 50°,brim,20.3095,20.3095,86ef33a16ab27cc091da49b3b132e97a6fca61b891ede4ef64296ca26727deb3
+print/left_shin.stl,左小腿,局部让位,1,52.6,53.45,46.135,5,4,4,35,全域 50°,brim,28.249,28.249,933654d78daa7366d0a507738ab3cb9693011edf6efb7dc9dffd3c8f90038f1c
+print/right_shin.stl,右小腿,局部让位,1,52.6,53.45,46.13,5,4,4,35,全域 50°,brim,28.2401,28.2401,944c19d57030ea22b9dfad0dbbdcfbf9c9b9400b185b5ae53c6290ba92f00488
+print/left_foot.stl,左脚板,沿用 vol3 试配包,1,79.673,57.722,7.5,4,4,4,25,关,none,20.3758,20.3758,f0ac3b63868938d235d2b07d0845e9b627591faa85e2ab5be6ae25629b4b1bda
+print/right_foot.stl,右脚板,沿用 vol3 试配包,1,79.627,57.722,7.5,4,4,4,25,关,none,20.3742,20.3742,3e5d60048b3ad09fdc1dbec7fc7fe67078886c84d4309820522aa6db0e1eeed2
+print/head_L.stl,左头壳,沿用 vol3 试配包,1,199.669,98.732,73.6,2,3,3,12,全域 50°,brim,41.8127,41.8127,99c16c9e81bb8a1b19788bd4dd66b22d16cd4040f7cf16b4e29a933aba37014e
+print/head_R.stl,右头壳,沿用 vol3 试配包,1,203.648,98.692,73.561,2,3,3,12,全域 50°,brim,46.8525,46.8525,cd57d96672748f4b80d0ed900fe1e85794ad26b2263d4e7cf5debb0727fa19f4
+print/face.stl,前面板,沿用 vol3 试配包,1,139.979,68.734,3.6,4,4,4,25,关,none,13.5251,13.5251,4c0214fa9dd3dd8d0d374cfe287eebbdd0500bc87f9f1283db0e121ba8cdc609
+print/body_L.stl,左躯壳,沿用 vol3 试配包,1,127.33,69.509,52.15,3,4,4,15,全域 50°,brim,24.2488,24.2488,d9bd65e4fc89fb280d0327ae83e2c408069d700089e3b8c5b5f324a247d16bf9
+print/body_R.stl,右躯壳,沿用 vol3 试配包,1,115.476,69.49,52.143,3,4,4,15,全域 50°,brim,24.197,24.197,eb482b90265d14d19d7e36cbcc5fa22459866307fe64df5518f5b1e0a577f36b
+print/lower_bill.stl,活动下喙,沿用 vol3 试配包,1,111.384,146.173,45.916,2,3,3,12,全域 50°,brim,30.7162,30.7162,b135351a2c373bca49fd07bb2319f0acfe02128a0454ee9a2d6bab6cd961631e

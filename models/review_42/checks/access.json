@@ -1,0 +1,2108 @@
+{
+  "description": "Complete neutral pose. Cylindrical envelopes start 5.18 mm from the bare pad. A clash indicates a sequencing or tool-access requirement, not a final assembly collision. No peripheral equipment installed.",
+  "total": 144,
+  "blocked": [
+    {
+      "part": "neck_rear",
+      "joint": "neck_pitch",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [
+        "right_hip_yaw/F02_moving_fork"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_rear",
+      "joint": "neck_pitch",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [
+        "right_hip_yaw/F02_moving_fork"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "trunk",
+      "joint": "left_hip_yaw",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [
+        "skin/body_L"
+      ],
+      "screw_insertion": [
+        "skin/body_L"
+      ]
+    },
+    {
+      "part": "trunk",
+      "joint": "left_hip_yaw",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "skin/body_L"
+      ]
+    },
+    {
+      "part": "trunk",
+      "joint": "right_hip_yaw",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [
+        "skin/body_R"
+      ],
+      "screw_insertion": [
+        "skin/body_R"
+      ]
+    },
+    {
+      "part": "trunk",
+      "joint": "right_hip_yaw",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "skin/body_R"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_pitch",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "head_yaw_roll"
+      ],
+      "screw_insertion": [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_pitch",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_pitch_yaw"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_pitch",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "head_yaw_roll"
+      ],
+      "screw_insertion": [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_yaw",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_roll/F03_drive_cheek",
+        "head_pitch_yaw"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_yaw",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_pitch_yaw"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_yaw",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_pitch_yaw"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_yaw",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_yaw",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_yaw",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": [
+        "mouth/F03_drive_cheek"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_yaw",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_roll",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_roll",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_roll",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_roll",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "head_roll",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [
+        "skin/head_R"
+      ],
+      "screw_insertion": [
+        "head_carrier",
+        "skin/head_R"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "head_roll",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [
+        "skin/head_R"
+      ],
+      "screw_insertion": [
+        "head_carrier",
+        "skin/head_R"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "head_roll",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [
+        "skin/head_R"
+      ],
+      "screw_insertion": [
+        "head_carrier",
+        "skin/head_R"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "head_roll",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_carrier"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "mouth",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [
+        "skin/head_L"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_yaw",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_yaw",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_yaw",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_yaw",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_roll",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [
+        "left_hip_pitch/F03_drive_cheek",
+        "left_hip_pitch/REF_SM30BL_horn"
+      ],
+      "screw_insertion": [
+        "left_hip_pitch/F03_drive_cheek",
+        "left_hip_pitch/REF_SM30BL_horn"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_roll",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [
+        "left_hip_pitch/F03_drive_cheek",
+        "left_hip_pitch/REF_SM30BL_horn"
+      ],
+      "screw_insertion": [
+        "left_hip_pitch/F03_drive_cheek",
+        "left_hip_pitch/REF_SM30BL_horn"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_yaw",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_yaw",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_yaw",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_yaw",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_roll",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [
+        "right_hip_pitch/F03_drive_cheek",
+        "right_hip_pitch/REF_SM30BL_horn"
+      ],
+      "screw_insertion": [
+        "right_hip_pitch/F03_drive_cheek",
+        "right_hip_pitch/REF_SM30BL_horn"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_roll",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [
+        "right_hip_pitch/F03_drive_cheek",
+        "right_hip_pitch/REF_SM30BL_horn"
+      ],
+      "screw_insertion": [
+        "right_hip_pitch/F03_drive_cheek",
+        "right_hip_pitch/REF_SM30BL_horn"
+      ]
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_roll",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_hip_yaw/REF_SM30BL_case",
+        "left_hip_yaw/REF_SM30BL_horn",
+        "left_hip_yaw/moving_hardware",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_hip_yaw/REF_SM30BL_horn",
+        "left_hip_yaw/moving_hardware",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_roll",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_hip_yaw/REF_SM30BL_horn",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_hip_yaw/REF_SM30BL_horn",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_roll",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_yaw_roll",
+        "skin/body_L"
+      ]
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_roll",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "left_yaw_roll",
+        "skin/body_L"
+      ]
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_roll",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_yaw_roll",
+        "skin/body_R"
+      ]
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_roll",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "right_yaw_roll",
+        "skin/body_R"
+      ]
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_roll",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_hip_yaw/REF_SM30BL_case",
+        "right_hip_yaw/REF_SM30BL_horn",
+        "right_hip_yaw/moving_hardware",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_hip_yaw/REF_SM30BL_horn",
+        "right_hip_yaw/moving_hardware",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_roll",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_hip_yaw/REF_SM30BL_horn",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_hip_yaw/REF_SM30BL_horn",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_knee",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "left_ankle/REF_SM30BL_case",
+        "left_ankle/fixed_hardware"
+      ],
+      "screw_insertion": [
+        "left_ankle/fixed_hardware"
+      ]
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_knee",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "left_ankle/F01_fixed_saddle",
+        "left_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "left_ankle/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_knee",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "left_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_knee",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "left_ankle/F01_fixed_saddle",
+        "left_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "left_ankle/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_knee",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "right_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_knee",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "right_ankle/F01_fixed_saddle",
+        "right_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "right_ankle/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_knee",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "right_ankle/REF_SM30BL_case",
+        "right_ankle/fixed_hardware"
+      ],
+      "screw_insertion": [
+        "right_ankle/fixed_hardware"
+      ]
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_knee",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "right_ankle/F01_fixed_saddle",
+        "right_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "right_ankle/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_knee",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [
+        "left_hip_pitch/REF_SM30BL_case"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_knee",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [
+        "left_hip_pitch/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "left_hip_pitch/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_knee",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [
+        "right_hip_pitch/REF_SM30BL_case"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_knee",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [
+        "right_hip_pitch/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "right_hip_pitch/F01_fixed_saddle"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "part": "neck_rear",
+      "joint": "neck_pitch",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [
+        "right_hip_yaw/F02_moving_fork"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_rear",
+      "joint": "neck_pitch",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_rear",
+      "joint": "neck_pitch",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [
+        "right_hip_yaw/F02_moving_fork"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_rear",
+      "joint": "neck_pitch",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_rear",
+      "joint": "head_pitch",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_rear",
+      "joint": "head_pitch",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_rear",
+      "joint": "head_pitch",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_rear",
+      "joint": "head_pitch",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_front",
+      "joint": "neck_pitch",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_front",
+      "joint": "neck_pitch",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_front",
+      "joint": "neck_pitch",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_front",
+      "joint": "neck_pitch",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_front",
+      "joint": "head_pitch",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_front",
+      "joint": "head_pitch",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_front",
+      "joint": "head_pitch",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "neck_front",
+      "joint": "head_pitch",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "trunk",
+      "joint": "left_hip_yaw",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [
+        "skin/body_L"
+      ],
+      "screw_insertion": [
+        "skin/body_L"
+      ]
+    },
+    {
+      "part": "trunk",
+      "joint": "left_hip_yaw",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "skin/body_L"
+      ]
+    },
+    {
+      "part": "trunk",
+      "joint": "left_hip_yaw",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "trunk",
+      "joint": "left_hip_yaw",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "trunk",
+      "joint": "right_hip_yaw",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [
+        "skin/body_R"
+      ],
+      "screw_insertion": [
+        "skin/body_R"
+      ]
+    },
+    {
+      "part": "trunk",
+      "joint": "right_hip_yaw",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "skin/body_R"
+      ]
+    },
+    {
+      "part": "trunk",
+      "joint": "right_hip_yaw",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "trunk",
+      "joint": "right_hip_yaw",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "trunk",
+      "joint": "neck_pitch",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "trunk",
+      "joint": "neck_pitch",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "trunk",
+      "joint": "neck_pitch",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "trunk",
+      "joint": "neck_pitch",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_pitch",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_pitch",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "head_yaw_roll"
+      ],
+      "screw_insertion": [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_pitch",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_pitch_yaw"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_pitch",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "head_yaw_roll"
+      ],
+      "screw_insertion": [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_yaw",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_roll/F03_drive_cheek",
+        "head_pitch_yaw"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_yaw",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_yaw",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_pitch_yaw"
+      ]
+    },
+    {
+      "part": "head_pitch_yaw",
+      "joint": "head_yaw",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_pitch_yaw"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_yaw",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_yaw",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_yaw",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": [
+        "mouth/F03_drive_cheek"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_yaw",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_roll",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_roll",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_roll",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_yaw_roll",
+      "joint": "head_roll",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_yaw_roll"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "head_roll",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [
+        "skin/head_R"
+      ],
+      "screw_insertion": [
+        "head_carrier",
+        "skin/head_R"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "head_roll",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [
+        "skin/head_R"
+      ],
+      "screw_insertion": [
+        "head_carrier",
+        "skin/head_R"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "head_roll",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [
+        "skin/head_R"
+      ],
+      "screw_insertion": [
+        "head_carrier",
+        "skin/head_R"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "head_roll",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "head_carrier"
+      ]
+    },
+    {
+      "part": "head_carrier",
+      "joint": "mouth",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "head_carrier",
+      "joint": "mouth",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "head_carrier",
+      "joint": "mouth",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [
+        "skin/head_L"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "head_carrier",
+      "joint": "mouth",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_yaw",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_yaw",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_yaw",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_yaw",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/moving_port_heads",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_roll",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_roll",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_roll",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [
+        "left_hip_pitch/F03_drive_cheek",
+        "left_hip_pitch/REF_SM30BL_horn"
+      ],
+      "screw_insertion": [
+        "left_hip_pitch/F03_drive_cheek",
+        "left_hip_pitch/REF_SM30BL_horn"
+      ]
+    },
+    {
+      "part": "left_yaw_roll",
+      "joint": "left_hip_roll",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [
+        "left_hip_pitch/F03_drive_cheek",
+        "left_hip_pitch/REF_SM30BL_horn"
+      ],
+      "screw_insertion": [
+        "left_hip_pitch/F03_drive_cheek",
+        "left_hip_pitch/REF_SM30BL_horn"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_yaw",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_yaw",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_yaw",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_yaw",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/moving_port_heads",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_roll",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_roll",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_roll",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [
+        "right_hip_pitch/F03_drive_cheek",
+        "right_hip_pitch/REF_SM30BL_horn"
+      ],
+      "screw_insertion": [
+        "right_hip_pitch/F03_drive_cheek",
+        "right_hip_pitch/REF_SM30BL_horn"
+      ]
+    },
+    {
+      "part": "right_yaw_roll",
+      "joint": "right_hip_roll",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [
+        "right_hip_pitch/F03_drive_cheek",
+        "right_hip_pitch/REF_SM30BL_horn"
+      ],
+      "screw_insertion": [
+        "right_hip_pitch/F03_drive_cheek",
+        "right_hip_pitch/REF_SM30BL_horn"
+      ]
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_roll",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_hip_yaw/REF_SM30BL_case",
+        "left_hip_yaw/REF_SM30BL_horn",
+        "left_hip_yaw/moving_hardware",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_hip_yaw/REF_SM30BL_horn",
+        "left_hip_yaw/moving_hardware",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_roll",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_hip_yaw/REF_SM30BL_horn",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_hip_yaw/REF_SM30BL_horn",
+        "left_yaw_roll"
+      ]
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_roll",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_yaw_roll"
+      ],
+      "screw_insertion": [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_yaw_roll",
+        "skin/body_L"
+      ]
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_roll",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": [
+        "left_yaw_roll",
+        "skin/body_L"
+      ]
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_pitch",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_pitch",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_pitch",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_roll_pitch",
+      "joint": "left_hip_pitch",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_roll",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_yaw_roll",
+        "skin/body_R"
+      ]
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_roll",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": [
+        "right_yaw_roll",
+        "skin/body_R"
+      ]
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_roll",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_hip_yaw/REF_SM30BL_case",
+        "right_hip_yaw/REF_SM30BL_horn",
+        "right_hip_yaw/moving_hardware",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_hip_yaw/REF_SM30BL_horn",
+        "right_hip_yaw/moving_hardware",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_roll",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_hip_yaw/REF_SM30BL_horn",
+        "right_yaw_roll"
+      ],
+      "screw_insertion": [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_hip_yaw/REF_SM30BL_horn",
+        "right_yaw_roll"
+      ]
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_pitch",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_pitch",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_pitch",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_roll_pitch",
+      "joint": "right_hip_pitch",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_knee",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "left_ankle/REF_SM30BL_case",
+        "left_ankle/fixed_hardware"
+      ],
+      "screw_insertion": [
+        "left_ankle/fixed_hardware"
+      ]
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_knee",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "left_ankle/F01_fixed_saddle",
+        "left_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "left_ankle/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_knee",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "left_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_knee",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "left_ankle/F01_fixed_saddle",
+        "left_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "left_ankle/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_ankle",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_ankle",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_ankle",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_shin",
+      "joint": "left_ankle",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_knee",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [
+        "right_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_knee",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [
+        "right_ankle/F01_fixed_saddle",
+        "right_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "right_ankle/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_knee",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [
+        "right_ankle/REF_SM30BL_case",
+        "right_ankle/fixed_hardware"
+      ],
+      "screw_insertion": [
+        "right_ankle/fixed_hardware"
+      ]
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_knee",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [
+        "right_ankle/F01_fixed_saddle",
+        "right_ankle/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "right_ankle/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_ankle",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_ankle",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_ankle",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_shin",
+      "joint": "right_ankle",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_hip_pitch",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_hip_pitch",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_hip_pitch",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_hip_pitch",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_knee",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [
+        "left_hip_pitch/REF_SM30BL_case"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_knee",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [
+        "left_hip_pitch/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "left_hip_pitch/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_knee",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "left_thigh",
+      "joint": "left_knee",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_hip_pitch",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_hip_pitch",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_hip_pitch",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_hip_pitch",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_knee",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [
+        "right_hip_pitch/REF_SM30BL_case"
+      ],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_knee",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [
+        "right_hip_pitch/REF_SM30BL_case"
+      ],
+      "screw_insertion": [
+        "right_hip_pitch/F01_fixed_saddle"
+      ]
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_knee",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "right_thigh",
+      "joint": "right_knee",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/body_L",
+      "joint": "left_hip_yaw",
+      "port": "fixed+",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/body_L",
+      "joint": "left_hip_yaw",
+      "port": "fixed+",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/body_L",
+      "joint": "left_hip_yaw",
+      "port": "fixed+",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/body_L",
+      "joint": "left_hip_yaw",
+      "port": "fixed+",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/body_R",
+      "joint": "right_hip_yaw",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/body_R",
+      "joint": "right_hip_yaw",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/body_R",
+      "joint": "right_hip_yaw",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/body_R",
+      "joint": "right_hip_yaw",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/head_R",
+      "joint": "head_roll",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/head_R",
+      "joint": "head_roll",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/head_R",
+      "joint": "head_roll",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/head_R",
+      "joint": "head_roll",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/head_L",
+      "joint": "mouth",
+      "port": "fixed-",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/head_L",
+      "joint": "mouth",
+      "port": "fixed-",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/head_L",
+      "joint": "mouth",
+      "port": "fixed-",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/head_L",
+      "joint": "mouth",
+      "port": "fixed-",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/lower_bill",
+      "joint": "mouth",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/lower_bill",
+      "joint": "mouth",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/lower_bill",
+      "joint": "mouth",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/lower_bill",
+      "joint": "mouth",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/left_foot",
+      "joint": "left_ankle",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/left_foot",
+      "joint": "left_ankle",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/left_foot",
+      "joint": "left_ankle",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/left_foot",
+      "joint": "left_ankle",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/right_foot",
+      "joint": "right_ankle",
+      "port": "moving",
+      "hole": 1,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/right_foot",
+      "joint": "right_ankle",
+      "port": "moving",
+      "hole": 2,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/right_foot",
+      "joint": "right_ankle",
+      "port": "moving",
+      "hole": 3,
+      "short_driver": [],
+      "screw_insertion": []
+    },
+    {
+      "part": "skin/right_foot",
+      "joint": "right_ankle",
+      "port": "moving",
+      "hole": 4,
+      "short_driver": [],
+      "screw_insertion": []
+    }
+  ]
+}

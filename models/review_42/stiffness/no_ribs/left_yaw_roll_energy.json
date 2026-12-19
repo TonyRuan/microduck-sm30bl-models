@@ -1,0 +1,355 @@
+{
+  "sha256": "dbf89d945d8e65e144ed57150458176a4927c4e0348b863a09e6671e822e47ee",
+  "dx": 1.4,
+  "force_x_N": 10,
+  "strain_energy_Nmm": 1.5792773517583023,
+  "port_translation_x_mm": 0.31585547036686706,
+  "blocks": {
+    "5": [
+      {
+        "low_xyz_mm": [
+          -10,
+          5,
+          200
+        ],
+        "energy_pct": 2.274
+      },
+      {
+        "low_xyz_mm": [
+          -10,
+          5,
+          205
+        ],
+        "energy_pct": 2.221
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          5,
+          200
+        ],
+        "energy_pct": 1.801
+      },
+      {
+        "low_xyz_mm": [
+          -5,
+          5,
+          200
+        ],
+        "energy_pct": 1.737
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          5,
+          195
+        ],
+        "energy_pct": 1.735
+      },
+      {
+        "low_xyz_mm": [
+          15,
+          5,
+          200
+        ],
+        "energy_pct": 1.571
+      },
+      {
+        "low_xyz_mm": [
+          15,
+          5,
+          205
+        ],
+        "energy_pct": 1.524
+      },
+      {
+        "low_xyz_mm": [
+          -5,
+          5,
+          195
+        ],
+        "energy_pct": 1.374
+      },
+      {
+        "low_xyz_mm": [
+          -10,
+          5,
+          210
+        ],
+        "energy_pct": 1.335
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          0,
+          200
+        ],
+        "energy_pct": 1.25
+      },
+      {
+        "low_xyz_mm": [
+          15,
+          5,
+          210
+        ],
+        "energy_pct": 1.114
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          0,
+          195
+        ],
+        "energy_pct": 1.04
+      },
+      {
+        "low_xyz_mm": [
+          -5,
+          0,
+          200
+        ],
+        "energy_pct": 1.03
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          15,
+          155
+        ],
+        "energy_pct": 1.03
+      },
+      {
+        "low_xyz_mm": [
+          15,
+          5,
+          195
+        ],
+        "energy_pct": 1.004
+      },
+      {
+        "low_xyz_mm": [
+          -10,
+          5,
+          195
+        ],
+        "energy_pct": 0.993
+      }
+    ],
+    "10": [
+      {
+        "low_xyz_mm": [
+          -10,
+          0,
+          200
+        ],
+        "energy_pct": 9.818
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          0,
+          200
+        ],
+        "energy_pct": 9.469
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          0,
+          190
+        ],
+        "energy_pct": 6.077
+      },
+      {
+        "low_xyz_mm": [
+          -10,
+          0,
+          190
+        ],
+        "energy_pct": 5.131
+      },
+      {
+        "low_xyz_mm": [
+          0,
+          0,
+          190
+        ],
+        "energy_pct": 3.63
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          0,
+          210
+        ],
+        "energy_pct": 3.049
+      },
+      {
+        "low_xyz_mm": [
+          -10,
+          0,
+          210
+        ],
+        "energy_pct": 2.798
+      },
+      {
+        "low_xyz_mm": [
+          0,
+          10,
+          160
+        ],
+        "energy_pct": 2.748
+      },
+      {
+        "low_xyz_mm": [
+          0,
+          10,
+          150
+        ],
+        "energy_pct": 2.663
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          10,
+          160
+        ],
+        "energy_pct": 2.336
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          30,
+          170
+        ],
+        "energy_pct": 2.025
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          10,
+          170
+        ],
+        "energy_pct": 1.953
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          10,
+          150
+        ],
+        "energy_pct": 1.699
+      },
+      {
+        "low_xyz_mm": [
+          10,
+          0,
+          180
+        ],
+        "energy_pct": 1.643
+      },
+      {
+        "low_xyz_mm": [
+          -10,
+          30,
+          150
+        ],
+        "energy_pct": 1.468
+      },
+      {
+        "low_xyz_mm": [
+          0,
+          10,
+          170
+        ],
+        "energy_pct": 1.367
+      }
+    ]
+  },
+  "by_height_mm": [
+    {
+      "z_mm": 115,
+      "energy_pct": 0.03
+    },
+    {
+      "z_mm": 120,
+      "energy_pct": 0.143
+    },
+    {
+      "z_mm": 125,
+      "energy_pct": 0.209
+    },
+    {
+      "z_mm": 130,
+      "energy_pct": 0.329
+    },
+    {
+      "z_mm": 135,
+      "energy_pct": 0.572
+    },
+    {
+      "z_mm": 140,
+      "energy_pct": 0.999
+    },
+    {
+      "z_mm": 145,
+      "energy_pct": 3.05
+    },
+    {
+      "z_mm": 150,
+      "energy_pct": 7.729
+    },
+    {
+      "z_mm": 155,
+      "energy_pct": 9.839
+    },
+    {
+      "z_mm": 160,
+      "energy_pct": 4.624
+    },
+    {
+      "z_mm": 165,
+      "energy_pct": 4.655
+    },
+    {
+      "z_mm": 170,
+      "energy_pct": 12.376
+    },
+    {
+      "z_mm": 175,
+      "energy_pct": 2.186
+    },
+    {
+      "z_mm": 180,
+      "energy_pct": 2.707
+    },
+    {
+      "z_mm": 185,
+      "energy_pct": 3.515
+    },
+    {
+      "z_mm": 190,
+      "energy_pct": 6.13
+    },
+    {
+      "z_mm": 195,
+      "energy_pct": 10.998
+    },
+    {
+      "z_mm": 200,
+      "energy_pct": 12.55
+    },
+    {
+      "z_mm": 205,
+      "energy_pct": 10.124
+    },
+    {
+      "z_mm": 210,
+      "energy_pct": 5.846
+    },
+    {
+      "z_mm": 215,
+      "energy_pct": 1.388
+    }
+  ]
+}

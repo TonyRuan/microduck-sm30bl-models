@@ -1,0 +1,177 @@
+{
+  "method": "Same held-out 5s static reset, no random kicks. At 1.50\u20131.66 s apply a lateral world-space force at the torso COM in three scenarios. Ground sliding friction uses both contact participants. Lower authority is an illustrative torque cap, not a calibrated second motor.",
+  "cad_guard": true,
+  "policy_sha256": "15faffedfe1cb6c94b5aa06642232a7fcae369c9699ddddb4b065b67cdea353a",
+  "robot_xml_sha256": "e92410a8769f502b5f988a5b88022ef748b2ce616c7cb3a22b13d47bed1697bd",
+  "scene_xml_sha256": "375d542b329c9ad12ce7997382cc4c5472a14dd26f49765af19865b5fce3db42",
+  "rows": [
+    {
+      "scenario": "nominal",
+      "controller": "standing_targets",
+      "motor_limit_scale": 1.0,
+      "floor_sliding_coefficient": null,
+      "scheduled_push_y_N": 0.0,
+      "impulse_y_Ns": 0.0,
+      "max_tilt_from_reference_deg": 0.0055,
+      "max_abs_motor_Nm": 0.5713,
+      "both_soles_fraction": 1.0,
+      "seconds": 3.62,
+      "min_com_height_m": 0.20884,
+      "peak_horizontal_speed_m_s": 0.00013,
+      "displacement_xyz_m": [
+        -1.4e-05,
+        -2e-06,
+        -2.9e-05
+      ],
+      "reached_horizon": false,
+      "reason": "cad_contact"
+    },
+    {
+      "scenario": "nominal",
+      "controller": "ppo",
+      "motor_limit_scale": 1.0,
+      "floor_sliding_coefficient": null,
+      "scheduled_push_y_N": 0.0,
+      "impulse_y_Ns": 0.0,
+      "max_tilt_from_reference_deg": 1.0316,
+      "max_abs_motor_Nm": 0.719,
+      "both_soles_fraction": 1.0,
+      "seconds": 5.0,
+      "min_com_height_m": 0.20863,
+      "peak_horizontal_speed_m_s": 0.02131,
+      "displacement_xyz_m": [
+        5e-05,
+        0.001455,
+        -0.00016
+      ],
+      "reached_horizon": true,
+      "reason": "time_limit"
+    },
+    {
+      "scenario": "side_push",
+      "controller": "standing_targets",
+      "motor_limit_scale": 1.0,
+      "floor_sliding_coefficient": null,
+      "scheduled_push_y_N": 6.0,
+      "impulse_y_Ns": 0.96,
+      "max_tilt_from_reference_deg": 0.4875,
+      "max_abs_motor_Nm": 0.65419,
+      "both_soles_fraction": 1.0,
+      "seconds": 5.0,
+      "min_com_height_m": 0.20881,
+      "peak_horizontal_speed_m_s": 0.01665,
+      "displacement_xyz_m": [
+        -4.5e-05,
+        0.000113,
+        -2.9e-05
+      ],
+      "reached_horizon": true,
+      "reason": "time_limit"
+    },
+    {
+      "scenario": "side_push",
+      "controller": "ppo",
+      "motor_limit_scale": 1.0,
+      "floor_sliding_coefficient": null,
+      "scheduled_push_y_N": 6.0,
+      "impulse_y_Ns": 0.96,
+      "max_tilt_from_reference_deg": 1.5205,
+      "max_abs_motor_Nm": 0.79096,
+      "both_soles_fraction": 1.0,
+      "seconds": 5.0,
+      "min_com_height_m": 0.20856,
+      "peak_horizontal_speed_m_s": 0.05137,
+      "displacement_xyz_m": [
+        2.4e-05,
+        0.001648,
+        -0.000156
+      ],
+      "reached_horizon": true,
+      "reason": "time_limit"
+    },
+    {
+      "scenario": "low_friction",
+      "controller": "standing_targets",
+      "motor_limit_scale": 1.0,
+      "floor_sliding_coefficient": 0.22,
+      "scheduled_push_y_N": 6.0,
+      "impulse_y_Ns": 0.96,
+      "max_tilt_from_reference_deg": 0.5173,
+      "max_abs_motor_Nm": 0.65605,
+      "both_soles_fraction": 1.0,
+      "seconds": 5.0,
+      "min_com_height_m": 0.20882,
+      "peak_horizontal_speed_m_s": 0.01726,
+      "displacement_xyz_m": [
+        -7.7e-05,
+        0.000224,
+        -2.9e-05
+      ],
+      "reached_horizon": true,
+      "reason": "time_limit"
+    },
+    {
+      "scenario": "low_friction",
+      "controller": "ppo",
+      "motor_limit_scale": 1.0,
+      "floor_sliding_coefficient": 0.22,
+      "scheduled_push_y_N": 6.0,
+      "impulse_y_Ns": 0.96,
+      "max_tilt_from_reference_deg": 1.572,
+      "max_abs_motor_Nm": 0.73669,
+      "both_soles_fraction": 1.0,
+      "seconds": 5.0,
+      "min_com_height_m": 0.20862,
+      "peak_horizontal_speed_m_s": 0.04771,
+      "displacement_xyz_m": [
+        -0.000191,
+        0.002707,
+        -9.5e-05
+      ],
+      "reached_horizon": true,
+      "reason": "time_limit"
+    },
+    {
+      "scenario": "lower_motor_authority",
+      "controller": "standing_targets",
+      "motor_limit_scale": 0.8,
+      "floor_sliding_coefficient": null,
+      "scheduled_push_y_N": 6.0,
+      "impulse_y_Ns": 0.96,
+      "max_tilt_from_reference_deg": 0.4875,
+      "max_abs_motor_Nm": 0.65419,
+      "both_soles_fraction": 1.0,
+      "seconds": 5.0,
+      "min_com_height_m": 0.20881,
+      "peak_horizontal_speed_m_s": 0.01665,
+      "displacement_xyz_m": [
+        -4.5e-05,
+        0.000113,
+        -2.9e-05
+      ],
+      "reached_horizon": true,
+      "reason": "time_limit"
+    },
+    {
+      "scenario": "lower_motor_authority",
+      "controller": "ppo",
+      "motor_limit_scale": 0.8,
+      "floor_sliding_coefficient": null,
+      "scheduled_push_y_N": 6.0,
+      "impulse_y_Ns": 0.96,
+      "max_tilt_from_reference_deg": 1.5205,
+      "max_abs_motor_Nm": 0.78453,
+      "both_soles_fraction": 1.0,
+      "seconds": 5.0,
+      "min_com_height_m": 0.20856,
+      "peak_horizontal_speed_m_s": 0.05137,
+      "displacement_xyz_m": [
+        1.9e-05,
+        0.001645,
+        -0.000156
+      ],
+      "reached_horizon": true,
+      "reason": "time_limit"
+    }
+  ]
+}

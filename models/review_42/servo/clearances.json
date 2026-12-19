@@ -1,0 +1,154 @@
+{
+  "scope": "Unlinked SM30BL cassette, +0...84 deg, 0.1-deg nominal STL samples. Symmetric saddle and nut placement. Radial fits, sleeve and bearing checked by dimensional stack. Excludes flexible wires, adjacent links, and manufacturing variation.",
+  "min_gaps_mm": [
+    {
+      "moving": "F02",
+      "fixed": "F01",
+      "z0_mm": 1.2,
+      "0_to_25deg_gap_mm": 0.3429,
+      "0_to_25deg_angle": 22.2,
+      "0_to_84deg_gap_mm": 0.2806,
+      "0_to_84deg_angle": 84.0,
+      "extreme_near_points_mm": [
+        [
+          -19.781,
+          -6.432,
+          24.297
+        ],
+        [
+          -19.5,
+          -6.432,
+          24.297
+        ]
+      ]
+    },
+    {
+      "moving": "fork_port_nuts",
+      "fixed": "F01",
+      "z0_mm": 1.8,
+      "0_to_25deg_gap_mm": 0.3746,
+      "0_to_25deg_angle": 14.2,
+      "0_to_84deg_gap_mm": 0.1787,
+      "0_to_84deg_angle": 76.9,
+      "extreme_near_points_mm": [
+        [
+          -19.6,
+          2.251,
+          21.412
+        ],
+        [
+          -19.422,
+          2.231,
+          21.412
+        ]
+      ]
+    },
+    {
+      "moving": "F02",
+      "fixed": "F04",
+      "z0_mm": 0.4,
+      "0_to_25deg_gap_mm": 0.4,
+      "0_to_25deg_angle": 5.0,
+      "0_to_84deg_gap_mm": 0.4,
+      "0_to_84deg_angle": 5.0,
+      "extreme_near_points_mm": [
+        [
+          -6.917,
+          -3.6,
+          -9.25
+        ],
+        [
+          -6.917,
+          -3.6,
+          -8.85
+        ]
+      ]
+    },
+    {
+      "moving": "idler_bolt",
+      "fixed": "case",
+      "z0_mm": 0.6,
+      "0_to_25deg_gap_mm": 0.6,
+      "0_to_25deg_angle": 0.0,
+      "0_to_84deg_gap_mm": 0.6,
+      "0_to_84deg_angle": 0.0,
+      "extreme_near_points_mm": [
+        [
+          -2.306,
+          -1.675,
+          -0.6
+        ],
+        [
+          -2.306,
+          -1.675,
+          0.0
+        ]
+      ]
+    },
+    {
+      "moving": "F02",
+      "fixed": "case",
+      "z0_mm": 2.0,
+      "0_to_25deg_gap_mm": 1.0917,
+      "0_to_25deg_angle": 6.4,
+      "0_to_84deg_gap_mm": 1.0916,
+      "0_to_84deg_angle": 54.6,
+      "extreme_near_points_mm": [
+        [
+          -10.564,
+          17.935,
+          29.05
+        ],
+        [
+          -10.0,
+          17.0,
+          29.05
+        ]
+      ]
+    },
+    {
+      "moving": "idler_bolt",
+      "fixed": "F01",
+      "z0_mm": 1.1496,
+      "0_to_25deg_gap_mm": 1.1485,
+      "0_to_25deg_angle": 4.7,
+      "0_to_84deg_gap_mm": 1.1485,
+      "0_to_84deg_angle": 4.7,
+      "extreme_near_points_mm": [
+        [
+          -3.0,
+          -0.0,
+          -2.75
+        ],
+        [
+          -4.148,
+          -0.0,
+          -2.75
+        ]
+      ]
+    },
+    {
+      "moving": "horn",
+      "fixed": "case",
+      "z0_mm": 1.3,
+      "0_to_25deg_gap_mm": 1.3,
+      "0_to_25deg_angle": 5.0,
+      "0_to_84deg_gap_mm": 1.3,
+      "0_to_84deg_angle": 5.0,
+      "extreme_near_points_mm": [
+        [
+          -4.659,
+          -2.527,
+          41.4
+        ],
+        [
+          -4.659,
+          -2.527,
+          40.1
+        ]
+      ]
+    }
+  ],
+  "center_D5_7_vs_F03_radial_mm": 0.6986755371093749,
+  "center_D5_7_vs_F02_mm": 12.750000381469727
+}

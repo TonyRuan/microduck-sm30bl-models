@@ -1,0 +1,370 @@
+[
+ {
+  "tag": "ff",
+  "n": 12500,
+  "settle": 2.06,
+  "contacts": [
+   {
+    "pair": "left_hip_pitch/F02_moving_fork <> left_thigh",
+    "count": 91,
+    "angle_min": 54.03300991511791,
+    "angle_max": 54.13288356611431,
+    "max_mm": 0.040803078799912934
+   },
+   {
+    "pair": "right_hip_pitch/F02_moving_fork <> right_thigh",
+    "count": 79,
+    "angle_min": 54.02505338947896,
+    "angle_max": 54.09750393295088,
+    "max_mm": 0.027434396769618452
+   },
+   {
+    "pair": "neck_pitch/F02_moving_fork <> neck_front",
+    "count": 320,
+    "angle_min": 55.027270255144394,
+    "angle_max": 55.17013417109342,
+    "max_mm": 0.05487873331847445
+   }
+  ],
+  "other": 0,
+  "all_overlaps": 328,
+  "ground": -1.7271899876995747,
+  "peak": 0.9623045175122341,
+  "head_fall": 149.15012972503487,
+  "head_rise": 78.23812473525568,
+  "neck_ms": 318,
+  "speed": 8.017864228506818,
+  "drive": 7.640474109524212,
+  "limit_ms": 1456,
+  "outside": 337
+ },
+ {
+  "tag": "fb",
+  "n": 12500,
+  "settle": 7.94,
+  "contacts": [
+   {
+    "pair": "left_hip_pitch/F02_moving_fork <> left_thigh",
+    "count": 99,
+    "angle_min": 54.0254093377161,
+    "angle_max": 54.135283227213684,
+    "max_mm": 0.041709823820976884
+   },
+   {
+    "pair": "right_hip_pitch/F02_moving_fork <> right_thigh",
+    "count": 84,
+    "angle_min": 54.024924819867195,
+    "angle_max": 54.10212303903396,
+    "max_mm": 0.029179789668512965
+   },
+   {
+    "pair": "neck_pitch/F02_moving_fork <> neck_front",
+    "count": 321,
+    "angle_min": 55.02504978835502,
+    "angle_max": 55.16939307755516,
+    "max_mm": 0.05459870091050879
+   }
+  ],
+  "other": 0,
+  "all_overlaps": 330,
+  "ground": -0.9860999439813725,
+  "peak": 0.9586311303691631,
+  "head_fall": 258.86163157969133,
+  "head_rise": 100.28995016615889,
+  "neck_ms": 319,
+  "speed": 8.006725907272385,
+  "drive": 7.605867966064114,
+  "limit_ms": 6646,
+  "outside": 338
+ },
+ {
+  "tag": "prone",
+  "n": 12500,
+  "settle": 2.16,
+  "contacts": [
+   {
+    "pair": "neck_pitch/F02_moving_fork <> neck_front",
+    "count": 315,
+    "angle_min": 55.02617860849217,
+    "angle_max": 55.17709848589829,
+    "max_mm": 0.05751029565704029
+   },
+   {
+    "pair": "left_hip_pitch/F02_moving_fork <> left_thigh",
+    "count": 78,
+    "angle_min": 54.02514673817395,
+    "angle_max": 54.1526575806275,
+    "max_mm": 0.04827496273008599
+   },
+   {
+    "pair": "right_hip_pitch/F02_moving_fork <> right_thigh",
+    "count": 42,
+    "angle_min": 54.026099536495366,
+    "angle_max": 54.15383114168215,
+    "max_mm": 0.048718408949843944
+   }
+  ],
+  "other": 0,
+  "all_overlaps": 319,
+  "ground": -0.8173904460704762,
+  "peak": 1.0094764121142787,
+  "head_fall": 55.48571032842049,
+  "head_rise": 67.10803159076455,
+  "neck_ms": 310,
+  "speed": 7.866355731365847,
+  "drive": 7.627550951076273,
+  "limit_ms": 1552,
+  "outside": 324
+ },
+ {
+  "tag": "back",
+  "n": 12500,
+  "settle": 4.88,
+  "contacts": [
+   {
+    "pair": "left_hip_pitch/F02_moving_fork <> left_thigh",
+    "count": 103,
+    "angle_min": 54.02584571397645,
+    "angle_max": 54.13806753201808,
+    "max_mm": 0.04276191176754812
+   },
+   {
+    "pair": "neck_pitch/F02_moving_fork <> neck_front",
+    "count": 318,
+    "angle_min": 55.030498406641435,
+    "angle_max": 55.16974936259509,
+    "max_mm": 0.0547333281235424
+   },
+   {
+    "pair": "right_hip_pitch/F02_moving_fork <> right_thigh",
+    "count": 76,
+    "angle_min": 54.0258117295084,
+    "angle_max": 54.11956390951339,
+    "max_mm": 0.03577006296767205
+   }
+  ],
+  "other": 0,
+  "all_overlaps": 328,
+  "ground": -0.926984764551321,
+  "peak": 0.9601576926556119,
+  "head_fall": 50.28775498591382,
+  "head_rise": 97.04876338625343,
+  "neck_ms": 317,
+  "speed": 8.690445378413239,
+  "drive": 7.620988288972916,
+  "limit_ms": 4021,
+  "outside": 337
+ },
+ {
+  "tag": "fl",
+  "n": 12500,
+  "settle": 7.88,
+  "contacts": [
+   {
+    "pair": "left_hip_pitch/F02_moving_fork <> left_thigh",
+    "count": 96,
+    "angle_min": 54.02636335392028,
+    "angle_max": 54.11677117365916,
+    "max_mm": 0.03471478923271496
+   },
+   {
+    "pair": "right_hip_pitch/F02_moving_fork <> right_thigh",
+    "count": 80,
+    "angle_min": 54.027698945676114,
+    "angle_max": 54.106229962815426,
+    "max_mm": 0.03073164742530275
+   },
+   {
+    "pair": "neck_pitch/F02_moving_fork <> neck_front",
+    "count": 318,
+    "angle_min": 55.030554490112124,
+    "angle_max": 55.165055906381426,
+    "max_mm": 0.05295984100303542
+   }
+  ],
+  "other": 0,
+  "all_overlaps": 326,
+  "ground": -1.3236687336557225,
+  "peak": 0.9444710450383963,
+  "head_fall": 303.42797734362125,
+  "head_rise": 78.40197480939806,
+  "neck_ms": 317,
+  "speed": 8.023031925913463,
+  "drive": 7.630889537460265,
+  "limit_ms": 6628,
+  "outside": 336
+ },
+ {
+  "tag": "fr",
+  "n": 12500,
+  "settle": 7.26,
+  "contacts": [
+   {
+    "pair": "neck_pitch/F02_moving_fork <> neck_front",
+    "count": 307,
+    "angle_min": 55.02682510887896,
+    "angle_max": 55.186176747258,
+    "max_mm": 0.060940641837998945
+   },
+   {
+    "pair": "left_hip_pitch/F02_moving_fork <> left_thigh",
+    "count": 82,
+    "angle_min": 54.03080843084863,
+    "angle_max": 54.11859048404969,
+    "max_mm": 0.03540224073943527
+   },
+   {
+    "pair": "right_hip_pitch/F02_moving_fork <> right_thigh",
+    "count": 60,
+    "angle_min": 54.029172762368944,
+    "angle_max": 54.117529306181055,
+    "max_mm": 0.03500126005549659
+   }
+  ],
+  "other": 0,
+  "all_overlaps": 307,
+  "ground": -1.0459910626860704,
+  "peak": 1.08623897591909,
+  "head_fall": 299.0612784644543,
+  "head_rise": 95.49490849770825,
+  "neck_ms": 304,
+  "speed": 8.306787196167827,
+  "drive": 7.505894639335305,
+  "limit_ms": 6410,
+  "outside": 314
+ },
+ {
+  "tag": "left",
+  "n": 12500,
+  "settle": 7.36,
+  "contacts": [
+   {
+    "pair": "neck_pitch/F02_moving_fork <> neck_front",
+    "count": 310,
+    "angle_min": 55.02645077715243,
+    "angle_max": 55.18476757743194,
+    "max_mm": 0.060408167596553916
+   },
+   {
+    "pair": "left_hip_pitch/F02_moving_fork <> left_thigh",
+    "count": 83,
+    "angle_min": 54.02660529713166,
+    "angle_max": 54.161010543697174,
+    "max_mm": 0.05143124495532724
+   },
+   {
+    "pair": "right_hip_pitch/F02_moving_fork <> right_thigh",
+    "count": 51,
+    "angle_min": 54.02543756561366,
+    "angle_max": 54.13651818323767,
+    "max_mm": 0.04217646897610879
+   }
+  ],
+  "other": 0,
+  "all_overlaps": 314,
+  "ground": -0.8286001253000848,
+  "peak": 1.0767571509117262,
+  "head_fall": 139.0854381391455,
+  "head_rise": 89.2719912581727,
+  "neck_ms": 307,
+  "speed": 10.49126642375659,
+  "drive": 7.556847590969962,
+  "limit_ms": 6069,
+  "outside": 320
+ },
+ {
+  "tag": "right",
+  "n": 12500,
+  "settle": 7.28,
+  "contacts": [
+   {
+    "pair": "left_hip_pitch/F02_moving_fork <> left_thigh",
+    "count": 94,
+    "angle_min": 54.025032444020766,
+    "angle_max": 54.13623407636807,
+    "max_mm": 0.042069115279569316
+   },
+   {
+    "pair": "neck_pitch/F02_moving_fork <> neck_front",
+    "count": 335,
+    "angle_min": 55.02721079037171,
+    "angle_max": 55.16901621188817,
+    "max_mm": 0.05445629702387448
+   },
+   {
+    "pair": "right_hip_pitch/F02_moving_fork <> right_thigh",
+    "count": 83,
+    "angle_min": 54.02541947328171,
+    "angle_max": 54.13313839840733,
+    "max_mm": 0.040899370694199945
+   }
+  ],
+  "other": 0,
+  "all_overlaps": 342,
+  "ground": -0.7654210735755953,
+  "peak": 0.9557315463735322,
+  "head_fall": 92.78434101745633,
+  "head_rise": 91.74487632808027,
+  "neck_ms": 334,
+  "speed": 12.409195239072536,
+  "drive": 7.614558638711882,
+  "limit_ms": 6361,
+  "outside": 355
+ },
+ {
+  "tag": "afterwalk",
+  "n": 16000,
+  "settle": 4.88,
+  "contacts": [
+   {
+    "pair": "left_hip_pitch/F02_moving_fork <> left_thigh",
+    "count": 103,
+    "angle_min": 54.02584571397645,
+    "angle_max": 54.13806753201808,
+    "max_mm": 0.04276191176754812
+   },
+   {
+    "pair": "neck_pitch/F02_moving_fork <> neck_front",
+    "count": 318,
+    "angle_min": 55.030498406641435,
+    "angle_max": 55.16974936259509,
+    "max_mm": 0.0547333281235424
+   },
+   {
+    "pair": "right_hip_pitch/F02_moving_fork <> right_thigh",
+    "count": 76,
+    "angle_min": 54.0258117295084,
+    "angle_max": 54.11956390951339,
+    "max_mm": 0.03577006296767205
+   }
+  ],
+  "other": 0,
+  "all_overlaps": 328,
+  "ground": -0.926984764551321,
+  "peak": 0.9601576926556119,
+  "head_fall": 50.28775498591382,
+  "head_rise": 97.04876338625343,
+  "neck_ms": 317,
+  "speed": 8.690445378413239,
+  "drive": 7.620988288972916,
+  "limit_ms": 4021,
+  "outside": 337
+ },
+ {
+  "tag": "challenge",
+  "n": 12500,
+  "settle": null,
+  "contacts": [],
+  "other": 71,
+  "all_overlaps": 71,
+  "ground": -0.5606102484707662,
+  "peak": 1.9829795851960372,
+  "head_fall": 87.14887136433715,
+  "head_rise": 72.67487650914612,
+  "neck_ms": 7,
+  "speed": 7.723007401130694,
+  "drive": 7.481059475695024,
+  "limit_ms": 1595,
+  "outside": 20
+ }
+]

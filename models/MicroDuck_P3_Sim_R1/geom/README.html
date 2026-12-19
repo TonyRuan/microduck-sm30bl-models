@@ -1,0 +1,217 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck P3 · 运动训练 | R1</title>
+ <style>body{background:#f5f6f0;color:#183238;font:16px/1.8 system-ui,"PingFang SC",sans-serif;margin:0}main{width:min(1140px,92%);margin:auto;padding-bottom:96px}header{display:flex;justify-content:space-between;align-items:center;height:74px;border-bottom:2px solid #19383f;letter-spacing:.06em;font-size:14px;font-weight:700;color:#176a62}nav{padding-top:20px}h1{font-size:clamp(32px,4.3vw,52px);line-height:1.24;letter-spacing:-.035em;margin:42px 0 26px}h2{border-top:1px solid #bacac4;padding:21px 0 0;margin:42px 0 13px;font-size:27px}p{margin:13px 0}strong{color:#943923}a{color:#007268;text-decoration-thickness:1px;text-underline-offset:4px}section{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}figure{margin:0;background:#fff;padding-bottom:14px}video{display:block;width:100%;background:#143e45;aspect-ratio:1120/624}figcaption{padding:14px 18px 0;font-size:20px;font-weight:650}figure p{padding:0 18px;margin:6px 0;color:#536460;font-size:15px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;min-width:660px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c5d0c9;padding:11px 15px;text-align:left;vertical-align:top}th{background:#123e45;color:white}tr:nth-child(2n){background:#eaf0eb}td:first-child{font-weight:600;min-width:120px}li{margin-bottom:12px}code,pre{background:#e5ede9;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{padding:18px;background:#153b43;color:#eff9f2}pre code{background:none;padding:0}img{max-width:100%}p,li{overflow-wrap:anywhere}@media(max-width:800px){section{grid-template-columns:1fr}header{font-size:11px}body{font-size:15px}}</style><main><header><span>MICRODUCK &nbsp; / &nbsp; P3 &nbsp; · &nbsp; SM30BL</span><span>训练记录 &nbsp; R1</span></header><nav><a href="../index.html">← 返回动作总览</a></nav><h1>P3 实体干涉与倒地复核</h1>
+<p>先看<a href="track_20ms.json">20 ms 逐轨迹结果</a>。这组检查使用运动中实际记录的姿态，不使用控制目标。对每个关节，限位指 P3 原始 XML 的 joint range。负的对地高度表示实体最低点低于仿真地平面。</p>
+<h2>步行和跳跃</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>轨迹</th>
+<th>20 ms 帧数</th>
+<th>自交帧</th>
+<th>最低高度 mm</th>
+<th>除脚掌外最低 mm</th>
+<th>喙超下限峰值 °</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nominal</td>
+<td>3001</td>
+<td>0</td>
+<td>−0.102</td>
+<td>2.348</td>
+<td>0.0055</td>
+</tr>
+<tr>
+<td>hold</td>
+<td>153</td>
+<td>0</td>
+<td>−0.261</td>
+<td>2.344</td>
+<td>0.0169</td>
+</tr>
+<tr>
+<td>linear</td>
+<td>153</td>
+<td>0</td>
+<td>−0.134</td>
+<td>2.348</td>
+<td>0.0172</td>
+</tr>
+<tr>
+<td>weak_hold</td>
+<td>153</td>
+<td>0</td>
+<td>−0.140</td>
+<td>2.348</td>
+<td>0.0172</td>
+</tr>
+<tr>
+<td>weak_linear</td>
+<td>153</td>
+<td>0</td>
+<td>−0.087</td>
+<td>2.294</td>
+<td>0.0168</td>
+</tr>
+<tr>
+<td>repeated</td>
+<td>459</td>
+<td>0</td>
+<td>−0.261</td>
+<td>2.344</td>
+<td>0.0172</td>
+</tr>
+</tbody>
+</table></div>
+<p>这 4,072 帧内，只有下喙在闭合端轻微越过了仿真软限位。最靠近地面的非脚掌零件是脚底的 M3 螺钉头。MuJoCo 的柔性接触允许运动中产生少量穿透。</p>
+<p>另按 <strong>1 ms</strong> 复查了<a href="track_walk.json">步行</a>的 60,001 个关节状态和<a href="track_hop.json">五条跳跃轨迹</a>的 21,420 个完整姿态，均未发现跨连杆三角面相交。步行文件中只有每 20 ms 一条基座位姿，所以步行的对地高度只在 20 ms 采样上计算。五条跳跃轨迹的最低点为 −0.372 mm，脚掌以外部件最小距地 2.252 mm。喙的最大超限约 0.01754°，其他 14 轴未越界。两档采样含有相同的姿态，不应累加。</p>
+<h2>站立与倒地</h2>
+<p>给定站立目标不动，按不同机身初始角从最低接触点距地约 2 mm 处释放，持续 2 秒。每项从初态到终态检查 2,001 帧。下表数值为 CAD 在单次测试中最低的高度。括号表示自交帧数。三列分别来自<a href="falls_original.json">原模型</a>、<a href="falls_patched.json">只更新对地接触</a>、<a href="falls_guarded.json">对地接触及头部接触一起更新</a>。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>初始姿态</th>
+<th>原模型 mm</th>
+<th>对地更新 mm</th>
+<th>两项更新 mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>站立关键帧</td>
+<td>−0.03 (0)</td>
+<td>−0.03 (0)</td>
+<td>−0.03 (0)</td>
+</tr>
+<tr>
+<td>向前倾 28°</td>
+<td>−7.61 (0)</td>
+<td>−2.75 (0)</td>
+<td>−2.75 (0)</td>
+</tr>
+<tr>
+<td>向后倾 41°</td>
+<td>−15.51 (0)</td>
+<td>−1.29 (0)</td>
+<td>−1.29 (0)</td>
+</tr>
+<tr>
+<td>后倾 12°，向左 47°</td>
+<td>−21.25 (25)</td>
+<td>−1.92 (46)</td>
+<td>−1.92 (0)</td>
+</tr>
+<tr>
+<td>后倾 12°，向右 47°</td>
+<td>−12.30 (16)</td>
+<td>−2.03 (0)</td>
+<td>−2.03 (0)</td>
+</tr>
+<tr>
+<td>趴卧</td>
+<td>−1.98 (0)</td>
+<td>−1.71 (0)</td>
+<td>−1.71 (0)</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td>−10.67 (0)</td>
+<td>−0.52 (0)</td>
+<td>−0.52 (0)</td>
+</tr>
+<tr>
+<td>左侧卧</td>
+<td>−17.20 (0)</td>
+<td>−0.44 (0)</td>
+<td>−0.44 (0)</td>
+</tr>
+<tr>
+<td>右侧卧</td>
+<td>−12.28 (0)</td>
+<td>−0.54 (0)</td>
+<td>−0.54 (0)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>两项更新同时启用时，9 组共 18,009 帧没有检出实体自交。</strong> 瞬时最大穿地仍为 2.75 mm，右倾倒地时头横滚软限位最大越界约 0.92°。这组测试只研究保持站立目标时倒下会发生什么，不验证自主起身，也没有测量真实跌落损伤。</p>
+<p><a href="floor.py">对地模型</a>取包括舵机、五金、后出插头及载荷包络的 CAD 顶点，为 16 个刚体分别建立凸包，并保留原脚掌接触点及脚壳。无限平面上，刚体最低点和它的凸包最低点一致。原地面近似体停用通用接触，原有 1,606 个指定自碰撞配对保留。质量、惯量、舵机力限和目标角限值不变。新增地面接触默认时间常数 3.5 ms。头部修正需显式指定 head_guard=True，使用已有 299 对支架与喙舵盘近场碰撞体，设置 0.3 mm 接触余量与 3 ms 时间常数。左右倒地方向可能落在不同的稳定姿态上。凸包只供平地接触使用，楼梯、障碍物和非平整地面需另外设计。</p>
+<h2>恢复动作可尝试的角度范围</h2>
+<p><a href="envelopes.json">姿态抽样</a>中下列三组各 8,192 个姿态未检出自交，每组一半随机选边界，一半在区间内均匀抽样，再施加颈头联动下限。角度单位为度。右腿使用左腿对应区间反号，左右腿可独立取值。N 表示颈俯仰，H 表示头俯仰。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>组别</th>
+<th>左髋偏航</th>
+<th>左髋侧摆</th>
+<th>左髋俯仰</th>
+<th>左膝</th>
+<th>左踝</th>
+<th>N</th>
+<th>H</th>
+<th>头偏航及横滚</th>
+<th>喙</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sagittal</td>
+<td>0</td>
+<td>0</td>
+<td>−51…59</td>
+<td>−82…35</td>
+<td>−51…69</td>
+<td>−51…14</td>
+<td>−50…50，且 H ≥ 1.25N − 56</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>open</td>
+<td>0…7</td>
+<td>0…5</td>
+<td>−51…55</td>
+<td>−82…35</td>
+<td>−51…69</td>
+<td>−51…12</td>
+<td>−50…50，且 H ≥ 1.25N − 50</td>
+<td>±2</td>
+<td>0…10</td>
+</tr>
+<tr>
+<td>lateral</td>
+<td>−1…4</td>
+<td>−0.5…5</td>
+<td>−51…46</td>
+<td>−82…35</td>
+<td>−51…69</td>
+<td>−51…12</td>
+<td>−50…50，且 H ≥ 1.25N − 50</td>
+<td>±2</td>
+<td>0…10</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些是优化起点。抽样不能证明整个区间连续无碰，也不保证受力后能到达。特别注意以下位置。</p>
+<ul>
+<li>左膝约 +41.14° 起，小腿与大腿相交。约 +48° 时交叠体积达到 49.8 mm³。右膝方向相反。</li>
+<li>高抬髋与大幅屈膝组合可能让踝插头碰到后托、电池包络或头壳。偏航与侧摆改变该边界。头后仰与颈上仰叠加时，头壳可能碰躯壳。头部侧倾时检查喙舵盘和头部俯仰连接件。</li>
+<li>细扫提示左髋俯仰约 +64.8° 及左偏航约 −14.2° 以外有极小的局部交叠。按整数角测量会漏检。实物需另留打印误差、装配偏差、线束及受力挠度余量。部分<a href="overlap.json">几何交叠体积</a>仅为千分之一立方毫米或更小，宜视为几乎没有间隙。</li>
+</ul>
+<h2>复算</h2>
+<p>在发布包根目录运行，保留 geom 与 simulation 的相邻位置。测试使用 Python 3.12，仿真环境为 MuJoCo 4.1.0、NumPy 2.5.5。CAD 复查环境为 python-fcl 0.7.0.11、SciPy 1.18.1、NumPy 2.5.5。只运行 floor.py 无需安装 FCL。</p>
+<pre><code class="language-python">from geom.floor import model, write_model
+m = model(dt=.001, head_guard=True)
+write_model(&quot;simulation/recovery_floor.xml&quot;, head_guard=True)
+</code></pre>
+<pre><code class="language-sh">python geom/trajectories.py
+python geom/trajectories.py walk
+python geom/trajectories.py hop
+python geom/falls.py
+python geom/fallcheck.py original patched guarded
+python geom/verify.py exact
+python geom/cadcheck.py walk/trajectories/nominal.npz -o audit.json
+</code></pre>
+<p>这些复算命令会重写 geom 中同名的结果文件，建议在副本运行。前 3 条要求同时存在匹配的 walk 与 hop 轨迹文件。cadcheck.py 接受含 qpos 的 NPZ 或直接的 NPY，形状 N×22 或 N×15，关节用弧度，根位移用米，四元数按 wxyz 排列。纯关节输入只检查自交和限位。输出帧号从零开始，使用 --stride 时按抽样后的行号计数。--exact 可跳过相邻轴的区间加速。</p>
+<p>复核直接读取 XML 中 143 个可视部件和 135 个补充实体，按各轴中心和方向变换三角面，用 FCL 查不同刚体间的表面相交。相邻刚体只由一个相对关节驱动，预筛用区间中点到两端的最大运动量与表面距离作比较，不能排除的组合继续逐帧检查。轴承与隔套另按径向几何界限处理。<a href="equivalence.json">218 个测试姿态</a>中，加速版与逐对版检出的所有部件、帧号一致。固定在同一刚体上的零件、线缆变形、三角面不相交的完全嵌套、帧间轨迹与实物强度不在动态复核范围。</p>
+</main></html>

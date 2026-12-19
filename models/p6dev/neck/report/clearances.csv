@@ -1,0 +1,18 @@
+﻿关节,部件一,部件二,原行程下限 °,原行程上限 °,原行程采样最小 mm,建议试验下限 °,建议试验上限 °,试验行程采样最小 mm,试验行程保守下界 mm
+neck_pitch,body_R,neck_pitch/F01_fixed_saddle,-55.0,17.0,0.25357,-54,16,0.54121,0.53925
+head_yaw,head_pitch_yaw,head_roll/F03_drive_cheek,-10.0,8.0,0.01582,-8,5,0.5677,0.56571
+head_yaw,head_pitch_yaw,head_yaw_roll,-10.0,8.0,0.05786,-8,5,0.52261,0.5207
+head_yaw,head_pitch/moving_port_heads,head_yaw_roll,-10.0,8.0,0.2876,-8,5,0.34545,0.3436
+head_yaw,head_yaw/moving_port_heads,head_roll/F03_drive_cheek,-10.0,8.0,0.62929,-8,5,0.71194,0.7102
+head_roll,head_yaw_roll,mouth/REF_SM30BL_case,-8.0,11.0,0.20241,-6,8,0.44242,0.44055
+head_roll,head_roll/moving_port_shanks,head_carrier,-8.0,11.0,0.33689,-6,8,0.59156,0.59039
+head_roll,head_roll/F02_moving_fork,head_carrier,-8.0,11.0,0.3542,-6,8,1.08912,1.08751
+head_roll,head_yaw_roll,head_L,-8.0,11.0,0.43007,-6,8,0.43006,0.42811
+head_roll,head_yaw_roll,mouth/F01_fixed_saddle,-8.0,11.0,0.62084,-6,8,0.62084,0.61884
+head_roll,head_roll/F02_moving_fork,head_L,-8.0,11.0,0.69977,-6,8,0.74752,0.74553
+head_roll,head_roll/F02_moving_fork,head_R,-8.0,11.0,0.70851,-6,8,0.70851,0.70652
+mouth,mouth/REF_SM30BL_case,lower_bill,0.0,30.0,0.225,1,29,0.30689,0.30499
+mouth,head_L,lower_bill,0.0,30.0,0.43596,1,29,0.43596,0.43396
+mouth,head_R,lower_bill,0.0,30.0,0.43815,1,29,0.43815,0.43619
+mouth,head_L,mouth/F02_moving_fork,0.0,30.0,0.50286,1,29,0.50286,0.50095
+mouth,mouth/F01_fixed_saddle,lower_bill,0.0,30.0,0.61125,1,29,0.61125,0.60926

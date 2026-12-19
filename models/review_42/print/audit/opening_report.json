@@ -1,0 +1,260 @@
+[
+  {
+    "name": "head_carrier",
+    "original_volume_mm3": 57749.15412151595,
+    "updated_volume_mm3": 57564.5495336171,
+    "removed_percent": 0.3196663062984495,
+    "cut_away_islands_mm3": [],
+    "bolt_lands_loss_mm3": [
+      0.0,
+      -2.1934045591365248e-05,
+      1.6009353103640933e-05,
+      -6.4688393734968486e-06,
+      -9.056896317360952e-07,
+      3.0627406459871054e-06,
+      -5.181240069873638e-06,
+      1.0888076076298603e-06
+    ],
+    "bolt_land_conflicts": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "entries": [
+      {
+        "name": "head_carrier",
+        "joint": "head_roll",
+        "port": "fixed+",
+        "hole": 1,
+        "mm3": 0.0274
+      },
+      {
+        "name": "head_carrier",
+        "joint": "head_roll",
+        "port": "fixed+",
+        "hole": 2,
+        "mm3": 0.0268
+      },
+      {
+        "name": "head_carrier",
+        "joint": "head_roll",
+        "port": "fixed+",
+        "hole": 3,
+        "mm3": 0.0101
+      },
+      {
+        "name": "head_carrier",
+        "joint": "head_roll",
+        "port": "fixed+",
+        "hole": 4,
+        "mm3": 23.3736
+      },
+      {
+        "name": "head_carrier",
+        "joint": "mouth",
+        "port": "fixed+",
+        "hole": 1,
+        "mm3": 0.0
+      },
+      {
+        "name": "head_carrier",
+        "joint": "mouth",
+        "port": "fixed+",
+        "hole": 2,
+        "mm3": 111.3339
+      },
+      {
+        "name": "head_carrier",
+        "joint": "mouth",
+        "port": "fixed+",
+        "hole": 3,
+        "mm3": 0.0
+      },
+      {
+        "name": "head_carrier",
+        "joint": "mouth",
+        "port": "fixed+",
+        "hole": 4,
+        "mm3": 0.0
+      }
+    ],
+    "mesh_ok": true
+  },
+  {
+    "name": "head_yaw_roll",
+    "original_volume_mm3": 44278.02026255782,
+    "updated_volume_mm3": 44226.18845510701,
+    "removed_percent": 0.11705990273155331,
+    "cut_away_islands_mm3": [],
+    "bolt_lands_loss_mm3": [
+      0.0,
+      2.105252072226449e-05,
+      1.0086520717322855e-05,
+      8.927884394438479e-06,
+      -4.0971812325096835e-06,
+      1.7356054158312872e-05,
+      1.0950255926900354e-05,
+      -1.1618531274848465e-05
+    ],
+    "bolt_land_conflicts": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "entries": [
+      {
+        "name": "head_yaw_roll",
+        "joint": "head_yaw",
+        "port": "fixed+",
+        "hole": 1,
+        "mm3": 0.0192
+      },
+      {
+        "name": "head_yaw_roll",
+        "joint": "head_yaw",
+        "port": "fixed+",
+        "hole": 2,
+        "mm3": 0.0463
+      },
+      {
+        "name": "head_yaw_roll",
+        "joint": "head_yaw",
+        "port": "fixed+",
+        "hole": 3,
+        "mm3": 0.0
+      },
+      {
+        "name": "head_yaw_roll",
+        "joint": "head_yaw",
+        "port": "fixed+",
+        "hole": 4,
+        "mm3": 0.0031
+      },
+      {
+        "name": "head_yaw_roll",
+        "joint": "head_roll",
+        "port": "moving",
+        "hole": 1,
+        "mm3": 0.0621
+      },
+      {
+        "name": "head_yaw_roll",
+        "joint": "head_roll",
+        "port": "moving",
+        "hole": 2,
+        "mm3": 2.271
+      },
+      {
+        "name": "head_yaw_roll",
+        "joint": "head_roll",
+        "port": "moving",
+        "hole": 3,
+        "mm3": 0.694
+      },
+      {
+        "name": "head_yaw_roll",
+        "joint": "head_roll",
+        "port": "moving",
+        "hole": 4,
+        "mm3": 3.5719
+      }
+    ],
+    "mesh_ok": true
+  },
+  {
+    "name": "head_pitch_yaw",
+    "original_volume_mm3": 16938.4317160239,
+    "updated_volume_mm3": 16777.09256062933,
+    "removed_percent": 0.9525035026822559,
+    "cut_away_islands_mm3": [],
+    "bolt_lands_loss_mm3": [
+      0.0,
+      -2.7165964283426547e-05,
+      2.596817022038067e-05,
+      6.716223197145155e-06,
+      1.4072828619760003e-05,
+      5.428938280260809e-06,
+      2.7374466199603376e-05,
+      2.9234496679464428e-05
+    ],
+    "bolt_land_conflicts": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "entries": [
+      {
+        "name": "head_pitch_yaw",
+        "joint": "head_pitch",
+        "port": "moving",
+        "hole": 1,
+        "mm3": 0.0
+      },
+      {
+        "name": "head_pitch_yaw",
+        "joint": "head_pitch",
+        "port": "moving",
+        "hole": 2,
+        "mm3": 14.6447
+      },
+      {
+        "name": "head_pitch_yaw",
+        "joint": "head_pitch",
+        "port": "moving",
+        "hole": 3,
+        "mm3": 0.2512
+      },
+      {
+        "name": "head_pitch_yaw",
+        "joint": "head_pitch",
+        "port": "moving",
+        "hole": 4,
+        "mm3": 94.3059
+      },
+      {
+        "name": "head_pitch_yaw",
+        "joint": "head_yaw",
+        "port": "moving",
+        "hole": 1,
+        "mm3": 0.0065
+      },
+      {
+        "name": "head_pitch_yaw",
+        "joint": "head_yaw",
+        "port": "moving",
+        "hole": 2,
+        "mm3": 0.0
+      },
+      {
+        "name": "head_pitch_yaw",
+        "joint": "head_yaw",
+        "port": "moving",
+        "hole": 3,
+        "mm3": 1.0701
+      },
+      {
+        "name": "head_pitch_yaw",
+        "joint": "head_yaw",
+        "port": "moving",
+        "hole": 4,
+        "mm3": 0.2319
+      }
+    ],
+    "mesh_ok": true
+  }
+]

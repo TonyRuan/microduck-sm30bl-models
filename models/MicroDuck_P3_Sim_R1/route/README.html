@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck P3 · 运动训练 | R1</title>
+ <style>body{background:#f5f6f0;color:#183238;font:16px/1.8 system-ui,"PingFang SC",sans-serif;margin:0}main{width:min(1140px,92%);margin:auto;padding-bottom:96px}header{display:flex;justify-content:space-between;align-items:center;height:74px;border-bottom:2px solid #19383f;letter-spacing:.06em;font-size:14px;font-weight:700;color:#176a62}nav{padding-top:20px}h1{font-size:clamp(32px,4.3vw,52px);line-height:1.24;letter-spacing:-.035em;margin:42px 0 26px}h2{border-top:1px solid #bacac4;padding:21px 0 0;margin:42px 0 13px;font-size:27px}p{margin:13px 0}strong{color:#943923}a{color:#007268;text-decoration-thickness:1px;text-underline-offset:4px}section{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}figure{margin:0;background:#fff;padding-bottom:14px}video{display:block;width:100%;background:#143e45;aspect-ratio:1120/624}figcaption{padding:14px 18px 0;font-size:20px;font-weight:650}figure p{padding:0 18px;margin:6px 0;color:#536460;font-size:15px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;min-width:660px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c5d0c9;padding:11px 15px;text-align:left;vertical-align:top}th{background:#123e45;color:white}tr:nth-child(2n){background:#eaf0eb}td:first-child{font-weight:600;min-width:120px}li{margin-bottom:12px}code,pre{background:#e5ede9;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{padding:18px;background:#153b43;color:#eff9f2}pre code{background:none;padding:0}img{max-width:100%}p,li{overflow-wrap:anywhere}@media(max-width:800px){section{grid-template-columns:1fr}header{font-size:11px}body{font-size:15px}}</style><main><header><span>MICRODUCK &nbsp; / &nbsp; P3 &nbsp; · &nbsp; SM30BL</span><span>训练记录 &nbsp; R1</span></header><nav><a href="../index.html">← 返回动作总览</a></nav><h1>后倒再起身的失败诊断</h1>
+<p><strong>标称仿真中能连续爬起再走，但实际零件互穿，禁止用于实机或作为可行训练示范。</strong> 完整轨迹仅供定位几何、接触和执行器假设的问题。</p>
+<p><a href="full.npz">11.44 秒回放</a> 从俯仰 −41° 的 fb 状态自由后倒，前 2 秒保持站姿目标。随后 147 帧、2.94 秒的爬起指令以每秒 340° 为目标变化上限，保持站姿目标 2.5 秒，最后由 Walk(m, zero=True) 走 4 秒。全程没有重置或施加外力，最后 50 帧站稳判定全部通过。基座高度 203.97 mm，姿态偏差 0.031°，走动平面位移 237 mm，详见 <a href="nominal.json">标称结果</a>。</p>
+<ul>
+<li><a href="cad.json">CAD 检查</a> 逐毫秒检查 11,440 帧，591 帧存在几何交叠，涉及 12 对零件、1,463 个零件对与帧的组合。右髋偏航固定座与右膝舵机外壳有 427 帧交叠。最低顶点深入地面 1.448 mm。</li>
+<li>起身过程中左髋俯仰轴正功峰速达 21.37 rad/s，远超标称空载 7.64 rad/s。仿真只限制位置指令变化率和额定扭矩，缺少真实扭矩转速包络。左踝角度超 XML 边界 1.73°，至少一轴触限的累计时间 2.255 秒，竖向约束反力峰约 634 N。该瞬时值受接触求解模型影响。</li>
+<li><a href="stress.json">额外 17 组复验</a> 全部失败。含旧仰卧波形用于后倒、新波形用于平躺、0.5 ms 步长、站姿等待 1.98 与 2.02 秒，以及 12 组初始姿态、扭矩、摩擦、增益、延时和质量联合扰动。动作极为依赖初值。</li>
+</ul>
+<p>完整 NPZ 以 1 kHz 保存积分后位姿 qpos、速度 vel，另存该积分步的 torque、ctrl、com、load、sole。t 从 0.001 到 11.44 秒。phase 为 0、1、2、3，分别对应后倒、起身、站稳、步行，切换时刻为 2.00、4.94、7.44 秒。</p>
+<p>在本目录的工作副本中运行。完整重放使用上级 geom 和 simulation，几何复验另需 scipy 与 python-fcl。</p>
+<pre><code class="language-bash">python -B full.py
+python -B stress_route.py
+python -B ../geom/cadcheck.py full.npz -o cad.json
+</code></pre>
+<p>搜索从同一 fb 初值开始，先扩展动力学树，再分两轮细化落脚和平衡。标题中的失败指物理约束未通过。候选轨迹仅用于分析。以下是训练重跑顺序。</p>
+<pre><code class="language-bash">python -B pilot.py fb 340 130 26
+python -B capture.py pilot_fb_340_26.json
+cp catch_pilot_fb_340_26.json try_fb_340_26.json
+python -B capture.py try_fb_340_26.json
+python -B terminal.py catch_try_fb_340_26.json
+</code></pre>
+</main></html>

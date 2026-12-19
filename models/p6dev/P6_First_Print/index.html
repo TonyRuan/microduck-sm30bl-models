@@ -1,0 +1,94 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck P6 · SM30BL 左踝首件</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="index.html">MICRODUCK　/　P6B</a><span>SM30BL　·　FDM</span></header><main><h1>MicroDuck P6 · SM30BL 左踝首件</h1>
+<p><strong>先用一颗实物 SM30BL 验证能否装配。</strong> 这套首件含左踝、左小腿和左脚掌。单边输出的背面加一只轴承和一根金属隔套，形成从动支承。全程断电试配。P6 无护架，实机动力、跌倒起身和耐久性均未验证，<strong>尚未放行整机打印</strong>。</p>
+<p><a href="%E9%A6%96%E4%BB%B6%E4%BA%94%E9%87%91%E4%B8%8E%E9%9B%B6%E4%BB%B6.csv">五金与零件</a> · <a href="fit.html">量规说明</a> · <a href="module.html">单轴装配</a> · <a href="%E8%AF%95%E9%85%8D%E8%AE%B0%E5%BD%95.csv">试配记录</a></p>
+<h2>先印量规，再印装机件</h2>
+<p>解压后在切片器中分别打开下面三个文件，每个各打一次。3MF 保留零件与位置，按模型导入后自行选择机器和材料。<strong>保持毫米、100% 比例和原朝向。</strong> 选按层打印。脚掌单独居中并落到热床上。切片预览时核对件数、首层、外沿和支撑能否拆除。</p>
+<p>参考切片采用 220 × 220 mm 可用热床、PETG、0.4 mm 喷嘴与线宽、0.20 mm 首层及常规层高、顶底各 4 层。以下耗料按参考切片计，三次共约 94.89 g，含量规、支撑和外沿。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th style="text-align:right">件数</th>
+<th>墙数与网格填充</th>
+<th>支撑与附着</th>
+<th style="text-align:right">预计用料</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="00_fit.3mf">00_fit.3mf</a></td>
+<td style="text-align:right">3</td>
+<td>5 道，35%</td>
+<td>无支撑、无外沿</td>
+<td style="text-align:right">11.89 g</td>
+</tr>
+<tr>
+<td><a href="01_ankle.3mf">01_ankle.3mf</a></td>
+<td style="text-align:right">5</td>
+<td>5 道，35%</td>
+<td>全域支撑 50°，外沿 10 圈</td>
+<td style="text-align:right">62.63 g</td>
+</tr>
+<tr>
+<td><a href="left_foot.stl">left_foot.stl</a></td>
+<td style="text-align:right">1</td>
+<td>4 道，25%</td>
+<td>无支撑、无外沿</td>
+<td style="text-align:right">20.38 g</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="plates.png">00 与 01 的摆放图</a>用于核对件数。脚掌单独打印，包络约 79.67 × 57.72 × 7.50 mm。三件量规试配合格后再印余下六件。后续若继续整机并复用首件，00、01 两盘无需重印，<strong>02 盘删除左脚掌 left_foot，只保留右脚掌和面板</strong>。</p>
+<h2>左踝用哪些五金</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>装机用量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>舵机及附件</td>
+<td>SM30BL、Ø23 金属圆盘、原配中心 M3×6 各 1</td>
+</tr>
+<tr>
+<td>从动支承</td>
+<td>MR105ZZ 5×10×4 轴承、Ø5×8 光面隔套（内孔 3.1–3.3）、M3×14 低圆头及 Ø3.2×6×0.5 小平垫各 1</td>
+</tr>
+<tr>
+<td>压盖与安装耳</td>
+<td>M2×8 沉头和 M2 普通六角螺母各 2，M3×12 沉头 4</td>
+</tr>
+<tr>
+<td>驱动板</td>
+<td>M3×6 沉头 4，M3×8 沉头 2，RX-M3×5.7 热熔铜螺母 2，试片另备 1 枚</td>
+</tr>
+<tr>
+<td>小腿与脚掌</td>
+<td>M3×8 低圆头共 8，每处 4</td>
+</tr>
+<tr>
+<td>普通 M3 六角螺母</td>
+<td>总共 13 枚，含小腿 4、脚掌 4、安装耳 4、从动轴 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>低圆头要求头径不超过 5.7 mm、头高不超过 1.65 mm。沉头为 90°。分开存放两种 M3×8 螺钉。普通 M3 螺母对边 5.5 mm、厚 2.4 mm。准备卡尺、去毛刺工具、带深度控制的热熔头、细杆内六角、小开口扳手或尖嘴钳。</p>
+<h2>试装次序</h2>
+<ol>
+<li><strong>试量规。</strong> 按<a href="fit.html">量规说明</a>核对轴承、螺母、嵌件、安装耳与舵盘。孔位不符或两侧不能平稳贴合，停在这里排查。</li>
+<li><strong>装单轴。</strong> 取 01 盘 F01–F04，先清理支撑、孔口和螺母窝。按<a href="module.html">单轴图解</a>装好轴承与从动轴，再装舵机和驱动板。左踝用 fixed+ 与 moving 两个端口，各预放 4 枚 M3 螺母。<strong>约 84° 的转开角仅适用于未装舵机和舵盘的裸叉。</strong></li>
+<li><strong>接左小腿。</strong> 托住踝部，维持机械零位。鸭喙方向为前方。橙色小腿从上方朝下，略向后平移，每下降 100 mm 约后移 1 mm。在固定座 fixed+ 贴合处装 4 颗 M3×8 低圆头。沿螺钉轴横推会碰耳部五金。小腿顶端的膝部接口留空。</li>
+</ol>
+<p><img src="left_shin.png" alt="左小腿向下略向后接固定座" /></p>
+<ol start="4">
+<li><strong>接脚掌。</strong> 四个大沉台朝地，斜跟朝后。从下往上直推至 F02 的 moving 端口，用 4 颗 M3×8 低圆头从底面锁入。检查四颗螺钉头均埋入沉台。图中的 q 仅表示示意图距就位点的路径长度，图内省略了螺钉及线束。</li>
+</ol>
+<p><img src="left_foot.png" alt="左脚掌由下往上接活动叉" /></p>
+<h2>怎样判断首件可以保留</h2>
+<p>在支撑下用手轻缓检查装配，遇明显阻力立即停止。确认轴承无偏磨、叉架不刮固定座、舵盘与 F03 自然贴合、铜螺母无松动、脚底平放不晃、真实插头和引线不受夹挤。检查和拆卸后均无裂纹、发白或压痕，再填<a href="%E8%AF%95%E9%85%8D%E8%AE%B0%E5%BD%95.csv">试配记录</a>。</p>
+<p>试装后取下脚掌和小腿，保留单轴模组。若后续获准继续装配整机，左小腿要先接膝再接踝，脚掌后装。首件通过只能说明这颗舵机与这一组打印件的配合符合预期，仍需在整机验证负载、通电限位和动作余量。</p>
+<h2>版本与许可</h2>
+<p>P6B 的三处承力面改在两根大腿和颈前杆，首件与 P6B_FDM 包一致。基于 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics MicroDuck</a> 修改单边输出舵机支承和左踝。模型沿用<a href="licenses/UPSTREAM_MODELS.md">原模型许可</a>。</p>
+</main></html>

@@ -1,0 +1,150 @@
+{
+  "12": {
+    "moving": [
+      "left_shin"
+    ],
+    "fixed": [
+      "left_knee/F01_fixed_saddle",
+      "left_knee/F02_moving_fork",
+      "left_knee/F03_drive_cheek",
+      "left_knee/F04_bearing_cover",
+      "left_knee/REF_5x3p2x8_sleeve",
+      "left_knee/REF_MR105ZZ",
+      "left_knee/REF_SM30BL_case",
+      "left_knee/REF_SM30BL_shaft",
+      "left_knee/REF_SM30BL_horn",
+      "left_knee/fixed_hardware",
+      "left_knee/moving_hardware",
+      "left_knee/rear_plugs"
+    ],
+    "route": {
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "finish_mm": 0.0,
+      "sample_spacing": 0.1,
+      "samples": 1,
+      "hit": null
+    }
+  },
+  "13": {
+    "moving": [
+      "left_shin",
+      "left_knee/F01_fixed_saddle",
+      "left_knee/F02_moving_fork",
+      "left_knee/F03_drive_cheek",
+      "left_knee/F04_bearing_cover",
+      "left_knee/REF_5x3p2x8_sleeve",
+      "left_knee/REF_MR105ZZ",
+      "left_knee/REF_SM30BL_case",
+      "left_knee/REF_SM30BL_shaft",
+      "left_knee/REF_SM30BL_horn",
+      "left_knee/fixed_hardware",
+      "left_knee/moving_hardware",
+      "left_knee/rear_plugs",
+      "left_knee/moving_port_heads",
+      "left_knee/moving_port_shanks"
+    ],
+    "fixed": [
+      "left_ankle/F01_fixed_saddle",
+      "left_ankle/F02_moving_fork",
+      "left_ankle/F03_drive_cheek",
+      "left_ankle/F04_bearing_cover",
+      "left_ankle/REF_5x3p2x8_sleeve",
+      "left_ankle/REF_MR105ZZ",
+      "left_ankle/REF_SM30BL_case",
+      "left_ankle/REF_SM30BL_shaft",
+      "left_ankle/REF_SM30BL_horn",
+      "left_ankle/fixed_hardware",
+      "left_ankle/moving_hardware",
+      "left_ankle/rear_plugs"
+    ],
+    "route": {
+      "direction": [
+        0.009999500037496877,
+        0.0,
+        0.9999500037496877
+      ],
+      "finish_mm": 37.75188870824872,
+      "sample_spacing": 0.1,
+      "samples": 379,
+      "hit": null
+    }
+  },
+  "21": {
+    "moving": [
+      "right_shin"
+    ],
+    "fixed": [
+      "right_knee/F01_fixed_saddle",
+      "right_knee/F02_moving_fork",
+      "right_knee/F03_drive_cheek",
+      "right_knee/F04_bearing_cover",
+      "right_knee/REF_5x3p2x8_sleeve",
+      "right_knee/REF_MR105ZZ",
+      "right_knee/REF_SM30BL_case",
+      "right_knee/REF_SM30BL_shaft",
+      "right_knee/REF_SM30BL_horn",
+      "right_knee/fixed_hardware",
+      "right_knee/moving_hardware",
+      "right_knee/rear_plugs"
+    ],
+    "route": {
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "finish_mm": 0.0,
+      "sample_spacing": 0.1,
+      "samples": 1,
+      "hit": null
+    }
+  },
+  "22": {
+    "moving": [
+      "right_shin",
+      "right_knee/F01_fixed_saddle",
+      "right_knee/F02_moving_fork",
+      "right_knee/F03_drive_cheek",
+      "right_knee/F04_bearing_cover",
+      "right_knee/REF_5x3p2x8_sleeve",
+      "right_knee/REF_MR105ZZ",
+      "right_knee/REF_SM30BL_case",
+      "right_knee/REF_SM30BL_shaft",
+      "right_knee/REF_SM30BL_horn",
+      "right_knee/fixed_hardware",
+      "right_knee/moving_hardware",
+      "right_knee/rear_plugs",
+      "right_knee/moving_port_heads",
+      "right_knee/moving_port_shanks"
+    ],
+    "fixed": [
+      "right_ankle/F01_fixed_saddle",
+      "right_ankle/F02_moving_fork",
+      "right_ankle/F03_drive_cheek",
+      "right_ankle/F04_bearing_cover",
+      "right_ankle/REF_5x3p2x8_sleeve",
+      "right_ankle/REF_MR105ZZ",
+      "right_ankle/REF_SM30BL_case",
+      "right_ankle/REF_SM30BL_shaft",
+      "right_ankle/REF_SM30BL_horn",
+      "right_ankle/fixed_hardware",
+      "right_ankle/moving_hardware",
+      "right_ankle/rear_plugs"
+    ],
+    "route": {
+      "direction": [
+        0.009999500037496877,
+        0.0,
+        0.9999500037496877
+      ],
+      "finish_mm": 37.75188870824872,
+      "sample_spacing": 0.1,
+      "samples": 379,
+      "hit": null
+    }
+  }
+}

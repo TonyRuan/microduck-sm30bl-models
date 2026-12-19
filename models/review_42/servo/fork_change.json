@@ -1,0 +1,44 @@
+{
+  "units": "mm",
+  "feature": "Inner edge y=14 to y=15.6, at z=39.1 through 46.9. No other cut, hole or envelope change.",
+  "pilot_inside_wall_mm": 1.4000000000000004,
+  "insert_outer_envelope_wall_mm": 1.0999999999999996,
+  "original_volume_mm3": 7769.4047695746185,
+  "result_volume_mm3": 7519.804769574608,
+  "result_centroid_mm": [
+    -7.680864021651243e-14,
+    16.975983623746398,
+    8.338056129128272
+  ],
+  "print_extents_mm": [
+    25.799999237060547,
+    62.30000114440918,
+    31.800000190734863
+  ],
+  "local_to_print": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      12.9
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      15.4
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      24.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

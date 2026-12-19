@@ -1,0 +1,887 @@
+{
+  "units": "mm",
+  "neutral_axes": "X forward, Y left, Z up",
+  "matrix_convention": "row-major matrix acting on homogeneous column vectors; module local bearing/output axis +Z passes (0,0,20). Apply rigid motion for parent to fixed and joint to moving parts.",
+  "joints": {
+    "left_hip_yaw": {
+      "parent": null,
+      "center": [
+        -86,
+        60,
+        310
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "matrix": [
+        [
+          -0.0,
+          1.0,
+          0.0,
+          -86.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          60.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          330.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -25.0,
+        30.0
+      ],
+      "original_center_mm": [
+        7.14386,
+        17.5,
+        -5.0
+      ]
+    },
+    "left_hip_roll": {
+      "parent": "left_hip_yaw",
+      "center": [
+        0,
+        60,
+        306
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          -0.0,
+          1.0,
+          -20.0
+        ],
+        [
+          -1.0,
+          -0.0,
+          0.0,
+          60.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          306.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -22.0,
+        22.0
+      ],
+      "original_center_mm": [
+        23.74386,
+        17.5,
+        -17.5
+      ]
+    },
+    "left_hip_pitch": {
+      "parent": "left_hip_roll",
+      "center": [
+        0,
+        60,
+        218
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          1.0,
+          40.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          218.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -90.0,
+        90.0
+      ],
+      "original_center_mm": [
+        5.24386,
+        38.5,
+        -17.5
+      ]
+    },
+    "left_knee": {
+      "parent": "left_hip_pitch",
+      "center": [
+        0,
+        60,
+        132
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          -1.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          -1.0,
+          80.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          132.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -90.0,
+        90.0
+      ],
+      "original_center_mm": [
+        -30.53324,
+        38.5,
+        -39.5
+      ]
+    },
+    "left_ankle": {
+      "parent": "left_knee",
+      "center": [
+        0,
+        60,
+        46
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          1.0,
+          40.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          46.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -90.0,
+        90.0
+      ],
+      "original_center_mm": [
+        -30.53324,
+        65.0,
+        -81.5
+      ]
+    },
+    "right_hip_yaw": {
+      "parent": null,
+      "center": [
+        -86,
+        -60,
+        310
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "matrix": [
+        [
+          -0.0,
+          1.0,
+          0.0,
+          -86.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -60.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          330.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -30.0,
+        25.0
+      ],
+      "original_center_mm": [
+        7.14386,
+        -17.5,
+        -5.0
+      ]
+    },
+    "right_hip_roll": {
+      "parent": "right_hip_yaw",
+      "center": [
+        0,
+        -60,
+        306
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          -0.0,
+          1.0,
+          -20.0
+        ],
+        [
+          -1.0,
+          -0.0,
+          0.0,
+          -60.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          306.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -22.0,
+        22.0
+      ],
+      "original_center_mm": [
+        23.74386,
+        -17.5,
+        -17.5
+      ]
+    },
+    "right_hip_pitch": {
+      "parent": "right_hip_roll",
+      "center": [
+        0,
+        -60,
+        218
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          -1.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          -1.0,
+          -40.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          218.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -90.0,
+        90.0
+      ],
+      "original_center_mm": [
+        5.24386,
+        -38.5,
+        -17.5
+      ]
+    },
+    "right_knee": {
+      "parent": "right_hip_pitch",
+      "center": [
+        0,
+        -60,
+        132
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          1.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          1.0,
+          -80.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          132.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -90.0,
+        90.0
+      ],
+      "original_center_mm": [
+        -30.53324,
+        -38.5,
+        -39.5
+      ]
+    },
+    "right_ankle": {
+      "parent": "right_knee",
+      "center": [
+        0,
+        -60,
+        46
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          -1.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          -1.0,
+          -40.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          46.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -90.0,
+        90.0
+      ],
+      "original_center_mm": [
+        -30.53324,
+        -65.0,
+        -81.5
+      ]
+    },
+    "neck_pitch": {
+      "parent": null,
+      "center": [
+        37,
+        0,
+        398
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          37.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          20.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0,
+          398.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -90.0,
+        60.0
+      ],
+      "original_center_mm": [
+        27.1439,
+        14.5,
+        32.5
+      ]
+    },
+    "head_pitch": {
+      "parent": "neck_pitch",
+      "center": [
+        37,
+        0,
+        484
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          37.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -20.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          484.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -90.0,
+        90.0
+      ],
+      "original_center_mm": [
+        27.151382,
+        14.5,
+        82.5229
+      ]
+    },
+    "head_yaw": {
+      "parent": "head_pitch",
+      "center": [
+        89,
+        0,
+        486
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          89.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          466.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -170.0,
+        170.0
+      ],
+      "original_center_mm": [
+        27.151382,
+        -0.1,
+        99.316
+      ]
+    },
+    "head_roll": {
+      "parent": "head_yaw",
+      "center": [
+        99,
+        0,
+        575
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          119.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          575.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -25.0,
+        25.0
+      ],
+      "original_center_mm": [
+        11.151382,
+        -0.1,
+        115.816
+      ]
+    },
+    "mouth": {
+      "parent": "head_roll",
+      "center": [
+        124,
+        0,
+        639
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          124.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -20.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          639.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_range_deg": [
+        -5.0,
+        30.0
+      ],
+      "original_center_mm": [
+        27.151382,
+        40.0,
+        119.016
+      ]
+    }
+  },
+  "links": {
+    "left_yaw_to_roll": {
+      "mesh": "STL/left_yaw_to_roll.stl",
+      "motion": "left_hip_yaw",
+      "volume_cm3": 21.4566,
+      "volume_center": [
+        -30.788601050640125,
+        60.00000000118156,
+        338.55613213903104
+      ]
+    },
+    "left_hip_spacer": {
+      "mesh": "STL/left_hip_spacer.stl",
+      "motion": "left_hip_roll",
+      "volume_cm3": 7.9412,
+      "volume_center": [
+        2.3800362655003537e-16,
+        59.99999999999998,
+        269.0000000000001
+      ]
+    },
+    "left_thigh_spacer": {
+      "mesh": "STL/left_thigh_spacer.stl",
+      "motion": "left_hip_pitch",
+      "volume_cm3": 6.8832,
+      "volume_center": [
+        0.0,
+        60.000000000000014,
+        182.00000000000006
+      ]
+    },
+    "left_shin_spacer": {
+      "mesh": "STL/left_shin_spacer.stl",
+      "motion": "left_knee",
+      "volume_cm3": 6.8832,
+      "volume_center": [
+        8.258237002347394e-18,
+        60.00000000000001,
+        95.99999999999993
+      ]
+    },
+    "right_yaw_to_roll": {
+      "mesh": "STL/right_yaw_to_roll.stl",
+      "motion": "right_hip_yaw",
+      "volume_cm3": 21.4566,
+      "volume_center": [
+        -30.788601050639937,
+        -59.999999998818446,
+        338.5561321390311
+      ]
+    },
+    "right_hip_spacer": {
+      "mesh": "STL/right_hip_spacer.stl",
+      "motion": "right_hip_roll",
+      "volume_cm3": 7.9412,
+      "volume_center": [
+        2.3800362655003537e-16,
+        -59.99999999999998,
+        269.00000000000017
+      ]
+    },
+    "right_thigh_spacer": {
+      "mesh": "STL/right_thigh_spacer.stl",
+      "motion": "right_hip_pitch",
+      "volume_cm3": 6.8832,
+      "volume_center": [
+        0.0,
+        -60.000000000000014,
+        182.00000000000006
+      ]
+    },
+    "right_shin_spacer": {
+      "mesh": "STL/right_shin_spacer.stl",
+      "motion": "right_knee",
+      "volume_cm3": 6.8832,
+      "volume_center": [
+        8.258237002347394e-18,
+        -60.00000000000001,
+        95.99999999999993
+      ]
+    },
+    "neck_spacer": {
+      "mesh": "STL/neck_spacer.stl",
+      "motion": "neck_pitch",
+      "volume_cm3": 6.8832,
+      "volume_center": [
+        37.0,
+        -1.0322796252934245e-16,
+        434.0
+      ]
+    },
+    "pitch_to_head_yaw": {
+      "mesh": "STL/pitch_to_head_yaw.stl",
+      "motion": "head_pitch",
+      "volume_cm3": 24.9372,
+      "volume_center": [
+        55.00289177170385,
+        -34.9305386029808,
+        511.91441469366026
+      ]
+    },
+    "yaw_to_head_roll": {
+      "mesh": "STL/yaw_to_head_roll.stl",
+      "motion": "head_yaw",
+      "volume_cm3": 16.277,
+      "volume_center": [
+        93.26718811389985,
+        25.583709442838696,
+        510.50565511820054
+      ]
+    },
+    "head_cheek_bridge": {
+      "mesh": "STL/head_cheek_bridge.stl",
+      "motion": "head_roll",
+      "volume_cm3": 17.8242,
+      "volume_center": [
+        78.46897858456764,
+        1.8570716954196747e-09,
+        626.6006262287273
+      ]
+    },
+    "trunk_bridge": {
+      "mesh": "STL/trunk_bridge.stl",
+      "motion": null,
+      "volume_cm3": 91.3682,
+      "volume_center": [
+        -86.033980570483,
+        2.1473323660844622e-07,
+        326.4076927201863
+      ]
+    }
+  },
+  "skin_interfaces": {
+    "torso": [
+      [
+        -137,
+        -38,
+        340
+      ],
+      [
+        -137,
+        38,
+        340
+      ]
+    ],
+    "head": [
+      [
+        62,
+        -18,
+        642
+      ],
+      [
+        62,
+        18,
+        642
+      ]
+    ],
+    "feet": "ankle moving ports; z=17",
+    "beak": "mouth moving port; x=153"
+  }
+}

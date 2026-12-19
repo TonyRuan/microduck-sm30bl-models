@@ -1,0 +1,102 @@
+{
+  "biped": {
+    "all": {
+      "count": 75,
+      "task": 67,
+      "within_box_and_task": 43
+    },
+    "explore_0.5": {
+      "count": 6,
+      "task": 6,
+      "within_box_and_task": 3
+    },
+    "explore_1": {
+      "count": 6,
+      "task": 6,
+      "within_box_and_task": 0
+    },
+    "explore_2": {
+      "count": 6,
+      "task": 4,
+      "within_box_and_task": 0
+    },
+    "push": {
+      "count": 24,
+      "task": 24,
+      "within_box_and_task": 19
+    },
+    "start": {
+      "count": 10,
+      "task": 10,
+      "within_box_and_task": 10
+    },
+    "weak": {
+      "count": 6,
+      "task": 2,
+      "within_box_and_task": 2
+    },
+    "step": {
+      "count": 3,
+      "task": 1,
+      "within_box_and_task": 0
+    },
+    "payload": {
+      "count": 3,
+      "task": 3,
+      "within_box_and_task": 1
+    },
+    "pilot_passed": 8,
+    "ppo_passed": 21,
+    "ppo_total": 24
+  },
+  "quad": {
+    "all": {
+      "count": 75,
+      "task": 71,
+      "within_box_and_task": 66
+    },
+    "explore_0.5": {
+      "count": 6,
+      "task": 6,
+      "within_box_and_task": 6
+    },
+    "explore_1": {
+      "count": 6,
+      "task": 6,
+      "within_box_and_task": 6
+    },
+    "explore_2": {
+      "count": 6,
+      "task": 5,
+      "within_box_and_task": 0
+    },
+    "push": {
+      "count": 24,
+      "task": 24,
+      "within_box_and_task": 24
+    },
+    "start": {
+      "count": 10,
+      "task": 10,
+      "within_box_and_task": 10
+    },
+    "weak": {
+      "count": 6,
+      "task": 5,
+      "within_box_and_task": 5
+    },
+    "step": {
+      "count": 3,
+      "task": 1,
+      "within_box_and_task": 1
+    },
+    "payload": {
+      "count": 3,
+      "task": 3,
+      "within_box_and_task": 3
+    },
+    "pilot_passed": 8,
+    "ppo_passed": 24,
+    "ppo_total": 24
+  }
+}

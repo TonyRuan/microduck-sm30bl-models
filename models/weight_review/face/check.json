@@ -1,0 +1,95 @@
+{
+  "filename": "face_one.stl",
+  "sha256": "09cd536cf852c175a7953fdd6df98abceeb1cd26164d09e21cc02906a77d4783",
+  "bed_offset": [
+    -70.15254317586036,
+    348.9740166379582,
+    0.0
+  ],
+  "dimensions_mm": [
+    139.97918701171875,
+    68.73361206054688,
+    5.400000095367432
+  ],
+  "volume_mm3": 15872.602994346875,
+  "com_cad_mm": [
+    131.2033651518922,
+    -0.8601640318437136,
+    379.89590286992114
+  ],
+  "unit_inertia_m2": [
+    [
+      0.001507342162049312,
+      4.78829185249043e-07,
+      -4.081455477176712e-07
+    ],
+    [
+      4.78829185249043e-07,
+      0.0003355503416495353,
+      6.263540751354777e-06
+    ],
+    [
+      -4.081455477176712e-07,
+      6.263540751354777e-06,
+      0.0011737384606127377
+    ]
+  ],
+  "checks": {
+    "skin/head_R": {
+      "rest_common_mm3": 0.0,
+      "rest_distance_mm": 0.0,
+      "exit_from_mm": 0.005,
+      "steps": 43
+    },
+    "skin/head_L": {
+      "rest_common_mm3": 0.0,
+      "rest_distance_mm": 0.0,
+      "exit_from_mm": 0.005,
+      "steps": 43
+    },
+    "skin/lower_bill": {
+      "rest_common_mm3": 0.0,
+      "rest_distance_mm": 5.813866014608591,
+      "exit_from_mm": 0.005,
+      "steps": 1
+    }
+  },
+  "bolts": [
+    {
+      "center_mm": [
+        130.0,
+        49.6,
+        369.642624
+      ],
+      "bolt_entry_intersections": {},
+      "part_overlap_mm3": 0.0
+    },
+    {
+      "center_mm": [
+        130.0,
+        49.6,
+        392.842624
+      ],
+      "bolt_entry_intersections": {},
+      "part_overlap_mm3": 0.0
+    },
+    {
+      "center_mm": [
+        130.0,
+        -49.6,
+        369.642624
+      ],
+      "bolt_entry_intersections": {},
+      "part_overlap_mm3": 0.0
+    },
+    {
+      "center_mm": [
+        130.0,
+        -49.6,
+        392.842624
+      ],
+      "bolt_entry_intersections": {},
+      "part_overlap_mm3": 0.0
+    }
+  ]
+}

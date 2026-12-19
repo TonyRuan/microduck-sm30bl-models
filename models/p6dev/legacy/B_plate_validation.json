@@ -1,0 +1,138 @@
+{
+  "method": "All 3MF object triangles and winding compared with current printable STL after XY translation and optional quarter turn. 0.00005 mm absolute tolerance. Extrusion coordinate envelope shrunk by a nominal half-line width of 0.2 mm.",
+  "changes": [
+    "left_roll_pitch",
+    "right_roll_pitch",
+    "body_R"
+  ],
+  "objects": 54,
+  "parts": 83,
+  "gauges": 3,
+  "builds": 15,
+  "bed_mm": [
+    220,
+    220,
+    250
+  ],
+  "min_model_gap_mm": 12.200000762939453,
+  "min_nominal_extrusion_clearance_mm": 3.0690000000000053,
+  "beds": [
+    {
+      "plate": "00_fit",
+      "extrusion_min_bed_edge_mm": 44.699999999999996,
+      "physical_gap_bbox_mm": 13.0,
+      "layers": 35,
+      "runs": 1,
+      "count": 3,
+      "plate_sha256": "3aff3d3c166e195f3b8399c37f75aea1d12232ae1ff838ba1d3b14fd812cedd8"
+    },
+    {
+      "plate": "01_ankle",
+      "extrusion_min_bed_edge_mm": 15.700000000000001,
+      "physical_gap_bbox_mm": 12.200000762939453,
+      "layers": 231,
+      "runs": 1,
+      "count": 5,
+      "plate_sha256": "42a8cd17de1af8afa78185af1e29ec1169b0e666f02600c57c64385ba1ec442c"
+    },
+    {
+      "plate": "02_feet",
+      "extrusion_min_bed_edge_mm": 20.185000000000002,
+      "physical_gap_bbox_mm": 20.3272705078125,
+      "layers": 37,
+      "runs": 1,
+      "count": 3,
+      "plate_sha256": "16d1a101cce988f7da50ebd0cbec3b3970a983428507dbeaa1a2f277f31b5a78"
+    },
+    {
+      "plate": "03_hips",
+      "extrusion_min_bed_edge_mm": 16.303,
+      "physical_gap_bbox_mm": 13.91265869140625,
+      "layers": 197,
+      "runs": 1,
+      "count": 4,
+      "plate_sha256": "ae7b2836d5873220692892b66067a07feebebbaead37de7f791d4310e162d6b5"
+    },
+    {
+      "plate": "04_core",
+      "extrusion_min_bed_edge_mm": 4.100000000000011,
+      "physical_gap_bbox_mm": 12.997611999511719,
+      "layers": 465,
+      "runs": 1,
+      "count": 2,
+      "plate_sha256": "d92fdd1f3a4e6fa8978affde18978f51c7ce8ba6cffc677b872459da61b678b1"
+    },
+    {
+      "plate": "05_joints4",
+      "extrusion_min_bed_edge_mm": 8.49999999999999,
+      "physical_gap_bbox_mm": 12.999999762939453,
+      "layers": 181,
+      "runs": 3,
+      "count": 16,
+      "plate_sha256": "44da21bac7f3487ce4055d5bb3435d2aacb703109e25c09904a20719c0155ba7"
+    },
+    {
+      "plate": "06_joints2",
+      "extrusion_min_bed_edge_mm": 15.675,
+      "physical_gap_bbox_mm": 12.999999762939453,
+      "layers": 181,
+      "runs": 1,
+      "count": 8,
+      "plate_sha256": "7c6ab4ee8f604a82a86daec2ef424e35cc144dc515c713ff8735a1e227a8e1d8"
+    },
+    {
+      "plate": "07_legs",
+      "extrusion_min_bed_edge_mm": 7.75,
+      "physical_gap_bbox_mm": 13.499069213867188,
+      "layers": 233,
+      "runs": 1,
+      "count": 3,
+      "plate_sha256": "b7cda22c0d47d6ac066419d75ff3a1882d68b73027cf30ae26c66d5031f69387"
+    },
+    {
+      "plate": "08_neck",
+      "extrusion_min_bed_edge_mm": 12.328999999999997,
+      "physical_gap_bbox_mm": 12.726345733642574,
+      "layers": 313,
+      "runs": 1,
+      "count": 5,
+      "plate_sha256": "c520582113513430ee237f51900750abb2810370b33fa8073538023f480b091f"
+    },
+    {
+      "plate": "09_body",
+      "extrusion_min_bed_edge_mm": 28.824,
+      "physical_gap_bbox_mm": 13.490921020507812,
+      "layers": 261,
+      "runs": 1,
+      "count": 2,
+      "plate_sha256": "2a390766a4e6ad74c0a4dc0626a038d3590e6a59f1729b2663b463d4d69148b2"
+    },
+    {
+      "plate": "10_bill",
+      "extrusion_min_bed_edge_mm": 34.079,
+      "physical_gap_bbox_mm": null,
+      "layers": 230,
+      "runs": 1,
+      "count": 1,
+      "plate_sha256": "a777a2cc167ff514ccf4fc50ea88f120ec8d86197b65203e65118c4eea236988"
+    },
+    {
+      "plate": "11_head_L",
+      "extrusion_min_bed_edge_mm": 3.0690000000000053,
+      "physical_gap_bbox_mm": null,
+      "layers": 368,
+      "runs": 1,
+      "count": 1,
+      "plate_sha256": "bd50a4b8bea2e2fd5fbb302272a8a916d96e77b25977ac10cefdc0bfba6f9fcb"
+    },
+    {
+      "plate": "12_head_R",
+      "extrusion_min_bed_edge_mm": 3.1990000000000007,
+      "physical_gap_bbox_mm": null,
+      "layers": 368,
+      "runs": 1,
+      "count": 1,
+      "plate_sha256": "c7679e2df896d6ebe301711c89234cd069e803b247071d8e534dadfc7ac16b1a"
+    }
+  ]
+}

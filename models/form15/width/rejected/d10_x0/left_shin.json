@@ -1,0 +1,332 @@
+{
+  "name": "left_shin",
+  "shift": [
+    0.0,
+    -10.0,
+    0.0
+  ],
+  "volume_mm3": 14806.543065223354,
+  "mass_g": 13.77132329320215,
+  "mass_method": "CuraEngine 0.2 mm 5 walls grid35 1.27",
+  "com_cad_mm": [
+    -32.618383337097114,
+    76.6755040625248,
+    70.37796597153076
+  ],
+  "unit_inertia_m2": [
+    [
+      0.00027355794411250926,
+      9.912763555537644e-05,
+      0.00011232821291789798
+    ],
+    [
+      9.912763555537644e-05,
+      0.00036216074060161594,
+      -7.291586764273336e-05
+    ],
+    [
+      0.00011232821291789798,
+      -7.291586764273336e-05,
+      0.0002810894413832015
+    ]
+  ],
+  "T": [
+    [
+      -1.0,
+      0.0,
+      0.0,
+      -16.459583282470703
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -58.900001525878906
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      86.6279525756836
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "ports": [
+    [
+      [
+        -57.959832,
+        92.0,
+        86.647952
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        [
+          -52.959832,
+          98.0,
+          86.647952
+        ],
+        [
+          -52.959832,
+          86.0,
+          86.647952
+        ],
+        [
+          -62.959832,
+          98.0,
+          86.647952
+        ],
+        [
+          -62.959832,
+          86.0,
+          86.647952
+        ]
+      ]
+    ],
+    [
+      [
+        -29.459832,
+        68.9,
+        50.047952
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        [
+          -29.459832,
+          62.900000000000006,
+          56.047952
+        ],
+        [
+          -29.459832,
+          74.9,
+          56.047952
+        ],
+        [
+          -29.459832,
+          62.900000000000006,
+          44.047952
+        ],
+        [
+          -29.459832,
+          74.9,
+          44.047952
+        ]
+      ]
+    ]
+  ],
+  "loss_mm3": [
+    0,
+    0,
+    0,
+    0,
+    5.341753977508129e-09,
+    1.8338750926116558e-10,
+    0,
+    0
+  ],
+  "cuts": [
+    [
+      "left_hip_pitch/F01_fixed_saddle",
+      46
+    ],
+    [
+      "left_hip_pitch/F01_fixed_saddle",
+      48
+    ],
+    [
+      "left_hip_pitch/F01_fixed_saddle",
+      50
+    ],
+    [
+      "left_hip_pitch/F01_fixed_saddle",
+      52
+    ],
+    [
+      "left_thigh",
+      34
+    ],
+    [
+      "left_thigh",
+      36
+    ],
+    [
+      "left_thigh",
+      38
+    ],
+    [
+      "left_thigh",
+      40
+    ],
+    [
+      "left_thigh",
+      42
+    ],
+    [
+      "left_thigh",
+      44
+    ],
+    [
+      "left_thigh",
+      46
+    ],
+    [
+      "left_thigh",
+      48
+    ],
+    [
+      "left_thigh",
+      50
+    ],
+    [
+      "left_thigh",
+      52
+    ],
+    [
+      "skin/left_foot",
+      -57
+    ],
+    [
+      "skin/left_foot",
+      -56
+    ],
+    [
+      "skin/left_foot",
+      -55
+    ],
+    [
+      "skin/left_foot",
+      -54
+    ],
+    [
+      "skin/left_foot",
+      -53
+    ],
+    [
+      "skin/left_foot",
+      -52
+    ],
+    [
+      "skin/left_foot",
+      -51
+    ],
+    [
+      "skin/left_foot",
+      -50
+    ],
+    [
+      "skin/left_foot",
+      -49
+    ],
+    [
+      "skin/left_foot",
+      -48
+    ],
+    [
+      "skin/left_foot",
+      -47
+    ],
+    [
+      "skin/left_foot",
+      -46
+    ],
+    [
+      "skin/left_foot",
+      -45
+    ],
+    [
+      "skin/left_foot",
+      -44
+    ],
+    [
+      "left_ankle/F02_moving_fork",
+      -57
+    ],
+    [
+      "left_ankle/F02_moving_fork",
+      -55
+    ],
+    [
+      "left_ankle/F01_fixed_saddle",
+      0
+    ]
+  ],
+  "bounds": [
+    [
+      -67.05982971191406,
+      58.900001525878906,
+      40.49795150756836
+    ],
+    [
+      -16.459583282470703,
+      102.5,
+      86.6279525756836
+    ]
+  ],
+  "sha256": "1a005cfd35d62c2410b1e141611d08b99ddb3b4891524c928a9528763f4e6f17",
+  "slice": {
+    "profile": "grid35",
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 1.75,
+      "infill_line_distance": 2.2857142857142856,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10,
+      "infill_pattern": "grid",
+      "infill_sparse_density": 35,
+      "infill_line_width": 0.4,
+      "support_enable": true,
+      "adhesion_type": "brim"
+    },
+    "name": "left_shin",
+    "sha256": "2a5737bfadd50dab71d6e72bb1032f2db90432aee0fbf300fcb94ba3a2e00ecf",
+    "layers": 231,
+    "lengths": {
+      "SKIRT": 84.23157,
+      "SUPPORT": 786.8122500000023,
+      "WALL-INNER": 2398.291809999985,
+      "WALL-OUTER": 734.5660300000002,
+      "SKIN": 446.9488200000009,
+      "FILL": 928.4224000000002
+    },
+    "mass": 13.77132329320215,
+    "g1_moves_with_e": 87557,
+    "bounds_xy": [
+      [
+        77.895,
+        81.931
+      ],
+      [
+        139.091,
+        135.03
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 228
+  }
+}

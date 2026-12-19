@@ -1,0 +1,295 @@
+{
+  "sources": {
+    "reference": {
+      "bands": "64ebb9df0ceb35eb56965e4b268abd5d4e452b921743905aad1611a2740b74a7",
+      "battery": "d6af1af09a7031fed1158b8aec851b9e8c3e4568629c7543c6ec57beeb483102",
+      "controller": "e904301cf32d2ec857c264f3164eeeddfba63b262f29f522db78bb65ed0a5a0f",
+      "exit": "d7c5c608465b06d5596b8c72d4cf741f0b7fad043fb99293bd7875454fc9a65a",
+      "pads": "aa18c944bd5bc9e13c8751546530ad24a9cb6feec4b525499b2d3953455a50d0",
+      "rear_tray": "059d83e1b693841c4f98865f3c42b73ef39a71372951bf9fbf29a0f2d905ef64"
+    },
+    "model": {
+      "xml": "b41e4b0d94028c6aac94b381f914db8aadf26f1ceb08ab450fe78ee09e9a23a0",
+      "hardware.npz": "4aab02ddc398c243ad67c14a1a44b86190c41c12057b2a88685262e1f0907b24",
+      "assets/F01_fixed_saddle.stl": "196a1501fd9c33b5ed1eff9a53f7524415f4467a1d2071bc00ed4ddd9d216a06",
+      "assets/F04_bearing_cover.stl": "f7898e5ecec14d320040f4aae2df9e73498c7a9994f776b94d3bd0d7dcad8c1a",
+      "assets/REF_MR105ZZ.stl": "a17d4e4e0e23b9cb79b657e7df3ec5646eefe1a4360d11a1303872d7132f787a",
+      "assets/REF_SM30BL_case.stl": "da4612ec68547367ddce4cb78b2e9836b0d52cff91e7f5d86ce2aefb3904e9c3",
+      "assets/F02_moving_fork.stl": "7e88bd169ef235e8de15d21b47a48bd3b26773439fab970485f2da6a530773d2",
+      "assets/F03_drive_cheek.stl": "2d82e9682f57a5d727cf56bb489eba878739bdfc8bbc92e96ad4744b056c5bdc",
+      "assets/REF_5x3p2x8_sleeve.stl": "5e747da57941f48351ddb38f844233532a26390662856b7982b00496862e8764",
+      "assets/REF_SM30BL_horn.stl": "a5f29573416b5a752ee0ebe79d5c5eea22c53697893e126b7c4023f0fd96a754",
+      "assets/trunk.stl": "27af59c5578207df6d15082202cab0497550026a3a8a9ed35f4d7943212b67a4",
+      "assets/body_L.stl": "be869fb389a2cd374e04b277f46cb83a977bf08d7b5a68e81a62d0cc828f873a",
+      "assets/body_R.stl": "31012e69b91d4595a4cdfc909caa86cf866ad32427f4339f357fb9dab4b2c395",
+      "assets/battery.stl": "d6af1af09a7031fed1158b8aec851b9e8c3e4568629c7543c6ec57beeb483102",
+      "assets/electronics.stl": "e904301cf32d2ec857c264f3164eeeddfba63b262f29f522db78bb65ed0a5a0f",
+      "assets/rear_tray.stl": "059d83e1b693841c4f98865f3c42b73ef39a71372951bf9fbf29a0f2d905ef64",
+      "assets/left_yaw_roll.stl": "a32873ec1385955257c0ee56dcb0dfb5995ec3b7d022e226d59e406efd074d19",
+      "assets/left_roll_pitch.stl": "bdff4f5053cb8456f216e9398f5ad71a348c134bb4c651732ebff4da67514e24",
+      "assets/left_thigh.stl": "b55548879cc8f05e713370369f548bb57b5ec117c65c2ddf3407826c54af5ffc",
+      "assets/P3/left_shin.stl": "ea2d143a2981fbe810a397a5c563de95586bc6f78339814591a5a231441f5bbf",
+      "assets/P2/left_foot.stl": "df82b5e0866034407104438e46c6493f942a3c27ca61837f55d93afc60ddd1e5",
+      "assets/neck_rear.stl": "60e98f58d81b37a6aad724113fd8e0af465003b55a6d70146fb13dd45a9131ce",
+      "assets/neck_front.stl": "185d0026ca26048b02c500469264cb1443f46900ee95a591af92ea5883326385",
+      "assets/head_pitch_yaw.stl": "f4550d63bfcfa17e0ebcd2d696814f177f9d3c98bf79ce5ee17986b2f1e56e79",
+      "assets/head_yaw_roll.stl": "2dd80ead238d21a6b3813c945c9c4845a406f2022dbdd2acc71ff4e983e84a76",
+      "assets/head_carrier.stl": "ae00a58d1eb0a4ea8d0cc796f3bd23c31ba9a811ba137d946c4526b1d7e7440c",
+      "assets/head_R.stl": "533abc65a6c30585ba7398fa672e7f186a92941939a692fb259f078fdd7fea49",
+      "assets/head_L.stl": "c376ba5bcea763fdbfc81b95d7420288a33cd185406a7584f8697bc4dfc81b14",
+      "assets/face.stl": "c558630365156d56da112ae5ea0301b62d7d01562368a6a70e7b71ba8211a78b",
+      "assets/lower_bill.stl": "19d60821f6e8c9d1966f07e8890f0ec7fa40ba40d78e5804b6172ab1750ac2c6",
+      "assets/right_yaw_roll.stl": "71e43c74c3e7187cc7d34a4445d6fb7c1dd9b47e62e08441b7c60f5e781b880a",
+      "assets/right_roll_pitch.stl": "38e6fe89c53333f0810d5ccf0d94a5ce545677920afacbce9e6e2d30dbbe293d",
+      "assets/right_thigh.stl": "6694dee15bde0a07887471644f1172ebf4020282ac74907ef90d65a470dc3c30",
+      "assets/P3/right_shin.stl": "f5b6f4fbf41a536196eb8bc73853da1209644813e272072baa1ee467ce5ff544",
+      "assets/P2/right_foot.stl": "1430da65b8a18edbfd0896e9851a076b2055a36c1bf523fe02601dd814790edd"
+    },
+    "tray_print": "6f3dee3b7ea397983714e1407bfcdae09b903ffff8e5c043dcd633e17524446b"
+  },
+  "reference_vs_simulation_max_bound_error_mm": {
+    "rear_tray": 0.0,
+    "battery": 0.0,
+    "controller": 0.0
+  },
+  "assembled_pairs": {
+    "bands--battery": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 3.5900001525878906
+    },
+    "bands--controller": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 2.8000030517578125
+    },
+    "bands--exit": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 3.6999998092651367
+    },
+    "bands--pads": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.0
+    },
+    "bands--rear_tray": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.08980354125679171
+    },
+    "bands--body_L": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 1.9309414443348094
+    },
+    "bands--body_R": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 1.9319027112477551
+    },
+    "bands--trunk": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.20999908447265625
+    },
+    "bands--tray_bolts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 13.212196102853142
+    },
+    "bands--tray_nuts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 15.288887023925781
+    },
+    "battery--controller": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 3.0
+    },
+    "battery--exit": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.0
+    },
+    "battery--pads": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.0
+    },
+    "battery--rear_tray": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 1.0
+    },
+    "battery--body_L": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 6.90412658670728
+    },
+    "battery--body_R": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 6.904998480657204
+    },
+    "battery--trunk": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 4.5
+    },
+    "battery--tray_bolts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 11.402431479164886
+    },
+    "battery--tray_nuts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 13.488887786865234
+    },
+    "controller--exit": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 13.647344063956181
+    },
+    "controller--pads": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.0
+    },
+    "controller--rear_tray": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 1.8999996185302734
+    },
+    "controller--body_L": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 18.317371542920792
+    },
+    "controller--body_R": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 18.318166873483023
+    },
+    "controller--trunk": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 47.5
+    },
+    "controller--tray_bolts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 32.20499873304821
+    },
+    "controller--tray_nuts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 31.52485349961033
+    },
+    "exit--pads": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 3.0
+    },
+    "exit--rear_tray": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 1.6999998092651367
+    },
+    "exit--body_L": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 45.70371866991954
+    },
+    "exit--body_R": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 45.703513117484405
+    },
+    "exit--trunk": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 26.368738021141368
+    },
+    "exit--tray_bolts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 54.59924369716917
+    },
+    "exit--tray_nuts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 54.18057375623289
+    },
+    "pads--rear_tray": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.0
+    },
+    "pads--body_L": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 5.458111189249095
+    },
+    "pads--body_R": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 5.459053241975374
+    },
+    "pads--trunk": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 3.5
+    },
+    "pads--tray_bolts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 12.776764191494749
+    },
+    "pads--tray_nuts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 13.625835661798437
+    },
+    "rear_tray--body_L": {
+      "overlap_mm3": 4.0951287314865714e-05,
+      "surface_gap_mm": 0.0
+    },
+    "rear_tray--body_R": {
+      "overlap_mm3": 1.2342760699311415e-05,
+      "surface_gap_mm": 0.0
+    },
+    "rear_tray--trunk": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.9000015258789062
+    },
+    "rear_tray--tray_bolts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.19909499026494826
+    },
+    "rear_tray--tray_nuts": {
+      "overlap_mm3": 0.0,
+      "surface_gap_mm": 0.001110076904296875
+    }
+  },
+  "slide_out": {
+    "battery": {
+      "targets": [
+        "body_L",
+        "body_R",
+        "trunk",
+        "tray_bolts",
+        "tray_nuts",
+        "rear_tray"
+      ],
+      "dx_mm": [
+        0.0,
+        -150.0
+      ],
+      "step_mm": 0.1,
+      "samples": 1501,
+      "hits_at_travel_mm": {},
+      "tray_gap_mm": 1.0
+    },
+    "controller": {
+      "targets": [
+        "body_L",
+        "body_R",
+        "trunk",
+        "tray_bolts",
+        "tray_nuts",
+        "rear_tray",
+        "battery"
+      ],
+      "dx_mm": [
+        0.0,
+        -150.0
+      ],
+      "step_mm": 0.1,
+      "samples": 1501,
+      "hits_at_travel_mm": {},
+      "tray_gap_mm": 1.8999996185302734
+    },
+    "exit": {
+      "targets": [
+        "body_L",
+        "body_R",
+        "trunk",
+        "tray_bolts",
+        "tray_nuts",
+        "rear_tray"
+      ],
+      "dx_mm": [
+        0.0,
+        -150.0
+      ],
+      "step_mm": 0.1,
+      "samples": 1501,
+      "hits_at_travel_mm": {},
+      "tray_gap_mm": 1.6999998092651367
+    }
+  },
+  "notes": "Rigid bodies only. Bands and pads absent during insertion. Exit is a wire envelope, not the connector. No joint motion or tolerance stack."
+}

@@ -1,0 +1,27 @@
+{
+  "name": "trunk",
+  "geometry": "Continuous deep centre keel below the drives, with transverse through-windows and a forked rear box around the two anchored hip ports.",
+  "initial_blank_mm3": 221585.727,
+  "after_neutral_clearance_mm3": 180003.35,
+  "after_isolated_sweeps_mm3": 147260.479,
+  "after_through_windows_mm3": 107611.166,
+  "final_mm3": 107258.836,
+  "sha256": "f85b693f9e8c431d8158d1c46eb702b1fb64ae652d40dc64d0c9bb840fc67663",
+  "final_bounds_mm": [
+    [
+      -41.0,
+      -51.5,
+      127.98802
+    ],
+    [
+      64.0,
+      51.5,
+      221.0
+    ]
+  ],
+  "solid_count": 1,
+  "manifold": true,
+  "closed_volume": true,
+  "localized_contact_relief_file": "trunk_edge_relief.json",
+  "motion_verification_file": "trunk_working_fit.json"
+}

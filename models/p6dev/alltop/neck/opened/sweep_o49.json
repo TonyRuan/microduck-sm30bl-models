@@ -1,0 +1,1042 @@
+{
+ "head_pitch/F02_moving_fork": {
+  "P6F": {
+   "min_gap_mm": 7.775147546366638,
+   "angle_deg": [
+    11,
+    -6
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 7.775146721057777,
+   "angle_deg": [
+    11,
+    -6
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_pitch/F03_drive_cheek": {
+  "P6F": {
+   "min_gap_mm": 3.7214845889843344,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 3.7214853334261893,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_pitch/REF_5x3p2x8_sleeve": {
+  "P6F": {
+   "min_gap_mm": 46.72888385217391,
+   "angle_deg": [
+    11,
+    8
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 47.46997937448476,
+   "angle_deg": [
+    11,
+    8
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_pitch/REF_SM30BL_horn": {
+  "P6F": {
+   "min_gap_mm": 14.611720963035348,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 14.611721514283007,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_yaw/F02_moving_fork": {
+  "P6F": {
+   "min_gap_mm": 11.678091635309626,
+   "angle_deg": [
+    11,
+    5
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 18.813173483481318,
+   "angle_deg": [
+    11,
+    2
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_yaw/F03_drive_cheek": {
+  "P6F": {
+   "min_gap_mm": 50.64138778384528,
+   "angle_deg": [
+    -8,
+    8
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 58.39500586217974,
+   "angle_deg": [
+    -8,
+    8
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_yaw/REF_5x3p2x8_sleeve": {
+  "P6F": {
+   "min_gap_mm": 35.42407731528913,
+   "angle_deg": [
+    11,
+    8
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 40.31363165923139,
+   "angle_deg": [
+    11,
+    8
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_yaw/REF_SM30BL_horn": {
+  "P6F": {
+   "min_gap_mm": 54.47698981624036,
+   "angle_deg": [
+    -8,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 65.15566817016743,
+   "angle_deg": [
+    -8,
+    -6
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_pitch_yaw": {
+  "P6F": {
+   "min_gap_mm": 6.3004917436842485,
+   "angle_deg": [
+    -8,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 13.820923680998193,
+   "angle_deg": [
+    -8,
+    8
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_yaw/F01_fixed_saddle": {
+  "P6F": {
+   "min_gap_mm": 30.602190478422944,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 32.51625747211692,
+   "angle_deg": 6.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_yaw/F04_bearing_cover": {
+  "P6F": {
+   "min_gap_mm": 30.89861781958974,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 36.53362569001173,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_yaw/REF_MR105ZZ": {
+  "P6F": {
+   "min_gap_mm": 33.48474106923335,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 40.281807014475056,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_yaw/REF_SM30BL_case": {
+  "P6F": {
+   "min_gap_mm": 27.517463383081743,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 34.01608333235307,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_roll/F02_moving_fork": {
+  "P6F": {
+   "min_gap_mm": 0.3542007546214035,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 0.2886534980156192,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_roll/F03_drive_cheek": {
+  "P6F": {
+   "min_gap_mm": 1.109831080069644,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 11.397181871192373,
+   "angle_deg": -6.5,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_roll/REF_5x3p2x8_sleeve": {
+  "P6F": {
+   "min_gap_mm": 11.861992206321357,
+   "angle_deg": 2.5,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 13.84374702530896,
+   "angle_deg": 1.5,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_roll/REF_SM30BL_horn": {
+  "P6F": {
+   "min_gap_mm": 0.7733149535491498,
+   "angle_deg": 2.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 9.25322244959852,
+   "angle_deg": -4.5,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_roll/F01_fixed_saddle": {
+  "P6F": {
+   "min_gap_mm": 0.0,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 1
+  },
+  "after": {
+   "min_gap_mm": 0.0,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 1
+  }
+ },
+ "head_roll/F04_bearing_cover": {
+  "P6F": {
+   "min_gap_mm": 4.374309087941753,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 5.186802988541858,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "head_roll/REF_MR105ZZ": {
+  "P6F": {
+   "min_gap_mm": 9.355028740227882,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 11.338106825510359,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "head_roll/REF_SM30BL_case": {
+  "P6F": {
+   "min_gap_mm": 0.5579826764455593,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 0.5457892711129237,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/F01_fixed_saddle": {
+  "P6F": {
+   "min_gap_mm": 0.0,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 1
+  },
+  "after": {
+   "min_gap_mm": 0.0,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 1
+  }
+ },
+ "mouth/F04_bearing_cover": {
+  "P6F": {
+   "min_gap_mm": 15.484174281308272,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 15.940284468296555,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/REF_MR105ZZ": {
+  "P6F": {
+   "min_gap_mm": 17.849698027357444,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 17.849697327209356,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/REF_SM30BL_case": {
+  "P6F": {
+   "min_gap_mm": 0.8442263534498576,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 2.0236132496121333,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "head_R": {
+  "P6F": {
+   "min_gap_mm": 0.4506127351061538,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 0.44740734852149844,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "head_L": {
+  "P6F": {
+   "min_gap_mm": 0.20890181828086515,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 0.2084267492899507,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "face": {
+  "P6F": {
+   "min_gap_mm": 88.15225990699673,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 88.153046340432,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/F02_moving_fork": {
+  "P6F": {
+   "min_gap_mm": 8.24382724402217,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 8.243831254514058,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  }
+ },
+ "mouth/F03_drive_cheek": {
+  "P6F": {
+   "min_gap_mm": 21.63843305431656,
+   "angle_deg": 12,
+   "samples": 31,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 21.638434392120978,
+   "angle_deg": 12,
+   "samples": 31,
+   "hit": 0
+  }
+ },
+ "mouth/REF_5x3p2x8_sleeve": {
+  "P6F": {
+   "min_gap_mm": 19.836176783033316,
+   "angle_deg": 17,
+   "samples": 31,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 19.83617625317124,
+   "angle_deg": 17,
+   "samples": 31,
+   "hit": 0
+  }
+ },
+ "mouth/REF_SM30BL_horn": {
+  "P6F": {
+   "min_gap_mm": 19.562870756788758,
+   "angle_deg": 17,
+   "samples": 31,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 19.562872058850342,
+   "angle_deg": 17,
+   "samples": 31,
+   "hit": 0
+  }
+ },
+ "lower_bill": {
+  "P6F": {
+   "min_gap_mm": 0.716681426041,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 0.7162828541519493,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  }
+ },
+ "head_pitch/REF_SM30BL_shaft": {
+  "P6F": {
+   "min_gap_mm": 22.765640902901083,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 22.765640737165935,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_pitch/moving_hardware": {
+  "P6F": {
+   "min_gap_mm": 21.458023699334976,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 21.458024739253325,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_pitch/moving_port_heads": {
+  "P6F": {
+   "min_gap_mm": 25.56404714427211,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 25.013347233970165,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_yaw/REF_SM30BL_shaft": {
+  "P6F": {
+   "min_gap_mm": 56.490575151053086,
+   "angle_deg": [
+    -8,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 67.89286567795688,
+   "angle_deg": [
+    -8,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_yaw/fixed_hardware": {
+  "P6F": {
+   "min_gap_mm": 34.49101118398827,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 40.58276509311271,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_yaw/moving_hardware": {
+  "P6F": {
+   "min_gap_mm": 20.741668090527817,
+   "angle_deg": [
+    -8,
+    5
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 33.185400173752384,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_yaw/rear_plugs": {
+  "P6F": {
+   "min_gap_mm": 44.79958628562516,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 44.799588147496785,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_yaw/fixed_positive_port_heads": {
+  "P6F": {
+   "min_gap_mm": 39.7307513446483,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 39.73075274899415,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_yaw/moving_port_heads": {
+  "P6F": {
+   "min_gap_mm": 14.927917842797145,
+   "angle_deg": [
+    -8,
+    2
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 29.417187084008358,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_roll/REF_SM30BL_shaft": {
+  "P6F": {
+   "min_gap_mm": 4.958947414273638,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 13.230812301509843,
+   "angle_deg": 11.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_roll/fixed_hardware": {
+  "P6F": {
+   "min_gap_mm": 0.6357689819349827,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 1.999986927355394,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "head_roll/moving_hardware": {
+  "P6F": {
+   "min_gap_mm": 0.43526423130089437,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 6.751285313082183,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_roll/rear_plugs": {
+  "P6F": {
+   "min_gap_mm": 0.6271052174990112,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 6.914521625622987,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "head_roll/fixed_positive_port_heads": {
+  "P6F": {
+   "min_gap_mm": 0.0,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 1
+  },
+  "after": {
+   "min_gap_mm": 0.0,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 1
+  }
+ },
+ "head_roll/moving_port_heads": {
+  "P6F": {
+   "min_gap_mm": 5.619168083551133,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 5.619168198720523,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_roll/fixed_negative_port_heads": {
+  "P6F": {
+   "min_gap_mm": 30.4279907304785,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 38.66107246086861,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/REF_SM30BL_shaft": {
+  "P6F": {
+   "min_gap_mm": 21.555097306749595,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 21.55509823993033,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  }
+ },
+ "mouth/fixed_hardware": {
+  "P6F": {
+   "min_gap_mm": 1.9999803310214932,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 1.9999801340516659,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/moving_hardware": {
+  "P6F": {
+   "min_gap_mm": 12.00719235284451,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 12.007189341638348,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  }
+ },
+ "mouth/rear_plugs": {
+  "P6F": {
+   "min_gap_mm": 8.842335306103077,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 9.33477697387156,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/fixed_positive_port_heads": {
+  "P6F": {
+   "min_gap_mm": 0.0,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 1
+  },
+  "after": {
+   "min_gap_mm": 0.0,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 1
+  }
+ },
+ "mouth/fixed_negative_port_heads": {
+  "P6F": {
+   "min_gap_mm": 39.09739466648622,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 39.5821216177236,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/moving_port_heads": {
+  "P6F": {
+   "min_gap_mm": 17.51691811149294,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 17.51691842133026,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  }
+ },
+ "head_pitch/moving_port_shanks": {
+  "P6F": {
+   "min_gap_mm": 26.931087652661766,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 26.364083486284763,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_yaw/fixed_positive_port_shanks": {
+  "P6F": {
+   "min_gap_mm": 41.638391556291886,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 41.63839295916274,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_yaw/moving_port_shanks": {
+  "P6F": {
+   "min_gap_mm": 17.05900124534071,
+   "angle_deg": [
+    -8,
+    2
+   ],
+   "samples": 36,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 31.37921807871387,
+   "angle_deg": [
+    11,
+    -10
+   ],
+   "samples": 36,
+   "hit": 0
+  }
+ },
+ "head_roll/fixed_positive_port_shanks": {
+  "P6F": {
+   "min_gap_mm": 0.1837630673239033,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 0.18376290778460258,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "head_roll/moving_port_shanks": {
+  "P6F": {
+   "min_gap_mm": 0.3368934938827466,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 7.472664870968567,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  }
+ },
+ "head_roll/fixed_negative_port_shanks": {
+  "P6F": {
+   "min_gap_mm": 24.229261112480273,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 31.05740109017558,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/fixed_positive_port_shanks": {
+  "P6F": {
+   "min_gap_mm": 0.18702792458885625,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 0.1870279948346553,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/fixed_negative_port_shanks": {
+  "P6F": {
+   "min_gap_mm": 31.549823416787785,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 31.99762107228214,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "mouth/moving_port_shanks": {
+  "P6F": {
+   "min_gap_mm": 12.968829516256742,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 12.968831956953183,
+   "angle_deg": 30,
+   "samples": 31,
+   "hit": 0
+  }
+ },
+ "panel_bolts": {
+  "P6F": {
+   "min_gap_mm": 86.35954468127038,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 86.35954593011904,
+   "angle_deg": 0.0,
+   "samples": 1,
+   "hit": 0
+  }
+ },
+ "head_yaw_roll": {
+  "P6F": {
+   "min_gap_mm": 0.8720587423103343,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  },
+  "after": {
+   "min_gap_mm": 0.8720610052573282,
+   "angle_deg": -8.0,
+   "samples": 39,
+   "hit": 0
+  }
+ }
+}

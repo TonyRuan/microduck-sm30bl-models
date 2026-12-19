@@ -1,0 +1,32 @@
+{
+  "task": "walk",
+  "title": "基准控制器   /   直行",
+  "start_s": 0.0,
+  "end_s": 20.0,
+  "fps": 50,
+  "frames": 1000,
+  "speed": 1.0,
+  "cover_s": 8.9,
+  "load_scale_N": 95.0,
+  "cap_Nm": 0.980665,
+  "trajectories": {
+    "biped": {
+      "model_sha256": "87e80702585bed4892d14b92d3ddb01dfa6d01d67dbcb9c6f46428518e8024c6",
+      "trace_sha256": "8da8c1fed5cfbc7fe0937d12e19298ea915421bb2be5b1b7dd977907d44f6eca",
+      "mass_kg": 2.3409060307146734,
+      "first_s": 0.0,
+      "last_s": 20.0,
+      "frames": 1001,
+      "n_actuators": 10
+    },
+    "quad": {
+      "model_sha256": "4cc48d3153bb239a66108e7d66303ca937c18510068a19723d076c47262bb5d0",
+      "trace_sha256": "d161e308142767add128060cd8cf3e05c4fadbb132c0d18ba30d0e5f23eef33e",
+      "mass_kg": 2.57747262024,
+      "first_s": 0.0,
+      "last_s": 20.0,
+      "frames": 1001,
+      "n_actuators": 12
+    }
+  }
+}

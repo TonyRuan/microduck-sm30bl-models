@@ -1,0 +1,335 @@
+{
+  "35": {
+    "name": "head_R",
+    "vector": [
+      0.09937981134748318,
+      -0.9938081134558489,
+      0.04968990567374159
+    ],
+    "mouth": 20,
+    "travel_mm": 230,
+    "min_gap_mm": 26.866531882527102,
+    "pairs_gap_overlap": {
+      "moving_lip / head_pitch__F02_moving_fork": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_pitch__F03_drive_cheek": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_pitch__REF_5x3p2x8_sleeve": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_pitch__REF_SM30BL_horn": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__F01_fixed_saddle": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__F02_moving_fork": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__F03_drive_cheek": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__F04_bearing_cover": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__REF_5x3p2x8_sleeve": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__REF_MR105ZZ": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__REF_SM30BL_case": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__REF_SM30BL_horn": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__F01_fixed_saddle": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__F02_moving_fork": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__F03_drive_cheek": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__F04_bearing_cover": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__REF_5x3p2x8_sleeve": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__REF_MR105ZZ": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__REF_SM30BL_case": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__REF_SM30BL_horn": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__F01_fixed_saddle": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__F02_moving_fork": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__F03_drive_cheek": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__F04_bearing_cover": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__REF_5x3p2x8_sleeve": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__REF_MR105ZZ": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__REF_SM30BL_case": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__REF_SM30BL_horn": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_pitch_yaw": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw_roll": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_carrier": [
+        50.0,
+        0
+      ],
+      "moving_lip / lower_bill": [
+        26.866531882527102,
+        0
+      ]
+    },
+    "tool_clearances_mm": [
+      50.0,
+      50.0,
+      50.0,
+      50.0
+    ]
+  },
+  "36": {
+    "name": "head_L",
+    "vector": [
+      0.04992020220468456,
+      0.9983040436886337,
+      0.029950121314709588
+    ],
+    "mouth": 20,
+    "travel_mm": 230,
+    "min_gap_mm": 26.866922577340905,
+    "pairs_gap_overlap": {
+      "moving_lip / head_pitch__F02_moving_fork": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_pitch__F03_drive_cheek": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_pitch__REF_5x3p2x8_sleeve": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_pitch__REF_SM30BL_horn": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__F01_fixed_saddle": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__F02_moving_fork": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__F03_drive_cheek": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__F04_bearing_cover": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__REF_5x3p2x8_sleeve": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__REF_MR105ZZ": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__REF_SM30BL_case": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw__REF_SM30BL_horn": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__F01_fixed_saddle": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__F02_moving_fork": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__F03_drive_cheek": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__F04_bearing_cover": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__REF_5x3p2x8_sleeve": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__REF_MR105ZZ": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__REF_SM30BL_case": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_roll__REF_SM30BL_horn": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__F01_fixed_saddle": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__F02_moving_fork": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__F03_drive_cheek": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__F04_bearing_cover": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__REF_5x3p2x8_sleeve": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__REF_MR105ZZ": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__REF_SM30BL_case": [
+        50.0,
+        0
+      ],
+      "moving_lip / mouth__REF_SM30BL_horn": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_pitch_yaw": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_yaw_roll": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_carrier": [
+        50.0,
+        0
+      ],
+      "moving_lip / head_R": [
+        50.0,
+        0
+      ],
+      "moving_lip / lower_bill": [
+        26.866922577340905,
+        0
+      ],
+      "moving_lip / fixed_lip": [
+        50.0,
+        0
+      ],
+      "fixed_lip / moving_original_L": [
+        50.0,
+        0
+      ]
+    },
+    "tool_clearances_mm": [
+      50.0,
+      50.0,
+      50.0,
+      50.0
+    ]
+  },
+  "37": {
+    "name": "face",
+    "vector": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "mouth": 0,
+    "travel_mm": 230,
+    "min_gap_mm": 0.7160958465968201,
+    "pairs_gap_overlap": {
+      "head_L / face": [
+        0.7161590183901297,
+        0
+      ],
+      "head_R / face": [
+        0.7160958465968201,
+        0
+      ]
+    },
+    "tool_clearances_mm": [
+      20.320872498311306,
+      42.49895043619918,
+      20.320872498311306,
+      42.49895043619918
+    ]
+  }
+}

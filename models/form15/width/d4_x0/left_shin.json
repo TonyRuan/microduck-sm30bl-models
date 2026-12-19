@@ -1,0 +1,300 @@
+{
+  "name": "left_shin",
+  "shift": [
+    0.0,
+    -4.0,
+    0.0
+  ],
+  "volume_mm3": 20808.990917211657,
+  "mass_g": 18.96301391816328,
+  "mass_method": "CuraEngine 0.2 mm 5 walls grid35 1.27",
+  "com_cad_mm": [
+    -34.54920046658428,
+    81.703219417372,
+    70.6362575098829
+  ],
+  "unit_inertia_m2": [
+    [
+      0.00020709350671945266,
+      6.406726621164752e-05,
+      9.134974843035932e-05
+    ],
+    [
+      6.406726621164752e-05,
+      0.00030037993911674306,
+      -2.9577773780375357e-05
+    ],
+    [
+      9.134974843035932e-05,
+      -2.9577773780375357e-05,
+      0.00026116358180014985
+    ]
+  ],
+  "T": [
+    [
+      -1.0,
+      0.0,
+      0.0,
+      -14.459832191467285
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -63.900001525878906
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      86.63324737548828
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "ports": [
+    [
+      [
+        -57.959832,
+        92.0,
+        86.647952
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        [
+          -52.959832,
+          98.0,
+          86.647952
+        ],
+        [
+          -52.959832,
+          86.0,
+          86.647952
+        ],
+        [
+          -62.959832,
+          98.0,
+          86.647952
+        ],
+        [
+          -62.959832,
+          86.0,
+          86.647952
+        ]
+      ]
+    ],
+    [
+      [
+        -29.459832,
+        74.9,
+        50.047952
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        [
+          -29.459832,
+          68.9,
+          56.047952
+        ],
+        [
+          -29.459832,
+          80.9,
+          56.047952
+        ],
+        [
+          -29.459832,
+          68.9,
+          44.047952
+        ],
+        [
+          -29.459832,
+          80.9,
+          44.047952
+        ]
+      ]
+    ]
+  ],
+  "loss_mm3": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "cuts": [
+    [
+      "left_hip_pitch/F01_fixed_saddle",
+      46
+    ],
+    [
+      "left_hip_pitch/F01_fixed_saddle",
+      48
+    ],
+    [
+      "left_hip_pitch/F01_fixed_saddle",
+      50
+    ],
+    [
+      "left_hip_pitch/F01_fixed_saddle",
+      52
+    ],
+    [
+      "left_thigh",
+      28
+    ],
+    [
+      "left_thigh",
+      30
+    ],
+    [
+      "left_thigh",
+      32
+    ],
+    [
+      "left_thigh",
+      34
+    ],
+    [
+      "left_thigh",
+      36
+    ],
+    [
+      "left_thigh",
+      38
+    ],
+    [
+      "left_thigh",
+      40
+    ],
+    [
+      "left_thigh",
+      42
+    ],
+    [
+      "left_thigh",
+      44
+    ],
+    [
+      "left_thigh",
+      46
+    ],
+    [
+      "left_thigh",
+      48
+    ],
+    [
+      "left_thigh",
+      50
+    ],
+    [
+      "left_thigh",
+      52
+    ],
+    [
+      "left_hip_pitch/fixed_positive_port_heads",
+      52
+    ],
+    [
+      "left_ankle/F02_moving_fork",
+      -57
+    ],
+    [
+      "left_ankle/F02_moving_fork",
+      -55
+    ],
+    [
+      "left_ankle/F01_fixed_saddle",
+      0
+    ],
+    [
+      "left_ankle/fixed_hardware",
+      0
+    ],
+    [
+      "left_ankle/REF_SM30BL_case",
+      0
+    ]
+  ],
+  "bounds": [
+    [
+      -67.05982971191406,
+      63.900001525878906,
+      40.49795150756836
+    ],
+    [
+      -14.459832191467285,
+      103.03691864013672,
+      86.63324737548828
+    ]
+  ],
+  "sha256": "f4f45b719b4bfb723aa52370e9e959e7cf68147bdf062069daa512777b8c5412",
+  "slice": {
+    "profile": "grid35",
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 1.75,
+      "infill_line_distance": 2.2857142857142856,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10,
+      "infill_pattern": "grid",
+      "infill_sparse_density": 35,
+      "infill_line_width": 0.4,
+      "support_enable": true,
+      "adhesion_type": "brim"
+    },
+    "name": "left_shin",
+    "sha256": "237168c96a0f4d69ed1729865b799010bd7a14e9dc0afafa0cac54e316e846ec",
+    "layers": 231,
+    "lengths": {
+      "SKIRT": 82.02765,
+      "SUPPORT": 643.4103299999974,
+      "WALL-INNER": 3429.4442299999982,
+      "WALL-OUTER": 1034.3360400000017,
+      "SKIN": 363.52974999999924,
+      "FILL": 1380.4892300000067
+    },
+    "mass": 18.96301391816328,
+    "g1_moves_with_e": 113690,
+    "bounds_xy": [
+      [
+        80.388,
+        85.315
+      ],
+      [
+        140.092,
+        132.878
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 193
+  }
+}

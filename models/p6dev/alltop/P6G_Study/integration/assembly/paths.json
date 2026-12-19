@@ -1,0 +1,2301 @@
+[
+ {
+  "seq": 1,
+  "joint": "head_pitch",
+  "port": "moving",
+  "receiver": "head_pitch_yaw",
+  "fasteners": 4,
+  "moving": [
+   "head_pitch_yaw"
+  ],
+  "fixed": [
+   "head_pitch"
+  ],
+  "d": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "center": [
+   44.87248760000001,
+   -3.0,
+   325.289172
+  ],
+  "holes_mm": [
+   [
+    49.87248760000001,
+    -9.0,
+    325.289172
+   ],
+   [
+    49.87248760000001,
+    3.0,
+    325.289172
+   ],
+   [
+    39.87248760000001,
+    -9.0,
+    325.289172
+   ],
+   [
+    39.87248760000001,
+    3.0,
+    325.289172
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "step": 1,
+  "end_mm": 6.0,
+  "note": ""
+ },
+ {
+  "seq": 2,
+  "joint": "head_yaw",
+  "port": "moving",
+  "receiver": "head_pitch_yaw",
+  "fasteners": 4,
+  "moving": [
+   "head_pitch",
+   "head_pitch_yaw"
+  ],
+  "fixed": [
+   "head_yaw"
+  ],
+  "d": [
+   -0.8607420270039436,
+   0.5090414157503712,
+   0.0
+  ],
+  "center": [
+   24.21467895190536,
+   5.036993978008908,
+   380.21675200000004
+  ],
+  "holes_mm": [
+   [
+    21.669471873153505,
+    0.7332838429891897,
+    374.21675200000004
+   ],
+   [
+    21.669471873153505,
+    0.7332838429891897,
+    386.21675200000004
+   ],
+   [
+    26.759886030657213,
+    9.340704113028627,
+    374.21675200000004
+   ],
+   [
+    26.759886030657213,
+    9.340704113028627,
+    386.21675200000004
+   ]
+  ],
+  "normal": [
+   -0.8607420270039436,
+   0.5090414157503712,
+   0.0
+  ],
+  "step": 2,
+  "end_mm": 56.0,
+  "note": ""
+ },
+ {
+  "seq": 3,
+  "joint": "head_yaw",
+  "port": "fixed+",
+  "receiver": "head_yaw_roll",
+  "fasteners": 4,
+  "moving": [
+   "head_yaw_roll"
+  ],
+  "fixed": [
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_yaw"
+  ],
+  "d": [
+   0.5090414157503712,
+   0.8607420270039436,
+   0.0
+  ],
+  "center": [
+   63.40621547717167,
+   4.514055369073191,
+   380.21675200000004
+  ],
+  "holes_mm": [
+   [
+    68.57066763919534,
+    1.4598068745709636,
+    374.21675200000004
+   ],
+   [
+    68.57066763919534,
+    1.4598068745709636,
+    386.21675200000004
+   ],
+   [
+    58.24176331514801,
+    7.568303863575418,
+    374.21675200000004
+   ],
+   [
+    58.24176331514801,
+    7.568303863575418,
+    386.21675200000004
+   ]
+  ],
+  "normal": [
+   0.5090414157503712,
+   0.8607420270039436,
+   0.0
+  ],
+  "step": 3,
+  "end_mm": 48.0,
+  "note": ""
+ },
+ {
+  "seq": 4,
+  "joint": "head_roll",
+  "port": "moving",
+  "receiver": "head_yaw_roll",
+  "fasteners": 4,
+  "moving": [
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_yaw",
+   "head_yaw_roll"
+  ],
+  "fixed": [
+   "head_roll"
+  ],
+  "d": [
+   0.04993761694389223,
+   0.9987523388778446,
+   0.0
+  ],
+  "center": [
+   -19.0772524,
+   23.82,
+   361.21675200000004
+  ],
+  "holes_mm": [
+   [
+    -25.0772524,
+    23.82,
+    366.21675200000004
+   ],
+   [
+    -13.077252399999999,
+    23.82,
+    366.21675200000004
+   ],
+   [
+    -25.0772524,
+    23.82,
+    356.21675200000004
+   ],
+   [
+    -13.077252399999999,
+    23.82,
+    356.21675200000004
+   ]
+  ],
+  "normal": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "step": 4,
+  "end_mm": 69.0,
+  "note": ""
+ },
+ {
+  "seq": 6,
+  "joint": "head_roll",
+  "port": "fixed+",
+  "receiver": "head_carrier",
+  "fasteners": 4,
+  "moving": [
+   "head_carrier"
+  ],
+  "fixed": [
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll"
+  ],
+  "d": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "center": [
+   -19.0772524,
+   -10.18,
+   341.71675200000004
+  ],
+  "holes_mm": [
+   [
+    -25.0772524,
+    -16.18,
+    341.71675200000004
+   ],
+   [
+    -13.077252399999999,
+    -16.18,
+    341.71675200000004
+   ],
+   [
+    -25.0772524,
+    -4.18,
+    341.71675200000004
+   ],
+   [
+    -13.077252399999999,
+    -4.18,
+    341.71675200000004
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "step": 5,
+  "end_mm": 104.0,
+  "note": "先安装空的头部承架"
+ },
+ {
+  "seq": 5,
+  "joint": "mouth",
+  "port": "fixed+",
+  "receiver": "head_carrier",
+  "fasteners": 4,
+  "moving": [
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll"
+  ],
+  "fixed": [
+   "mouth"
+  ],
+  "d": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "center": [
+   30.596603800833083,
+   50.900000000000006,
+   350.3499921908044
+  ],
+  "holes_mm": [
+   [
+    24.762384278447023,
+    56.900000000000006,
+    351.75066437393986
+   ],
+   [
+    24.762384278447023,
+    44.900000000000006,
+    351.75066437393986
+   ],
+   [
+    36.430823323219144,
+    56.900000000000006,
+    348.949320007669
+   ],
+   [
+    36.430823323219144,
+    44.900000000000006,
+    348.949320007669
+   ]
+  ],
+  "normal": [
+   -0.23344536385590553,
+   0.0,
+   -0.9723699203976766
+  ],
+  "step": 6,
+  "end_mm": 86.0,
+  "note": "保持承架组不动时，喙模组从前向后移"
+ },
+ {
+  "seq": 7,
+  "joint": "mouth",
+  "port": "moving",
+  "receiver": "lower_bill",
+  "fasteners": 4,
+  "moving": [
+   "lower_bill"
+  ],
+  "fixed": [
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "mouth"
+  ],
+  "d": [
+   -0.14972880856024798,
+   0.13716385375169934,
+   -0.9791666666666666
+  ],
+  "center": [
+   68.20936568954424,
+   50.900000000000006,
+   361.3740632674583
+  ],
+  "holes_mm": [
+   [
+    69.37659250882378,
+    56.900000000000006,
+    366.23591286944674
+   ],
+   [
+    69.37659250882378,
+    44.900000000000006,
+    366.23591286944674
+   ],
+   [
+    67.04213887026471,
+    56.900000000000006,
+    356.5122136654699
+   ],
+   [
+    67.04213887026471,
+    44.900000000000006,
+    356.5122136654699
+   ]
+  ],
+  "normal": [
+   0.9723699203976766,
+   0.0,
+   -0.23344536385590553
+  ],
+  "step": 7,
+  "end_mm": 116.0,
+  "note": ""
+ },
+ {
+  "seq": 8,
+  "joint": "head_pitch",
+  "port": "fixed+",
+  "receiver": "neck_rear",
+  "fasteners": 4,
+  "moving": [
+   "neck_rear"
+  ],
+  "fixed": [
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "lower_bill",
+   "mouth"
+  ],
+  "d": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "center": [
+   25.372487600000007,
+   -3.0,
+   291.289172
+  ],
+  "holes_mm": [
+   [
+    25.372487600000007,
+    -9.0,
+    285.289172
+   ],
+   [
+    25.372487600000007,
+    3.0,
+    285.289172
+   ],
+   [
+    25.372487600000007,
+    -9.0,
+    297.289172
+   ],
+   [
+    25.372487600000007,
+    3.0,
+    297.289172
+   ]
+  ],
+  "normal": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "step": 8,
+  "end_mm": 87.0,
+  "note": ""
+ },
+ {
+  "seq": 9,
+  "joint": "neck_pitch",
+  "port": "fixed-",
+  "receiver": "neck_rear",
+  "fasteners": 4,
+  "moving": [
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "lower_bill",
+   "mouth",
+   "neck_rear"
+  ],
+  "fixed": [
+   "neck_pitch"
+  ],
+  "d": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "center": [
+   33.35902,
+   -3.0,
+   228.24795199999997
+  ],
+  "holes_mm": [
+   [
+    33.35902,
+    -9.0,
+    234.24795199999997
+   ],
+   [
+    33.35902,
+    3.0,
+    234.24795199999997
+   ],
+   [
+    33.35902,
+    -9.0,
+    222.24795199999997
+   ],
+   [
+    33.35902,
+    3.0,
+    222.24795199999997
+   ]
+  ],
+  "normal": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "step": 9,
+  "end_mm": 107.0,
+  "note": ""
+ },
+ {
+  "seq": 10,
+  "joint": "head_pitch",
+  "port": "fixed-",
+  "receiver": "neck_front",
+  "fasteners": 4,
+  "moving": [
+   "neck_front"
+  ],
+  "fixed": [
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "lower_bill",
+   "mouth",
+   "neck_pitch",
+   "neck_rear"
+  ],
+  "d": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "center": [
+   64.3724876,
+   -3.0,
+   291.289172
+  ],
+  "holes_mm": [
+   [
+    64.3724876,
+    -9.0,
+    285.289172
+   ],
+   [
+    64.3724876,
+    3.0,
+    285.289172
+   ],
+   [
+    64.3724876,
+    -9.0,
+    297.289172
+   ],
+   [
+    64.3724876,
+    3.0,
+    297.289172
+   ]
+  ],
+  "normal": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "step": 10,
+  "end_mm": 76.0,
+  "note": ""
+ },
+ {
+  "seq": 11,
+  "joint": "neck_pitch",
+  "port": "fixed+",
+  "receiver": "neck_front",
+  "fasteners": 4,
+  "moving": [
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "lower_bill",
+   "mouth",
+   "neck_front",
+   "neck_pitch",
+   "neck_rear"
+  ],
+  "fixed": [
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "lower_bill",
+   "mouth",
+   "neck_front",
+   "neck_pitch",
+   "neck_rear"
+  ],
+  "lock_only": true,
+  "center": [
+   72.35902,
+   -3.0,
+   228.24795199999997
+  ],
+  "holes_mm": [
+   [
+    72.35902,
+    -9.0,
+    234.24795199999997
+   ],
+   [
+    72.35902,
+    3.0,
+    234.24795199999997
+   ],
+   [
+    72.35902,
+    -9.0,
+    222.24795199999997
+   ],
+   [
+    72.35902,
+    3.0,
+    222.24795199999997
+   ]
+  ],
+  "normal": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "step": 11,
+  "end_mm": 0,
+  "note": "闭环后补锁，无相对移动"
+ },
+ {
+  "seq": 12,
+  "joint": "left_knee",
+  "port": "moving",
+  "receiver": "left_shin",
+  "fasteners": 4,
+  "moving": [
+   "left_shin"
+  ],
+  "fixed": [
+   "left_knee"
+  ],
+  "d": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "center": [
+   -57.959832,
+   92.0,
+   86.647952
+  ],
+  "holes_mm": [
+   [
+    -52.959832,
+    98.0,
+    86.647952
+   ],
+   [
+    -52.959832,
+    86.0,
+    86.647952
+   ],
+   [
+    -62.959832,
+    98.0,
+    86.647952
+   ],
+   [
+    -62.959832,
+    86.0,
+    86.647952
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "step": 12,
+  "end_mm": 2.0,
+  "note": ""
+ },
+ {
+  "seq": 13,
+  "joint": "left_ankle",
+  "port": "fixed+",
+  "receiver": "left_shin",
+  "fasteners": 4,
+  "moving": [
+   "left_knee",
+   "left_shin"
+  ],
+  "fixed": [
+   "left_ankle"
+  ],
+  "d": [
+   0.009999500037496877,
+   0.0,
+   0.9999500037496877
+  ],
+  "center": [
+   -29.459832,
+   78.9,
+   50.047952
+  ],
+  "holes_mm": [
+   [
+    -29.459832,
+    72.9,
+    56.047952
+   ],
+   [
+    -29.459832,
+    84.9,
+    56.047952
+   ],
+   [
+    -29.459832,
+    72.9,
+    44.047952
+   ],
+   [
+    -29.459832,
+    84.9,
+    44.047952
+   ]
+  ],
+  "normal": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "step": 13,
+  "end_mm": 39.0,
+  "note": ""
+ },
+ {
+  "seq": 14,
+  "joint": "left_knee",
+  "port": "fixed-",
+  "receiver": "left_thigh",
+  "fasteners": 4,
+  "moving": [
+   "left_thigh"
+  ],
+  "fixed": [
+   "left_ankle",
+   "left_knee",
+   "left_shin"
+  ],
+  "d": [
+   1.0,
+   -0.0,
+   -0.0
+  ],
+  "center": [
+   -38.459832,
+   92.0,
+   120.647952
+  ],
+  "holes_mm": [
+   [
+    -38.459832,
+    98.0,
+    126.647952
+   ],
+   [
+    -38.459832,
+    86.0,
+    126.647952
+   ],
+   [
+    -38.459832,
+    98.0,
+    114.647952
+   ],
+   [
+    -38.459832,
+    86.0,
+    114.647952
+   ]
+  ],
+  "normal": [
+   1.0,
+   -0.0,
+   -0.0
+  ],
+  "step": 14,
+  "end_mm": 53.0,
+  "note": "第 3、4 孔侧向喂入"
+ },
+ {
+  "seq": 15,
+  "joint": "left_hip_pitch",
+  "port": "fixed+",
+  "receiver": "left_thigh",
+  "fasteners": 4,
+  "moving": [
+   "left_ankle",
+   "left_knee",
+   "left_shin",
+   "left_thigh"
+  ],
+  "fixed": [
+   "left_hip_pitch"
+  ],
+  "d": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "center": [
+   -2.561052,
+   92.0,
+   121.747952
+  ],
+  "holes_mm": [
+   [
+    -8.561052,
+    98.0,
+    121.747952
+   ],
+   [
+    -8.561052,
+    86.0,
+    121.747952
+   ],
+   [
+    3.438948,
+    98.0,
+    121.747952
+   ],
+   [
+    3.438948,
+    86.0,
+    121.747952
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "step": 15,
+  "end_mm": 40.0,
+  "note": ""
+ },
+ {
+  "seq": 16,
+  "joint": "left_hip_roll",
+  "port": "moving",
+  "receiver": "left_roll_pitch",
+  "fasteners": 4,
+  "moving": [
+   "left_roll_pitch"
+  ],
+  "fixed": [
+   "left_hip_roll"
+  ],
+  "d": [
+   0.0,
+   0.2027872953565125,
+   0.9792228106217657
+  ],
+  "center": [
+   8.038947999999996,
+   36.3668950885563,
+   164.74929945492238
+  ],
+  "holes_mm": [
+   [
+    2.038947999999996,
+    31.47078103544747,
+    165.76323593170494
+   ],
+   [
+    14.038947999999996,
+    31.47078103544747,
+    165.76323593170494
+   ],
+   [
+    2.038947999999996,
+    41.26300914166512,
+    163.73536297813982
+   ],
+   [
+    14.038947999999996,
+    41.26300914166512,
+    163.73536297813982
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.2027872953565125,
+   0.9792228106217657
+  ],
+  "step": 16,
+  "end_mm": 37.0,
+  "note": "先装俯仰桥"
+ },
+ {
+  "seq": 17,
+  "joint": "left_hip_roll",
+  "port": "fixed+",
+  "receiver": "left_yaw_roll",
+  "fasteners": 4,
+  "moving": [
+   "left_yaw_roll"
+  ],
+  "fixed": [
+   "left_hip_roll",
+   "left_roll_pitch"
+  ],
+  "d": [
+   -0.9942593143161829,
+   0.08451204171687554,
+   0.06562111474486806
+  ],
+  "center": [
+   8.038947999999996,
+   48.56697185355931,
+   127.50137163433033
+  ],
+  "holes_mm": [
+   [
+    2.038947999999996,
+    47.35024808142023,
+    121.62603477059974
+   ],
+   [
+    14.038947999999996,
+    47.35024808142023,
+    121.62603477059974
+   ],
+   [
+    2.038947999999996,
+    49.783695625698385,
+    133.37670849806094
+   ],
+   [
+    14.038947999999996,
+    49.783695625698385,
+    133.37670849806094
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.9792228106217657,
+   -0.2027872953565125
+  ],
+  "step": 17,
+  "end_mm": 61.0,
+  "note": "从后方滑入，留意上一组螺帽"
+ },
+ {
+  "seq": 18,
+  "joint": "left_hip_yaw",
+  "port": "moving",
+  "receiver": "left_yaw_roll",
+  "fasteners": 4,
+  "moving": [
+   "left_hip_roll",
+   "left_roll_pitch",
+   "left_yaw_roll"
+  ],
+  "fixed": [
+   "left_hip_yaw"
+  ],
+  "tilt": true,
+  "center": [
+   4.858948,
+   7.5,
+   208.44795200000002
+  ],
+  "holes_mm": [
+   [
+    -0.14105200000000018,
+    7.5,
+    214.44795200000002
+   ],
+   [
+    -0.14105200000000018,
+    7.5,
+    202.44795200000002
+   ],
+   [
+    9.858948,
+    7.5,
+    214.44795200000002
+   ],
+   [
+    9.858948,
+    7.5,
+    202.44795200000002
+   ]
+  ],
+  "normal": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "step": 18,
+  "end_mm": 51.0,
+  "note": "从下方倾斜 11°，最后 4.4 mm 回正"
+ },
+ {
+  "seq": 19,
+  "joint": "left_hip_pitch",
+  "port": "moving",
+  "receiver": "left_roll_pitch",
+  "fasteners": 4,
+  "moving": [
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_roll_pitch",
+   "left_yaw_roll"
+  ],
+  "fixed": [
+   "left_ankle",
+   "left_hip_pitch",
+   "left_knee",
+   "left_shin",
+   "left_thigh"
+  ],
+  "d": [
+   1,
+   0,
+   2
+  ],
+  "center": [
+   31.438948,
+   92.0,
+   141.247952
+  ],
+  "holes_mm": [
+   [
+    31.438948,
+    98.0,
+    146.247952
+   ],
+   [
+    31.438948,
+    86.0,
+    146.247952
+   ],
+   [
+    31.438948,
+    98.0,
+    136.247952
+   ],
+   [
+    31.438948,
+    86.0,
+    136.247952
+   ]
+  ],
+  "normal": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "step": 19,
+  "end_mm": 70.0,
+  "note": "每下移 2 mm 同时后移 1 mm"
+ },
+ {
+  "seq": 20,
+  "joint": "left_ankle",
+  "port": "moving",
+  "receiver": "left_foot",
+  "fasteners": 4,
+  "moving": [
+   "left_foot"
+  ],
+  "fixed": [
+   "left_ankle",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll"
+  ],
+  "d": [
+   0,
+   0,
+   -1
+  ],
+  "center": [
+   -48.959832,
+   78.9,
+   16.047952000000002
+  ],
+  "holes_mm": [
+   [
+    -53.959832,
+    72.9,
+    16.047952000000002
+   ],
+   [
+    -53.959832,
+    84.9,
+    16.047952000000002
+   ],
+   [
+    -43.959832,
+    72.9,
+    16.047952000000002
+   ],
+   [
+    -43.959832,
+    84.9,
+    16.047952000000002
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "step": 20,
+  "end_mm": 28.0,
+  "note": "从下向上，注意驱动板上缘"
+ },
+ {
+  "seq": 21,
+  "joint": "right_knee",
+  "port": "moving",
+  "receiver": "right_shin",
+  "fasteners": 4,
+  "moving": [
+   "right_shin"
+  ],
+  "fixed": [
+   "right_knee"
+  ],
+  "d": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "center": [
+   -57.959832,
+   -92.0,
+   86.647952
+  ],
+  "holes_mm": [
+   [
+    -62.959832,
+    -98.0,
+    86.647952
+   ],
+   [
+    -62.959832,
+    -86.0,
+    86.647952
+   ],
+   [
+    -52.959832,
+    -98.0,
+    86.647952
+   ],
+   [
+    -52.959832,
+    -86.0,
+    86.647952
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "step": 21,
+  "end_mm": 2.0,
+  "note": ""
+ },
+ {
+  "seq": 22,
+  "joint": "right_ankle",
+  "port": "fixed-",
+  "receiver": "right_shin",
+  "fasteners": 4,
+  "moving": [
+   "right_knee",
+   "right_shin"
+  ],
+  "fixed": [
+   "right_ankle"
+  ],
+  "d": [
+   0.009999500037496877,
+   0.0,
+   0.9999500037496877
+  ],
+  "center": [
+   -29.459832,
+   -78.9,
+   50.047952
+  ],
+  "holes_mm": [
+   [
+    -29.459832,
+    -72.9,
+    56.047952
+   ],
+   [
+    -29.459832,
+    -84.9,
+    56.047952
+   ],
+   [
+    -29.459832,
+    -72.9,
+    44.047952
+   ],
+   [
+    -29.459832,
+    -84.9,
+    44.047952
+   ]
+  ],
+  "normal": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "step": 22,
+  "end_mm": 39.0,
+  "note": ""
+ },
+ {
+  "seq": 23,
+  "joint": "right_knee",
+  "port": "fixed+",
+  "receiver": "right_thigh",
+  "fasteners": 4,
+  "moving": [
+   "right_thigh"
+  ],
+  "fixed": [
+   "right_ankle",
+   "right_knee",
+   "right_shin"
+  ],
+  "d": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "center": [
+   -38.459832,
+   -92.0,
+   120.647952
+  ],
+  "holes_mm": [
+   [
+    -38.459832,
+    -98.0,
+    126.647952
+   ],
+   [
+    -38.459832,
+    -86.0,
+    126.647952
+   ],
+   [
+    -38.459832,
+    -98.0,
+    114.647952
+   ],
+   [
+    -38.459832,
+    -86.0,
+    114.647952
+   ]
+  ],
+  "normal": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "step": 23,
+  "end_mm": 53.0,
+  "note": "第 3、4 孔侧向喂入"
+ },
+ {
+  "seq": 24,
+  "joint": "right_hip_pitch",
+  "port": "fixed-",
+  "receiver": "right_thigh",
+  "fasteners": 4,
+  "moving": [
+   "right_ankle",
+   "right_knee",
+   "right_shin",
+   "right_thigh"
+  ],
+  "fixed": [
+   "right_hip_pitch"
+  ],
+  "d": [
+   0.0,
+   -0.0,
+   -1.0
+  ],
+  "center": [
+   -2.561052,
+   -92.0,
+   121.747952
+  ],
+  "holes_mm": [
+   [
+    -8.561052,
+    -98.0,
+    121.747952
+   ],
+   [
+    -8.561052,
+    -86.0,
+    121.747952
+   ],
+   [
+    3.438948,
+    -98.0,
+    121.747952
+   ],
+   [
+    3.438948,
+    -86.0,
+    121.747952
+   ]
+  ],
+  "normal": [
+   0.0,
+   -0.0,
+   -1.0
+  ],
+  "step": 24,
+  "end_mm": 40.0,
+  "note": ""
+ },
+ {
+  "seq": 25,
+  "joint": "right_hip_roll",
+  "port": "moving",
+  "receiver": "right_roll_pitch",
+  "fasteners": 4,
+  "moving": [
+   "right_roll_pitch"
+  ],
+  "fixed": [
+   "right_hip_roll"
+  ],
+  "d": [
+   0.0,
+   -0.2027872953565125,
+   0.9792228106217657
+  ],
+  "center": [
+   8.038947999999996,
+   -36.3668950885563,
+   164.74929945492238
+  ],
+  "holes_mm": [
+   [
+    2.038947999999996,
+    -41.26300914166512,
+    163.73536297813982
+   ],
+   [
+    14.038947999999996,
+    -41.26300914166512,
+    163.73536297813982
+   ],
+   [
+    2.038947999999996,
+    -31.47078103544747,
+    165.76323593170494
+   ],
+   [
+    14.038947999999996,
+    -31.47078103544747,
+    165.76323593170494
+   ]
+  ],
+  "normal": [
+   0.0,
+   -0.2027872953565125,
+   0.9792228106217657
+  ],
+  "step": 25,
+  "end_mm": 37.0,
+  "note": "先装俯仰桥"
+ },
+ {
+  "seq": 26,
+  "joint": "right_hip_roll",
+  "port": "fixed-",
+  "receiver": "right_yaw_roll",
+  "fasteners": 4,
+  "moving": [
+   "right_yaw_roll"
+  ],
+  "fixed": [
+   "right_hip_roll",
+   "right_roll_pitch"
+  ],
+  "d": [
+   -0.9942593143161829,
+   -0.08451204171687554,
+   0.06562111474486806
+  ],
+  "center": [
+   8.038947999999996,
+   -48.56697185355931,
+   127.50137163433033
+  ],
+  "holes_mm": [
+   [
+    2.038947999999996,
+    -47.35024808142023,
+    121.62603477059974
+   ],
+   [
+    14.038947999999996,
+    -47.35024808142023,
+    121.62603477059974
+   ],
+   [
+    2.038947999999996,
+    -49.783695625698385,
+    133.37670849806094
+   ],
+   [
+    14.038947999999996,
+    -49.783695625698385,
+    133.37670849806094
+   ]
+  ],
+  "normal": [
+   0.0,
+   -0.9792228106217657,
+   -0.2027872953565125
+  ],
+  "step": 26,
+  "end_mm": 61.0,
+  "note": "从后方滑入，留意上一组螺帽"
+ },
+ {
+  "seq": 27,
+  "joint": "right_hip_yaw",
+  "port": "moving",
+  "receiver": "right_yaw_roll",
+  "fasteners": 4,
+  "moving": [
+   "right_hip_roll",
+   "right_roll_pitch",
+   "right_yaw_roll"
+  ],
+  "fixed": [
+   "right_hip_yaw"
+  ],
+  "tilt": true,
+  "center": [
+   4.858948,
+   -7.5,
+   208.44795200000002
+  ],
+  "holes_mm": [
+   [
+    9.858948,
+    -7.5,
+    214.44795200000002
+   ],
+   [
+    9.858948,
+    -7.5,
+    202.44795200000002
+   ],
+   [
+    -0.14105200000000018,
+    -7.5,
+    214.44795200000002
+   ],
+   [
+    -0.14105200000000018,
+    -7.5,
+    202.44795200000002
+   ]
+  ],
+  "normal": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "step": 27,
+  "end_mm": 51.0,
+  "note": "从下方倾斜 11°，最后 4.4 mm 回正"
+ },
+ {
+  "seq": 28,
+  "joint": "right_hip_pitch",
+  "port": "moving",
+  "receiver": "right_roll_pitch",
+  "fasteners": 4,
+  "moving": [
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_roll_pitch",
+   "right_yaw_roll"
+  ],
+  "fixed": [
+   "right_ankle",
+   "right_hip_pitch",
+   "right_knee",
+   "right_shin",
+   "right_thigh"
+  ],
+  "d": [
+   1,
+   0,
+   2
+  ],
+  "center": [
+   31.438948,
+   -92.0,
+   141.247952
+  ],
+  "holes_mm": [
+   [
+    31.438948,
+    -98.0,
+    136.247952
+   ],
+   [
+    31.438948,
+    -86.0,
+    136.247952
+   ],
+   [
+    31.438948,
+    -98.0,
+    146.247952
+   ],
+   [
+    31.438948,
+    -86.0,
+    146.247952
+   ]
+  ],
+  "normal": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "step": 28,
+  "end_mm": 70.0,
+  "note": "每下移 2 mm 同时后移 1 mm"
+ },
+ {
+  "seq": 29,
+  "joint": "right_ankle",
+  "port": "moving",
+  "receiver": "right_foot",
+  "fasteners": 4,
+  "moving": [
+   "right_foot"
+  ],
+  "fixed": [
+   "right_ankle",
+   "right_hip_pitch",
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_knee",
+   "right_roll_pitch",
+   "right_shin",
+   "right_thigh",
+   "right_yaw_roll"
+  ],
+  "d": [
+   0,
+   0,
+   -1
+  ],
+  "center": [
+   -48.959832,
+   -78.9,
+   16.047952000000002
+  ],
+  "holes_mm": [
+   [
+    -43.959832,
+    -72.9,
+    16.047952000000002
+   ],
+   [
+    -43.959832,
+    -84.9,
+    16.047952000000002
+   ],
+   [
+    -53.959832,
+    -72.9,
+    16.047952000000002
+   ],
+   [
+    -53.959832,
+    -84.9,
+    16.047952000000002
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "step": 29,
+  "end_mm": 28.0,
+  "note": "从下向上，注意驱动板上缘"
+ },
+ {
+  "seq": 30,
+  "joint": "left_hip_yaw",
+  "port": "fixed-",
+  "receiver": "trunk",
+  "fasteners": 4,
+  "moving": [
+   "trunk"
+  ],
+  "fixed": [
+   "left_ankle",
+   "left_foot",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll"
+  ],
+  "d": [
+   -0.75,
+   -1,
+   1.0
+  ],
+  "center": [
+   -14.641052,
+   41.5,
+   208.44795200000002
+  ],
+  "holes_mm": [
+   [
+    -14.641052,
+    47.5,
+    214.44795200000002
+   ],
+   [
+    -14.641052,
+    47.5,
+    202.44795200000002
+   ],
+   [
+    -14.641052,
+    35.5,
+    214.44795200000002
+   ],
+   [
+    -14.641052,
+    35.5,
+    202.44795200000002
+   ]
+  ],
+  "normal": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "step": 30,
+  "end_mm": 83.0,
+  "note": "先连接左腿"
+ },
+ {
+  "seq": 31,
+  "joint": "right_hip_yaw",
+  "port": "fixed+",
+  "receiver": "trunk",
+  "fasteners": 4,
+  "moving": [
+   "left_ankle",
+   "left_foot",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll",
+   "trunk"
+  ],
+  "fixed": [
+   "right_ankle",
+   "right_foot",
+   "right_hip_pitch",
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_knee",
+   "right_roll_pitch",
+   "right_shin",
+   "right_thigh",
+   "right_yaw_roll"
+  ],
+  "d": [
+   -0.75,
+   1,
+   1.2
+  ],
+  "center": [
+   -14.641052,
+   -41.5,
+   208.44795200000002
+  ],
+  "holes_mm": [
+   [
+    -14.641052,
+    -47.5,
+    214.44795200000002
+   ],
+   [
+    -14.641052,
+    -47.5,
+    202.44795200000002
+   ],
+   [
+    -14.641052,
+    -35.5,
+    214.44795200000002
+   ],
+   [
+    -14.641052,
+    -35.5,
+    202.44795200000002
+   ]
+  ],
+  "normal": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "step": 31,
+  "end_mm": 90.0,
+  "note": "托住整条左腿和腰梁，与右腿合拢"
+ },
+ {
+  "seq": 310,
+  "d": [
+   -1,
+   0,
+   0
+  ],
+  "moving": [
+   "rear_tray",
+   "cargo_and_nuts"
+  ],
+  "fixed": [
+   "left_ankle",
+   "left_foot",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll",
+   "right_ankle",
+   "right_foot",
+   "right_hip_pitch",
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_knee",
+   "right_roll_pitch",
+   "right_shin",
+   "right_thigh",
+   "right_yaw_roll",
+   "trunk"
+  ],
+  "receiver": "rear_tray",
+  "joint": "trunk",
+  "center": [
+   -52,
+   0,
+   176
+  ],
+  "step": "31A",
+  "end_mm": 53.0,
+  "note": "预置 4 颗 M3 螺母与模拟载荷，临时托住"
+ },
+ {
+  "seq": 32,
+  "joint": "left_hip_yaw",
+  "port": "fixed+",
+  "receiver": "body_L",
+  "fasteners": 4,
+  "moving": [
+   "body_L"
+  ],
+  "fixed": [
+   "left_ankle",
+   "left_foot",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll",
+   "right_ankle",
+   "right_foot",
+   "right_hip_pitch",
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_knee",
+   "right_roll_pitch",
+   "right_shin",
+   "right_thigh",
+   "right_yaw_roll",
+   "trunk",
+   "rear_tray",
+   "cargo_and_nuts"
+  ],
+  "d": [
+   0.01,
+   1.0,
+   0.1
+  ],
+  "center": [
+   24.358947999999998,
+   41.5,
+   208.44795200000002
+  ],
+  "holes_mm": [
+   [
+    24.358947999999998,
+    47.5,
+    214.44795200000002
+   ],
+   [
+    24.358947999999998,
+    47.5,
+    202.44795200000002
+   ],
+   [
+    24.358947999999998,
+    35.5,
+    214.44795200000002
+   ],
+   [
+    24.358947999999998,
+    35.5,
+    202.44795200000002
+   ]
+  ],
+  "normal": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "step": 32,
+  "end_mm": 131.0,
+  "note": "先装躯壳左半"
+ },
+ {
+  "seq": 33,
+  "joint": "right_hip_yaw",
+  "port": "fixed-",
+  "receiver": "body_R",
+  "fasteners": 4,
+  "moving": [
+   "body_R"
+  ],
+  "fixed": [
+   "body_L",
+   "left_ankle",
+   "left_foot",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll",
+   "right_ankle",
+   "right_foot",
+   "right_hip_pitch",
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_knee",
+   "right_roll_pitch",
+   "right_shin",
+   "right_thigh",
+   "right_yaw_roll",
+   "trunk",
+   "rear_tray",
+   "cargo_and_nuts"
+  ],
+  "d": [
+   0.01,
+   -1.0,
+   0.1
+  ],
+  "center": [
+   24.358947999999998,
+   -41.5,
+   208.44795200000002
+  ],
+  "holes_mm": [
+   [
+    24.358947999999998,
+    -47.5,
+    214.44795200000002
+   ],
+   [
+    24.358947999999998,
+    -47.5,
+    202.44795200000002
+   ],
+   [
+    24.358947999999998,
+    -35.5,
+    214.44795200000002
+   ],
+   [
+    24.358947999999998,
+    -35.5,
+    202.44795200000002
+   ]
+  ],
+  "normal": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "step": 33,
+  "end_mm": 131.0,
+  "note": "再装躯壳右半，另锁 4 颗托架 M3×14"
+ },
+ {
+  "seq": 34,
+  "joint": "neck_pitch",
+  "port": "moving",
+  "receiver": "trunk",
+  "fasteners": 4,
+  "moving": [
+   "body_L",
+   "body_R",
+   "left_ankle",
+   "left_foot",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll",
+   "right_ankle",
+   "right_foot",
+   "right_hip_pitch",
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_knee",
+   "right_roll_pitch",
+   "right_shin",
+   "right_thigh",
+   "right_yaw_roll",
+   "trunk",
+   "rear_tray",
+   "cargo_and_nuts",
+   "tray_bolts"
+  ],
+  "fixed": [
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "lower_bill",
+   "mouth",
+   "neck_front",
+   "neck_pitch",
+   "neck_rear"
+  ],
+  "d": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "center": [
+   52.85902,
+   -3.0,
+   194.24795199999997
+  ],
+  "holes_mm": [
+   [
+    47.85902,
+    -9.0,
+    194.24795199999997
+   ],
+   [
+    47.85902,
+    3.0,
+    194.24795199999997
+   ],
+   [
+    57.85902,
+    -9.0,
+    194.24795199999997
+   ],
+   [
+    57.85902,
+    3.0,
+    194.24795199999997
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "step": 34,
+  "end_mm": 118.0,
+  "note": "躯干与颈部结合"
+ },
+ {
+  "seq": 35,
+  "joint": "head_roll",
+  "port": "fixed-",
+  "receiver": "head_R",
+  "fasteners": 4,
+  "moving": [
+   "head_R"
+  ],
+  "fixed": [
+   "body_L",
+   "body_R",
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "left_ankle",
+   "left_foot",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll",
+   "lower_bill",
+   "mouth",
+   "neck_front",
+   "neck_pitch",
+   "neck_rear",
+   "right_ankle",
+   "right_foot",
+   "right_hip_pitch",
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_knee",
+   "right_roll_pitch",
+   "right_shin",
+   "right_thigh",
+   "right_yaw_roll",
+   "trunk",
+   "rear_tray",
+   "cargo_and_nuts",
+   "tray_bolts"
+  ],
+  "d": [
+   0.1,
+   -1.0,
+   0.05
+  ],
+  "mouth_deg": 20.0,
+  "center": [
+   -19.0772524,
+   -10.18,
+   380.71675200000004
+  ],
+  "holes_mm": [
+   [
+    -25.0772524,
+    -16.18,
+    380.71675200000004
+   ],
+   [
+    -13.077252399999999,
+    -16.18,
+    380.71675200000004
+   ],
+   [
+    -25.0772524,
+    -4.18,
+    380.71675200000004
+   ],
+   [
+    -13.077252399999999,
+    -4.18,
+    380.71675200000004
+   ]
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "step": 35,
+  "end_mm": 131.0,
+  "note": "下喙先开 20°，装右头壳"
+ },
+ {
+  "seq": 36,
+  "joint": "mouth",
+  "port": "fixed-",
+  "receiver": "head_L",
+  "fasteners": 4,
+  "moving": [
+   "head_L"
+  ],
+  "fixed": [
+   "body_L",
+   "body_R",
+   "head_R",
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "left_ankle",
+   "left_foot",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll",
+   "lower_bill",
+   "mouth",
+   "neck_front",
+   "neck_pitch",
+   "neck_rear",
+   "right_ankle",
+   "right_foot",
+   "right_hip_pitch",
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_knee",
+   "right_roll_pitch",
+   "right_shin",
+   "right_thigh",
+   "right_yaw_roll",
+   "trunk",
+   "rear_tray",
+   "cargo_and_nuts",
+   "tray_bolts"
+  ],
+  "d": [
+   0.05,
+   1.0,
+   0.03
+  ],
+  "mouth_deg": 20.0,
+  "center": [
+   39.7009729912134,
+   50.900000000000006,
+   388.2724190863138
+  ],
+  "holes_mm": [
+   [
+    33.86675346882734,
+    56.900000000000006,
+    389.67309126944923
+   ],
+   [
+    33.86675346882734,
+    44.900000000000006,
+    389.67309126944923
+   ],
+   [
+    45.535192513599455,
+    56.900000000000006,
+    386.87174690317835
+   ],
+   [
+    45.535192513599455,
+    44.900000000000006,
+    386.87174690317835
+   ]
+  ],
+  "normal": [
+   0.23344536385590553,
+   0.0,
+   0.9723699203976766
+  ],
+  "step": 36,
+  "end_mm": 130.0,
+  "note": "下喙维持 20°，装左头壳后回零"
+ },
+ {
+  "seq": 370,
+  "d": [
+   1,
+   0,
+   0
+  ],
+  "moving": [
+   "face"
+  ],
+  "fixed": [
+   "body_L",
+   "body_R",
+   "head_R",
+   "head_carrier",
+   "head_pitch",
+   "head_pitch_yaw",
+   "head_roll",
+   "head_yaw",
+   "head_yaw_roll",
+   "left_ankle",
+   "left_foot",
+   "left_hip_pitch",
+   "left_hip_roll",
+   "left_hip_yaw",
+   "left_knee",
+   "left_roll_pitch",
+   "left_shin",
+   "left_thigh",
+   "left_yaw_roll",
+   "lower_bill",
+   "mouth",
+   "neck_front",
+   "neck_pitch",
+   "neck_rear",
+   "right_ankle",
+   "right_foot",
+   "right_hip_pitch",
+   "right_hip_roll",
+   "right_hip_yaw",
+   "right_knee",
+   "right_roll_pitch",
+   "right_shin",
+   "right_thigh",
+   "right_yaw_roll",
+   "trunk",
+   "rear_tray",
+   "cargo_and_nuts",
+   "tray_bolts",
+   "head_L"
+  ],
+  "receiver": "face",
+  "joint": "head_L",
+  "center": [
+   104,
+   0,
+   371
+  ],
+  "step": 37,
+  "end_mm": 21.0,
+  "note": "面板锁 4 颗 M3×8 至预埋螺母"
+ }
+]

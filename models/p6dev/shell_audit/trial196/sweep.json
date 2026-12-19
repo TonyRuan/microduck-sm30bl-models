@@ -1,0 +1,56 @@
+{
+ "9": {
+  "samples": 1,
+  "parts": 23,
+  "step": 0,
+  "hits": {
+   "head_R vs head_roll/F01_fixed_saddle": {
+    "now": 1,
+    "extra": 0
+   },
+   "head_L vs face": {
+    "now": 1,
+    "extra": 0
+   },
+   "head_R vs face": {
+    "now": 1,
+    "extra": 0
+   },
+   "head_R vs head_roll/fixed_negative_port_heads": {
+    "now": 1,
+    "extra": 0
+   },
+   "head_L vs mouth/fixed_negative_port_heads": {
+    "now": 1,
+    "extra": 0
+   }
+  }
+ },
+ "8": {
+  "samples": 191,
+  "parts": 17,
+  "step": 0.1,
+  "hits": {}
+ },
+ "10": {
+  "samples": 151,
+  "parts": 9,
+  "step": 0.2,
+  "hits": {}
+ },
+ "7": {
+  "samples": 1443,
+  "parts": 17,
+  "step": 0.5,
+  "hits": {}
+ },
+ "halves": 0.3498355246909116,
+ "L": {
+  "n": 413,
+  "max_error_mm": 1.3130323042856049e-05
+ },
+ "R": {
+  "n": 386,
+  "max_error_mm": 5.742375717096894e-14
+ }
+}

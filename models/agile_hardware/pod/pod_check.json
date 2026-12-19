@@ -1,0 +1,655 @@
+{
+  "hashes": {
+    "pod_hood": "2510678d706ae428ffaf17258ace7a593325cfba8e133cff2e85542ddcdfc4c0",
+    "pod_face": "911ec8c95b67641033cc7938d6ff8acb3a0c814a33f56339d0d38e81d65fa2d1",
+    "pod_bill": "e756dd61de3da7cfd7f4b111705321e1caba73a426bf73530de4a3aae6cc6bc7",
+    "pod_hardware": "f9ecb5a6441b4738152fb9c75651be7c92554c05f70fcce887b3fb9d8d8daa39"
+  },
+  "removed": [
+    "neck_pitch/fixed_negative_port_heads",
+    "head_pitch/F01_fixed_saddle",
+    "head_pitch/F02_moving_fork",
+    "head_pitch/F03_drive_cheek",
+    "head_pitch/F04_bearing_cover",
+    "head_pitch/REF_5x3p2x8_sleeve",
+    "head_pitch/REF_MR105ZZ",
+    "head_pitch/REF_SM30BL_case",
+    "head_pitch/REF_SM30BL_shaft",
+    "head_pitch/REF_SM30BL_horn",
+    "head_pitch/fixed_hardware",
+    "head_pitch/moving_hardware",
+    "head_pitch/rear_plugs",
+    "head_pitch/fixed_positive_port_heads",
+    "head_pitch/fixed_negative_port_heads",
+    "head_pitch/moving_port_heads",
+    "head_yaw/F01_fixed_saddle",
+    "head_yaw/F02_moving_fork",
+    "head_yaw/F03_drive_cheek",
+    "head_yaw/F04_bearing_cover",
+    "head_yaw/REF_5x3p2x8_sleeve",
+    "head_yaw/REF_MR105ZZ",
+    "head_yaw/REF_SM30BL_case",
+    "head_yaw/REF_SM30BL_shaft",
+    "head_yaw/REF_SM30BL_horn",
+    "head_yaw/fixed_hardware",
+    "head_yaw/moving_hardware",
+    "head_yaw/rear_plugs",
+    "head_yaw/fixed_positive_port_heads",
+    "head_yaw/moving_port_heads",
+    "head_roll/F01_fixed_saddle",
+    "head_roll/F02_moving_fork",
+    "head_roll/F03_drive_cheek",
+    "head_roll/F04_bearing_cover",
+    "head_roll/REF_5x3p2x8_sleeve",
+    "head_roll/REF_MR105ZZ",
+    "head_roll/REF_SM30BL_case",
+    "head_roll/REF_SM30BL_shaft",
+    "head_roll/REF_SM30BL_horn",
+    "head_roll/fixed_hardware",
+    "head_roll/moving_hardware",
+    "head_roll/rear_plugs",
+    "head_roll/fixed_positive_port_heads",
+    "head_roll/moving_port_heads",
+    "head_roll/fixed_negative_port_heads",
+    "mouth/F01_fixed_saddle",
+    "mouth/F02_moving_fork",
+    "mouth/F03_drive_cheek",
+    "mouth/F04_bearing_cover",
+    "mouth/REF_5x3p2x8_sleeve",
+    "mouth/REF_MR105ZZ",
+    "mouth/REF_SM30BL_case",
+    "mouth/REF_SM30BL_shaft",
+    "mouth/REF_SM30BL_horn",
+    "mouth/fixed_hardware",
+    "mouth/moving_hardware",
+    "mouth/rear_plugs",
+    "mouth/fixed_positive_port_heads",
+    "mouth/fixed_negative_port_heads",
+    "mouth/moving_port_heads",
+    "neck_rear",
+    "neck_front",
+    "head_pitch_yaw",
+    "head_yaw_roll",
+    "head_carrier",
+    "skin/head_R",
+    "skin/head_L",
+    "skin/face",
+    "skin/eye_ring",
+    "skin/camera_blank",
+    "skin/lamp_blank",
+    "skin/lower_bill",
+    "neck_pitch/fixed_negative_port_shanks",
+    "head_pitch/fixed_positive_port_shanks",
+    "head_pitch/fixed_negative_port_shanks",
+    "head_pitch/moving_port_shanks",
+    "head_yaw/fixed_positive_port_shanks",
+    "head_yaw/moving_port_shanks",
+    "head_roll/fixed_positive_port_shanks",
+    "head_roll/moving_port_shanks",
+    "head_roll/fixed_negative_port_shanks",
+    "mouth/fixed_positive_port_shanks",
+    "mouth/fixed_negative_port_shanks",
+    "mouth/moving_port_shanks",
+    "panel_bolts"
+  ],
+  "retained": 196,
+  "moving": [
+    "neck_pitch/F01_fixed_saddle",
+    "neck_pitch/F04_bearing_cover",
+    "neck_pitch/REF_MR105ZZ",
+    "neck_pitch/REF_SM30BL_case",
+    "neck_pitch/fixed_hardware",
+    "neck_pitch/rear_plugs",
+    "neck_pitch/fixed_positive_port_heads",
+    "neck_pitch/fixed_positive_port_shanks"
+  ],
+  "static": {
+    "hits": [],
+    "boolean_tests": [
+      {
+        "a": "pod_hood",
+        "b": "pod_face",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "pod_bill",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "pod_hardware",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "left_hip_yaw/F01_fixed_saddle",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "left_hip_yaw/F02_moving_fork",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "left_hip_yaw/F04_bearing_cover",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "left_hip_yaw/REF_5x3p2x8_sleeve",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "left_hip_yaw/REF_MR105ZZ",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "left_hip_yaw/REF_SM30BL_case",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "left_hip_yaw/fixed_hardware",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "left_hip_yaw/moving_hardware",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "left_hip_yaw/rear_plugs",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/F01_fixed_saddle",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/F02_moving_fork",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/F03_drive_cheek",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/F04_bearing_cover",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/REF_5x3p2x8_sleeve",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/REF_MR105ZZ",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/REF_SM30BL_case",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/REF_SM30BL_shaft",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/REF_SM30BL_horn",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/fixed_hardware",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/moving_hardware",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/rear_plugs",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/fixed_positive_port_heads",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "right_hip_yaw/F01_fixed_saddle",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "right_hip_yaw/F02_moving_fork",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "right_hip_yaw/F04_bearing_cover",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "right_hip_yaw/REF_5x3p2x8_sleeve",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "right_hip_yaw/REF_MR105ZZ",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "right_hip_yaw/REF_SM30BL_case",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "right_hip_yaw/fixed_hardware",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "right_hip_yaw/moving_hardware",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "right_hip_yaw/rear_plugs",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "trunk",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "skin/body_L",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "skin/body_R",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_hood",
+        "b": "neck_pitch/fixed_positive_port_shanks",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_face",
+        "b": "pod_hardware",
+        "volume_mm3": 0.0
+      },
+      {
+        "a": "pod_bill",
+        "b": "pod_hardware",
+        "volume_mm3": 0.0
+      }
+    ]
+  },
+  "walking_bounds": {
+    "moving_leg_components": 154,
+    "bounds": {
+      "pod_hood": {
+        "other": "right_thigh",
+        "minimum_lower_bound_mm": 11.56466170620071
+      },
+      "pod_face": {
+        "other": "right_hip_yaw/F02_moving_fork",
+        "minimum_lower_bound_mm": 55.058194183720936
+      },
+      "pod_bill": {
+        "other": "right_hip_yaw/F02_moving_fork",
+        "minimum_lower_bound_mm": 52.391375902198995
+      },
+      "pod_hardware": {
+        "other": "right_hip_yaw/F02_moving_fork",
+        "minimum_lower_bound_mm": 50.67740385024736
+      }
+    },
+    "angles_deg": {
+      "left_hip_yaw": [
+        -6,
+        6
+      ],
+      "left_hip_roll": [
+        -11,
+        9
+      ],
+      "left_hip_pitch": [
+        -3,
+        14
+      ],
+      "left_knee": [
+        -9,
+        12
+      ],
+      "left_ankle": [
+        4,
+        25
+      ],
+      "neck_pitch": [
+        -5,
+        6
+      ],
+      "head_pitch": [
+        -5,
+        5
+      ],
+      "head_yaw": [
+        -3,
+        3
+      ],
+      "head_roll": [
+        -3,
+        3
+      ],
+      "mouth": [
+        -0.15,
+        2
+      ],
+      "right_hip_yaw": [
+        -6,
+        8
+      ],
+      "right_hip_roll": [
+        -10,
+        11
+      ],
+      "right_hip_pitch": [
+        -15,
+        3
+      ],
+      "right_knee": [
+        -13,
+        9
+      ],
+      "right_ankle": [
+        -25,
+        -4
+      ]
+    }
+  },
+  "fasteners": [
+    {
+      "center_yz": [
+        -49.6,
+        311.6685944589844
+      ],
+      "nominal_length_mm": 10,
+      "through_radii_mm": [
+        1.697945793416128,
+        1.6991511438182914
+      ],
+      "conservative_nominal_radial_gap_mm": 0.19794426435273,
+      "axis_offset_from_layout_mm": 1.529063397952825e-06,
+      "hardware_length_with_cap_mm": 11.650001525878906,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nut_insertion_overlap_mm3": 0.0,
+      "nut_AF_gap_mm": 0.35002472449172295,
+      "nominal_extra_thread_mm": 2.2400029711914016
+    },
+    {
+      "center_yz": [
+        -49.6,
+        334.8685944589844
+      ],
+      "nominal_length_mm": 10,
+      "through_radii_mm": [
+        1.6979400081860867,
+        1.69915400945312
+      ],
+      "conservative_nominal_radial_gap_mm": 0.19793650771932705,
+      "axis_offset_from_layout_mm": 3.5004667596493875e-06,
+      "hardware_length_with_cap_mm": 11.650001525878906,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nut_insertion_overlap_mm3": 0.0,
+      "nut_AF_gap_mm": 0.3499881875000028,
+      "nominal_extra_thread_mm": 2.2400029711914016
+    },
+    {
+      "center_yz": [
+        49.6,
+        311.6685944589844
+      ],
+      "nominal_length_mm": 10,
+      "through_radii_mm": [
+        1.697945793416138,
+        1.6991511438183264
+      ],
+      "conservative_nominal_radial_gap_mm": 0.19794426435273998,
+      "axis_offset_from_layout_mm": 1.529063397952825e-06,
+      "hardware_length_with_cap_mm": 11.650001525878906,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nut_insertion_overlap_mm3": 0.0,
+      "nut_AF_gap_mm": 0.3500247244916803,
+      "nominal_extra_thread_mm": 2.2400029711914016
+    },
+    {
+      "center_yz": [
+        49.6,
+        334.8685944589844
+      ],
+      "nominal_length_mm": 10,
+      "through_radii_mm": [
+        1.6979400081860496,
+        1.6991315613477123
+      ],
+      "conservative_nominal_radial_gap_mm": 0.19793650771928997,
+      "axis_offset_from_layout_mm": 3.5004667596493875e-06,
+      "hardware_length_with_cap_mm": 11.650001525878906,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nut_insertion_overlap_mm3": 0.0,
+      "nut_AF_gap_mm": 0.3499881875000028,
+      "nominal_extra_thread_mm": 2.2400029711914016
+    },
+    {
+      "center_yz": [
+        -37,
+        283
+      ],
+      "nominal_length_mm": 10,
+      "through_radii_mm": [
+        1.697943348347354,
+        1.6979433483473516
+      ],
+      "conservative_nominal_radial_gap_mm": 0.1979433483473516,
+      "axis_offset_from_layout_mm": 0.0,
+      "hardware_length_with_cap_mm": 11.650001525878906,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nut_insertion_overlap_mm3": 0.0,
+      "nut_AF_gap_mm": 0.3499772343578851,
+      "nominal_extra_thread_mm": 2.200002055664058
+    },
+    {
+      "center_yz": [
+        37,
+        283
+      ],
+      "nominal_length_mm": 10,
+      "through_radii_mm": [
+        1.697943348347354,
+        1.6979433483473516
+      ],
+      "conservative_nominal_radial_gap_mm": 0.1979433483473516,
+      "axis_offset_from_layout_mm": 0.0,
+      "hardware_length_with_cap_mm": 11.650001525878906,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nut_insertion_overlap_mm3": 0.0,
+      "nut_AF_gap_mm": 0.3499772343578851,
+      "nominal_extra_thread_mm": 2.200002055664058
+    },
+    {
+      "center_yz": [
+        -9,
+        222.247952
+      ],
+      "nominal_length_mm": 8,
+      "through_radii_mm": [
+        1.6979486371000314,
+        1.6979486371000247
+      ],
+      "conservative_nominal_radial_gap_mm": 0.1979453148343977,
+      "axis_offset_from_layout_mm": 3.322265627048182e-06,
+      "hardware_length_with_cap_mm": 9.650003117573263,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nominal_extra_thread_mm": 0.10000245301266375,
+      "min_head_edge_ligament_mm": 0.5479458964843729
+    },
+    {
+      "center_yz": [
+        -9,
+        234.247952
+      ],
+      "nominal_length_mm": 8,
+      "through_radii_mm": [
+        1.6979486371000314,
+        1.6979486371000247
+      ],
+      "conservative_nominal_radial_gap_mm": 0.1979453148343977,
+      "axis_offset_from_layout_mm": 3.322265627048182e-06,
+      "hardware_length_with_cap_mm": 9.650003117573263,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nominal_extra_thread_mm": 0.10000245301266375,
+      "min_head_edge_ligament_mm": 6.886173140464869
+    },
+    {
+      "center_yz": [
+        3,
+        222.247952
+      ],
+      "nominal_length_mm": 8,
+      "through_radii_mm": [
+        1.6979487254020074,
+        1.6979487254020007
+      ],
+      "conservative_nominal_radial_gap_mm": 0.19794540313637365,
+      "axis_offset_from_layout_mm": 3.322265627048182e-06,
+      "hardware_length_with_cap_mm": 9.650003117573263,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nominal_extra_thread_mm": 0.10000245301266375,
+      "min_head_edge_ligament_mm": 0.5479458964843729
+    },
+    {
+      "center_yz": [
+        3,
+        234.247952
+      ],
+      "nominal_length_mm": 8,
+      "through_radii_mm": [
+        1.6979487254020074,
+        1.6979487254020007
+      ],
+      "conservative_nominal_radial_gap_mm": 0.19794540313637365,
+      "axis_offset_from_layout_mm": 3.322265627048182e-06,
+      "hardware_length_with_cap_mm": 9.650003117573263,
+      "front_6mm_cylinder_overlap_mm3": 0.0,
+      "shaft_overlap_mm3": 0.0,
+      "nominal_extra_thread_mm": 0.10000245301266375,
+      "min_head_edge_ligament_mm": 6.886173140464871
+    }
+  ],
+  "insertion": {
+    "z_split_mm": 257.0,
+    "z_robot_max_mm": 256.44794967422126,
+    "x_robot_max_mm": 72.35901805,
+    "x_pod_below_split_min_mm": 72.35901641845703
+  },
+  "sweep": {
+    "ranges": {
+      "full": {
+        "pod_hood": {
+          "deg": -55.0,
+          "a": "pod_hood",
+          "b": "neck_pitch/F02_moving_fork",
+          "gap_mm": 0.9329461830771208,
+          "continuous_lower_bound_mm": 0.5866385479659157
+        },
+        "pod_face": {
+          "deg": 17.0,
+          "a": "pod_face",
+          "b": "skin/body_L",
+          "gap_mm": 59.256564498397374,
+          "continuous_lower_bound_mm": 58.94325972684314
+        },
+        "pod_bill": {
+          "deg": 17.0,
+          "a": "pod_bill",
+          "b": "skin/body_L",
+          "gap_mm": 45.106804935167354,
+          "continuous_lower_bound_mm": 44.90767161125156
+        },
+        "pod_hardware": {
+          "deg": 17.0,
+          "a": "pod_hardware",
+          "b": "skin/body_L",
+          "gap_mm": 48.1816031693317,
+          "continuous_lower_bound_mm": 47.91389102502301
+        }
+      },
+      "walk": {
+        "pod_hood": {
+          "deg": -4.5,
+          "a": "pod_hood",
+          "b": "neck_pitch/REF_SM30BL_horn",
+          "gap_mm": 16.786322437490966,
+          "continuous_lower_bound_mm": 16.44001480237976
+        },
+        "pod_face": {
+          "deg": 6.0,
+          "a": "pod_face",
+          "b": "skin/body_L",
+          "gap_mm": 61.193825499755164,
+          "continuous_lower_bound_mm": 60.88052072820093
+        },
+        "pod_bill": {
+          "deg": 6.0,
+          "a": "pod_bill",
+          "b": "skin/body_L",
+          "gap_mm": 47.081867662206605,
+          "continuous_lower_bound_mm": 46.88273433829081
+        },
+        "pod_hardware": {
+          "deg": 6.0,
+          "a": "pod_hardware",
+          "b": "skin/body_L",
+          "gap_mm": 50.10363251902277,
+          "continuous_lower_bound_mm": 49.83592037471408
+        }
+      }
+    },
+    "hits": 0,
+    "samples": 289
+  },
+  "as_designed_pass": true
+}

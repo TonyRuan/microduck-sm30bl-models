@@ -1,0 +1,74 @@
+[
+  {
+    "center_abs_y_mm": 16.2,
+    "static_gaps": {
+      "battery": 3.5900001525878906,
+      "electronics": 2.8000030517578125,
+      "rear_tray": 0.08980354125679622,
+      "tray_nuts": 15.788887278238931,
+      "tray_bolts": 13.71134644637722,
+      "pads": 0.0,
+      "exit": 6.199999872843424
+    },
+    "trajectory_min_gaps_at_joint_zero": {
+      "pair_1.1": [
+        0.596091839670553,
+        "trunk",
+        1.0
+      ],
+      "pair_1.2": [
+        0.5173870116554572,
+        "trunk",
+        1.0
+      ]
+    }
+  },
+  {
+    "center_abs_y_mm": 16.7,
+    "static_gaps": {
+      "battery": 3.5900001525878906,
+      "electronics": 2.8000030517578125,
+      "rear_tray": 0.08980354125679187,
+      "tray_nuts": 15.288887278238931,
+      "tray_bolts": 13.21219635671766,
+      "pads": 0.0,
+      "exit": 6.699999872843424
+    },
+    "trajectory_min_gaps_at_joint_zero": {
+      "pair_1.1": [
+        0.9511658573330808,
+        "trunk",
+        1.0
+      ],
+      "pair_1.2": [
+        0.9060854701858638,
+        "trunk",
+        1.0
+      ]
+    }
+  },
+  {
+    "center_abs_y_mm": 17.2,
+    "static_gaps": {
+      "battery": 3.5900001525878906,
+      "electronics": 2.8000030517578125,
+      "rear_tray": 0.08980354125679889,
+      "tray_nuts": 14.788887278238931,
+      "tray_bolts": 12.713113063461112,
+      "pads": 0.0,
+      "exit": 7.199999872843424
+    },
+    "trajectory_min_gaps_at_joint_zero": {
+      "pair_1.1": [
+        1.2099990844726562,
+        "trunk",
+        0.0
+      ],
+      "pair_1.2": [
+        1.2099990844726562,
+        "trunk",
+        0.0
+      ]
+    }
+  }
+]

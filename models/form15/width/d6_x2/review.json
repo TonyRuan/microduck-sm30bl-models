@@ -1,0 +1,220 @@
+{
+  "parts": [
+    {
+      "name": "left_shin",
+      "volume": true,
+      "components": 1,
+      "holes": [
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        }
+      ]
+    },
+    {
+      "name": "right_shin",
+      "volume": true,
+      "components": 1,
+      "holes": [
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        },
+        {
+          "bore_overlap_mm3": 0,
+          "bearing_material_missing_mm3": 0
+        }
+      ]
+    }
+  ],
+  "vertical_case": [
+    {
+      "pitch": 1.4,
+      "test": [
+        {
+          "x_mm": -20,
+          "y_mm": -14,
+          "base_mm": 0.10483046734319261,
+          "proposed_mm": 0.1088685740828993,
+          "relative_stiffness": 0.9629084262954356
+        },
+        {
+          "x_mm": -20,
+          "y_mm": 0,
+          "base_mm": 0.0685443167427865,
+          "proposed_mm": 0.06810264541564928,
+          "relative_stiffness": 1.0064853769547657
+        },
+        {
+          "x_mm": -20,
+          "y_mm": 14,
+          "base_mm": 0.06356070001327767,
+          "proposed_mm": 0.05556501486905924,
+          "relative_stiffness": 1.1438978314513282
+        },
+        {
+          "x_mm": 0,
+          "y_mm": -14,
+          "base_mm": 0.060101991237300686,
+          "proposed_mm": 0.0685219041652551,
+          "relative_stiffness": 0.8771208560163768
+        },
+        {
+          "x_mm": 0,
+          "y_mm": 0,
+          "base_mm": 0.02393752674818593,
+          "proposed_mm": 0.02785203425201216,
+          "relative_stiffness": 0.8594534435651346
+        },
+        {
+          "x_mm": 0,
+          "y_mm": 14,
+          "base_mm": 0.019075596129968453,
+          "proposed_mm": 0.0154104624594292,
+          "relative_stiffness": 1.2378341130377088
+        },
+        {
+          "x_mm": 20,
+          "y_mm": -14,
+          "base_mm": 0.10848736891875961,
+          "proposed_mm": 0.10851951335658425,
+          "relative_stiffness": 0.9997037911723856
+        },
+        {
+          "x_mm": 20,
+          "y_mm": 0,
+          "base_mm": 0.0724445905409362,
+          "proposed_mm": 0.06794570219734843,
+          "relative_stiffness": 1.066212993583034
+        },
+        {
+          "x_mm": 20,
+          "y_mm": 14,
+          "base_mm": 0.0677043460340101,
+          "proposed_mm": 0.05560018915877255,
+          "relative_stiffness": 1.2176999225789102
+        }
+      ]
+    },
+    {
+      "pitch": 1.8,
+      "test": [
+        {
+          "x_mm": -20,
+          "y_mm": -14,
+          "base_mm": 0.10191685260503362,
+          "proposed_mm": 0.1093425625815134,
+          "relative_stiffness": 0.9320876536898062
+        },
+        {
+          "x_mm": -20,
+          "y_mm": 0,
+          "base_mm": 0.0653911371241644,
+          "proposed_mm": 0.06805404929369907,
+          "relative_stiffness": 0.9608706286081169
+        },
+        {
+          "x_mm": -20,
+          "y_mm": 14,
+          "base_mm": 0.05947542216189455,
+          "proposed_mm": 0.056374092989770405,
+          "relative_stiffness": 1.055013375961311
+        },
+        {
+          "x_mm": 0,
+          "y_mm": -14,
+          "base_mm": 0.05809317787720347,
+          "proposed_mm": 0.06946658996604171,
+          "relative_stiffness": 0.8362750770636926
+        },
+        {
+          "x_mm": 0,
+          "y_mm": 0,
+          "base_mm": 0.022808194506748238,
+          "proposed_mm": 0.028504397102936223,
+          "relative_stiffness": 0.8001640737877167
+        },
+        {
+          "x_mm": 0,
+          "y_mm": 14,
+          "base_mm": 0.018133211654892425,
+          "proposed_mm": 0.017150761223716393,
+          "relative_stiffness": 1.0572831968424516
+        },
+        {
+          "x_mm": 20,
+          "y_mm": -14,
+          "base_mm": 0.10735961107362349,
+          "proposed_mm": 0.11672459258072576,
+          "relative_stiffness": 0.9197685654749617
+        },
+        {
+          "x_mm": 20,
+          "y_mm": 0,
+          "base_mm": 0.07331535981358227,
+          "proposed_mm": 0.0760887201423291,
+          "relative_stiffness": 0.9635509662462572
+        },
+        {
+          "x_mm": 20,
+          "y_mm": 14,
+          "base_mm": 0.06988110907214046,
+          "proposed_mm": 0.0650614046878181,
+          "relative_stiffness": 1.074079316415755
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+[
+  {
+    "scene_sha256": "87e80702585bed4892d14b92d3ddb01dfa6d01d67dbcb9c6f46428518e8024c6",
+    "kind": "low",
+    "taper": false,
+    "n_step": 2940,
+    "total_mass_kg": 2.3409060307146734,
+    "slew_deg_s": 120.00000000000017,
+    "all_flights": [
+      {
+        "start_ms": 401,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.002914699918579386,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.009917283162449997,
+        "touchdown_N": 40.208487680004296
+      },
+      {
+        "start_ms": 533,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0035347806002956894,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.06819559525621244,
+        "touchdown_N": 51.38838138596576
+      },
+      {
+        "start_ms": 573,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.003672165065176508,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.07146735050722608,
+        "touchdown_N": 50.176875561019656
+      },
+      {
+        "start_ms": 593,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0040009688381335146,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.07434053453161948,
+        "touchdown_N": 50.05353936897659
+      },
+      {
+        "start_ms": 661,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.004911058381656952,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.010136265084240148,
+        "touchdown_N": 59.48010387352659
+      },
+      {
+        "start_ms": 681,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0046003713648698485,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.016676537757109866,
+        "touchdown_N": 75.95439275374298
+      },
+      {
+        "start_ms": 721,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.004174316856555768,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.024782831999692334,
+        "touchdown_N": 79.09679508204741
+      },
+      {
+        "start_ms": 742,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0023599359821047106,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.08086742525741097,
+        "touchdown_N": 79.09679508204741
+      },
+      {
+        "start_ms": 760,
+        "duration_ms": 14,
+        "peak_clear_mm": 0.1834410002662032,
+        "peak_rise_mm": 0.26022686483531676,
+        "takeoff_velocity_m_s": 0.07149820940953741,
+        "touchdown_N": 79.09679508204741
+      },
+      {
+        "start_ms": 821,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0008787295149598889,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.004616220794909087,
+        "touchdown_N": 66.94349853521305
+      },
+      {
+        "start_ms": 881,
+        "duration_ms": 1,
+        "peak_clear_mm": 0.0010245553672561664,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.012172291532372426,
+        "touchdown_N": 50.79869304462423
+      },
+      {
+        "start_ms": 1003,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0021085667913714468,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.04016521618051272,
+        "touchdown_N": 47.94065457994721
+      },
+      {
+        "start_ms": 1122,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0010146877014848704,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.03537300281655775,
+        "touchdown_N": 58.32200302417105
+      }
+    ],
+    "max_clearance_mm": 0.1834410002662032,
+    "min_clearance_mm": -0.09896481041982673,
+    "max_com_up_m_s": 0.10926290177476483,
+    "com_start_mm": 137.74553108675224,
+    "com_min_mm": 124.12603916846007,
+    "com_max_mm": 138.29023495259213,
+    "com_end_mm": 138.0877667387067,
+    "max_horizontal_shift_mm": 9.61294861595554,
+    "max_tilt_deg": 13.164977996774564,
+    "end_tilt_deg": 0.024601230605619022,
+    "peak_ground_N": 79.09679508204741,
+    "min_ground_N": 0.0,
+    "max_other_N": 0.0,
+    "self_contacts": 0,
+    "limits_excess_deg": 0.0,
+    "walk_excess_deg": 13.628202998699829,
+    "q_min_deg": [
+      -0.7108,
+      -0.5015,
+      -3.8351,
+      -0.3198,
+      13.3582,
+      -0.0,
+      -0.0143,
+      -5.1469,
+      -25.6385,
+      -30.1971
+    ],
+    "q_max_deg": [
+      0.0,
+      0.0217,
+      5.1634,
+      25.6282,
+      30.1908,
+      0.7157,
+      0.5268,
+      3.8168,
+      0.2972,
+      -13.3589
+    ],
+    "peak_qd": 2.683084767052351,
+    "peak_motoring_speed_rad_s": 2.683084767052351,
+    "max_torque_Nm": 0.9650606363181149,
+    "saturated_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "end_std_mm": 0.004256648313923584,
+    "settled_end_loads_N": [
+      11.46716553346388,
+      11.489281569589043
+    ],
+    "cad": {
+      "samples": 2940,
+      "intersections": 0,
+      "first": []
+    },
+    "event_longest": {
+      "start_ms": 760,
+      "duration_ms": 14,
+      "peak_clear_mm": 0.1834410002662032,
+      "peak_rise_mm": 0.26022686483531676,
+      "takeoff_velocity_m_s": 0.07149820940953741,
+      "touchdown_N": 79.09679508204741
+    }
+  },
+  {
+    "scene_sha256": "87e80702585bed4892d14b92d3ddb01dfa6d01d67dbcb9c6f46428518e8024c6",
+    "kind": "low",
+    "taper": true,
+    "n_step": 2940,
+    "total_mass_kg": 2.3409060307146734,
+    "slew_deg_s": 120.00000000000017,
+    "all_flights": [
+      {
+        "start_ms": 401,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.002914699918579386,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.009917283162449997,
+        "touchdown_N": 40.208487680004296
+      },
+      {
+        "start_ms": 533,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0035347806002956894,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.06819559525621244,
+        "touchdown_N": 51.38838138596576
+      },
+      {
+        "start_ms": 573,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.003672165065176508,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.07146735050722608,
+        "touchdown_N": 50.176875561019656
+      },
+      {
+        "start_ms": 593,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0040009688381335146,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.07434053453161948,
+        "touchdown_N": 50.05353936897659
+      },
+      {
+        "start_ms": 661,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.004911058381656952,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": -0.010136265084240148,
+        "touchdown_N": 59.48010387352659
+      },
+      {
+        "start_ms": 681,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0046003713648698485,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.016676537757109866,
+        "touchdown_N": 75.95439275374298
+      },
+      {
+        "start_ms": 721,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.004174316856555768,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.024782831999692334,
+        "touchdown_N": 79.09679508204741
+      },
+      {
+        "start_ms": 742,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0023599359821047106,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.08086742525741097,
+        "touchdown_N": 79.09679508204741
+      },
+      {
+        "start_ms": 760,
+        "duration_ms": 14,
+        "peak_clear_mm": 0.1834410002662032,
+        "peak_rise_mm": 0.26022686483531676,
+        "takeoff_velocity_m_s": 0.07149820940953741,
+        "touchdown_N": 79.09679508204741
+      },
+      {
+        "start_ms": 821,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0008787295149598889,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.004616220794909087,
+        "touchdown_N": 66.94349853521305
+      },
+      {
+        "start_ms": 881,
+        "duration_ms": 1,
+        "peak_clear_mm": 0.0010245553672561664,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.012172291532372426,
+        "touchdown_N": 50.79869304462423
+      },
+      {
+        "start_ms": 1003,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0021085667913714468,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.04016521618051272,
+        "touchdown_N": 47.94065457994721
+      },
+      {
+        "start_ms": 1122,
+        "duration_ms": 1,
+        "peak_clear_mm": -0.0010146877014848704,
+        "peak_rise_mm": 0.0,
+        "takeoff_velocity_m_s": 0.03537300281655775,
+        "touchdown_N": 58.32200302417105
+      }
+    ],
+    "max_clearance_mm": 0.1834410002662032,
+    "min_clearance_mm": -0.09896481041982673,
+    "max_com_up_m_s": 0.10926290177476483,
+    "com_start_mm": 137.74553108675224,
+    "com_min_mm": 124.12603916846007,
+    "com_max_mm": 138.29023495259213,
+    "com_end_mm": 138.0877667387067,
+    "max_horizontal_shift_mm": 9.61294861595554,
+    "max_tilt_deg": 13.164977996774564,
+    "end_tilt_deg": 0.024601230605619022,
+    "peak_ground_N": 79.09679508204741,
+    "min_ground_N": 0.0,
+    "max_other_N": 0.0,
+    "self_contacts": 0,
+    "limits_excess_deg": 0.0,
+    "walk_excess_deg": 13.628202998699829,
+    "q_min_deg": [
+      -0.7108,
+      -0.5015,
+      -3.8351,
+      -0.3198,
+      13.3582,
+      -0.0,
+      -0.0143,
+      -5.1469,
+      -25.6385,
+      -30.1971
+    ],
+    "q_max_deg": [
+      0.0,
+      0.0217,
+      5.1634,
+      25.6282,
+      30.1908,
+      0.7157,
+      0.5268,
+      3.8168,
+      0.2972,
+      -13.3589
+    ],
+    "peak_qd": 2.683084767052351,
+    "peak_motoring_speed_rad_s": 2.683084767052351,
+    "max_torque_Nm": 0.9650606363181149,
+    "saturated_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "end_std_mm": 0.004256648313923584,
+    "settled_end_loads_N": [
+      11.46716553346388,
+      11.489281569589043
+    ],
+    "cad": {
+      "samples": 2940,
+      "intersections": 0,
+      "first": []
+    },
+    "event_longest": {
+      "start_ms": 760,
+      "duration_ms": 14,
+      "peak_clear_mm": 0.1834410002662032,
+      "peak_rise_mm": 0.26022686483531676,
+      "takeoff_velocity_m_s": 0.07149820940953741,
+      "touchdown_N": 79.09679508204741
+    }
+  }
+]

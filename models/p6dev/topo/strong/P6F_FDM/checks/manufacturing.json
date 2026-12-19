@@ -1,0 +1,493 @@
+{
+  "plates": 13,
+  "runs": 15,
+  "net_solo_g": 1092.163036029421,
+  "net_group_g": 1092.3690020061208,
+  "filament_with_gauges_g": 1625.9646860121816,
+  "start_3_g": 128.78799448220371,
+  "min_distance_bed_mm": 8.122047424316406,
+  "min_distance_mm": 12.200000762939453,
+  "max_height_mm": 92.9948501586914,
+  "parts": {
+    "FIT_coupon": {
+      "volume_mm3": 8337.81464914926,
+      "section_0p1_mm2": 1215.4258120274008,
+      "size_mm": [
+        82.0,
+        18.0,
+        7.0
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 4640,
+      "mass": 8.70119202313823,
+      "net": 8.70119202313823,
+      "count": 1,
+      "sha256": "f5b9b19ffa0c03946b06c19c2d0d4bfbcbd193ba323c178fedf1aaf49ef171d7"
+    },
+    "G1_ear_spacing": {
+      "volume_mm3": 1843.4782483191366,
+      "section_0p1_mm2": 737.3912993276545,
+      "size_mm": [
+        35.599998474121094,
+        55.599998474121094,
+        2.5
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 2064,
+      "mass": 2.2358360176479066,
+      "net": 2.2358360176479066,
+      "count": 1,
+      "sha256": "5b2aa529ae9181b35670af11e612d660af6c38a8fae554d1fb8feef9c34cedd0"
+    },
+    "G2_horn_PCD": {
+      "volume_mm3": 731.3580260742295,
+      "section_0p1_mm2": 365.67901303711494,
+      "size_mm": [
+        23.600000381469727,
+        23.59266471862793,
+        2.0
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 3040,
+      "mass": 0.9381891939016219,
+      "net": 0.9381891939016219,
+      "count": 1,
+      "sha256": "fc399c4ba01bfc1c10dac0d2983eb203ac4c5ced6e045bac323368545d14e286"
+    },
+    "F01_fixed_saddle": {
+      "volume_mm3": 9451.10861589088,
+      "section_0p1_mm2": 868.6605410119228,
+      "size_mm": [
+        39.0,
+        56.00000023706055,
+        36.200001
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 11532,
+      "mass": 11.396412744390219,
+      "net": 170.9461911658533,
+      "count": 15,
+      "sha256": "3f9b1586d73ec6fb205b9df5a72fdca07464b77b5161ffc475f19ed3b59b1db2"
+    },
+    "F02_moving_fork": {
+      "volume_mm3": 7235.397662757331,
+      "section_0p1_mm2": 1159.7012468115531,
+      "size_mm": [
+        25.799998855590815,
+        62.30000267028808,
+        31.799999237060547
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 4974,
+      "mass": 8.063066091702446,
+      "net": 120.94599137553669,
+      "count": 15,
+      "sha256": "2db120b81949d249a7b11229926370f993d64d907802b1b8120a1654d32bd2f0"
+    },
+    "F03_drive_cheek": {
+      "volume_mm3": 2246.557437927729,
+      "section_0p1_mm2": 624.9740252988034,
+      "size_mm": [
+        24.29389190673828,
+        36.150001525878906,
+        4.299999237060547
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 7088,
+      "mass": 2.5637527184330637,
+      "net": 38.456290776495955,
+      "count": 15,
+      "sha256": "b2259eba95ae9af5e703a09b894bfe52658e49adb653e08171607191d16a98b0"
+    },
+    "F04_bearing_cover": {
+      "volume_mm3": 301.83602772289106,
+      "section_0p1_mm2": 183.27535053529078,
+      "size_mm": [
+        24.799999237060547,
+        14.594657897949219,
+        1.700000286102295
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 2880,
+      "mass": 0.3642246238385255,
+      "net": 5.463369357577882,
+      "count": 15,
+      "sha256": "2f13a30cdcdc52a74fb0b6224af3af8c9d21d5ef0fbff22cbd480353b09dadab"
+    },
+    "body_L": {
+      "volume_mm3": 23801.45904508009,
+      "section_0p1_mm2": 96.7445330876909,
+      "size_mm": [
+        127.330322265625,
+        69.50907897949219,
+        52.150428771972656
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 15402,
+      "mass": 24.849708556786144,
+      "net": 24.849708556786144,
+      "count": 1,
+      "sha256": "c25e1ac4dd28f9a8f63110781342412e671a792cd804ad7e31b2371165625a05"
+    },
+    "body_R": {
+      "volume_mm3": 23518.874998854037,
+      "section_0p1_mm2": 96.74382309864824,
+      "size_mm": [
+        115.47581481933594,
+        69.49038696289062,
+        52.14348602294922
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 13960,
+      "mass": 24.756624242735434,
+      "net": 24.756624242735434,
+      "count": 1,
+      "sha256": "df7f45c2b017d8dcc68b0b83bb25aaddcdd0780147a83ef79f69718969c70afa"
+    },
+    "face": {
+      "volume_mm3": 10632.739715181064,
+      "section_0p1_mm2": 5644.224879323838,
+      "size_mm": [
+        139.97918701171875,
+        68.73361206054688,
+        3.5999999046325684
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 12266,
+      "mass": 13.525130019824307,
+      "net": 13.525130019824307,
+      "count": 1,
+      "sha256": "4c0214fa9dd3dd8d0d374cfe287eebbdd0500bc87f9f1283db0e121ba8cdc609"
+    },
+    "head_L": {
+      "volume_mm3": 48559.40263526198,
+      "section_0p1_mm2": 587.4923513570528,
+      "size_mm": [
+        203.7559051513672,
+        98.73241424560547,
+        73.60041809082031
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 27052,
+      "mass": 48.949343618639226,
+      "net": 48.949343618639226,
+      "count": 1,
+      "sha256": "7023389a49dba7b67b68ac321b32792d3410fd636ff09400389d5ec1281b5c50"
+    },
+    "head_R": {
+      "volume_mm3": 52289.97100459078,
+      "section_0p1_mm2": 541.2557647798126,
+      "size_mm": [
+        203.64816284179688,
+        98.69155883789062,
+        73.5609130859375
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 30708,
+      "mass": 53.48201945530798,
+      "net": 53.48201945530798,
+      "count": 1,
+      "sha256": "6b56866f8e5372ba18e501334e5c0ec3d7cc589afd2c03ee581bc299f0641692"
+    },
+    "head_carrier": {
+      "volume_mm3": 46063.545271211544,
+      "section_0p1_mm2": 636.1287497500666,
+      "size_mm": [
+        83.9962387084961,
+        84.02576446533203,
+        32.01368713378906
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 25758,
+      "mass": 39.851408719331786,
+      "net": 39.851408719331786,
+      "count": 1,
+      "sha256": "916d6415b6d2df129d54e983a219c67c05419435ebcca447a3a96c776cc31eb8"
+    },
+    "head_pitch_yaw": {
+      "volume_mm3": 14048.434964926922,
+      "section_0p1_mm2": 37.045766549114475,
+      "size_mm": [
+        70.2421646118164,
+        41.93385314941406,
+        43.938316345214844
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 16186,
+      "mass": 14.644957832078553,
+      "net": 14.644957832078553,
+      "count": 1,
+      "sha256": "67bf2af0b92a0c263b716b0ff9cce67f45395e3d519e49494dc84c3be09e02a5"
+    },
+    "head_yaw_roll": {
+      "volume_mm3": 38249.537886173515,
+      "section_0p1_mm2": 441.5853000497734,
+      "size_mm": [
+        108.49987030029297,
+        48.92765426635742,
+        62.515010833740234
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 30302,
+      "mass": 35.76185141899879,
+      "net": 35.76185141899879,
+      "count": 1,
+      "sha256": "33214fb180153d20c3cc0a78f5151343731ee30ce68e503fa7db1b5d66862ae2"
+    },
+    "left_foot": {
+      "volume_mm3": 30796.56661612361,
+      "section_0p1_mm2": 4181.985936023283,
+      "size_mm": [
+        79.6727294921875,
+        57.72241973876953,
+        7.499997138977051
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 2768,
+      "mass": 20.37577845080304,
+      "net": 20.37577845080304,
+      "count": 1,
+      "sha256": "f0ac3b63868938d235d2b07d0845e9b627591faa85e2ab5be6ae25629b4b1bda"
+    },
+    "left_roll_pitch": {
+      "volume_mm3": 25979.824879178963,
+      "section_0p1_mm2": 404.9466927111981,
+      "size_mm": [
+        38.77592468261719,
+        81.08734130859375,
+        39.49611282348633
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 19930,
+      "mass": 27.522500970547178,
+      "net": 27.522500970547178,
+      "count": 1,
+      "sha256": "e392d483360875adda642927314965eb244c2c6e66389a07eec8d265f26f0cf3"
+    },
+    "left_shin": {
+      "volume_mm3": 37203.68573429381,
+      "section_0p1_mm2": 1627.0424218402545,
+      "size_mm": [
+        52.599998474121094,
+        53.44999694824219,
+        46.13479995727539
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 4740,
+      "mass": 30.87660054558602,
+      "net": 30.87660054558602,
+      "count": 1,
+      "sha256": "625dd23781c9c070c5a8e7ee0ff4ed10761e75b346b5f0ba858dd78adfc09576"
+    },
+    "left_thigh": {
+      "volume_mm3": 19597.205544935827,
+      "section_0p1_mm2": 3870.3391222002865,
+      "size_mm": [
+        91.50093078613281,
+        70.25867462158203,
+        46.600006103515625
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 7906,
+      "mass": 21.44871906149225,
+      "net": 21.44871906149225,
+      "count": 1,
+      "sha256": "a0deed1affad00d88d81b01cdd2a9a716110b7f2be2211d0a86d774e34042b32"
+    },
+    "left_yaw_roll": {
+      "volume_mm3": 51089.14667452342,
+      "section_0p1_mm2": 611.8659987687448,
+      "size_mm": [
+        111.61044311523438,
+        80.03623962402344,
+        38.18830490112305
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 58530,
+      "mass": 56.1595836895017,
+      "net": 56.1595836895017,
+      "count": 1,
+      "sha256": "543b3850507aad09f803a6cd333c810447733af7e680b042e512657109f6288b"
+    },
+    "lower_bill": {
+      "volume_mm3": 32887.009943515186,
+      "section_0p1_mm2": 1101.9707439452222,
+      "size_mm": [
+        111.38411712646484,
+        146.17298889160156,
+        45.91654586791992
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 26030,
+      "mass": 31.413912529894112,
+      "net": 31.413912529894112,
+      "count": 1,
+      "sha256": "77f201d7027ed0c50986e770bab1640431ab5d254b1694faf4d7e5309f2b161a"
+    },
+    "neck_front": {
+      "volume_mm3": 4915.106042386774,
+      "section_0p1_mm2": 328.7261845812027,
+      "size_mm": [
+        87.58377075195312,
+        19.100000381469727,
+        13.980514526367188
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 1528,
+      "mass": 5.269511143621303,
+      "net": 5.269511143621303,
+      "count": 1,
+      "sha256": "0de11d062bb67fe7b7e69f8fa566ae9f931e62adb64be38b8bd40fa9cd9f7562"
+    },
+    "neck_rear": {
+      "volume_mm3": 4663.426121580024,
+      "section_0p1_mm2": 328.72596543780327,
+      "size_mm": [
+        82.14122009277344,
+        19.100000381469727,
+        13.088359832763672
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 1496,
+      "mass": 4.9832136477515645,
+      "net": 4.9832136477515645,
+      "count": 1,
+      "sha256": "e7bba85bec7fe20bbf8c55b95cca8ee9fe076d724c116b4e20107bdfb641f478"
+    },
+    "rear_tray": {
+      "volume_mm3": 44320.818785861724,
+      "section_0p1_mm2": 1027.720665419516,
+      "size_mm": [
+        85.00257110595703,
+        81.77780151367188,
+        92.09144592285156
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 3976,
+      "mass": 51.960420076057915,
+      "net": 51.960420076057915,
+      "count": 1,
+      "sha256": "6f3dee3b7ea397983714e1407bfcdae09b903ffff8e5c043dcd633e17524446b"
+    },
+    "right_foot": {
+      "volume_mm3": 30793.06406096654,
+      "section_0p1_mm2": 4181.514275853687,
+      "size_mm": [
+        79.626953125,
+        57.72201919555664,
+        7.499997138977051
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 2768,
+      "mass": 20.37418667302079,
+      "net": 20.37418667302079,
+      "count": 1,
+      "sha256": "3e5d60048b3ad09fdc1dbec7fc7fe67078886c84d4309820522aa6db0e1eeed2"
+    },
+    "right_roll_pitch": {
+      "volume_mm3": 27842.29375257374,
+      "section_0p1_mm2": 404.94701620434284,
+      "size_mm": [
+        39.99076843261719,
+        81.08702087402344,
+        38.91048049926758
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 27358,
+      "mass": 29.071690166818108,
+      "net": 29.071690166818108,
+      "count": 1,
+      "sha256": "c4956d446981d867434d2f03ac4cebd92a90d4fc12146792805696dc1fdf652c"
+    },
+    "right_shin": {
+      "volume_mm3": 37203.601577352376,
+      "section_0p1_mm2": 1627.1036383096148,
+      "size_mm": [
+        52.599998474121094,
+        53.4500732421875,
+        46.130001068115234
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 4708,
+      "mass": 30.86790311992598,
+      "net": 30.86790311992598,
+      "count": 1,
+      "sha256": "a622c5cd8ea78c5d89e30e44f8f14504d639b48c2ff60f63b6882ec8313ec53a"
+    },
+    "right_thigh": {
+      "volume_mm3": 19597.20848732021,
+      "section_0p1_mm2": 3870.339122183811,
+      "size_mm": [
+        91.50093078613281,
+        70.25867462158203,
+        46.600006103515625
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 7906,
+      "mass": 21.447208050188962,
+      "net": 21.447208050188962,
+      "count": 1,
+      "sha256": "f8842b681a667004816b7733ee91e77c9cb6ff6b786838e52bf55b81fa29a151"
+    },
+    "right_yaw_roll": {
+      "volume_mm3": 52825.161428031635,
+      "section_0p1_mm2": 680.4133723084757,
+      "size_mm": [
+        109.78606414794922,
+        68.80776977539062,
+        38.183197021484375
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 60936,
+      "mass": 57.82877330099831,
+      "net": 57.82877330099831,
+      "count": 1,
+      "sha256": "30502b90b0eebf788d987afdc5a38b52c3a917069522563a9115fe9654320166"
+    },
+    "trunk": {
+      "volume_mm3": 97544.12695965408,
+      "section_0p1_mm2": 1005.1259126809014,
+      "size_mm": [
+        105.03166198730469,
+        103.00238800048828,
+        92.9948501586914
+      ],
+      "components": 1,
+      "watertight": true,
+      "triangles": 50512,
+      "mass": 90.93014806404766,
+      "net": 90.93014806404766,
+      "count": 1,
+      "sha256": "50986b03dcc585f4e9b9db16b666b838b15cc7ec857ba14e2a281e1438bcb0cb"
+    }
+  }
+}

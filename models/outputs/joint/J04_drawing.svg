@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="265mm" height="170mm" viewBox="0 0 1060 680">
+ <defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L8 3 L0 6 Z"/></marker></defs>
+ <rect width="1060" height="680" fill="white"/><rect x="22" y="22" width="1016" height="636" fill="none" stroke="#333"/>
+ <g font-family="Arial,sans-serif" fill="#132933"><text x="60" y="76" font-size="31">J04   |   Idler spindle</text><text x="798" y="73" font-size="18">SM30BL  /  REV 1</text><text x="61" y="107" font-size="18">Machined steel  ·  dimensions in mm  ·  drawing not to scale</text></g>
+ <g stroke="#122c36" stroke-width="2.7" fill="#e4e9e9">
+  <circle cx="235" cy="325" r="114"/><circle cx="235" cy="325" r="30"/><circle cx="157" cy="325" r="18" fill="white"/><circle cx="313" cy="325" r="18" fill="white"/>
+  <path d="M592 211 H628 V295 H717.16 V355 H628 V439 H592 Z"/>
+ </g>
+ <g fill="none" stroke="#567074" stroke-width="1.1" stroke-dasharray="12 4 2 4"><path d="M91 325H382 M235 190V465 M550 325H780"/></g>
+ <g fill="none" stroke="#24383c" stroke-width="1.2">
+  <path d="M157 305V171 M313 305V171 M592 201V156 M628 201V156 M628 448V487 M717.16 363V487 M584 211H531 M584 439H531 M725 295H792 M725 355H792"/>
+  <g marker-start="url(#arrow)" marker-end="url(#arrow)"><path d="M157 181H313 M592 169H628 M628 475H717.16 M541 211V439 M776 295V355"/></g>
+  <path d="M310 343 L360 395 H453" marker-start="url(#arrow)"/>
+ </g>
+ <g font-family="Arial,sans-serif" fill="#1b292e" font-size="18">
+  <text x="182" y="171">13.00 ±0.05</text><text x="568" y="153">3.00 ±0.05</text>
+  <text x="627" y="504">7.43 ±0.05</text><text x="492" y="319" transform="rotate(-90 492 319)">Ø19.00 +0 / −0.05</text>
+  <text x="790" y="329">Ø5 g6</text>
+  <text x="343" y="422">2 × M3 × 0.5 - 6H</text><text x="343" y="445">THRU, opposite</text>
+  <text x="117" y="486">Drive-side view of flange</text>
+ </g>
+ <path d="M52 530H1007" stroke="#627276"/>
+ <g font-family="Arial,sans-serif" fill="#192c31" font-size="17">
+  <text x="60" y="565">1. Use 303 stainless steel or equivalent machinable steel. Turn flange and journal in one setup.</text>
+  <text x="60" y="594">2. Journal Ra ≤ 0.8 µm. Hole pair centered on journal within 0.05 mm. Break outer edges ≤ 0.15 mm.</text>
+  <text x="60" y="623">3. Face runout ≤ 0.03 mm relative to journal. Confirm free sliding fit in the actual 625 bearing before assembly.</text>
+ </g>
+</svg>

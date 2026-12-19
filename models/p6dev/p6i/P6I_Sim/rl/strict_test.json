@@ -1,0 +1,92 @@
+[
+  {
+    "entry": "walk",
+    "step": 400,
+    "stand_after_fall": false,
+    "knee_violation": false,
+    "max_deg": 0.0,
+    "physical_contact_angle": false,
+    "time": 8.000000000001005,
+    "advance": 0.39095469705282276
+  },
+  {
+    "entry": "ff",
+    "step": 162,
+    "stand_after_fall": false,
+    "knee_violation": true,
+    "max_deg": 1.5173880952352192,
+    "physical_contact_angle": false,
+    "time": 3.239999999999754,
+    "advance": -0.02465736479659777
+  },
+  {
+    "entry": "fb",
+    "step": 427,
+    "stand_after_fall": false,
+    "knee_violation": true,
+    "max_deg": 0.7672799030610662,
+    "physical_contact_angle": false,
+    "time": 8.540000000000706,
+    "advance": -0.002902931350425523
+  },
+  {
+    "entry": "prone",
+    "step": 162,
+    "stand_after_fall": false,
+    "knee_violation": true,
+    "max_deg": 0.9652564092493208,
+    "physical_contact_angle": false,
+    "time": 3.239999999999754,
+    "advance": -0.19342573708463717
+  },
+  {
+    "entry": "back",
+    "step": 427,
+    "stand_after_fall": false,
+    "knee_violation": true,
+    "max_deg": 0.5934649178144227,
+    "physical_contact_angle": false,
+    "time": 8.540000000000706,
+    "advance": -0.07247693564932678
+  },
+  {
+    "entry": "fl",
+    "step": 427,
+    "stand_after_fall": false,
+    "knee_violation": true,
+    "max_deg": 0.43955460704949445,
+    "physical_contact_angle": false,
+    "time": 8.540000000000706,
+    "advance": 0.11013522464795948
+  },
+  {
+    "entry": "fr",
+    "step": 414,
+    "stand_after_fall": false,
+    "knee_violation": true,
+    "max_deg": 1.1238164286912777,
+    "physical_contact_angle": false,
+    "time": 8.28000000000085,
+    "advance": -0.3755605229267843
+  },
+  {
+    "entry": "left",
+    "step": 427,
+    "stand_after_fall": false,
+    "knee_violation": true,
+    "max_deg": 1.120272024833838,
+    "physical_contact_angle": false,
+    "time": 8.540000000000706,
+    "advance": 0.0936312327537676
+  },
+  {
+    "entry": "right",
+    "step": 414,
+    "stand_after_fall": false,
+    "knee_violation": true,
+    "max_deg": 2.4383772730961937,
+    "physical_contact_angle": true,
+    "time": 8.28000000000085,
+    "advance": -0.4265574434379574
+  }
+]

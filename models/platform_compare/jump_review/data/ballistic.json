@@ -1,0 +1,74 @@
+[
+  {
+    "platform": "biped",
+    "slew_cap": 120,
+    "air_ms": 13,
+    "accel_fit_m_s2": -9.806530580851643,
+    "fit_max_error_mm": 1.949156502867311e-06,
+    "predicted_rise_mm": 0.2261265614360885,
+    "rise_mm": 0.19362619267568326,
+    "peak_20ms_support_in_bw": 1.3358407966665389,
+    "net_impulse_from_crouch_Ns": 0.19103855343392598,
+    "launch_momentum_Ns": 0.15589604785879355
+  },
+  {
+    "platform": "biped",
+    "slew_cap": 240,
+    "air_ms": 56,
+    "accel_fit_m_s2": -9.806323455664081,
+    "fit_max_error_mm": 0.0001643781321614135,
+    "predicted_rise_mm": 2.221056723254694,
+    "rise_mm": 2.117741507983384,
+    "peak_20ms_support_in_bw": 2.339983814961292,
+    "net_impulse_from_crouch_Ns": 0.4897553031799392,
+    "launch_momentum_Ns": 0.48858388796190955
+  },
+  {
+    "platform": "biped",
+    "slew_cap": 360,
+    "air_ms": 65,
+    "accel_fit_m_s2": -9.806713154031595,
+    "fit_max_error_mm": 0.00020235240097421503,
+    "predicted_rise_mm": 2.707168066975668,
+    "rise_mm": 2.5932586870237584,
+    "peak_20ms_support_in_bw": 1.7673593526533484,
+    "net_impulse_from_crouch_Ns": 0.5526095990863904,
+    "launch_momentum_Ns": 0.5394074313556836
+  },
+  {
+    "platform": "quad",
+    "slew_cap": 120,
+    "air_ms": 12,
+    "accel_fit_m_s2": -9.806446664240314,
+    "fit_max_error_mm": 3.198412090732461e-07,
+    "predicted_rise_mm": 0.011963800876695227,
+    "rise_mm": 0.005511627179072276,
+    "peak_20ms_support_in_bw": 1.393052731029426,
+    "net_impulse_from_crouch_Ns": 0.03996409200544648,
+    "launch_momentum_Ns": 0.03948244001830602
+  },
+  {
+    "platform": "quad",
+    "slew_cap": 240,
+    "air_ms": 65,
+    "accel_fit_m_s2": -9.806408559291743,
+    "fit_max_error_mm": 0.00041777950018917487,
+    "predicted_rise_mm": 3.1437884366650772,
+    "rise_mm": 3.020041874392143,
+    "peak_20ms_support_in_bw": 1.5806682255256468,
+    "net_impulse_from_crouch_Ns": 0.6405328448525702,
+    "launch_momentum_Ns": 0.6400236943517266
+  },
+  {
+    "platform": "quad",
+    "slew_cap": 360,
+    "air_ms": 70,
+    "accel_fit_m_s2": -9.807951888894166,
+    "fit_max_error_mm": 0.0003088867588652011,
+    "predicted_rise_mm": 1.4260353172816824,
+    "rise_mm": 1.3433930229881652,
+    "peak_20ms_support_in_bw": 1.7055214715395046,
+    "net_impulse_from_crouch_Ns": 0.4317962945122485,
+    "launch_momentum_Ns": 0.43105683609144835
+  }
+]

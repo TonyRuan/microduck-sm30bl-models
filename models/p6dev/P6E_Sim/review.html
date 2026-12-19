@@ -1,0 +1,179 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>六件外壳的拓扑优化与验证</title><style>*{box-sizing:border-box}body{font:16px/1.8 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1060px;margin:0 auto;padding:30px 4vw 60px;color:#173538;background:#fbfcf9}h1,h2,h3{line-height:1.36;color:#073f40}h1{font-size:clamp(25px,4vw,36px);border-top:5px solid #006b62;padding-top:18px}h2{margin-top:36px}p{margin:14px 0}a{color:#007267;text-underline-offset:.17em}img{max-width:100%;height:auto;border-radius:9px}table{border-collapse:collapse;display:block;overflow:auto;max-width:100%;font-size:15px}th,td{border:1px solid #d0dfd9;padding:.52em .8em}th{color:#fff;background:#104949;text-align:left}tr:nth-child(even){background:#edf3f1}pre{padding:1em;background:#edf3f1;overflow:auto}h1+p strong{color:#ad4618}code{overflow-wrap:anywhere}</style><body><h1>六件外壳的拓扑优化与验证</h1>
+<p><a href="index.html">返回总览</a> · <a href="density.html">逐轮密度记录</a> · <a href="restore.json">旧孔三维布尔核验</a></p>
+<h2>旧孔有没有限制这次优化</h2>
+<p>P6D 的参数化减重孔没有传给求解器。前面板直接取 P6B 打印网格，头壳、躯壳及下喙使用 P6C 装配坐标下的同一份 P6B 原壳。逐三角形比对后，五件配准的最大顶点误差低于 0.000017 mm。螺丝孔、活动让位与原生开口不予填实。各可设计区从均匀密度开始，非设计区保持不变。</p>
+<p><img src="overlay.png" alt="前面板旧孔对比" /></p>
+<p>用 P6B 实体减去 P6D 实体得到旧窗的三维空间，再与新版实体求交。百分比按旧孔总体积加权。此处是 CAD 体积，包含阈值、最小特征和圆角处理的影响，不能直接换算成打印克数。</p>
+<table>
+<thead>
+<tr>
+<th>零件</th>
+<th style="text-align:right">P6D 旧窗 mm³</th>
+<th style="text-align:right">P6E 恢复 mm³</th>
+<th style="text-align:right">P6E 比例</th>
+<th style="text-align:right">P6F 恢复 mm³</th>
+<th style="text-align:right">P6F 比例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>左头壳</td>
+<td style="text-align:right">3,458.4</td>
+<td style="text-align:right">1,317.8</td>
+<td style="text-align:right">38.1%</td>
+<td style="text-align:right">2,079.8</td>
+<td style="text-align:right">60.1%</td>
+</tr>
+<tr>
+<td>右头壳</td>
+<td style="text-align:right">4,106.8</td>
+<td style="text-align:right">761.6</td>
+<td style="text-align:right">18.5%</td>
+<td style="text-align:right">1,934.6</td>
+<td style="text-align:right">47.1%</td>
+</tr>
+<tr>
+<td>前面板</td>
+<td style="text-align:right">3,311.5</td>
+<td style="text-align:right">617.4</td>
+<td style="text-align:right">18.6%</td>
+<td style="text-align:right">617.4</td>
+<td style="text-align:right">18.6%</td>
+</tr>
+<tr>
+<td>活动下喙</td>
+<td style="text-align:right">3,468.0</td>
+<td style="text-align:right">1,335.4</td>
+<td style="text-align:right">38.5%</td>
+<td style="text-align:right">1,335.4</td>
+<td style="text-align:right">38.5%</td>
+</tr>
+<tr>
+<td>左躯壳</td>
+<td style="text-align:right">2,960.0</td>
+<td style="text-align:right">523.7</td>
+<td style="text-align:right">17.7%</td>
+<td style="text-align:right">523.7</td>
+<td style="text-align:right">17.7%</td>
+</tr>
+<tr>
+<td>右躯壳</td>
+<td style="text-align:right">3,043.2</td>
+<td style="text-align:right">898.9</td>
+<td style="text-align:right">29.5%</td>
+<td style="text-align:right">898.9</td>
+<td style="text-align:right">29.5%</td>
+</tr>
+<tr>
+<td>六件合计</td>
+<td style="text-align:right">20,347.8</td>
+<td style="text-align:right">5,454.7</td>
+<td style="text-align:right">26.8%</td>
+<td style="text-align:right">7,389.7</td>
+<td style="text-align:right">36.3%</td>
+</tr>
+</tbody>
+</table>
+<h2>优化方法与边界</h2>
+<p>有限元密度法（SIMP）在规定材料预算下最小化多工况归一化柔度。每轮重新求解位移、用应变能计算灵敏度，通过密度滤波和最优性准则更新。各求解器都用方向导数差分检查了梯度。保留区、载荷、预算和制图工艺由设计者指定。提取等密度轮廓并圆整、限制窄边、去掉小孔后重新复核 STL。密度变量控制去留，与切片填充率分开。迭代有上限，未证明全局最优。</p>
+<ul>
+<li><strong>两片头壳</strong>用 1 mm 八节点三维单元，左、右各 17,946 和 19,473 个自由变量，固定安装座，在喙沿、前额、前角、侧面、后侧和顶部六处分别加载。密度滤波半径 4.6 mm，柔度按五次幂平均。可变区体积分数 P6E 为 38%，P6F 为 59%，均记录初始状态与 50 次更新。以 1.0 和 0.8 mm 两档网格复核，最差工况刚度相对 P6B 约为 85.3% 与 95.5%。原八段轨迹的 799 个近地顶点均保留。两头壳新孔间最小距离分别约为 3.51 mm、4.45 mm。</li>
+<li><strong>前面板</strong>用 9,833 个变量，七项面内加载，190 轮。与 P6D 可比的四项面内测试最低相对刚度由 54.2% 提高至 65.9%。计入侧边等辅助载荷，另一组七项细网格复核最弱处仅 22.6%。三维按压顶缘的相对刚度由 84.6% 降至 82.1%。</li>
+<li><strong>躯壳</strong>用三维弹性、沿壁厚共享变量，左右共 5,627 个变量，44 轮。对安装位和后托加载，所测最低相对刚度约 99.94%。沿指定投影方向保留电池遮挡，斜向和线束仍需实测。原 9 mm 绑带存在下沉后碰腰梁的风险。</li>
+<li><strong>活动下喙</strong>的两档网格共用 3,038 个变量，六项加载，53 轮。复核四档网格，最低竖向刚度约 94.2%，前后向约 80.5%。保留轴耳、横筋和夹持沿。</li>
+</ul>
+<p>相对刚度仅代表所选线弹性静载工况，不能推算抗冲击、层间强度、裂纹、螺钉预紧、疲劳或跌落寿命。P6F 比 P6E 多约 4.26 g，优先考虑它做头壳局部试装。两者都未做实物破坏试验。</p>
+<h2>重量、颈部与起身</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align:right">P6B 原壳</th>
+<th style="text-align:right">P6D 参数开窗</th>
+<th style="text-align:right">P6E 轻量</th>
+<th style="text-align:right">P6F 加强</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>六件逐件切片净重 g</td>
+<td style="text-align:right">221.80</td>
+<td style="text-align:right">200.08</td>
+<td style="text-align:right">192.71</td>
+<td style="text-align:right">196.98</td>
+</tr>
+<tr>
+<td>含 235 g 电池整机 g</td>
+<td style="text-align:right">3393.94</td>
+<td style="text-align:right">3372.21</td>
+<td style="text-align:right">3364.85</td>
+<td style="text-align:right">3369.11</td>
+</tr>
+<tr>
+<td>站姿颈俯仰等效惯量 kg·m²</td>
+<td style="text-align:right">0.019011</td>
+<td style="text-align:right">0.018581</td>
+<td style="text-align:right">0.018450</td>
+<td style="text-align:right">0.018581</td>
+</tr>
+<tr>
+<td>站姿颈俯仰重力矩绝对值 N·m</td>
+<td style="text-align:right">0.2519</td>
+<td style="text-align:right">0.2551</td>
+<td style="text-align:right">0.2534</td>
+<td style="text-align:right">0.2530</td>
+</tr>
+</tbody>
+</table>
+<p>六件的净重不含支撑，整机估重采用逐件切片结果。开窗可能增加支撑。惯量比较锁定其余关节，静态力矩变化很小，没有证据表明复杂动作已得到显著力矩裕量。</p>
+<p>重新计算质量、重心、惯量和预载，复用 P6C 反馈控制和原接触代理，未重新训练策略。按每毫秒对更新后的 CAD 做额外跨连杆相交和二次止挡检查。每条轨迹长 18.5 s，前 2 s 落地，末 1 s 要持续站稳且双脚承重。此表同时要求几何检查通过。三组沿用旧种子，属于对比回归。</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align:right">P6D</th>
+<th style="text-align:right">P6E</th>
+<th style="text-align:right">P6F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>八种标称姿态</td>
+<td style="text-align:right">8/8</td>
+<td style="text-align:right">8/8</td>
+<td style="text-align:right">8/8</td>
+</tr>
+<tr>
+<td>常规扰动</td>
+<td style="text-align:right">64/64</td>
+<td style="text-align:right">62/64</td>
+<td style="text-align:right">62/64</td>
+</tr>
+<tr>
+<td>扩展扰动</td>
+<td style="text-align:right">39/48</td>
+<td style="text-align:right">33/48</td>
+<td style="text-align:right">39/48</td>
+</tr>
+<tr>
+<td>常规起身头颈力峰值 90 分位 N</td>
+<td style="text-align:right">97.8</td>
+<td style="text-align:right">92.1</td>
+<td style="text-align:right">98.8</td>
+</tr>
+<tr>
+<td>常规起身头颈力最大值 N</td>
+<td style="text-align:right">120.1</td>
+<td style="text-align:right">289.0</td>
+<td style="text-align:right">297.0</td>
+</tr>
+</tbody>
+</table>
+<p>常规组含 230–240 g 电池、摩擦系数 0.66–0.84、力矩比例 95%–100%、延迟 1–4 ms。扩展组分别为 200–300 g、0.55–0.90、90%–100%、0–7 ms。头颈力取起身阶段合计法向力 5 ms 滑动平均峰值。刚体接触模型未包含壳体挠曲，相交后的数据只供诊断。</p>
+<ul>
+<li>P6E 常规 left4 未站稳，right5 虽站稳但后托与左踝插头相交 4 ms。</li>
+<li>P6F 常规 fl4 未站稳，back0 虽站稳但 head_pitch_yaw 与 head_roll/F03_drive_cheek 相交 2 ms。</li>
+<li>两版分别复核了 37 段装配路径、44,830 个采样姿态，未检出装配路径相交。此项不覆盖运动干涉。两版均未通过更严格的关节行程与主动速度联合判据。不要直接移植到实机。</li>
+</ul>
+<p><strong>先断电试配。</strong> 原版和开窗版都存在后托下沉时绑带碰腰梁的可能。先装后托，用惰性配重模拟电池 235 g、电控 100 g 和绑带软垫 10 g，装载合计约 345 g，已装的绑带和软垫计入该数。观察托架下沉、夹带、髋部间隙和插头走线。如有夹压、卡滞或明显变形就停止。暂不建议整机批打、带电翻滚或实机跌落。</p>
+</body></html>

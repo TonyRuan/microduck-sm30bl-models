@@ -1,0 +1,367 @@
+{
+  "engine": "CuraEngine 5.11.0-alpha.0, @mosaicslicer/curaengine 0.0.3",
+  "definition_tags": [
+    "5.8.1",
+    "5.11.0"
+  ],
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 5,
+    "material_diameter": 2.85,
+    "infill_line_distance": 1.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10
+  },
+  "category": "frame",
+  "recoveries": [],
+  "parts": [
+    {
+      "name": "head_carrier",
+      "sha256": "4017ff98b3900a94681fe20801b4b0c55d27e01d7dece9548f56cf1ef69306fa",
+      "layers": 185,
+      "lengths": {
+        "SKIRT": 80.92183,
+        "SUPPORT": 893.6398399999985,
+        "WALL-INNER": 3142.4237800000824,
+        "WALL-OUTER": 861.5129600000017,
+        "SKIN": 416.98722000000225,
+        "FILL": 3127.785129999993
+      },
+      "mass": 61.15838539029559,
+      "g1_moves_with_e": 464595,
+      "bounds_xy": [
+        [
+          62.38,
+          60.74
+        ],
+        [
+          154.588,
+          157.249
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 152
+    },
+    {
+      "name": "head_pitch_yaw",
+      "sha256": "6098d3080da49400a1d812085c8ffd4964286dcff7d8cb6ce6328b2ab0f08505",
+      "layers": 269,
+      "lengths": {
+        "SKIRT": 48.33307,
+        "SUPPORT": 2631.9353000000124,
+        "WALL-INNER": 1391.3097300000156,
+        "WALL-OUTER": 474.23778000000243,
+        "SKIN": 76.60563999999968,
+        "FILL": 478.5511699999983
+      },
+      "mass": 19.612143739203603,
+      "g1_moves_with_e": 365546,
+      "bounds_xy": [
+        [
+          69.274,
+          80.641
+        ],
+        [
+          153.387,
+          137.789
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 262
+    },
+    {
+      "name": "head_yaw_roll",
+      "sha256": "5af823f24296ea88d9954b1f832a087f273d67615ad0dee5828baec00dafd03b",
+      "layers": 350,
+      "lengths": {
+        "SKIRT": 74.03928,
+        "SUPPORT": 3715.850440000091,
+        "WALL-INNER": 3001.308910000187,
+        "WALL-OUTER": 1049.8000700000034,
+        "SKIN": 294.8211000000018,
+        "FILL": 1774.8378500000106
+      },
+      "mass": 49.58944363658213,
+      "g1_moves_with_e": 779181,
+      "bounds_xy": [
+        [
+          45.334,
+          78.468
+        ],
+        [
+          174.43,
+          141.9
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 342
+    },
+    {
+      "name": "left_roll_pitch",
+      "sha256": "415c91c9688f71fac7e3d9f0140a52fdc2b57951b94d7d9faddd502ff68cbdd5",
+      "layers": 198,
+      "lengths": {
+        "SKIRT": 53.14727,
+        "SUPPORT": 884.2344199999985,
+        "WALL-INNER": 1531.633420000006,
+        "WALL-OUTER": 471.9824399999992,
+        "SKIN": 142.6066600000002,
+        "FILL": 1545.8934600000011
+      },
+      "mass": 29.912909521130704,
+      "g1_moves_with_e": 272082,
+      "bounds_xy": [
+        [
+          85.426,
+          67.746
+        ],
+        [
+          136.643,
+          156.315
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 192
+    },
+    {
+      "name": "left_shin",
+      "sha256": "93f7509ca908187c37ac61e33b8179691d3e5d1be434c1f60ee031bae4da80fa",
+      "layers": 231,
+      "lengths": {
+        "SKIRT": 36.88024,
+        "SUPPORT": 331.836349999998,
+        "WALL-INNER": 1251.6292700000072,
+        "WALL-OUTER": 379.74322999999896,
+        "SKIN": 149.62873000000036,
+        "FILL": 955.7753100000026
+      },
+      "mass": 22.17290828999723,
+      "g1_moves_with_e": 131185,
+      "bounds_xy": [
+        [
+          78.098,
+          87.408
+        ],
+        [
+          140.12,
+          131.362
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 201
+    },
+    {
+      "name": "left_yaw_roll",
+      "sha256": "ad3968e8ee4aed5fd56bf159e60f53e8b032868d41c61861f73944699ad66e89",
+      "layers": 192,
+      "lengths": {
+        "SKIRT": 65.04975,
+        "SUPPORT": 3039.668570000089,
+        "WALL-INNER": 3506.191860000087,
+        "WALL-OUTER": 1177.1854500000059,
+        "SKIN": 384.895359999999,
+        "FILL": 2491.1069500000035
+      },
+      "mass": 61.24483624941322,
+      "g1_moves_with_e": 526155,
+      "bounds_xy": [
+        [
+          49.948,
+          66.722
+        ],
+        [
+          169.799,
+          153.17
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 190
+    },
+    {
+      "name": "neck_front",
+      "sha256": "4ed128b53b3f516758fdffe0b62752781a4feb2cf585c0fbb015d7484f011eea",
+      "layers": 65,
+      "lengths": {
+        "SKIRT": 35.8068,
+        "SUPPORT": 256.5824399999999,
+        "WALL-INNER": 292.9632599999999,
+        "WALL-OUTER": 94.68273000000036,
+        "SKIN": 156.19222999999994,
+        "FILL": 127.99668999999994
+      },
+      "mass": 5.443094687390334,
+      "g1_moves_with_e": 34137,
+      "bounds_xy": [
+        [
+          65.13,
+          95.65
+        ],
+        [
+          155.871,
+          124.35
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 41
+    },
+    {
+      "name": "neck_rear",
+      "sha256": "e7bba85bec7fe20bbf8c55b95cca8ee9fe076d724c116b4e20107bdfb641f478",
+      "layers": 65,
+      "lengths": {
+        "SKIRT": 35.8068,
+        "SUPPORT": 256.58250000000004,
+        "WALL-INNER": 292.9492000000006,
+        "WALL-OUTER": 94.68352999999988,
+        "SKIN": 156.19594999999995,
+        "FILL": 127.99279999999956
+      },
+      "mass": 5.442985879764287,
+      "g1_moves_with_e": 34151,
+      "bounds_xy": [
+        [
+          65.13,
+          95.65
+        ],
+        [
+          155.871,
+          124.35
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 41
+    },
+    {
+      "name": "right_roll_pitch",
+      "sha256": "9f9fbf14be2e33a7c9e9eeb08bf23b7603fb63de57d1d57a74b5430d14c94d7b",
+      "layers": 197,
+      "lengths": {
+        "SKIRT": 53.47054,
+        "SUPPORT": 887.4249400000056,
+        "WALL-INNER": 1520.2451400000175,
+        "WALL-OUTER": 468.39064999999925,
+        "SKIN": 145.28718000000032,
+        "FILL": 1782.210359999996
+      },
+      "mass": 31.727860827647792,
+      "g1_moves_with_e": 271683,
+      "bounds_xy": [
+        [
+          84.951,
+          63.486
+        ],
+        [
+          136.651,
+          152.728
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 185
+    },
+    {
+      "name": "right_shin",
+      "sha256": "8a0705f3e51426f5b47ae66d924c13d76968e9a3c8079a6f909e226760c79773",
+      "layers": 231,
+      "lengths": {
+        "SKIRT": 36.88332,
+        "SUPPORT": 319.23510999999974,
+        "WALL-INNER": 1251.8571100000008,
+        "WALL-OUTER": 379.52914999999894,
+        "SKIN": 148.74232000000018,
+        "FILL": 954.8405300000023
+      },
+      "mass": 22.158264792786188,
+      "g1_moves_with_e": 130830,
+      "bounds_xy": [
+        [
+          78.097,
+          88.621
+        ],
+        [
+          140.127,
+          132.644
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 202
+    },
+    {
+      "name": "right_yaw_roll",
+      "sha256": "7d04b903e598b3e19c7f377cddfe338cc1ca6395c5d0a849a581ac657e64a9d0",
+      "layers": 191,
+      "lengths": {
+        "SKIRT": 83.60884,
+        "SUPPORT": 3475.0494200000367,
+        "WALL-INNER": 3560.29982000005,
+        "WALL-OUTER": 1199.5491300000094,
+        "SKIN": 460.66291999999765,
+        "FILL": 2570.462500000006
+      },
+      "mass": 63.121178390300656,
+      "g1_moves_with_e": 575368,
+      "bounds_xy": [
+        [
+          50.649,
+          69.819
+        ],
+        [
+          169.021,
+          151.06
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 182
+    },
+    {
+      "name": "trunk",
+      "sha256": "47c3f179bc700b1e53d86aaffbb7cf73e945feb805e755811a38aa8d45b66077",
+      "layers": 465,
+      "lengths": {
+        "SKIRT": 91.65048,
+        "SUPPORT": 8124.81821000005,
+        "WALL-INNER": 6654.143960000151,
+        "WALL-OUTER": 2055.5079600000013,
+        "SKIN": 707.7772300000008,
+        "FILL": 4592.247320000026
+      },
+      "mass": 113.50406838179238,
+      "g1_moves_with_e": 899085,
+      "bounds_xy": [
+        [
+          52.069,
+          53.701
+        ],
+        [
+          164.335,
+          166.302
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 450
+    }
+  ]
+}

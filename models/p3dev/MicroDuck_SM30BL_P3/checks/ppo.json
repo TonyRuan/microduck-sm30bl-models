@@ -1,0 +1,24 @@
+{
+  "seed": 205,
+  "training_frames": 8192,
+  "updates": 64,
+  "l2_change": 4.469829082489014,
+  "reference": {
+    "steps": 1000,
+    "terminated": false,
+    "truncated": true,
+    "dx_m": 1.6129909778244451,
+    "reward": 920.1167009509517,
+    "sat_percent": 0.155,
+    "residual_rms_deg": 0.0
+  },
+  "reloaded": {
+    "steps": 1000,
+    "terminated": false,
+    "truncated": true,
+    "dx_m": 1.6125160438768045,
+    "reward": 920.4480377525431,
+    "sat_percent": 0.18000000000000002,
+    "residual_rms_deg": 0.01493674423545599
+  }
+}

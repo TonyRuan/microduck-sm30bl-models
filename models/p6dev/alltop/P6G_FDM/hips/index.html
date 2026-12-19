@@ -1,0 +1,154 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P6 双髋俯仰桥</title><style>*{box-sizing:border-box}body{font:16px/1.84 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1080px;padding:30px 5vw 60px;margin:0 auto;color:#13353a;background:#f8faf7}h1,h2{line-height:1.35}h1{font-size:clamp(26px,4vw,36px);border-top:6px solid #166f68;padding-top:22px}h2{margin-top:32px}a{color:#00746a;text-underline-offset:4px}strong{color:#994918}img{max-width:100%;height:auto}table{display:block;max-width:100%;width:fit-content;overflow:auto;border-collapse:collapse;font-size:15px}th,td{border:1px solid #d4dfd9;padding:.48em .78em}th{background:#133d41;color:white}tr:nth-child(even){background:#edf3f1}pre{background:#e5f2ed;padding:16px;overflow:auto}code{overflow-wrap:anywhere}</style><body><h1>P6 双髋俯仰桥</h1>
+<p><strong>版本说明</strong>　以下沿用早期试装方法。历史图片与局部试验记录只对应当时的原件。当前几何、切片重量和适用范围以<a href="../review.html">本轮复核</a>和<a href="../%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">装机清单</a>为准。</p>
+<p><strong>使用本包的两种髋桥和单轴模组，配 SM30BL。</strong> 左右桥各打印 1 件，不能用同一侧镜像替代。看零件名分左右，以鸭子自身为准。装配孔、舵机轴、腿长和名义屈髋上限 86° 均保持原位。</p>
+<p><img src="comparison.png" alt="P5 与 P6 的实体去料和屈髋净距对比" /></p>
+<h2>打印与试装</h2>
+<p>请从 P6 打印目录取同名 STL，单位 mm，比例 100%，保持文件朝向。下表是各自单件切片结果。若用整盘文件，盘上的同名件无需重复打印。</p>
+<table>
+<thead>
+<tr>
+<th>打印文件</th>
+<th>打印包围盒 X × Y × Z，mm</th>
+<th style="text-align:right">层数</th>
+<th style="text-align:right">净重估计</th>
+<th style="text-align:right">含支撑、附着边</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>left_roll_pitch.stl</td>
+<td>38.78 × 81.09 × 39.50</td>
+<td style="text-align:right">197</td>
+<td style="text-align:right">26.93 g</td>
+<td style="text-align:right">33.33 g</td>
+</tr>
+<tr>
+<td>right_roll_pitch.stl</td>
+<td>39.99 × 81.09 × 38.91</td>
+<td style="text-align:right">195</td>
+<td style="text-align:right">28.36 g</td>
+<td style="text-align:right">34.84 g</td>
+</tr>
+</tbody>
+</table>
+<p>参考切片用 PETG，按 1.27 g/cm³ 折算。喷嘴及线宽均为 0.4 mm，首层和常规层高 0.2 mm，5 道壁，顶底各 4 层，网格填充 66.7%，全局支撑阈值 50°，附着边 10 线。两件切片都未发现缺层。P5 对应件切片合计约 56.98 g，P6 约 56.59 g，减少约 0.39 g。</p>
+<ol>
+<li>清掉槽底、螺孔、贴合面和桥根部的支撑、毛刺及首层溢边。图中橙色已从新版几何移除，无需再手工挖槽。</li>
+<li>先在未连接舵机的桥上逐一试穿 M3 螺钉。数字检验中，16 孔均可通过直径 3.15 mm 的同轴检具，左桥横滚端两孔在 3.20 mm 的保守检具下已有轻微相交。家用打印的横孔可能缩小，先清孔再复试，勿用螺钉强拉错位的孔。保留轴承配合和螺纹孔原尺寸。</li>
+<li>分侧试装，检查两端压紧后有无翘曲，线束避开图中让位面。先在卸载台架校零，按实际角度逐步检查 75°、78°、82°、84° 和接近 86° 的间隙。避免带电顶住止挡或强扳减速机构。若出现刮碰、发白、开裂、局部挤线或安装面离缝，停止加载并复核该侧零件和零位。实物余隙要扣除打印、轴线及舵机外形偏差。</li>
+<li><strong>87° 仅用于几何超程复核</strong>。控制、仿真和实机都沿用 86° 名义上限。让位无法抵消限位冲击，也不能消除起身时的驱动饱和。</li>
+</ol>
+<h2>为什么只动这两处</h2>
+<p>P5 仰卧起身时，同侧俯仰桥离 F01 和 SM30BL 壳体越来越近，且最窄间隙随角度多次起伏。仅核对指令角或只看末端角会漏掉途中窄点。P6 用 P5 装配网格建立四块局部扫掠包络，分别取 F01 的两段外壁和舵机前盖、主壳。F01 扫掠 75° 至 87°，舵机扫掠 81° 至 87°，每 0.5° 取样，以半径 0.71 mm 的离散球顶点扩展凸包后逐一减材。左桥去料 189.28 mm³，右桥 211.18 mm³。实体均保持单一封闭，孔和窗口拓扑不变。</p>
+<p>下表取每侧俯仰桥到 F01 和舵机壳体的较小表面间隙，单位 mm。物理屈髋角在左侧为关节角，在右侧为关节角的相反数。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">物理屈髋角</th>
+<th style="text-align:right">左 P5</th>
+<th style="text-align:right">左 P6</th>
+<th style="text-align:right">右 P5</th>
+<th style="text-align:right">右 P6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">75°</td>
+<td style="text-align:right">0.698</td>
+<td style="text-align:right">0.710</td>
+<td style="text-align:right">0.699</td>
+<td style="text-align:right">0.710</td>
+</tr>
+<tr>
+<td style="text-align:right">78°</td>
+<td style="text-align:right">0.171</td>
+<td style="text-align:right">0.710</td>
+<td style="text-align:right">0.190</td>
+<td style="text-align:right">0.710</td>
+</tr>
+<tr>
+<td style="text-align:right">82°</td>
+<td style="text-align:right">0.157</td>
+<td style="text-align:right">0.710</td>
+<td style="text-align:right">0.195</td>
+<td style="text-align:right">0.710</td>
+</tr>
+<tr>
+<td style="text-align:right">84°</td>
+<td style="text-align:right">0.171</td>
+<td style="text-align:right">0.710</td>
+<td style="text-align:right">0.078</td>
+<td style="text-align:right">0.704</td>
+</tr>
+<tr>
+<td style="text-align:right">86°</td>
+<td style="text-align:right">接近 0</td>
+<td style="text-align:right">0.710</td>
+<td style="text-align:right">接近 0</td>
+<td style="text-align:right">0.670</td>
+</tr>
+<tr>
+<td style="text-align:right">86.43°</td>
+<td style="text-align:right">相交</td>
+<td style="text-align:right">0.710</td>
+<td style="text-align:right">相交</td>
+<td style="text-align:right">0.670</td>
+</tr>
+<tr>
+<td style="text-align:right">87°</td>
+<td style="text-align:right">相交</td>
+<td style="text-align:right">0.683</td>
+<td style="text-align:right">相交</td>
+<td style="text-align:right">0.673</td>
+</tr>
+</tbody>
+</table>
+<p><strong>装配网格复核</strong>使用 P5 大腿刚体所带的 17 个同侧实体，包括固定座、舵机模型、螺钉、插头、大腿及膝部固定件。每侧单独对新版俯仰桥做 FCL 三角网格测距。区间覆盖物理屈髋 −54° 到 +87°，全区间保守净距下界左侧 0.6069 mm、右侧 0.6007 mm。每个区间在中点测距，扣除区间边缘最大相对位移 2r sin(Δθ/4)，其中 Δθ 为区间宽度（弧度），r 取两实体各自最大绕轴半径中的较小者。两者可任选其一作为相对旋转体。区间过宽就递归二分。对 F01 和壳体另做 0.1° 全段采样，图上 75° 至 86° 细化至 0.025°。此结果仅覆盖这 34 个刚体对，未计线缆弯曲、打印形差、受载挠曲及实物公差。</p>
+<p><strong>接口复核</strong>沿每个螺孔轴线比对直径 8.6 mm、轴向 0.01 至 3.49 mm 内的原承压区，16 处材料损失在数值误差内为零。直径 5.7 mm、轴向 5.15 至 120 mm 的螺钉头通道没有新增占用。安装姿态和打印姿态经刚体变换配准，顶点最大误差小于 0.00001 mm。</p>
+<h2>相对刚度</h2>
+<p>采用 P4 的静态体素有限元方法，对 P5、P6 同一侧固紧横滚端螺孔环面，在俯仰端孔群施加三平移、三转动。材料假设均匀线弹性，弹性模量 1500 MPa、泊松比 0.34。各自以最大面连通区域求解，忽略的离散体素数量记在 omitted 字段。单方向取六项旧版柔度与新版柔度比的最小值，组合取新版对旧版凝聚刚度矩阵的最小广义特征值。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">网格间距</th>
+<th style="text-align:right">左单方向</th>
+<th style="text-align:right">左组合</th>
+<th style="text-align:right">右单方向</th>
+<th style="text-align:right">右组合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1.8 mm</td>
+<td style="text-align:right">99.21%</td>
+<td style="text-align:right">95.76%</td>
+<td style="text-align:right">98.30%</td>
+<td style="text-align:right">94.02%</td>
+</tr>
+<tr>
+<td style="text-align:right">1.6 mm</td>
+<td style="text-align:right">98.89%</td>
+<td style="text-align:right">93.19%</td>
+<td style="text-align:right">98.39%</td>
+<td style="text-align:right">92.17%</td>
+</tr>
+<tr>
+<td style="text-align:right">1.3 mm</td>
+<td style="text-align:right">99.15%</td>
+<td style="text-align:right">95.41%</td>
+<td style="text-align:right">98.52%</td>
+<td style="text-align:right">94.04%</td>
+</tr>
+</tbody>
+</table>
+<p>组合载荷下最低相对刚度约 92.2%，这是为保留屈髋空间付出的结构代价。各网格估计有差异，且没有模拟逐层打印路径、螺钉预紧、层间破坏或冲击，无法据此确定极限载荷和寿命。</p>
+<h2>复现</h2>
+<p>在本目录用 Python 3.12 和 requirements.txt 的版本依次运行。build.py 将在本目录创建 cad 和 print 文件夹，cad 是装配坐标，print 是打印坐标。stock/P5_inputs.zip 仅为建模输入。两个同名 JSON 记录 SHA-256、质心、单位质量惯量与装配到打印的 4×4 刚体变换，平移单位 mm。</p>
+<pre><code class="language-sh">python3 build.py
+python3 gauge.py
+python3 clearance.py
+python3 stiffness.py
+</code></pre>
+<p><a href="checks/clearance.json">测距摘要</a> · <a href="checks/proof.csv">区间明细</a> · <a href="checks/samples.csv">关键角度</a> · <a href="checks/stiffness.json">刚度摘要</a></p>
+<p>stock/targets.npz 已包含几何复核所需的同侧实体，无需 P5 工程。若要重新提取，可用 <code>python3 extract.py /path/to/MicroDuck_P5</code>。图表由 diagram.py 生成，依赖 macOS 上的 Hiragino Sans GB 字体及附加绘图库。checks 中保留新旧切片记录。切片质量与估重受个人打印配置影响，以上脚本不运行切片器。</p>
+</body></html>

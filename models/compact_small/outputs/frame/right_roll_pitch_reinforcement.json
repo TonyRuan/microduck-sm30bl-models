@@ -1,0 +1,2439 @@
+{
+  "name": "right_roll_pitch",
+  "initial_blank_mm3": 48894.494,
+  "final_mm3": 30483.119,
+  "posed_material_relief_records": [
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {},
+      24.09
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {},
+      1909.8
+    ],
+    [
+      "right_hip_roll/REF_SM30BL_case",
+      {},
+      3.03
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {},
+      65.51
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {},
+      318.89
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {},
+      770.09
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {},
+      3162.67
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {},
+      526.78
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {},
+      1413.91
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {},
+      108.31
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {},
+      115.53
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {},
+      121.09
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {},
+      388.25
+    ],
+    [
+      "right_yaw_roll",
+      {},
+      7.96
+    ],
+    [
+      "skin/body_R",
+      {},
+      20.77
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_yaw": 2
+      },
+      0.03
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_yaw": 2
+      },
+      0.94
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_yaw": 2
+      },
+      0.05
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_yaw": 2
+      },
+      0.91
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_yaw": 2
+      },
+      0.44
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_yaw": 2
+      },
+      1.42
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_yaw": 2
+      },
+      0.29
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_yaw": 2
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_yaw": 2
+      },
+      0.16
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_yaw": 2
+      },
+      0.1
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_yaw": 2
+      },
+      0.12
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_yaw": 2
+      },
+      1.15
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 2
+      },
+      6.08
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_yaw": 4
+      },
+      0.84
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_yaw": 4
+      },
+      0.04
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_yaw": 4
+      },
+      0.37
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_yaw": 4
+      },
+      0.37
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_yaw": 4
+      },
+      1.06
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_yaw": 4
+      },
+      0.22
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_yaw": 4
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_yaw": 4
+      },
+      0.12
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_yaw": 4
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_yaw": 4
+      },
+      0.08
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_yaw": 4
+      },
+      0.4
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 4
+      },
+      5.05
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 6
+      },
+      4.63
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 8
+      },
+      4.3
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 10
+      },
+      4.02
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_yaw": 12
+      },
+      1.16
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_yaw": 12
+      },
+      0.03
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_yaw": 12
+      },
+      0.21
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_yaw": 12
+      },
+      0.26
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_yaw": 12
+      },
+      1.05
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_yaw": 12
+      },
+      0.18
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_yaw": 12
+      },
+      0.1
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_yaw": 12
+      },
+      0.02
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_yaw": 12
+      },
+      0.07
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_yaw": 12
+      },
+      0.24
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 12
+      },
+      3.73
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_yaw": 14
+      },
+      1.03
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_yaw": 14
+      },
+      0.02
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_yaw": 14
+      },
+      0.16
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_yaw": 14
+      },
+      0.25
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_yaw": 14
+      },
+      1.09
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_yaw": 14
+      },
+      0.14
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_yaw": 14
+      },
+      0.08
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_yaw": 14
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_yaw": 14
+      },
+      0.06
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_yaw": 14
+      },
+      0.16
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 14
+      },
+      3.46
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 16
+      },
+      3.2
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_yaw": 18
+      },
+      0.92
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_yaw": 18
+      },
+      0.02
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_yaw": 18
+      },
+      0.13
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_yaw": 18
+      },
+      0.25
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_yaw": 18
+      },
+      0.88
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_yaw": 18
+      },
+      0.13
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_yaw": 18
+      },
+      0.08
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_yaw": 18
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_yaw": 18
+      },
+      0.07
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_yaw": 18
+      },
+      0.12
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 18
+      },
+      2.96
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 20
+      },
+      2.7
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": 22
+      },
+      2.5
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -20
+      },
+      21.94
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -18
+      },
+      7.82
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_yaw": -16
+      },
+      1.14
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_yaw": -16
+      },
+      0.02
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_yaw": -16
+      },
+      0.11
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_yaw": -16
+      },
+      0.28
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_yaw": -16
+      },
+      0.99
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_yaw": -16
+      },
+      0.12
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_yaw": -16
+      },
+      0.07
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_yaw": -16
+      },
+      0.06
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_yaw": -16
+      },
+      0.09
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -16
+      },
+      7.23
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_yaw": -14
+      },
+      0.95
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_yaw": -14
+      },
+      0.02
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_yaw": -14
+      },
+      0.09
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_yaw": -14
+      },
+      0.29
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_yaw": -14
+      },
+      1.03
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_yaw": -14
+      },
+      0.15
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_yaw": -14
+      },
+      0.08
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_yaw": -14
+      },
+      0.06
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_yaw": -14
+      },
+      0.1
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -14
+      },
+      6.7
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -12
+      },
+      6.15
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -10
+      },
+      5.51
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -8
+      },
+      4.77
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_yaw": -6
+      },
+      0.96
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_yaw": -6
+      },
+      0.02
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_yaw": -6
+      },
+      0.09
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_yaw": -6
+      },
+      0.29
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_yaw": -6
+      },
+      1.09
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_yaw": -6
+      },
+      0.12
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_yaw": -6
+      },
+      0.05
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_yaw": -6
+      },
+      0.05
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_yaw": -6
+      },
+      0.07
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -6
+      },
+      3.93
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -4
+      },
+      3.23
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_yaw": -2
+      },
+      1.86
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_roll": 2
+      },
+      3.18
+    ],
+    [
+      "right_hip_roll/REF_SM30BL_case",
+      {
+        "right_hip_roll": 2
+      },
+      1.71
+    ],
+    [
+      "right_yaw_roll",
+      {
+        "right_hip_roll": 2
+      },
+      10.49
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_roll": 2
+      },
+      1.09
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_roll": 4
+      },
+      2.95
+    ],
+    [
+      "right_hip_roll/REF_SM30BL_case",
+      {
+        "right_hip_roll": 4
+      },
+      1.62
+    ],
+    [
+      "right_yaw_roll",
+      {
+        "right_hip_roll": 4
+      },
+      15.25
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_roll": 4
+      },
+      0.3
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_roll": 6
+      },
+      2.62
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_roll": 6
+      },
+      0.79
+    ],
+    [
+      "right_hip_roll/REF_SM30BL_case",
+      {
+        "right_hip_roll": 6
+      },
+      1.61
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_roll": 6
+      },
+      0.02
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_roll": 6
+      },
+      0.08
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_roll": 6
+      },
+      0.21
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_roll": 6
+      },
+      1.03
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_roll": 6
+      },
+      0.13
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_roll": 6
+      },
+      0.06
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_roll": 6
+      },
+      0.05
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_roll": 6
+      },
+      0.08
+    ],
+    [
+      "right_yaw_roll",
+      {
+        "right_hip_roll": 6
+      },
+      19.97
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_roll": 8
+      },
+      2.56
+    ],
+    [
+      "right_hip_roll/REF_SM30BL_case",
+      {
+        "right_hip_roll": 8
+      },
+      1.53
+    ],
+    [
+      "right_yaw_roll",
+      {
+        "right_hip_roll": 8
+      },
+      24.21
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_roll": 9
+      },
+      1.24
+    ],
+    [
+      "right_hip_roll/REF_SM30BL_case",
+      {
+        "right_hip_roll": 9
+      },
+      0.78
+    ],
+    [
+      "right_yaw_roll",
+      {
+        "right_hip_roll": 9
+      },
+      13.3
+    ],
+    [
+      "right_hip_yaw/F03_drive_cheek",
+      {
+        "right_hip_roll": -13
+      },
+      14.81
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_roll": -13
+      },
+      487.62
+    ],
+    [
+      "right_hip_yaw/F03_drive_cheek",
+      {
+        "right_hip_roll": -12
+      },
+      0.67
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_roll": -12
+      },
+      1.01
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_roll": -12
+      },
+      0.02
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_roll": -12
+      },
+      0.07
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_roll": -12
+      },
+      0.22
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_roll": -12
+      },
+      0.85
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_roll": -12
+      },
+      0.16
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_roll": -12
+      },
+      0.05
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_roll": -12
+      },
+      0.05
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_roll": -12
+      },
+      0.06
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_roll": -12
+      },
+      83.4
+    ],
+    [
+      "right_hip_yaw/F03_drive_cheek",
+      {
+        "right_hip_roll": -10
+      },
+      0.1
+    ],
+    [
+      "right_hip_roll/F02_moving_fork",
+      {
+        "right_hip_roll": -10
+      },
+      0.97
+    ],
+    [
+      "right_hip_roll/moving_hardware",
+      {
+        "right_hip_roll": -10
+      },
+      0.01
+    ],
+    [
+      "right_hip_roll/moving_port_heads",
+      {
+        "right_hip_roll": -10
+      },
+      0.06
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_roll": -10
+      },
+      0.22
+    ],
+    [
+      "right_hip_pitch/F02_moving_fork",
+      {
+        "right_hip_roll": -10
+      },
+      0.86
+    ],
+    [
+      "right_hip_pitch/F03_drive_cheek",
+      {
+        "right_hip_roll": -10
+      },
+      0.16
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_horn",
+      {
+        "right_hip_roll": -10
+      },
+      0.05
+    ],
+    [
+      "right_hip_pitch/moving_hardware",
+      {
+        "right_hip_roll": -10
+      },
+      0.05
+    ],
+    [
+      "right_hip_pitch/moving_port_heads",
+      {
+        "right_hip_roll": -10
+      },
+      0.06
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_roll": -10
+      },
+      108.18
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_roll": -8
+      },
+      0.01
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_roll": -8
+      },
+      63.39
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_roll": -6
+      },
+      0.02
+    ],
+    [
+      "right_hip_roll/REF_SM30BL_case",
+      {
+        "right_hip_roll": -6
+      },
+      0.28
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_roll": -6
+      },
+      40.35
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_roll": -4
+      },
+      0.05
+    ],
+    [
+      "right_hip_roll/REF_SM30BL_case",
+      {
+        "right_hip_roll": -4
+      },
+      0.38
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_roll": -4
+      },
+      17.32
+    ],
+    [
+      "right_hip_roll/F01_fixed_saddle",
+      {
+        "right_hip_roll": -2
+      },
+      0.06
+    ],
+    [
+      "right_hip_roll/REF_SM30BL_case",
+      {
+        "right_hip_roll": -2
+      },
+      0.3
+    ],
+    [
+      "skin/body_R",
+      {
+        "right_hip_roll": -2
+      },
+      4.27
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 2
+      },
+      10.71
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 2
+      },
+      28.09
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 2
+      },
+      16.05
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 4
+      },
+      11.0
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 4
+      },
+      27.35
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 4
+      },
+      16.88
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 6
+      },
+      10.78
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 6
+      },
+      26.89
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 6
+      },
+      17.78
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 8
+      },
+      10.38
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 8
+      },
+      26.1
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 8
+      },
+      18.68
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 10
+      },
+      9.35
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 10
+      },
+      24.43
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 10
+      },
+      19.17
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 12
+      },
+      9.21
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 12
+      },
+      24.51
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 12
+      },
+      18.66
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 14
+      },
+      8.78
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 14
+      },
+      24.81
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 14
+      },
+      17.44
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 16
+      },
+      8.23
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 16
+      },
+      24.72
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 16
+      },
+      15.93
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 18
+      },
+      7.63
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 18
+      },
+      24.06
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 18
+      },
+      13.93
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 20
+      },
+      6.95
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 20
+      },
+      23.19
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 20
+      },
+      11.76
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 22
+      },
+      6.32
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 22
+      },
+      22.3
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 22
+      },
+      9.94
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 24
+      },
+      5.76
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 24
+      },
+      21.36
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 24
+      },
+      7.62
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 26
+      },
+      5.39
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 26
+      },
+      20.4
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 26
+      },
+      6.28
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 28
+      },
+      5.08
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 28
+      },
+      19.37
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 28
+      },
+      5.05
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 30
+      },
+      4.62
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 30
+      },
+      18.42
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 30
+      },
+      3.69
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 32
+      },
+      4.27
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 32
+      },
+      17.66
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 32
+      },
+      2.84
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 34
+      },
+      3.91
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 34
+      },
+      17.32
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 34
+      },
+      2.26
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 36
+      },
+      3.56
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 36
+      },
+      17.71
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 36
+      },
+      1.89
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 38
+      },
+      3.24
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 38
+      },
+      19.04
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 38
+      },
+      1.6
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 40
+      },
+      2.94
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 40
+      },
+      22.39
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 40
+      },
+      1.4
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 42
+      },
+      2.62
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 42
+      },
+      29.9
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 42
+      },
+      1.27
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 44
+      },
+      2.2
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 44
+      },
+      32.68
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 44
+      },
+      1.26
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 46
+      },
+      1.76
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 46
+      },
+      33.83
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 46
+      },
+      1.25
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 48
+      },
+      1.4
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 48
+      },
+      34.55
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 48
+      },
+      1.25
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 50
+      },
+      1.1
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 50
+      },
+      33.15
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 50
+      },
+      1.24
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 52
+      },
+      0.79
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 52
+      },
+      31.27
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 52
+      },
+      1.24
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": 54
+      },
+      0.48
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": 54
+      },
+      29.37
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": 54
+      },
+      1.23
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -86
+      },
+      1256.66
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -86
+      },
+      2161.76
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -86
+      },
+      62.13
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -84
+      },
+      6.08
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -84
+      },
+      4.23
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -84
+      },
+      6.7
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -82
+      },
+      5.39
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -82
+      },
+      3.49
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -82
+      },
+      4.16
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -80
+      },
+      4.02
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -80
+      },
+      3.11
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -80
+      },
+      2.44
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -78
+      },
+      0.64
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -78
+      },
+      2.84
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -78
+      },
+      0.52
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -76
+      },
+      0.05
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -76
+      },
+      2.56
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -76
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -74
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -74
+      },
+      2.2
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -72
+      },
+      1.83
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -70
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -70
+      },
+      1.49
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -68
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -68
+      },
+      0.99
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -66
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -66
+      },
+      0.48
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -64
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -64
+      },
+      0.23
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -62
+      },
+      0.02
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -62
+      },
+      0.37
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -60
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -60
+      },
+      0.54
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -58
+      },
+      0.02
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -58
+      },
+      0.72
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -56
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -56
+      },
+      1.18
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -54
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -54
+      },
+      1.97
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -52
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -52
+      },
+      1.97
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -50
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -50
+      },
+      1.93
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -48
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -48
+      },
+      1.9
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -46
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -46
+      },
+      1.96
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -44
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -44
+      },
+      2.01
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -42
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -42
+      },
+      2.03
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -40
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -40
+      },
+      2.24
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -38
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -38
+      },
+      3.3
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -36
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -36
+      },
+      3.44
+    ],
+    [
+      "right_hip_pitch/F01_fixed_saddle",
+      {
+        "right_hip_pitch": -34
+      },
+      0.01
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -34
+      },
+      3.33
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -32
+      },
+      3.2
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -32
+      },
+      0.02
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -30
+      },
+      3.06
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -30
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -28
+      },
+      2.85
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -28
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -26
+      },
+      2.63
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -26
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -24
+      },
+      2.4
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -24
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -22
+      },
+      2.1
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -22
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -20
+      },
+      1.73
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -20
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -18
+      },
+      1.44
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -18
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -16
+      },
+      1.13
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -16
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -14
+      },
+      0.92
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -14
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -12
+      },
+      0.81
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -12
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -10
+      },
+      0.69
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -10
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -8
+      },
+      0.56
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -8
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -6
+      },
+      0.69
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -6
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -4
+      },
+      0.92
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -4
+      },
+      0.04
+    ],
+    [
+      "right_hip_pitch/REF_SM30BL_case",
+      {
+        "right_hip_pitch": -2
+      },
+      0.67
+    ],
+    [
+      "right_hip_pitch/fixed_hardware",
+      {
+        "right_hip_pitch": -2
+      },
+      0.04
+    ]
+  ],
+  "sha256": "086c5bfac70e0c94377ce4f6c1df4003137fc6310c8b71fe4afe0e01f12a86a7",
+  "first_isolated_fit_mm3": 33677.738,
+  "final_bounds_mm": [
+    [
+      -1.51182,
+      -101.55,
+      132.14795
+    ],
+    [
+      46.93895,
+      -27.45838,
+      172.2493
+    ]
+  ],
+  "solid_count": 1,
+  "manifold": true,
+  "closed_volume": true,
+  "localized_contact_relief_file": "right_roll_pitch_edge_relief.json",
+  "motion_verification_file": "left_roll_pitch_right_roll_pitch_working_fit.json"
+}

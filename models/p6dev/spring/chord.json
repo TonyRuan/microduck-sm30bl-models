@@ -1,0 +1,158 @@
+[
+  {
+    "P": [
+      18,
+      -9,
+      285
+    ],
+    "F": [
+      -24,
+      -2,
+      223
+    ],
+    "radius": 1.5,
+    "hip": true,
+    "samples": 814,
+    "n_bad": 0,
+    "first": [],
+    "names": []
+  },
+  {
+    "P": [
+      18,
+      3,
+      285
+    ],
+    "F": [
+      -24,
+      2,
+      223
+    ],
+    "radius": 1.5,
+    "hip": true,
+    "samples": 814,
+    "n_bad": 0,
+    "first": [],
+    "names": []
+  },
+  {
+    "P": [
+      18,
+      -9,
+      285
+    ],
+    "F": [
+      -24,
+      -2,
+      223
+    ],
+    "radius": 1.5,
+    "hip": false,
+    "samples": 1170,
+    "n_bad": 0,
+    "first": [],
+    "names": []
+  },
+  {
+    "P": [
+      18,
+      3,
+      285
+    ],
+    "F": [
+      -24,
+      2,
+      223
+    ],
+    "radius": 1.5,
+    "hip": false,
+    "samples": 1170,
+    "n_bad": 0,
+    "first": [],
+    "names": []
+  },
+  {
+    "P": [
+      18,
+      -9,
+      285
+    ],
+    "F": [
+      -24,
+      -2,
+      223
+    ],
+    "radius": 2,
+    "hip": true,
+    "samples": 814,
+    "n_bad": 38,
+    "first": [
+      [
+        [
+          -55,
+          -22
+        ],
+        [
+          "right_hip_yaw/F02_moving_fork"
+        ]
+      ]
+    ],
+    "names": [
+      "right_hip_yaw/F02_moving_fork"
+    ]
+  },
+  {
+    "P": [
+      18,
+      3,
+      285
+    ],
+    "F": [
+      -24,
+      2,
+      223
+    ],
+    "radius": 2,
+    "hip": true,
+    "samples": 814,
+    "n_bad": 0,
+    "first": [],
+    "names": []
+  },
+  {
+    "P": [
+      18,
+      -9,
+      285
+    ],
+    "F": [
+      -24,
+      -2,
+      223
+    ],
+    "radius": 2,
+    "hip": false,
+    "samples": 1170,
+    "n_bad": 0,
+    "first": [],
+    "names": []
+  },
+  {
+    "P": [
+      18,
+      3,
+      285
+    ],
+    "F": [
+      -24,
+      2,
+      223
+    ],
+    "radius": 2,
+    "hip": false,
+    "samples": 1170,
+    "n_bad": 0,
+    "first": [],
+    "names": []
+  }
+]

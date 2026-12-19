@@ -1,0 +1,109 @@
+{
+  "neck_rear": [],
+  "neck_front": [],
+  "trunk": [
+    [
+      "neutral",
+      "left_yaw_roll",
+      14.165,
+      37.977
+    ],
+    [
+      "neutral",
+      "right_yaw_roll",
+      110.994,
+      137.134
+    ],
+    [
+      "left_hip_yaw -8",
+      "left_yaw_roll",
+      0.18,
+      4.781
+    ],
+    [
+      "left_hip_yaw 4",
+      "left_yaw_roll",
+      1.466,
+      7.828
+    ],
+    [
+      "right_hip_yaw -8",
+      "right_hip_yaw/F02_moving_fork",
+      3.574,
+      11.592
+    ],
+    [
+      "right_hip_yaw -8",
+      "right_yaw_roll",
+      13.703,
+      25.027
+    ],
+    [
+      "right_hip_yaw 4",
+      "right_yaw_roll",
+      11.57,
+      18.997
+    ],
+    [
+      "right_hip_yaw 8",
+      "right_yaw_roll",
+      5.763,
+      11.497
+    ]
+  ],
+  "head_pitch_yaw": [
+    [
+      "head_yaw 8",
+      "mouth/REF_SM30BL_horn",
+      0.809,
+      3.613
+    ]
+  ],
+  "head_yaw_roll": [
+    [
+      "neutral",
+      "head_yaw/F01_fixed_saddle",
+      68.999,
+      77.222
+    ],
+    [
+      "head_roll -8",
+      "head_carrier",
+      0.147,
+      0.816
+    ]
+  ],
+  "head_carrier": [],
+  "left_yaw_roll": [
+    [
+      "neutral",
+      "left_hip_yaw/F03_drive_cheek",
+      0.876,
+      21.83
+    ]
+  ],
+  "right_yaw_roll": [
+    [
+      "neutral",
+      "right_hip_roll/F02_moving_fork",
+      0.008,
+      0.202
+    ],
+    [
+      "right_hip_roll -8",
+      "right_hip_roll/F02_moving_fork",
+      0.083,
+      0.563
+    ],
+    [
+      "right_hip_roll -4",
+      "right_hip_roll/F02_moving_fork",
+      0.048,
+      0.455
+    ]
+  ],
+  "left_roll_pitch": [],
+  "right_roll_pitch": [],
+  "left_shin": [],
+  "right_shin": []
+}

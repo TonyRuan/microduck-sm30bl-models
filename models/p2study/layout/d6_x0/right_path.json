@@ -1,0 +1,193 @@
+{
+  "rows": [
+    {
+      "tag": "knee",
+      "trial": {
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "finish_mm": 0.0,
+        "sample_spacing": 0.04,
+        "samples": 1,
+        "hit": null
+      },
+      "tools": {
+        "driver": [],
+        "M3x8_slide": [],
+        "long_approach": []
+      }
+    },
+    {
+      "tag": "ankle",
+      "trial": {
+        "direction": [
+          0.009999500037496877,
+          0.0,
+          0.9999500037496877
+        ],
+        "finish_mm": 37.75188870824872,
+        "sample_spacing": 0.04,
+        "samples": 945,
+        "hit": null
+      },
+      "tools": {
+        "driver": [],
+        "M3x8_slide": [],
+        "long_approach": []
+      }
+    },
+    {
+      "tag": "foot",
+      "trial": {
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "finish_mm": 0.0,
+        "sample_spacing": 0.04,
+        "samples": 1,
+        "hit": null
+      },
+      "tools": {
+        "driver": [],
+        "M3x8_slide": [],
+        "long_approach": []
+      }
+    }
+  ],
+  "near": [
+    {
+      "name": "hip_pitch/F01_fixed_saddle",
+      "gap": 38.359568745786156,
+      "at_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/F04_bearing_cover",
+      "gap": 65.53432946663396,
+      "at_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/REF_MR105ZZ",
+      "gap": 69.85585865352182,
+      "at_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/REF_SM30BL_case",
+      "gap": 44.67354859057799,
+      "at_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/fixed_hardware",
+      "gap": 43.635646515914345,
+      "at_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/rear_plugs",
+      "gap": 54.20546964771072,
+      "at_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/fixed_negative_port_heads",
+      "gap": 36.98688554495706,
+      "at_deg": -7.0
+    },
+    {
+      "name": "knee/F01_fixed_saddle",
+      "gap": 3.5701488196078617,
+      "at_deg": -29.5
+    },
+    {
+      "name": "knee/F04_bearing_cover",
+      "gap": 16.839621669457266,
+      "at_deg": -53.0
+    },
+    {
+      "name": "knee/REF_MR105ZZ",
+      "gap": 20.004166500071264,
+      "at_deg": -45.0
+    },
+    {
+      "name": "knee/REF_SM30BL_case",
+      "gap": 4.3022699678966205,
+      "at_deg": -30.5
+    },
+    {
+      "name": "knee/fixed_hardware",
+      "gap": 5.8825117092433885,
+      "at_deg": -21.0
+    },
+    {
+      "name": "knee/rear_plugs",
+      "gap": 22.24139168814758,
+      "at_deg": -53.0
+    },
+    {
+      "name": "knee/fixed_positive_port_heads",
+      "gap": 28.367155921965324,
+      "at_deg": -7.0
+    },
+    {
+      "name": "ankle/F02_moving_fork",
+      "gap": 17.282847769129187,
+      "at_deg": -10.0
+    },
+    {
+      "name": "ankle/F03_drive_cheek",
+      "gap": 8.130818865024548,
+      "at_deg": 1.5
+    },
+    {
+      "name": "ankle/REF_5x3p2x8_sleeve",
+      "gap": 19.853270418160502,
+      "at_deg": 6.5
+    },
+    {
+      "name": "ankle/REF_SM30BL_shaft",
+      "gap": 14.789504635290317,
+      "at_deg": 16.0
+    },
+    {
+      "name": "ankle/REF_SM30BL_horn",
+      "gap": 7.163025944796661,
+      "at_deg": 6.0
+    },
+    {
+      "name": "ankle/moving_hardware",
+      "gap": 15.995542325075904,
+      "at_deg": 6.0
+    },
+    {
+      "name": "ankle/moving_port_heads",
+      "gap": 27.092859868542597,
+      "at_deg": -10.0
+    },
+    {
+      "name": "thigh",
+      "gap": 19.29540298225592,
+      "at_deg": -7.0
+    },
+    {
+      "name": "foot",
+      "gap": 20.162738521020547,
+      "at_deg": -10.0
+    },
+    {
+      "name": "hip_pitch/fixed_negative_port_shanks",
+      "gap": 39.01913434105141,
+      "at_deg": -7.0
+    },
+    {
+      "name": "knee/fixed_positive_port_shanks",
+      "gap": 28.334078882394618,
+      "at_deg": -7.0
+    },
+    {
+      "name": "ankle/moving_port_shanks",
+      "gap": 20.926076110985438,
+      "at_deg": -10.0
+    }
+  ]
+}

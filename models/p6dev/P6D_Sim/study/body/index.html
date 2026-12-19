@@ -1,0 +1,50 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>两片躯壳的开窗筛选</title><style>*{box-sizing:border-box}body{font:16px/1.8 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1060px;margin:0 auto;padding:30px 4vw 60px;color:#173538;background:#fbfcf9}h1,h2,h3{line-height:1.36;color:#073f40}h1{font-size:clamp(25px,4vw,36px);border-top:5px solid #006b62;padding-top:18px}h2{margin-top:36px}p{margin:14px 0}a{color:#007267;text-underline-offset:.17em}img{max-width:100%;height:auto;border-radius:9px}table{border-collapse:collapse;display:block;overflow:auto;max-width:100%;font-size:15px}th,td{border:1px solid #d0dfd9;padding:.52em .8em}th{color:#fff;background:#104949;text-align:left}tr:nth-child(even){background:#edf3f1}pre{padding:1em;background:#edf3f1;overflow:auto}h1+p strong{color:#ad4618}code{overflow-wrap:anywhere}</style><body><h1>两片躯壳的开窗筛选</h1>
+<p>正式试装模型是上一级 models 中的 body_L.stl 和 body_R.stl。两边各增加两处顶窗、两处侧窗和一处前窗。窗口刀具沿局部坐标轴挤出，保留连续下边、后托两耳的加强结构、前侧固定座及接插件让位区。安装姿态和打印姿态都沿用 P6B。单体网格检查和对照结果见 <a href="screen.json">screen.json</a>。strap6_reference_only.stl 是惰性配重试配时的绑带占位模型，不送打印。</p>
+<h2>选择依据</h2>
+<ol>
+<li><a href="near.log">八条既有轨迹</a>中躯壳最低离地 5.72 mm。原壳体素应变能分布显示下缘承担主要载荷，开窗避开该区域。对照两套圆角窗，按相对刚度和电池遮挡筛选。窗形由人工按应变能分布布置，未做全局最优求解。</li>
+<li>较大窗口方案左右各减材 13.59%、14.02%，有从窗内沿开窗轴可直达电池的区域。选用的 guarded 方案左右各减材 10.66%、11.11%。<a href="battery_visibility.json">投影和 0.4 mm 网格射线</a>检查新增窗口与 40 × 43 × 79 mm 电池包络的重叠区域，沿开窗轴方向全部被原后托或腰梁遮挡。未覆盖斜向探入、软线移动或跌落接触。</li>
+<li>各侧四个髋安装孔压紧区完全约束。后托两耳按 XYZ 分别同向和反向各加载 0.5 N。左侧附加前耳还取三向同向载荷。体素边长 1.0 和 1.2 mm，线弹性均匀实心，E = 1500 MPa，泊松比 0.34。相对刚度为同一假设下旧版柔度除以新版柔度。两片合计 15 个单项工况的最低比值 97.27%。它只对比名义刚度，未估计破坏载荷或实物强度。</li>
+</ol>
+<h2>电池后托需要额外试配</h2>
+<p>把左右躯壳的托耳与刚性后托连接。按电池 235 g、电控 100 g、隔垫和绑带 10 g、托架 51.96 g 计算，重心在 (-73.85, 0, 170.80) mm。两种网格的自由下挠估算如下。</p>
+<table>
+<thead>
+<tr>
+<th>体素边长</th>
+<th style="text-align:right">P6B</th>
+<th style="text-align:right">开窗版</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="pair_1.1.json">1.1 mm</a></td>
+<td style="text-align:right">2.92 mm</td>
+<td style="text-align:right">2.92 mm</td>
+</tr>
+<tr>
+<td><a href="pair_1.2.json">1.2 mm</a></td>
+<td style="text-align:right">4.45 mm</td>
+<td style="text-align:right">4.46 mm</td>
+</tr>
+</tbody>
+</table>
+<p>网格间绝对值差异明显。该模型假设只有螺钉座传力，未计其他接触、装配预紧、打印各向异性、后托自身变形和冲击。将自由位移施加到后托时，两版原配 9 mm 宽绑带都可能先碰腰梁，接触后的自由位移估计失效。详见 <a href="deflect.json">位移扫查</a>。</p>
+<p><strong>先做断电静态试配。</strong> 用约 345 g 惰性配重模拟电池、电控及软垫绑带总重，另计已打印后托。按原位置分配质量，实测托架下沉、前绑带是否夹紧、线束及髋桥间隙。发现压带、卡滞、擦碰或变形，应停止并复核支撑。</p>
+<p><a href="band.json">等厚绑带宽度筛选</a>中，6 mm 宽、单层厚约 0.7 mm、中心 Y = ±16.7 mm 的两条成品带在零位自由变形扫查下距腰梁最小约 0.906 mm。外缘沿用 |Y| = 19.7 mm。<a href="trial.json">中心向内偏 0.5 mm</a>后最小约 0.52 mm。此方案只作断电静态试配参考，抗滑、耐磨、紧固力和动态行程均未验证，不能据此使用带电电池跌落。绑带与软垫名义接触，布尔相交体积为零。</p>
+<h2>复核命令</h2>
+<p>在 p6dev/light/body 目录运行，依赖 P6B_FDM、P6C 项目文件和原 CAD Python 环境。首次跑受力筛选占用较大内存。中间文件只供比较。</p>
+<pre><code class="language-sh">export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+python -B near.py &gt; near.log
+python -B frame.py 1.2 1.0
+python -B cuts.py open 1.2 1.0
+python -B cuts.py guarded 1.2 1.0
+python -B verify.py
+python -B summarize.py
+python -B cuts.py guarded --release
+python -B pair.py 1.2 1.1
+python -B deflect.py
+python -B band.py
+python -B trial.py
+</code></pre>
+</body></html>

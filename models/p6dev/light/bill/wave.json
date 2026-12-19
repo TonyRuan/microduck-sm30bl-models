@@ -1,0 +1,34 @@
+{
+  "name": "wave",
+  "sha256": "76a3e1989dc791c36adb68852fe678c3d50726331a945807e129ab7e08b715e5",
+  "stock_sha256": "58cef72d4ef61268daf7bb0f7b8d670df85d4c9e4d2f172edea4c93415c8cacd",
+  "parameters": [
+    30,
+    32,
+    30,
+    4.5
+  ],
+  "volume_before_mm3": 36682.13855723098,
+  "volume_after_mm3": 32067.82996876711,
+  "removed_ml": 4.614308801690766,
+  "area_before_mm2": 35814.45382115719,
+  "area_after_mm2": 32483.752372135947,
+  "area_windows_mm2": 2159.7612284252036,
+  "percent_volume_removed": 12.579170635026045,
+  "closed_solid": true,
+  "solid_count": 1,
+  "removed_aabb_mm": [
+    [
+      98.44999999999999,
+      -55.0,
+      328.17339236513357
+    ],
+    [
+      128.45,
+      55.0,
+      330.6499940491002
+    ]
+  ],
+  "checked_samples": 148000,
+  "removed_zone_min_ground_gap_lower_bound_mm": 9.726836051541227
+}

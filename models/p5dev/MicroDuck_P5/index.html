@@ -1,0 +1,174 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck P5 无护架起身实验</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="index.html">MICRODUCK　/　P5</a><span>SM30BL　·　仿真验证</span></header><main><h1>MicroDuck P5 无护架起身实验</h1>
+<p><strong>当前只适合仿真。</strong> 在未参与调参的 16 组平地跌倒中，11 次回到双脚站立，0 次同时满足起身角度与正功速度检查。仰卧路线仍有双髋实体相交。请勿把轨迹下发给实机，也不要据此认定整机可以自由跌落。</p>
+<p>SM30BL · 15 轴 · 标称整机 3.394 kg，含 235 g 电池 · 2026-12-13</p>
+<p><a href="verified/unseen.json">独立测试</a>　<a href="verified/trials.csv">所有试验</a>　<a href="verified/motions.csv">逐段力矩及干涉</a>　<a href="RUN.html">复验步骤</a></p>
+<div class="numbers"><div>组合扰动站稳<b>17 / 24</b></div><div>独立测试站稳<b>11 / 16</b></div><div>独立测试同时过限位检查<b>0 / 16</b></div></div><h2>先看没见过的姿态</h2>
+<video preload="metadata" poster="media/right0_unseen.png" controls playsinline src="media/adaptive.mp4"></video>
+<p><a href="media/adaptive.mp4">打开 28 秒视频</a>　前三段分别是俯卧、仰卧和右侧卧。末段几乎压在正左侧，控制器等不到能接续仰卧的姿态，最终中止。四段都来自同一组独立测试。时间按仿真时钟显示，规划耗时未计入，不代表控制器实时运行。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>初始条件</th>
+<th style="text-align:right">组合扰动开发组</th>
+<th style="text-align:right">独立测试组</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前倾 28°</td>
+<td style="text-align:right">1 / 3</td>
+<td style="text-align:right">0 / 2</td>
+</tr>
+<tr>
+<td>俯卧</td>
+<td style="text-align:right">3 / 3</td>
+<td style="text-align:right">2 / 2</td>
+</tr>
+<tr>
+<td>后倾 41°</td>
+<td style="text-align:right">2 / 3</td>
+<td style="text-align:right">1 / 2</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td style="text-align:right">2 / 3</td>
+<td style="text-align:right">2 / 2</td>
+</tr>
+<tr>
+<td>左斜倒 47°</td>
+<td style="text-align:right">2 / 3</td>
+<td style="text-align:right">1 / 2</td>
+</tr>
+<tr>
+<td>右斜倒 47°</td>
+<td style="text-align:right">1 / 3</td>
+<td style="text-align:right">2 / 2</td>
+</tr>
+<tr>
+<td>左侧卧</td>
+<td style="text-align:right">3 / 3</td>
+<td style="text-align:right">1 / 2</td>
+</tr>
+<tr>
+<td>右侧卧</td>
+<td style="text-align:right">3 / 3</td>
+<td style="text-align:right">2 / 2</td>
+</tr>
+<tr>
+<td>合计站稳</td>
+<td style="text-align:right"><strong>17 / 24</strong></td>
+<td style="text-align:right"><strong>11 / 16</strong></td>
+</tr>
+<tr>
+<td>同时满足角度和正功速度检查</td>
+<td style="text-align:right"><strong>0 / 24</strong></td>
+<td style="text-align:right"><strong>0 / 16</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>每组同时改变电池质量 230–240 g、摩擦系数 0.66–0.84、力矩上限系数 0.95–1、控制延迟 1–4 ms、接管等待 1.88–2.18 s 以及初始俯仰与侧倾。两组使用不同种子。样本较小，未测坡地、地毯、缠线、遮挡、空中翻滚、随机肢体卡住、关节回差和有噪声的状态估计。尚不能外推到这些情况，也不能外推到任意 200–300 g 电池。</p>
+<h2>如何借力</h2>
+<ul>
+<li><strong>前趴</strong>。颈部改变头部和地面的相对位置，收腿让脚靠近质心投影。脚接住重量以后，屈髋配合踝关节减速回正。前倾摔下与平放俯卧会落在相近但不同的角度，两条参考动作的切换仍然敏感。</li>
+<li><strong>侧倒</strong>。通过不对称腿部动作和头颈姿态改变支点，先滚向仰卧。进入稳定区才衔接下一段。独立的侧翻专项试验 48 次都交接成功，其中仍有一次头部干涉。此处只考察翻身。</li>
+<li><strong>仰卧</strong>。用双腿摆动和折髋把脚带到身下，踝关节接住重心。当前版本仍借用了机械止挡，动作也过急。仰卧基准序列有一次在 20 ms 内改变目标角 38.7°，该值描述目标指令变化。</li>
+</ul>
+<p>模型与 P4 的 balance.xml 逐字节相同，没有护架或外部支撑。训练包括轨迹搜索、交叉熵法、CMA-ES 优化和分段预测修正。每次验证由浮动机身自由落下，转姿和起身全程连续。选动作时只在预测用的仿真副本上试算。参考动作和控制器用于后续训练研究，未得到可直接部署的端到端强化学习策略。</p>
+<h2>补训左侧失败姿势</h2>
+<video preload="metadata" poster="media/left1_edge.png" controls playsinline src="media/edge.mp4"></video>
+<p><a href="media/edge.mp4">打开补训对比</a>　同一组初始条件和电池。几乎正侧卧时，先用 0.52 s 预摆并等待稳定，再衔接侧翻和仰卧起身。144 组候选及 36 组髋角微调后，选择了预摆期间无实体相交的一组。接管后 6.24 s 站稳。后半段仍有 178 帧自交，止挡反力矩峰值 3.58 N·m。此项为针对原失败样本的补训，未改写独立成绩，不能说明其他左侧姿态都已解决。</p>
+<h2>为什么还不能上真机</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>标称动作</th>
+<th style="text-align:right">接管后稳定时间</th>
+<th style="text-align:right">颈根俯仰触限时长</th>
+<th style="text-align:right">止挡峰值</th>
+<th style="text-align:right">起身相交帧</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>俯卧</td>
+<td style="text-align:right">1.92 s</td>
+<td style="text-align:right">1.08 s</td>
+<td style="text-align:right">1.20 N·m</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>前倾摔倒</td>
+<td style="text-align:right">2.00 s</td>
+<td style="text-align:right">1.29 s</td>
+<td style="text-align:right">0.68 N·m</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td style="text-align:right">2.06 s</td>
+<td style="text-align:right">1.04 s</td>
+<td style="text-align:right">3.25 N·m</td>
+<td style="text-align:right">156</td>
+</tr>
+<tr>
+<td>左斜倒</td>
+<td style="text-align:right">4.54 s</td>
+<td style="text-align:right">2.64 s</td>
+<td style="text-align:right">3.07 N·m</td>
+<td style="text-align:right">158</td>
+</tr>
+<tr>
+<td>右斜倒</td>
+<td style="text-align:right">4.36 s</td>
+<td style="text-align:right">2.54 s</td>
+<td style="text-align:right">3.28 N·m</td>
+<td style="text-align:right">187</td>
+</tr>
+</tbody>
+</table></div>
+<p>仿真每 1 ms 依据速度和运动方向限矩。0.980665 N·m 上限和 73 rpm 速度基准沿用 P4 假设。止挡力矩来自关节限位的额外约束，必须和驱动输出分开统计。仰卧基准中右髋连接件与舵机壳体相交 156 帧，左髋与固定座相交 47 帧，时间有重叠。简化碰撞体允许动作继续，不能据此判定实体能通过。颈部仍有持续顶住限位的情况。</p>
+<p>推荐先解决大屈髋时的局部让位，再把双髋禁入角、颈部止挡反力、指令变化率和头部落地载荷作为动作淘汰条件。保留脖子的支撑和操作能力。现有结果不足以给出打印件强度、齿轮冲击或温升结论。这一版未修改任何打印件。</p>
+<h2>控制方式对照</h2>
+<p>同一批 24 组组合扰动，统计整段执行后的站稳次数。各行使用不同的计算预算。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>控制方式</th>
+<th style="text-align:right">站稳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只用标称参数预测</td>
+<td style="text-align:right">3 / 24</td>
+</tr>
+<tr>
+<td>每 100 ms 重新跟踪参考动作</td>
+<td style="text-align:right">4 / 24</td>
+</tr>
+<tr>
+<td>从最初 0.1 s 响应估计参数，选一次动作</td>
+<td style="text-align:right">7 / 24</td>
+</tr>
+<tr>
+<td>估计参数后在关键阶段再次预测和修正</td>
+<td style="text-align:right"><strong>17 / 24</strong></td>
+</tr>
+<tr>
+<td>预先知道真实仿真参数的对照组</td>
+<td style="text-align:right">19 / 24</td>
+</tr>
+</tbody>
+</table></div>
+<p>预测器能精确读到仿真位置与速度。传感器噪声、通信丢包以及实时算力预算均未计入这个成绩。跌倒接管时间由测试程序给定，47° 两组启用侧倒预动作。早期防倒另做了小扰动训练，前向 15/16、后向 1/16 保持平衡，未混入上述起身成绩。</p>
+<h3>动作中止时给脖子卸力</h3>
+<p>组合扰动和独立测试中，另取 11 个进入预测器后失败的案例作对照。机身足够低且连续 0.2 s 速度较小时，让颈部及头部目标角逐步向实际角度靠拢。8 个案例缩短了颈根触限时间，另 3 个无改善。11 例中位数从 7.025 s 降至 2.508 s。仅针对失败后的持续负荷，未挽回这些起身失败，未验证该分支的全程 CAD 和热负荷。<a href="verified/relax.json">卸力分支数据</a></p>
+<h2>行走中摔倒</h2>
+<video preload="metadata" poster="media/pushF0_walk.png" controls playsinline src="media/walk.mp4"></video>
+<p><a href="media/walk.mp4">打开连续视频</a>　前进时受到 0.56 m/s 的水平速度扰动，倒地、站稳、恢复步行。接续阶段含站姿过渡，质心向前移动约 32.5 cm。头颈触地力的 5 ms 滑动均值峰值在摔落阶段约 427 N，在起身阶段约 73 N。两者都取决于接触模型。跌落时头壳网格最低点约在地面下 2.2 mm，说明软接触形变不能忽略。</p>
+<p><a href="media/recover.mp4">四种姿态与一次失败的合集</a>　行走试验在两个步态时刻各施加前、后、左、右速度扰动，已知模型参数时 7/8 站稳。对失败的左向扰动追加离线搜索后也能站稳，但起身仍有 133 帧实体相交。另有 68 项基准及单项扰动测试，使用固定参考为 22/68，已知模型参数预测为 54/68，追加搜索后为 61/68。输出上限降至九成时，四种前后向起点都失败。以上试验均无一同时通过站稳、角度和正功速度三项。</p>
+<h2>如何计分</h2>
+<p>站稳要求先发生跌倒或非足部支撑，随后末秒按 50 Hz 连续 50 次采样。相对站姿的竖直方向误差约小于 5°，机身高度差小于 12 mm，线速度小于 0.06 m/s，角速度小于 0.45 rad/s，双脚各承担超过 3 N，其他部位合计低于 1 N。额外检查要求起身阶段最大软超程不超过 0.01°，正功率超过 0.001 W 时不超速度基准。0.01° 是本次仿真筛查阈值。通过也仍需独立检查 CAD、冲击和强度。</p>
+<p><a href="RUN.html">控制与验证细节</a>　<a href="policies/FRONT.html">前向策略</a>　<a href="policies/BACK.html">仰卧策略</a>　<a href="policies/SIDE.html">侧翻策略</a>　<a href="verified/replay.json">27 段回放验证</a></p>
+<p>数字模型基于 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics MicroDuck</a> 修改，沿用 P4 的 SM30BL 装配与电池布局。见 <a href="licenses/UPSTREAM_MODELS.md">模型授权 CC BY-NC-SA 4.0</a> 和 <a href="licenses/UPSTREAM_APACHE_2_0.txt">上游代码许可</a>。</p>
+</main></html>

@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>前面板 · SIMP</title><style>*{box-sizing:border-box}body{font:16px/1.8 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1060px;margin:0 auto;padding:30px 4vw 60px;color:#173538;background:#fbfcf9}h1,h2,h3{line-height:1.36;color:#073f40}h1{font-size:clamp(25px,4vw,36px);border-top:5px solid #006b62;padding-top:18px}h2{margin-top:36px}p{margin:14px 0}a{color:#007267;text-underline-offset:.17em}img{max-width:100%;height:auto;border-radius:9px}table{border-collapse:collapse;display:block;overflow:auto;max-width:100%;font-size:15px}th,td{border:1px solid #d0dfd9;padding:.52em .8em}th{color:#fff;background:#104949;text-align:left}tr:nth-child(even){background:#edf3f1}pre{padding:1em;background:#edf3f1;overflow:auto}h1+p strong{color:#ad4618}code{overflow-wrap:anywhere}</style><body><h1>前面板 · SIMP</h1>
+<p>原始件为 P6B 的 face.stl。自由区域从均匀材料分布开始，面内拓扑由每轮重新求解的有限元应变能梯度决定。沿厚度贯穿，圆环、原有装饰孔、四个安装区和外框为保护区。新增 9 个窗口，原方向逐件切片 13.525 g，P6D 为 13.842 g。新增孔间的最小平面距离约 3.45 mm，新增孔距投影外缘至少 4.15 mm。结果为未试制的比较模型。</p>
+<p><img src="density.png" alt="前面板密度演化" /></p>
+<h2>求解</h2>
+<ul>
+<li><a href="web/run.json">求解参数</a>描述 0.64 mm 平面网格，19,201 个双线性四边形单元，9,833 个独立密度变量。以底面上方 0.1 mm 的实际材料截面为平面域。四处螺孔周围夹紧。假设均匀厚度、各向同性小变形、平面应力。</li>
+<li>约束自由区平均滤波密度为 0.375，使用半径 3.3 mm 的线性锥形滤波，加权归一化柔度四范数作为目标，SIMP 惩罚指数从 1 逐步升至 3，最低相对模量 0.00001。使用最优性准则及体积乘子二分更新。七种面内载荷依次为中央圆环中心 X 和 Y、顶边中点 X 和 Y、下边中点 Y、左右侧边 X。按设计目标强调中央圆环与安装点的连接，后面三项为辅助工况。设计体积分数与切片填充率含义不同。</li>
+<li>达到 <a href="web/history.csv">190 轮计算预算</a>后停止，末轮最大密度更新量约 0.0116。初始状态在惩罚指数 2.5 下做一次方向导数差分核对，相对误差约 5.2 × 10⁻⁷。目标值已趋稳，未证明全局最优。<a href="web/density.npz">全轮次单元密度</a>中 frames 记录各轮真实用于求解的密度，xy 为网格中心坐标，inside 标识原件区域，active 对应域内可更新单元。</li>
+<li>比较了不同目标权重和密度阈值，选用 0.425 等密度线界定孔缘，再做圆角形态处理、沿轮廓平滑并与允许减材区域求交，最后布尔扣除。筛选考虑重量、原版四向相对刚度及窗口间距。孔形没有沿用 P6D 的预定义方案。</li>
+</ul>
+<h2>复核</h2>
+<p><a href="summary.json">面内复核</a>中 CST 采用 P6D 的三角形算法。沿用 P6D 同四种主载荷和 0.68 mm 网格，最低相对刚度由 54.19% 提高至 65.88%。这些比值均相对于原 P6B 的对应工况刚度。Q4 复核另含三种辅助载荷，与训练时不同，侧缘两个加载斑移到三个版本共有的完整材料区，避免加载于 P6D 通孔。0.43 mm 下七项全部改善，最低值由 8.1% 到 22.6%，仍应避免侧缘集中加载。</p>
+<p><a href="normal.json">独立三维复核</a>进一步在平面外按压。每档网格中 relative 的三行依次为 P6B、P6D、本版，五列分别为中央、顶缘、底缘、左缘、右缘。0.64 mm 网格下顶部按压刚度从 P6D 的 84.6% 降至 82.1%，其余四项均有改善。该体素检查使用均质实心材料，未模拟层间、实际填充、预紧、碰撞或疲劳。开窗后避免以面板作为提手或落地支撑。</p>
+<h2>在原项目副本复算</h2>
+<p>从 p6dev/topo/face 运行，需 P6B_FDM、P6D_FDM 和 light/face 的原始筛查脚本。SciPy 可直接求解，若有 light/struct/spd.so 可使用 Apple Accelerate 加速。另需 NumPy、Shapely、trimesh、manifold3d、contourpy 与 Pillow，绘图用 macOS 中文字体。</p>
+<pre><code class="language-sh">python -B simp.py .64 .375 3.3 web
+python -B ready.py
+python -B normal.py
+python -B plot.py
+</code></pre>
+<p>ready.py 输出到上级 models/face.stl，若文件已存在则仅重建并核对字节一致性。正式单件参数见 <a href="slice.json">切片记录</a>。</p>
+</body></html>

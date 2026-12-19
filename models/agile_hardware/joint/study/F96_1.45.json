@@ -1,0 +1,29 @@
+{
+  "tag": "F96",
+  "size": 1.45,
+  "tets": 19457,
+  "nodes": 5483,
+  "fixed_nodes": 98,
+  "cases": {
+    "port_x": {
+      "compliance_mm": 0.0609768530054377,
+      "max_disp_mm": 0.06685563763248671
+    },
+    "port_y": {
+      "compliance_mm": 0.13873949470852964,
+      "max_disp_mm": 0.15493744413618893
+    },
+    "port_z": {
+      "compliance_mm": 0.014787828590060583,
+      "max_disp_mm": 0.02504047407867523
+    },
+    "torsion_y": {
+      "compliance_mm": 0.08093671599504505,
+      "max_disp_mm": 0.08750780986703209
+    },
+    "torsion_z": {
+      "compliance_mm": 0.0077434153919605855,
+      "max_disp_mm": 0.012651618609001963
+    }
+  }
+}

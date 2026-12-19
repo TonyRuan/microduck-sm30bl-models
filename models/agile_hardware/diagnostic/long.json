@@ -1,0 +1,240 @@
+{
+  "scene_sha256": "8a51a0eb4c8f38acb921a4eb0f68f08f5689d9e8891eefa9089c032bb719d756",
+  "baseline_sha256": "412c8384d2e412894afb4a5e97a2b1a259a81e3183785cf4c2f7ce16258ed0ed",
+  "seconds": 20.0,
+  "parameters": [
+    "period_seconds",
+    "roll_amplitude_factor",
+    "roll_phase_shift_degrees",
+    "lift_factor",
+    "hip_pitch_bias_delta_degrees",
+    "optional_roll_p",
+    "optional_roll_d"
+  ],
+  "trials": [
+    {
+      "params": [
+        0.32,
+        1.4,
+        55,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "score": 1218.52,
+      "seconds": 20.0,
+      "reason": "time_limit",
+      "detail": null,
+      "lr": [
+        57,
+        56
+      ],
+      "alt": 112,
+      "dx": 1.9711,
+      "lateral": 0.1612,
+      "peak_yaw": 13.74,
+      "lift_mm": 5.38,
+      "highest_mm": [
+        5.54,
+        5.54
+      ]
+    },
+    {
+      "params": [
+        0.32,
+        1.4,
+        55,
+        1.0,
+        0.0,
+        1.5,
+        0.0
+      ],
+      "score": 1218.203,
+      "seconds": 20.0,
+      "reason": "time_limit",
+      "detail": null,
+      "lr": [
+        56,
+        56
+      ],
+      "alt": 111,
+      "dx": 1.953,
+      "lateral": 0.0524,
+      "peak_yaw": 12.46,
+      "lift_mm": 5.357,
+      "highest_mm": [
+        5.65,
+        5.64
+      ]
+    },
+    {
+      "params": [
+        0.32,
+        2.0,
+        55,
+        1.0,
+        0.0,
+        2.0,
+        0.046022273138502164
+      ],
+      "score": 1216.429,
+      "seconds": 20.0,
+      "reason": "time_limit",
+      "detail": null,
+      "lr": [
+        56,
+        56
+      ],
+      "alt": 111,
+      "dx": 1.9488,
+      "lateral": 0.0421,
+      "peak_yaw": 8.85,
+      "lift_mm": 4.344,
+      "highest_mm": [
+        4.57,
+        5.13
+      ]
+    },
+    {
+      "params": [
+        0.32,
+        1.6,
+        45,
+        1.0,
+        0.0,
+        1.5,
+        0.0
+      ],
+      "score": 1214.07,
+      "seconds": 20.0,
+      "reason": "time_limit",
+      "detail": null,
+      "lr": [
+        56,
+        56
+      ],
+      "alt": 111,
+      "dx": 1.9769,
+      "lateral": 0.1157,
+      "peak_yaw": 12.11,
+      "lift_mm": 4.816,
+      "highest_mm": [
+        4.86,
+        5.19
+      ]
+    },
+    {
+      "params": [
+        0.32,
+        1.6,
+        45,
+        1.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      "score": 1207.389,
+      "seconds": 20.0,
+      "reason": "time_limit",
+      "detail": null,
+      "lr": [
+        56,
+        56
+      ],
+      "alt": 111,
+      "dx": 1.9316,
+      "lateral": 0.0813,
+      "peak_yaw": 8.43,
+      "lift_mm": 3.22,
+      "highest_mm": [
+        3.24,
+        4.68
+      ]
+    },
+    {
+      "params": [
+        0.32,
+        1.4,
+        55,
+        1.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      "score": 1206.5,
+      "seconds": 20.0,
+      "reason": "time_limit",
+      "detail": null,
+      "lr": [
+        56,
+        56
+      ],
+      "alt": 111,
+      "dx": 2.0023,
+      "lateral": 0.1519,
+      "peak_yaw": 9.97,
+      "lift_mm": 2.101,
+      "highest_mm": [
+        2.4,
+        3.79
+      ]
+    },
+    {
+      "params": [
+        0.32,
+        1.6,
+        55,
+        1.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      "score": 1060.361,
+      "seconds": 20.0,
+      "reason": "time_limit",
+      "detail": null,
+      "lr": [
+        47,
+        56
+      ],
+      "alt": 93,
+      "dx": 1.9275,
+      "lateral": 0.1636,
+      "peak_yaw": 18.41,
+      "lift_mm": 5.67,
+      "highest_mm": [
+        6.66,
+        5.9
+      ]
+    },
+    {
+      "params": [
+        0.32,
+        1.6,
+        45,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "score": 417.311,
+      "seconds": 8.24,
+      "reason": "substep_envelope",
+      "detail": "left_hip_roll",
+      "lr": [
+        19,
+        19
+      ],
+      "alt": 37,
+      "dx": 0.6971,
+      "lateral": 0.0241,
+      "peak_yaw": 9.25,
+      "lift_mm": 3.466,
+      "highest_mm": [
+        3.56,
+        4.58
+      ]
+    }
+  ]
+}

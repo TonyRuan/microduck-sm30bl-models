@@ -1,0 +1,171 @@
+{
+  "checker": [
+    {
+      "task": "walk",
+      "reference": true,
+      "randomize": false,
+      "passed": true
+    },
+    {
+      "task": "getup",
+      "reference": true,
+      "randomize": false,
+      "passed": true
+    },
+    {
+      "task": "getup",
+      "reference": false,
+      "randomize": true,
+      "passed": true
+    }
+  ],
+  "nominal": [
+    {
+      "entry": "walk",
+      "steps": 400,
+      "reward": 511.4418515787101,
+      "head_peak_N": 0.0,
+      "stop_Nm": 0.0,
+      "neck_stop_Nm": 0.0,
+      "secondary_contact": false,
+      "phases": [
+        "prepare",
+        "walk"
+      ],
+      "pass_test": true,
+      "forward_m": 0.3916121082042899
+    },
+    {
+      "entry": "ff",
+      "steps": 249,
+      "reward": 33.114994579204655,
+      "head_peak_N": 373.0463828375978,
+      "stop_Nm": 4.632459746326313,
+      "neck_stop_Nm": 2.222379057170296,
+      "secondary_contact": false,
+      "phases": [
+        "land",
+        "rise",
+        "hold"
+      ],
+      "pass_test": true
+    },
+    {
+      "entry": "fb",
+      "steps": 515,
+      "reward": -7.057782287861222,
+      "head_peak_N": 493.6735193042356,
+      "stop_Nm": 4.66789520371027,
+      "neck_stop_Nm": 1.9762212684910012,
+      "secondary_contact": false,
+      "phases": [
+        "land",
+        "left",
+        "roll",
+        "rise",
+        "hold"
+      ],
+      "pass_test": true
+    },
+    {
+      "entry": "prone",
+      "steps": 249,
+      "reward": 29.630606543239434,
+      "head_peak_N": 136.90240292979996,
+      "stop_Nm": 4.2834786802686455,
+      "neck_stop_Nm": 2.517974152720253,
+      "secondary_contact": false,
+      "phases": [
+        "land",
+        "rise",
+        "hold"
+      ],
+      "pass_test": true
+    },
+    {
+      "entry": "back",
+      "steps": 514,
+      "reward": 0.11198455532417029,
+      "head_peak_N": 169.88951901264798,
+      "stop_Nm": 4.519583565757021,
+      "neck_stop_Nm": 2.2257870679658383,
+      "secondary_contact": false,
+      "phases": [
+        "land",
+        "left",
+        "roll",
+        "rise",
+        "hold"
+      ],
+      "pass_test": true
+    },
+    {
+      "entry": "fl",
+      "steps": 514,
+      "reward": -7.061593546329441,
+      "head_peak_N": 286.9305841456279,
+      "stop_Nm": 4.367067673893021,
+      "neck_stop_Nm": 2.6608848345621006,
+      "secondary_contact": false,
+      "phases": [
+        "land",
+        "left",
+        "roll",
+        "rise",
+        "hold"
+      ],
+      "pass_test": true
+    },
+    {
+      "entry": "fr",
+      "steps": 501,
+      "reward": -5.478188274458326,
+      "head_peak_N": 438.3545158388421,
+      "stop_Nm": 4.447812741413745,
+      "neck_stop_Nm": 1.9400770450823184,
+      "secondary_contact": false,
+      "phases": [
+        "land",
+        "right",
+        "roll",
+        "rise",
+        "hold"
+      ],
+      "pass_test": true
+    },
+    {
+      "entry": "left",
+      "steps": 514,
+      "reward": -3.3419347450446892,
+      "head_peak_N": 334.26451113759293,
+      "stop_Nm": 4.822649839697046,
+      "neck_stop_Nm": 2.2317925143538826,
+      "secondary_contact": false,
+      "phases": [
+        "land",
+        "left",
+        "roll",
+        "rise",
+        "hold"
+      ],
+      "pass_test": true
+    },
+    {
+      "entry": "right",
+      "steps": 502,
+      "reward": -0.18444601374586256,
+      "head_peak_N": 230.66231746448727,
+      "stop_Nm": 3.764061752884286,
+      "neck_stop_Nm": 1.9648010509722695,
+      "secondary_contact": false,
+      "phases": [
+        "land",
+        "right",
+        "roll",
+        "rise",
+        "hold"
+      ],
+      "pass_test": true
+    }
+  ]
+}

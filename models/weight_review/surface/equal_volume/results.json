@@ -1,0 +1,155 @@
+{
+  "coupon_only": true,
+  "PETG_g_cm3": 1.27,
+  "smooth": {
+    "k": 4,
+    "amplitude_mm": 1.7999999958276747,
+    "envelope_mm": [
+      60.0,
+      60.0,
+      30.0
+    ],
+    "volume_cm3": 75.10215642717421,
+    "perimeter_mm": 180.04174815165433,
+    "external_area_cm2": 104.0806287302791,
+    "mass_g": 35.88703029738342,
+    "wall_g": 10.668713977369997,
+    "path_mass_g": {
+      "WALL-INNER": 7.944078403813931,
+      "WALL-OUTER": 2.7246355735560663,
+      "SKIN": 5.657804392042659,
+      "FILL": 19.56051192797076
+    },
+    "effective_density_g_cm3": 0.4778428743545161,
+    "slicing": {
+      "profile": "grid25",
+      "settings": {
+        "layer_height": 0.2,
+        "layer_height_0": 0.2,
+        "machine_width": 220,
+        "machine_depth": 220,
+        "machine_height": 250,
+        "machine_nozzle_size": 0.4,
+        "line_width": 0.4,
+        "wall_line_width": 0.4,
+        "wall_line_count": 4,
+        "material_diameter": 1.75,
+        "infill_line_distance": 3.2,
+        "top_layers": 4,
+        "bottom_layers": 4,
+        "machine_center_is_zero": false,
+        "center_object": true,
+        "support_type": "everywhere",
+        "support_angle": 50,
+        "brim_line_count": 10,
+        "infill_pattern": "grid",
+        "infill_sparse_density": 25,
+        "infill_line_width": 0.4,
+        "support_enable": false,
+        "adhesion_type": "none"
+      },
+      "sha256": "feee7c13cc6a3c285b9fef937b481ab528fb955907252eb96db2ce41f406276a",
+      "layers": 150,
+      "lengths": {
+        "WALL-INNER": 2600.601579999997,
+        "WALL-OUTER": 891.9463300000014,
+        "SKIN": 1852.1588399999996,
+        "FILL": 6403.398309999991
+      },
+      "mass": 35.88703029738342,
+      "g1_moves_with_e": 100218,
+      "bounds_xy": [
+        [
+          80.193,
+          80.193
+        ],
+        [
+          139.803,
+          139.808
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0
+    }
+  },
+  "wavy": {
+    "k": 16,
+    "amplitude_mm": 1.7999664407968523,
+    "envelope_mm": [
+      60.0,
+      60.0,
+      30.0
+    ],
+    "volume_cm3": 75.10215641213206,
+    "perimeter_mm": 216.92424192400972,
+    "external_area_cm2": 115.14537685195762,
+    "mass_g": 37.73182083581273,
+    "wall_g": 12.90399926171598,
+    "path_mass_g": {
+      "WALL-INNER": 9.619849658581197,
+      "WALL-OUTER": 3.2841496031347828,
+      "SKIN": 5.5086933734277475,
+      "FILL": 19.31912820066899
+    },
+    "effective_density_g_cm3": 0.5024066237027184,
+    "slicing": {
+      "profile": "grid25",
+      "settings": {
+        "layer_height": 0.2,
+        "layer_height_0": 0.2,
+        "machine_width": 220,
+        "machine_depth": 220,
+        "machine_height": 250,
+        "machine_nozzle_size": 0.4,
+        "line_width": 0.4,
+        "wall_line_width": 0.4,
+        "wall_line_count": 4,
+        "material_diameter": 1.75,
+        "infill_line_distance": 3.2,
+        "top_layers": 4,
+        "bottom_layers": 4,
+        "machine_center_is_zero": false,
+        "center_object": true,
+        "support_type": "everywhere",
+        "support_angle": 50,
+        "brim_line_count": 10,
+        "infill_pattern": "grid",
+        "infill_sparse_density": 25,
+        "infill_line_width": 0.4,
+        "support_enable": false,
+        "adhesion_type": "none"
+      },
+      "sha256": "fe85490a63a1f95331ce409834947371d611aff5b8ab2c7a5d452e797b384e8d",
+      "layers": 150,
+      "lengths": {
+        "WALL-INNER": 3149.1879800000347,
+        "WALL-OUTER": 1075.110819999999,
+        "SKIN": 1803.3453300000008,
+        "FILL": 6324.378080000008
+      },
+      "mass": 37.73182083581273,
+      "g1_moves_with_e": 188107,
+      "bounds_xy": [
+        [
+          80.198,
+          80.198
+        ],
+        [
+          139.799,
+          139.798
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0
+    }
+  },
+  "savings_pct": {
+    "external_area_cm2": 9.609372450883946,
+    "perimeter_mm": 17.00247673806583,
+    "wall_g": 17.32242259946265,
+    "mass_g": 4.88921684022825,
+    "effective_density_g_cm3": 4.889216859277912
+  }
+}

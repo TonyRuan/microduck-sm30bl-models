@@ -1,0 +1,27 @@
+﻿装配步骤,旧接口号,接收件或另装件,相对固定件,接口,本步模组 M3×8 数量,从落座处退出的方向 XYZ（反向装入）,说明
+P1,,pod_face + pod_bill,pod_hood,,0,1 0 0,背侧装六枚六角螺母，正面装六枚 M3×10
+P2,11,pod_hood,neck_pitch,fixed+,4,1 0 0,低圆头，先在正侧 F01 预置四枚螺母，负侧不装外接板及螺钉
+12,12,left_shin,left_knee,moving,4,0.00000 0.00000 -1.00000,
+13,13,left_shin,left_ankle,fixed+,4,0.01000 0.00000 0.99995,
+14,14,left_thigh,left_knee,fixed-,4,1.00000 -0.00000 -0.00000,第 3、4 孔侧向喂入
+15,15,left_thigh,left_hip_pitch,fixed+,4,0.00000 0.00000 -1.00000,
+16,16,left_roll_pitch,left_hip_roll,moving,4,0.00000 0.20279 0.97922,先装俯仰桥
+17,17,left_yaw_roll,left_hip_roll,fixed+,4,-0.99426 0.08451 0.06562,从后方滑入，留意上一组螺帽
+18,18,left_yaw_roll,left_hip_yaw,moving,4,沿 −Z 并绕 X 倾斜，详见双髋说明,从下方倾斜 11°，最后 4.4 mm 回正
+19,19,left_roll_pitch,left_hip_pitch,moving,4,0.44721 0.00000 0.89443,每下移 2 mm 同时后移 1 mm
+20,20,left_foot,left_ankle,moving,4,0.00000 0.00000 -1.00000,从下向上，注意驱动板上缘
+21,21,right_shin,right_knee,moving,4,0.00000 0.00000 -1.00000,
+22,22,right_shin,right_ankle,fixed-,4,0.01000 0.00000 0.99995,
+23,23,right_thigh,right_knee,fixed+,4,1.00000 0.00000 0.00000,第 3、4 孔侧向喂入
+24,24,right_thigh,right_hip_pitch,fixed-,4,0.00000 -0.00000 -1.00000,
+25,25,right_roll_pitch,right_hip_roll,moving,4,0.00000 -0.20279 0.97922,先装俯仰桥
+26,26,right_yaw_roll,right_hip_roll,fixed-,4,-0.99426 -0.08451 0.06562,从后方滑入，留意上一组螺帽
+27,27,right_yaw_roll,right_hip_yaw,moving,4,沿 −Z 并绕 X 倾斜，详见双髋说明,从下方倾斜 11°，最后 4.4 mm 回正
+28,28,right_roll_pitch,right_hip_pitch,moving,4,0.44721 0.00000 0.89443,每下移 2 mm 同时后移 1 mm
+29,29,right_foot,right_ankle,moving,4,0.00000 0.00000 -1.00000,从下向上，注意驱动板上缘
+30,30,trunk,left_hip_yaw,fixed-,4,-0.46852 -0.62470 0.62470,先连接左腿
+31,31,trunk,right_hip_yaw,fixed+,4,-0.43283 0.57711 0.69253,托住整条左腿和腰梁，与右腿合拢
+31A,,rear_tray,trunk,,0,-1.00000 0.00000 0.00000,预置 4 颗 M3 螺母与模拟载荷，临时托住
+32,32,body_L,left_hip_yaw,fixed+,4,0.00995 0.99499 0.09950,先装躯壳左半
+33,33,body_R,right_hip_yaw,fixed-,4,0.00995 -0.99499 0.09950,再装躯壳右半，另锁 4 颗托架 M3×14
+34,34,trunk,neck_pitch,moving,4,-1.00000 0.00000 0.00000,躯干与颈部结合

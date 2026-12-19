@@ -1,0 +1,262 @@
+{
+  "left_leg": {
+    "samples": 975,
+    "hits": [
+      [
+        "left_hip_yaw",
+        -21.5,
+        [
+          [
+            "trunk",
+            "left_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "left_hip_yaw",
+        -20.5,
+        [
+          [
+            "trunk",
+            "left_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "left_hip_yaw",
+        -19.5,
+        [
+          [
+            "trunk",
+            "left_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "left_hip_yaw",
+        -18.5,
+        [
+          [
+            "trunk",
+            "left_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "left_hip_yaw",
+        -17.5,
+        [
+          [
+            "trunk",
+            "left_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "left_hip_yaw",
+        -16.5,
+        [
+          [
+            "trunk",
+            "left_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "left_hip_yaw",
+        -15.5,
+        [
+          [
+            "trunk",
+            "left_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "left_hip_yaw",
+        -14.5,
+        [
+          [
+            "trunk",
+            "left_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "left_hip_yaw",
+        20.0,
+        [
+          [
+            "trunk",
+            "left_hip_roll/F03_drive_cheek"
+          ]
+        ]
+      ]
+    ]
+  },
+  "right_leg": {
+    "samples": 951,
+    "hits": [
+      [
+        "right_hip_yaw",
+        -20.0,
+        [
+          [
+            "trunk",
+            "right_hip_roll/F03_drive_cheek"
+          ],
+          [
+            "trunk",
+            "right_hip_roll/REF_SM30BL_horn"
+          ]
+        ]
+      ],
+      [
+        "right_hip_yaw",
+        14.5,
+        [
+          [
+            "trunk",
+            "right_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "right_hip_yaw",
+        15.5,
+        [
+          [
+            "trunk",
+            "right_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "right_hip_yaw",
+        16.5,
+        [
+          [
+            "trunk",
+            "right_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "right_hip_yaw",
+        17.5,
+        [
+          [
+            "trunk",
+            "right_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "right_hip_yaw",
+        18.5,
+        [
+          [
+            "trunk",
+            "right_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "right_hip_yaw",
+        19.5,
+        [
+          [
+            "trunk",
+            "right_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "right_hip_yaw",
+        20.5,
+        [
+          [
+            "trunk",
+            "right_hip_roll/rear_plugs"
+          ]
+        ]
+      ],
+      [
+        "right_hip_yaw",
+        21.5,
+        [
+          [
+            "trunk",
+            "right_hip_roll/rear_plugs"
+          ]
+        ]
+      ]
+    ]
+  },
+  "neck": {
+    "samples": 145,
+    "hits": []
+  },
+  "walk": {
+    "samples": 1001,
+    "hits": []
+  },
+  "axis_box_gap_lower_mm": {
+    "BC": [
+      23.08718567461962,
+      -55.0
+    ],
+    "A": [
+      45.516589568513304,
+      -55.0
+    ],
+    "D": [
+      37.75887222395771,
+      -55.0
+    ],
+    "neck_front": [
+      23.925476641891322,
+      -55.0
+    ],
+    "guard": [
+      31.496657956835435,
+      -55.0
+    ],
+    "skin/lower_bill": [
+      80.56421970606057,
+      -55.0
+    ],
+    "left_arm": [
+      159.37629280598165,
+      -55.0
+    ],
+    "right_arm": [
+      159.37629280598165,
+      -55.0
+    ],
+    "left_post_A": [
+      139.57116509773226,
+      -55.0
+    ],
+    "right_post_A": [
+      139.57116509773226,
+      -55.0
+    ],
+    "left_post_B": [
+      167.6658098487781,
+      -55.0
+    ],
+    "right_post_B": [
+      167.6658098487781,
+      -55.0
+    ],
+    "left_collar": [
+      159.70072868970087,
+      -55.0
+    ],
+    "right_collar": [
+      159.70072868970087,
+      -55.0
+    ]
+  }
+}

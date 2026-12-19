@@ -1,0 +1,348 @@
+[
+  {
+    "seq": 1,
+    "joint": "head_pitch",
+    "port": "moving",
+    "receiver": "head_pitch_yaw",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 2,
+    "joint": "head_yaw",
+    "port": "moving",
+    "receiver": "head_pitch_yaw",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 3,
+    "joint": "head_yaw",
+    "port": "fixed+",
+    "receiver": "head_yaw_roll",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 4,
+    "joint": "head_roll",
+    "port": "moving",
+    "receiver": "head_yaw_roll",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 5,
+    "joint": "mouth",
+    "port": "fixed+",
+    "receiver": "head_carrier",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 6,
+    "joint": "head_roll",
+    "port": "fixed+",
+    "receiver": "head_carrier",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 7,
+    "joint": "mouth",
+    "port": "moving",
+    "receiver": "lower_bill",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 8,
+    "joint": "head_pitch",
+    "port": "fixed+",
+    "receiver": "neck_rear",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 9,
+    "joint": "neck_pitch",
+    "port": "fixed-",
+    "receiver": "neck_rear",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 10,
+    "joint": "head_pitch",
+    "port": "fixed-",
+    "receiver": "neck_front",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 11,
+    "joint": "neck_pitch",
+    "port": "fixed+",
+    "receiver": "neck_front",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 12,
+    "joint": "left_knee",
+    "port": "moving",
+    "receiver": "left_shin",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 13,
+    "joint": "left_ankle",
+    "port": "fixed+",
+    "receiver": "left_shin",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 14,
+    "joint": "left_knee",
+    "port": "fixed-",
+    "receiver": "left_thigh",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": [
+      [
+        3,
+        "left_thigh",
+        "long_head_entry"
+      ],
+      [
+        4,
+        "left_thigh",
+        "long_head_entry"
+      ]
+    ]
+  },
+  {
+    "seq": 15,
+    "joint": "left_hip_pitch",
+    "port": "fixed+",
+    "receiver": "left_thigh",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 16,
+    "joint": "left_hip_roll",
+    "port": "moving",
+    "receiver": "left_roll_pitch",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 17,
+    "joint": "left_hip_roll",
+    "port": "fixed+",
+    "receiver": "left_yaw_roll",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 18,
+    "joint": "left_hip_yaw",
+    "port": "moving",
+    "receiver": "left_yaw_roll",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 19,
+    "joint": "left_hip_pitch",
+    "port": "moving",
+    "receiver": "left_roll_pitch",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 20,
+    "joint": "left_ankle",
+    "port": "moving",
+    "receiver": "left_foot",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 21,
+    "joint": "right_knee",
+    "port": "moving",
+    "receiver": "right_shin",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 22,
+    "joint": "right_ankle",
+    "port": "fixed-",
+    "receiver": "right_shin",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 23,
+    "joint": "right_knee",
+    "port": "fixed+",
+    "receiver": "right_thigh",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": [
+      [
+        3,
+        "right_thigh",
+        "long_head_entry"
+      ],
+      [
+        4,
+        "right_thigh",
+        "long_head_entry"
+      ]
+    ]
+  },
+  {
+    "seq": 24,
+    "joint": "right_hip_pitch",
+    "port": "fixed-",
+    "receiver": "right_thigh",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 25,
+    "joint": "right_hip_roll",
+    "port": "moving",
+    "receiver": "right_roll_pitch",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 26,
+    "joint": "right_hip_roll",
+    "port": "fixed-",
+    "receiver": "right_yaw_roll",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 27,
+    "joint": "right_hip_yaw",
+    "port": "moving",
+    "receiver": "right_yaw_roll",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 28,
+    "joint": "right_hip_pitch",
+    "port": "moving",
+    "receiver": "right_roll_pitch",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 29,
+    "joint": "right_ankle",
+    "port": "moving",
+    "receiver": "right_foot",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 30,
+    "joint": "left_hip_yaw",
+    "port": "fixed-",
+    "receiver": "trunk",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 31,
+    "joint": "right_hip_yaw",
+    "port": "fixed+",
+    "receiver": "trunk",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 32,
+    "joint": "left_hip_yaw",
+    "port": "fixed+",
+    "receiver": "body_L",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 33,
+    "joint": "right_hip_yaw",
+    "port": "fixed-",
+    "receiver": "body_R",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 34,
+    "joint": "neck_pitch",
+    "port": "moving",
+    "receiver": "trunk",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 35,
+    "joint": "head_roll",
+    "port": "fixed-",
+    "receiver": "head_R",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  },
+  {
+    "seq": 36,
+    "joint": "mouth",
+    "port": "fixed-",
+    "receiver": "head_L",
+    "fasteners": 4,
+    "test_15mm": [],
+    "projection_120mm": []
+  }
+]

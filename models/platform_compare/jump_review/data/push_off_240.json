@@ -1,0 +1,178 @@
+[
+  {
+    "platform": "biped",
+    "interval_ms": [
+      628,
+      761
+    ],
+    "duration_ms": 133,
+    "mean_support_in_body_weights": 1.1604068277978417,
+    "joint_data": [
+      {
+        "name": "left_hip_yaw",
+        "abs_peak_torque_Nm": 0.08878719158736256,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.2645737067901706
+      },
+      {
+        "name": "left_hip_roll",
+        "abs_peak_torque_Nm": 0.24299313648864612,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.19507150813771873
+      },
+      {
+        "name": "left_hip_pitch",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 2.0,
+        "driving_at_rated_cap_ms": 1.0,
+        "peak_speed_rad_s": 4.484626512183715
+      },
+      {
+        "name": "left_knee",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 14.0,
+        "driving_at_rated_cap_ms": 9.000000000000002,
+        "peak_speed_rad_s": 5.434362225353008
+      },
+      {
+        "name": "left_ankle",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 8.0,
+        "driving_at_rated_cap_ms": 7.0,
+        "peak_speed_rad_s": 4.4116873339506295
+      },
+      {
+        "name": "right_hip_yaw",
+        "abs_peak_torque_Nm": 0.08921369854491285,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.25795843629040266
+      },
+      {
+        "name": "right_hip_roll",
+        "abs_peak_torque_Nm": 0.2460984928210074,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.20394312487393298
+      },
+      {
+        "name": "right_hip_pitch",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 3.0,
+        "driving_at_rated_cap_ms": 2.0,
+        "peak_speed_rad_s": 4.498959519894826
+      },
+      {
+        "name": "right_knee",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 14.0,
+        "driving_at_rated_cap_ms": 9.000000000000002,
+        "peak_speed_rad_s": 5.440975359285045
+      },
+      {
+        "name": "right_ankle",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 8.0,
+        "driving_at_rated_cap_ms": 7.0,
+        "peak_speed_rad_s": 4.185861313998215
+      }
+    ]
+  },
+  {
+    "platform": "quad",
+    "interval_ms": [
+      677,
+      781
+    ],
+    "duration_ms": 104,
+    "mean_support_in_body_weights": 1.2436650993033869,
+    "joint_data": [
+      {
+        "name": "FL_roll",
+        "abs_peak_torque_Nm": 0.4873973008589201,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.36774534930531455
+      },
+      {
+        "name": "FL_pitch",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 21.0,
+        "driving_at_rated_cap_ms": 21.0,
+        "peak_speed_rad_s": 2.5475118095763944
+      },
+      {
+        "name": "FL_knee",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 17.0,
+        "driving_at_rated_cap_ms": 16.0,
+        "peak_speed_rad_s": 6.25425349088467
+      },
+      {
+        "name": "FR_roll",
+        "abs_peak_torque_Nm": 0.4873973008589122,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.36774534930526015
+      },
+      {
+        "name": "FR_pitch",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 21.0,
+        "driving_at_rated_cap_ms": 21.0,
+        "peak_speed_rad_s": 2.5475118095763913
+      },
+      {
+        "name": "FR_knee",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 17.0,
+        "driving_at_rated_cap_ms": 16.0,
+        "peak_speed_rad_s": 6.254253490884683
+      },
+      {
+        "name": "RL_roll",
+        "abs_peak_torque_Nm": 0.5825797645311049,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.0073365979247301035
+      },
+      {
+        "name": "RL_pitch",
+        "abs_peak_torque_Nm": 0.7864874436319838,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.7055677485327274
+      },
+      {
+        "name": "RL_knee",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 56.0,
+        "driving_at_rated_cap_ms": 56.0,
+        "peak_speed_rad_s": 4.740022447993569
+      },
+      {
+        "name": "RR_roll",
+        "abs_peak_torque_Nm": 0.5825797645311086,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.007336597924739396
+      },
+      {
+        "name": "RR_pitch",
+        "abs_peak_torque_Nm": 0.7864874436319917,
+        "at_rated_cap_ms": 0.0,
+        "driving_at_rated_cap_ms": 0.0,
+        "peak_speed_rad_s": 0.7055677485326155
+      },
+      {
+        "name": "RR_knee",
+        "abs_peak_torque_Nm": 0.980665,
+        "at_rated_cap_ms": 56.0,
+        "driving_at_rated_cap_ms": 56.0,
+        "peak_speed_rad_s": 4.740022447993352
+      }
+    ]
+  }
+]

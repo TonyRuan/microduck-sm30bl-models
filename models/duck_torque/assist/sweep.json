@@ -1,0 +1,3870 @@
+{
+  "policy_sha256": "ef6cd35d0b35ab34570d1fdfb6d57613cf796f3ddf9882cceb4e6d88c5668542",
+  "source_sha256": "b805b3dee421d93ede68d9ffe669bab5d7c39f71a6d62401b9c8834414fb6855",
+  "tests": [
+    {
+      "model": "one_face_keep_hips.xml",
+      "ratio": 1,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.980665,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468027,
+        71.17134254740458
+      ],
+      "physics_steps": 20000,
+      "samples_outside_walk_limits": 0,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 20.0,
+        "return_sum": 717.3492,
+        "reason": "time_limit",
+        "termination_detail": null,
+        "peak_abs_heading_deg": 8.860422035469947,
+        "cad_hits": [],
+        "displacement_m": [
+          1.5921759932242137,
+          0.03198355159451768,
+          0.004891887554936358
+        ],
+        "peak_tilt_deg": 8.113214102729197,
+        "peak_torque_nm": 0.980665,
+        "load_weighted_contact_point_slip_mean_mm_s": 3.4233738282722426,
+        "min_cad_sole_z_mm": [
+          -0.3130524814185971,
+          -0.17847555194190276
+        ],
+        "max_cad_sole_z_mm": [
+          16.097262985838277,
+          15.921609273690226
+        ],
+        "genuine_flights": 119,
+        "forward_landings_by_side": [
+          59,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 118,
+        "max_abs_normalized_action": 0.28445833921432495,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.2376444589605247,
+          "peak_abs_Nm": 0.6688632113262937,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.0991940201473493,
+          "q_max_deg": 2.437084414319974
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.34168860611667473,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 0.03,
+          "longest_at_cap_ms": 4.0,
+          "q_min_deg": -8.20931647115828,
+          "q_max_deg": 6.473091388935442
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.46640539694476796,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 1.725,
+          "longest_at_cap_ms": 100.0,
+          "q_min_deg": 5.700020672350385e-06,
+          "q_max_deg": 9.335400980683753
+        },
+        "left_knee": {
+          "rms_Nm": 0.6356757775395294,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 28.675,
+          "longest_at_cap_ms": 125.0,
+          "q_min_deg": -5.629684388146026,
+          "q_max_deg": 7.34582252149375
+        },
+        "left_ankle": {
+          "rms_Nm": 0.419960400688275,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 3.19,
+          "longest_at_cap_ms": 7.0,
+          "q_min_deg": 9.998200213878263,
+          "q_max_deg": 20.105577521538056
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49422560945880534,
+          "peak_abs_Nm": 0.8038949136665501,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.2487284138195407,
+          "q_max_deg": 2.6529719330523642
+        },
+        "head_pitch": {
+          "rms_Nm": 0.2061288062392515,
+          "peak_abs_Nm": 0.39512457386622213,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.5598537475151812,
+          "q_max_deg": 1.3295248093115037
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07685661885099179,
+          "peak_abs_Nm": 0.18873916068773355,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.0463751496428724,
+          "q_max_deg": 0.785662982763786
+        },
+        "head_roll": {
+          "rms_Nm": 0.07067165454837163,
+          "peak_abs_Nm": 0.1403110143405507,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.45222908141699336,
+          "q_max_deg": 0.42548462928942804
+        },
+        "mouth": {
+          "rms_Nm": 0.04095497322754689,
+          "peak_abs_Nm": 0.08182863926567457,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.014641861582681036,
+          "q_max_deg": 0.2404461789595369
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.28029568671231286,
+          "peak_abs_Nm": 0.7471388229754962,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.9536857092852533,
+          "q_max_deg": 5.246827752396548
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.44657619012134425,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 0.73,
+          "longest_at_cap_ms": 11.0,
+          "q_min_deg": -7.3250427114234355,
+          "q_max_deg": 9.949965263790586
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5146399405723194,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 7.515,
+          "longest_at_cap_ms": 122.0,
+          "q_min_deg": -11.244715049730953,
+          "q_max_deg": -1.1999847038789278e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.6349788453606466,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 14.09,
+          "longest_at_cap_ms": 117.0,
+          "q_min_deg": -11.064449390631147,
+          "q_max_deg": 5.268731488552652
+        },
+        "right_ankle": {
+          "rms_Nm": 0.48905307964836375,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 3.305,
+          "longest_at_cap_ms": 7.0,
+          "q_min_deg": -21.831895001285485,
+          "q_max_deg": -8.682451136592974
+        }
+      },
+      "sha256": "b805b3dee421d93ede68d9ffe669bab5d7c39f71a6d62401b9c8834414fb6855",
+      "k_Nm_per_rad": 0,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.5142599999999999,
+        0.48090999999600004
+      ],
+      "spring_range_Nm": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "ks_0.100_ref_1.20.xml",
+      "ratio": 1,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.980665,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468037,
+        71.17134254740458
+      ],
+      "physics_steps": 13160,
+      "samples_outside_walk_limits": 15,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 13.16,
+        "return_sum": 324.2055,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 23.524887417917153,
+        "cad_hits": [],
+        "displacement_m": [
+          0.9662889846602538,
+          0.18157882675944229,
+          0.00451157966564561
+        ],
+        "peak_tilt_deg": 8.810521151293432,
+        "peak_torque_nm": 0.980665,
+        "load_weighted_contact_point_slip_mean_mm_s": 7.258494443475715,
+        "min_cad_sole_z_mm": [
+          -0.3425630046959178,
+          -0.43219263362606275
+        ],
+        "max_cad_sole_z_mm": [
+          15.260399169742758,
+          15.144984696076994
+        ],
+        "genuine_flights": 76,
+        "forward_landings_by_side": [
+          38,
+          38
+        ],
+        "alternating_adjacent_forward_landings": 75,
+        "max_abs_normalized_action": 0.31824982166290283,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.2354137801288363,
+          "peak_abs_Nm": 0.6882403736200519,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.14110173914771,
+          "q_max_deg": 1.4724839081475511
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3357399663507116,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 0.04559270516717325,
+          "longest_at_cap_ms": 4.0,
+          "q_min_deg": -7.969885550751955,
+          "q_max_deg": 6.9894775504286235
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4815370472713063,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 4.8936170212765955,
+          "longest_at_cap_ms": 100.0,
+          "q_min_deg": 5.7000206723501084e-06,
+          "q_max_deg": 9.190644501736793
+        },
+        "left_knee": {
+          "rms_Nm": 0.5615902901762668,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 15.379939209726443,
+          "longest_at_cap_ms": 71.00000000000001,
+          "q_min_deg": -5.667261599197538,
+          "q_max_deg": 7.923623438265073
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4503526974054976,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 5.075987841945289,
+          "longest_at_cap_ms": 12.0,
+          "q_min_deg": 9.463645772933742,
+          "q_max_deg": 21.569655971648277
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.4928555198235753,
+          "peak_abs_Nm": 0.8406244965159319,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.814417696188047,
+          "q_max_deg": 2.7018156276714684
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20503104985982548,
+          "peak_abs_Nm": 0.37920267482016623,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.4933636521570604,
+          "q_max_deg": 1.6484332537612854
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07477525933568911,
+          "peak_abs_Nm": 0.18310323104121473,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.0149298462388776,
+          "q_max_deg": 0.9906777566435461
+        },
+        "head_roll": {
+          "rms_Nm": 0.07252164639435817,
+          "peak_abs_Nm": 0.14057941089309517,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.46123633301449024,
+          "q_max_deg": 0.427254403372708
+        },
+        "mouth": {
+          "rms_Nm": 0.04241143138299269,
+          "peak_abs_Nm": 0.08594163819708872,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.01626846397545766,
+          "q_max_deg": 0.28000415258717887
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.26456960862954115,
+          "peak_abs_Nm": 0.7088283676645558,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.730936122684744,
+          "q_max_deg": 4.93966550530689
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.45269340222089055,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 1.276595744680851,
+          "longest_at_cap_ms": 11.0,
+          "q_min_deg": -7.3354056707848265,
+          "q_max_deg": 9.980322079041517
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5200536390005552,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 11.246200607902736,
+          "longest_at_cap_ms": 115.0,
+          "q_min_deg": -11.30086466049956,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5749823041130011,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 10.326747720364741,
+          "longest_at_cap_ms": 61.0,
+          "q_min_deg": -10.267071128852427,
+          "q_max_deg": 6.345903605063101
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4862883079283882,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 2.8951367781155013,
+          "longest_at_cap_ms": 8.0,
+          "q_min_deg": -20.719324345741,
+          "q_max_deg": -8.174190546758844
+        }
+      },
+      "sha256": "e06828fd9e30fe130ff2d0d92fda52ca8d89403b596272d0291b5b8827f7dfc7",
+      "k_Nm_per_rad": 0.1,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.39425999999999994,
+        0.360909999996
+      ],
+      "spring_range_Nm": [
+        0.10892430880774709,
+        0.1379194195734926
+      ]
+    },
+    {
+      "model": "ks_0.200_ref_1.20.xml",
+      "ratio": 1,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.980665,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468033,
+        71.17134254740454
+      ],
+      "physics_steps": 12840,
+      "samples_outside_walk_limits": 12,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 12.84,
+        "return_sum": 289.0124,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 24.946229954292736,
+        "cad_hits": [],
+        "displacement_m": [
+          0.9013097571537201,
+          0.19392012624518024,
+          0.004314543200449411
+        ],
+        "peak_tilt_deg": 8.862997456751904,
+        "peak_torque_nm": 0.980665,
+        "load_weighted_contact_point_slip_mean_mm_s": 6.168541968760715,
+        "min_cad_sole_z_mm": [
+          -0.41719941698798585,
+          -0.31314309979815425
+        ],
+        "max_cad_sole_z_mm": [
+          14.088196059430038,
+          15.46266203033703
+        ],
+        "genuine_flights": 74,
+        "forward_landings_by_side": [
+          36,
+          38
+        ],
+        "alternating_adjacent_forward_landings": 72,
+        "max_abs_normalized_action": 0.32401731610298157,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23649344504017628,
+          "peak_abs_Nm": 0.7333293916694414,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.086508411778389,
+          "q_max_deg": 1.4214003320904278
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.32501484777732176,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 0.06230529595015576,
+          "longest_at_cap_ms": 4.0,
+          "q_min_deg": -7.744718133745212,
+          "q_max_deg": 6.791736632011238
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4764603123130501,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 5.677570093457944,
+          "longest_at_cap_ms": 100.0,
+          "q_min_deg": -0.5459859227628027,
+          "q_max_deg": 10.561437759466225
+        },
+        "left_knee": {
+          "rms_Nm": 0.5141724349466765,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 9.976635514018692,
+          "longest_at_cap_ms": 48.0,
+          "q_min_deg": -6.437999108799284,
+          "q_max_deg": 8.402511270912433
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4609497752233638,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 5.981308411214954,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": 9.19008646589482,
+          "q_max_deg": 21.59906562708232
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.4960241915903633,
+          "peak_abs_Nm": 0.7908972790710022,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.1719286400024354,
+          "q_max_deg": 2.5714441632679246
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20795049541675156,
+          "peak_abs_Nm": 0.3663770244668201,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.4100565070239937,
+          "q_max_deg": 1.833330675858668
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07702328868388056,
+          "peak_abs_Nm": 0.1821900259162958,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.9649944483484111,
+          "q_max_deg": 1.0699902017777798
+        },
+        "head_roll": {
+          "rms_Nm": 0.07307046322931189,
+          "peak_abs_Nm": 0.14043867487013523,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.5201927074634287,
+          "q_max_deg": 0.430083475987279
+        },
+        "mouth": {
+          "rms_Nm": 0.04279217489857471,
+          "peak_abs_Nm": 0.08932750409816059,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.01807858573126878,
+          "q_max_deg": 0.29817965703452504
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.2601662548447263,
+          "peak_abs_Nm": 0.7780279210263927,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.7522066853486775,
+          "q_max_deg": 4.635696408412293
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.4589754736401557,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 1.6666666666666667,
+          "longest_at_cap_ms": 10.0,
+          "q_min_deg": -7.746214514813225,
+          "q_max_deg": 9.986906607869884
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5294050782692855,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 13.886292834890964,
+          "longest_at_cap_ms": 107.0,
+          "q_min_deg": -13.073690484025398,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5304292410567887,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 4.696261682242991,
+          "longest_at_cap_ms": 41.0,
+          "q_min_deg": -9.684703715893079,
+          "q_max_deg": 6.955019993691669
+        },
+        "right_ankle": {
+          "rms_Nm": 0.48844499100462707,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 2.79595015576324,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": -20.840671945107708,
+          "q_max_deg": -8.047797659347992
+        }
+      },
+      "sha256": "851df209b7afd011e364e7f519c85f09e598bcefb1a473cf4a1a229e46242439",
+      "k_Nm_per_rad": 0.2,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.27425999999999995,
+        0.240909999996
+      ],
+      "spring_range_Nm": [
+        0.21572240031360904,
+        0.27380599338449274
+      ]
+    },
+    {
+      "model": "ks_0.300_ref_1.20.xml",
+      "ratio": 1,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.980665,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468027,
+        71.17134254740454
+      ],
+      "physics_steps": 12200,
+      "samples_outside_walk_limits": 9,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 12.200000000000001,
+        "return_sum": 298.0051,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 24.96176162694709,
+        "cad_hits": [],
+        "displacement_m": [
+          0.8457535134008005,
+          0.14969824549903737,
+          0.004326178413257525
+        ],
+        "peak_tilt_deg": 8.924015377465281,
+        "peak_torque_nm": 0.980665,
+        "load_weighted_contact_point_slip_mean_mm_s": 5.737294148439405,
+        "min_cad_sole_z_mm": [
+          -0.4602959685134009,
+          -0.35779939687672835
+        ],
+        "max_cad_sole_z_mm": [
+          14.115002370932078,
+          16.85035752290683
+        ],
+        "genuine_flights": 71,
+        "forward_landings_by_side": [
+          35,
+          36
+        ],
+        "alternating_adjacent_forward_landings": 70,
+        "max_abs_normalized_action": 0.3168526589870453,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23601814073876523,
+          "peak_abs_Nm": 0.7501214083648924,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.032152949895337,
+          "q_max_deg": 1.5046080653840432
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3241265738605286,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 0.07377049180327869,
+          "longest_at_cap_ms": 4.0,
+          "q_min_deg": -7.559045604815364,
+          "q_max_deg": 6.785738232718175
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4703447552260733,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 5.39344262295082,
+          "longest_at_cap_ms": 100.0,
+          "q_min_deg": -0.9350940331264954,
+          "q_max_deg": 11.4533936112859
+        },
+        "left_knee": {
+          "rms_Nm": 0.49316156900743224,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 6.155737704918033,
+          "longest_at_cap_ms": 33.0,
+          "q_min_deg": -6.776164827878706,
+          "q_max_deg": 8.037192228377778
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4656939697329969,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 6.188524590163935,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": 9.19201083223634,
+          "q_max_deg": 21.723046658449505
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49612110770231255,
+          "peak_abs_Nm": 0.8247173859233529,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.2116494275439544,
+          "q_max_deg": 2.736128978696748
+        },
+        "head_pitch": {
+          "rms_Nm": 0.2085027807339079,
+          "peak_abs_Nm": 0.37828423977777403,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.4770977601303983,
+          "q_max_deg": 1.8522095661720457
+        },
+        "head_yaw": {
+          "rms_Nm": 0.0766017226969715,
+          "peak_abs_Nm": 0.19380605555630254,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.9492211566642551,
+          "q_max_deg": 1.018270409965702
+        },
+        "head_roll": {
+          "rms_Nm": 0.07299682230131811,
+          "peak_abs_Nm": 0.13983748665250118,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.5505290197084028,
+          "q_max_deg": 0.4245470529841078
+        },
+        "mouth": {
+          "rms_Nm": 0.04283688279087531,
+          "peak_abs_Nm": 0.09215335463906014,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.015188604169655272,
+          "q_max_deg": 0.31939058179305485
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.26028582138274003,
+          "peak_abs_Nm": 0.7442867545641383,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.753317834979438,
+          "q_max_deg": 4.2721100312698
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.4593679470480303,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 1.8114754098360657,
+          "longest_at_cap_ms": 10.0,
+          "q_min_deg": -8.227404851462145,
+          "q_max_deg": 9.94500667520375
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5316127763112154,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 15.434426229508198,
+          "longest_at_cap_ms": 123.0,
+          "q_min_deg": -13.005901055118224,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5021027669657335,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 2.5081967213114753,
+          "longest_at_cap_ms": 38.0,
+          "q_min_deg": -9.289369520930252,
+          "q_max_deg": 6.925844600392308
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4883631912417489,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 3.1065573770491803,
+          "longest_at_cap_ms": 16.0,
+          "q_min_deg": -20.532271308643754,
+          "q_max_deg": -8.264819441832312
+        }
+      },
+      "sha256": "ce9076d14b4da1c537395d022da49ed60621b7683dd00d3e7b18d582f1c5b07c",
+      "k_Nm_per_rad": 0.3,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.15425999999999998,
+        0.12090999999600002
+      ],
+      "spring_range_Nm": [
+        0.323736362472505,
+        0.4086390250723923
+      ]
+    },
+    {
+      "model": "ks_0.050_ref_1.20.xml",
+      "ratio": 1,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.980665,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468033,
+        71.17134254740458
+      ],
+      "physics_steps": 20000,
+      "samples_outside_walk_limits": 0,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 20.0,
+        "return_sum": 582.4446,
+        "reason": "time_limit",
+        "termination_detail": null,
+        "peak_abs_heading_deg": 12.779870414350093,
+        "cad_hits": [],
+        "displacement_m": [
+          1.5904232194012622,
+          0.16239622683771576,
+          0.0036507015075160354
+        ],
+        "peak_tilt_deg": 8.108153119984594,
+        "peak_torque_nm": 0.980665,
+        "load_weighted_contact_point_slip_mean_mm_s": 8.20430707250911,
+        "min_cad_sole_z_mm": [
+          -0.3880924959222647,
+          -0.1228165449534066
+        ],
+        "max_cad_sole_z_mm": [
+          15.936962261097035,
+          15.89736739300409
+        ],
+        "genuine_flights": 120,
+        "forward_landings_by_side": [
+          60,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 119,
+        "max_abs_normalized_action": 0.3175879716873169,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23498078678462406,
+          "peak_abs_Nm": 0.663647263865855,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.982592455860254,
+          "q_max_deg": 1.8659365881103442
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3408179428381877,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 0.034999999999999996,
+          "longest_at_cap_ms": 5.0,
+          "q_min_deg": -8.122203387082818,
+          "q_max_deg": 6.5678648208214785
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4812934923925489,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 2.765,
+          "longest_at_cap_ms": 100.0,
+          "q_min_deg": 5.700020672350385e-06,
+          "q_max_deg": 9.080627275099637
+        },
+        "left_knee": {
+          "rms_Nm": 0.5916531120763843,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 20.580000000000002,
+          "longest_at_cap_ms": 91.0,
+          "q_min_deg": -5.634217198827552,
+          "q_max_deg": 7.284000133657966
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4424320868109015,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 4.62,
+          "longest_at_cap_ms": 10.0,
+          "q_min_deg": 9.965352823398733,
+          "q_max_deg": 20.24490187783349
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49070119590075756,
+          "peak_abs_Nm": 0.7918113066571428,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.471747363392829,
+          "q_max_deg": 2.564854509062818
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20345307565068335,
+          "peak_abs_Nm": 0.39089464616880376,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.5335011190342323,
+          "q_max_deg": 1.461228680132012
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07436336905315369,
+          "peak_abs_Nm": 0.17344068438650256,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.0869606286417492,
+          "q_max_deg": 0.8772503036580249
+        },
+        "head_roll": {
+          "rms_Nm": 0.07192540328884683,
+          "peak_abs_Nm": 0.14070825245641214,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.4536667749592143,
+          "q_max_deg": 0.42780950856078864
+        },
+        "mouth": {
+          "rms_Nm": 0.0421562706337505,
+          "peak_abs_Nm": 0.08485198503509714,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.015219089622155462,
+          "q_max_deg": 0.26435048038233555
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.2755162428343655,
+          "peak_abs_Nm": 0.7193012242348936,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.7896675870771332,
+          "q_max_deg": 5.114998083772753
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.44757248664637983,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 0.975,
+          "longest_at_cap_ms": 11.0,
+          "q_min_deg": -7.288679066936207,
+          "q_max_deg": 9.963667168502406
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5120957445871205,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 6.165,
+          "longest_at_cap_ms": 117.0,
+          "q_min_deg": -11.305365861555021,
+          "q_max_deg": -1.1999847038789278e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.6010144517518778,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 13.38,
+          "longest_at_cap_ms": 79.0,
+          "q_min_deg": -10.675519991029493,
+          "q_max_deg": 5.7200078341383325
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4896487240831043,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 3.4450000000000003,
+          "longest_at_cap_ms": 7.0,
+          "q_min_deg": -21.167063996466386,
+          "q_max_deg": -8.402835531990558
+        }
+      },
+      "sha256": "6dd18e967966247317b2898baeb27395ff801276e570d8f14db4e49f7d6b764f",
+      "k_Nm_per_rad": 0.05,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.45426,
+        0.42090999999600004
+      ],
+      "spring_range_Nm": [
+        0.05500835150272082,
+        0.069316148660297
+      ]
+    },
+    {
+      "model": "ks_0.150_ref_1.20.xml",
+      "ratio": 1,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.980665,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.2036039646803,
+        71.17134254740455
+      ],
+      "physics_steps": 13480,
+      "samples_outside_walk_limits": 9,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 13.48,
+        "return_sum": 303.9425,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 24.577722861218408,
+        "cad_hits": [],
+        "displacement_m": [
+          0.9665010008601762,
+          0.2098574591419183,
+          0.004283142110204613
+        ],
+        "peak_tilt_deg": 8.727028721950193,
+        "peak_torque_nm": 0.980665,
+        "load_weighted_contact_point_slip_mean_mm_s": 5.975600085652142,
+        "min_cad_sole_z_mm": [
+          -0.35991783678371303,
+          -0.36567317009978184
+        ],
+        "max_cad_sole_z_mm": [
+          14.680097564914753,
+          14.980717912022337
+        ],
+        "genuine_flights": 75,
+        "forward_landings_by_side": [
+          35,
+          40
+        ],
+        "alternating_adjacent_forward_landings": 70,
+        "max_abs_normalized_action": 0.3187577724456787,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23608094328751475,
+          "peak_abs_Nm": 0.7099588038165879,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.032227392775875,
+          "q_max_deg": 1.409164036204525
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3277313681183715,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 0.05192878338278931,
+          "longest_at_cap_ms": 4.0,
+          "q_min_deg": -7.869852188940252,
+          "q_max_deg": 6.852980682168532
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.47971042999626057,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 4.792284866468843,
+          "longest_at_cap_ms": 100.0,
+          "q_min_deg": -0.2524159987664378,
+          "q_max_deg": 9.652603210770339
+        },
+        "left_knee": {
+          "rms_Nm": 0.5337141182659451,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 12.277448071216618,
+          "longest_at_cap_ms": 63.0,
+          "q_min_deg": -6.112550462026089,
+          "q_max_deg": 8.533220466856825
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4573055561742891,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 5.563798219584569,
+          "longest_at_cap_ms": 13.000000000000002,
+          "q_min_deg": 9.335876644087772,
+          "q_max_deg": 20.768904329540334
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.4944347842441419,
+          "peak_abs_Nm": 0.7915557865386467,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.067318798480539,
+          "q_max_deg": 2.4832223265816022
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20632809272435806,
+          "peak_abs_Nm": 0.37009667538837865,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.4416398057032769,
+          "q_max_deg": 1.7855055250844862
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07610148755231608,
+          "peak_abs_Nm": 0.19223697529590744,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.9571293375239948,
+          "q_max_deg": 1.030910860530598
+        },
+        "head_roll": {
+          "rms_Nm": 0.0729700019453583,
+          "peak_abs_Nm": 0.14039512637149726,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.49397658358334723,
+          "q_max_deg": 0.4281062183662996
+        },
+        "mouth": {
+          "rms_Nm": 0.04270863600493784,
+          "peak_abs_Nm": 0.08791253141083315,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.016916924799283972,
+          "q_max_deg": 0.29291101562236416
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.26131946614201645,
+          "peak_abs_Nm": 0.7196714941120227,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.706818720917024,
+          "q_max_deg": 4.704368819481585
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.4564759825186809,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 1.4391691394658754,
+          "longest_at_cap_ms": 10.0,
+          "q_min_deg": -7.484274888029954,
+          "q_max_deg": 9.994656590416875
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5253055708686224,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 12.90059347181009,
+          "longest_at_cap_ms": 112.0,
+          "q_min_deg": -12.122563642202117,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5511019160230661,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 6.683976261127597,
+          "longest_at_cap_ms": 55.0,
+          "q_min_deg": -9.890429283398216,
+          "q_max_deg": 6.673790219674744
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4879791869517545,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 2.8189910979228485,
+          "longest_at_cap_ms": 9.000000000000002,
+          "q_min_deg": -20.607367650432803,
+          "q_max_deg": -8.056121418165786
+        }
+      },
+      "sha256": "b57aca407ed071296ed66141ca2edcc8a02e06971ea15331a766b3d50be5d8e0",
+      "k_Nm_per_rad": 0.15,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.33426,
+        0.300909999996
+      ],
+      "spring_range_Nm": [
+        0.162528058061892,
+        0.20589308331464432
+      ]
+    },
+    {
+      "model": "ks_0.250_ref_1.20.xml",
+      "ratio": 1,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.980665,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468043,
+        71.17134254740472
+      ],
+      "physics_steps": 12840,
+      "samples_outside_walk_limits": 12,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 12.84,
+        "return_sum": 294.2109,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 24.87882824364053,
+        "cad_hits": [],
+        "displacement_m": [
+          0.8970090473657557,
+          0.17988119288904297,
+          0.0043881808286475865
+        ],
+        "peak_tilt_deg": 8.957479325982266,
+        "peak_torque_nm": 0.980665,
+        "load_weighted_contact_point_slip_mean_mm_s": 5.911604302784548,
+        "min_cad_sole_z_mm": [
+          -0.4043542461466231,
+          -0.40457393637269645
+        ],
+        "max_cad_sole_z_mm": [
+          14.298488569080257,
+          15.801421443829916
+        ],
+        "genuine_flights": 74,
+        "forward_landings_by_side": [
+          36,
+          38
+        ],
+        "alternating_adjacent_forward_landings": 72,
+        "max_abs_normalized_action": 0.30447065830230713,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23635942807277038,
+          "peak_abs_Nm": 0.7392847999265899,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.074839877850728,
+          "q_max_deg": 1.2857214418798484
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.32362353071237226,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 0.06230529595015576,
+          "longest_at_cap_ms": 4.0,
+          "q_min_deg": -7.622707020011357,
+          "q_max_deg": 6.8145306122659
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.47254786899160933,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 5.498442367601246,
+          "longest_at_cap_ms": 100.0,
+          "q_min_deg": -0.8744779426813388,
+          "q_max_deg": 11.005429879516056
+        },
+        "left_knee": {
+          "rms_Nm": 0.5008969709932694,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 7.943925233644859,
+          "longest_at_cap_ms": 39.0,
+          "q_min_deg": -6.711026480431362,
+          "q_max_deg": 8.285262423229872
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4644857735235371,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 6.144859813084112,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": 9.190449741143285,
+          "q_max_deg": 21.85013603641228
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49617269026201377,
+          "peak_abs_Nm": 0.8329351494979856,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.2395255118891577,
+          "q_max_deg": 2.7934280382368266
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20831139300478452,
+          "peak_abs_Nm": 0.38031846039823125,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.4097712544707617,
+          "q_max_deg": 1.8713024689611042
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07696348330693178,
+          "peak_abs_Nm": 0.188790654355036,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.9715816313453179,
+          "q_max_deg": 1.050239022102924
+        },
+        "head_roll": {
+          "rms_Nm": 0.07302788311225591,
+          "peak_abs_Nm": 0.14028740220574726,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.536312692435295,
+          "q_max_deg": 0.42777065094930006
+        },
+        "mouth": {
+          "rms_Nm": 0.0428413998669036,
+          "peak_abs_Nm": 0.09078323643929045,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.017297125524301807,
+          "q_max_deg": 0.31060042371562735
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.25973365667187676,
+          "peak_abs_Nm": 0.7715952775480144,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.760442900758679,
+          "q_max_deg": 4.392722765001931
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.45902739419649385,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 1.7289719626168223,
+          "longest_at_cap_ms": 10.0,
+          "q_min_deg": -8.017614961065261,
+          "q_max_deg": 9.959893448570751
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5305209439362198,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 14.493769470404985,
+          "longest_at_cap_ms": 120.0,
+          "q_min_deg": -13.189689448256367,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5134825766231222,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 3.2710280373831773,
+          "longest_at_cap_ms": 40.0,
+          "q_min_deg": -9.434451646017573,
+          "q_max_deg": 7.0690345040835645
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4886987666411589,
+          "peak_abs_Nm": 0.980665,
+          "at_cap_pct": 2.897196261682243,
+          "longest_at_cap_ms": 15.0,
+          "q_min_deg": -20.72913498291063,
+          "q_max_deg": -8.140833182661362
+        }
+      },
+      "sha256": "5dfd6c13450f8f41096395afb34a3e641d00066e7794dbb3a3cada314024e70c",
+      "k_Nm_per_rad": 0.25,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.21426,
+        0.18090999999600005
+      ],
+      "spring_range_Nm": [
+        0.2691555182416643,
+        0.3411655610858013
+      ]
+    },
+    {
+      "model": "one_face_keep_hips.xml",
+      "ratio": 0.95,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.93163175,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468043,
+        71.17134254740462
+      ],
+      "physics_steps": 20000,
+      "samples_outside_walk_limits": 0,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 20.0,
+        "return_sum": 644.9909,
+        "reason": "time_limit",
+        "termination_detail": null,
+        "peak_abs_heading_deg": 10.44719036954721,
+        "cad_hits": [],
+        "displacement_m": [
+          1.5559419872605518,
+          -0.12157118023825346,
+          0.006211925275229235
+        ],
+        "peak_tilt_deg": 8.329270020497843,
+        "peak_torque_nm": 0.93163175,
+        "load_weighted_contact_point_slip_mean_mm_s": 4.667269564096519,
+        "min_cad_sole_z_mm": [
+          -0.39331435104559764,
+          -0.46447967055775197
+        ],
+        "max_cad_sole_z_mm": [
+          15.480988766551498,
+          15.777331471346363
+        ],
+        "genuine_flights": 119,
+        "forward_landings_by_side": [
+          59,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 118,
+        "max_abs_normalized_action": 0.3180373013019562,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23474503949263942,
+          "peak_abs_Nm": 0.6235174727983012,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.693693458989243,
+          "q_max_deg": 2.7487842559721822
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.33375916530162225,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 0.065,
+          "longest_at_cap_ms": 6.0,
+          "q_min_deg": -8.05561480394466,
+          "q_max_deg": 6.483201894305572
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.45429443675622433,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 3.37,
+          "longest_at_cap_ms": 120.0,
+          "q_min_deg": -0.8296181565021975,
+          "q_max_deg": 9.96328525045511
+        },
+        "left_knee": {
+          "rms_Nm": 0.6459007233790334,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 34.755,
+          "longest_at_cap_ms": 162.0,
+          "q_min_deg": -5.709987894517463,
+          "q_max_deg": 7.715490673413949
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4443389731828303,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 5.34,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": 9.301557766391994,
+          "q_max_deg": 20.23266743926642
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.4886147564047284,
+          "peak_abs_Nm": 0.8126028957415585,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.3376907134683833,
+          "q_max_deg": 2.7872982659937082
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20283054008417806,
+          "peak_abs_Nm": 0.3928003161045698,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.5985531041543448,
+          "q_max_deg": 1.5270456449146301
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07177807073867325,
+          "peak_abs_Nm": 0.2018383082923611,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.1747803194773374,
+          "q_max_deg": 0.9191944507681482
+        },
+        "head_roll": {
+          "rms_Nm": 0.07076483054066855,
+          "peak_abs_Nm": 0.1381811065303415,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.4441591578069659,
+          "q_max_deg": 0.4141658191484857
+        },
+        "mouth": {
+          "rms_Nm": 0.0409230286505268,
+          "peak_abs_Nm": 0.08418866190196775,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.014717922539724463,
+          "q_max_deg": 0.27906003199253243
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.28138605616476137,
+          "peak_abs_Nm": 0.7465464894490984,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.4601191079977003,
+          "q_max_deg": 5.422541166285193
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.443334862457847,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 2.125,
+          "longest_at_cap_ms": 11.0,
+          "q_min_deg": -7.403722663879572,
+          "q_max_deg": 9.87268284730814
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.52281461677398,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 13.944999999999999,
+          "longest_at_cap_ms": 141.0,
+          "q_min_deg": -12.79016481323473,
+          "q_max_deg": -1.1999847038789278e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.6278681086642945,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 27.810000000000002,
+          "longest_at_cap_ms": 181.0,
+          "q_min_deg": -11.162232989052207,
+          "q_max_deg": 5.280424176198571
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4917942589298543,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 5.37,
+          "longest_at_cap_ms": 12.0,
+          "q_min_deg": -21.95647590763446,
+          "q_max_deg": -8.046845359077697
+        }
+      },
+      "sha256": "b805b3dee421d93ede68d9ffe669bab5d7c39f71a6d62401b9c8834414fb6855",
+      "k_Nm_per_rad": 0,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.5142599999999999,
+        0.48090999999600004
+      ],
+      "spring_range_Nm": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "ks_0.100_ref_1.20.xml",
+      "ratio": 0.95,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.93163175,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468035,
+        71.17134254740449
+      ],
+      "physics_steps": 20000,
+      "samples_outside_walk_limits": 0,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 20.0,
+        "return_sum": 592.3756,
+        "reason": "time_limit",
+        "termination_detail": null,
+        "peak_abs_heading_deg": 13.71137827113149,
+        "cad_hits": [],
+        "displacement_m": [
+          1.5700739666338444,
+          0.16522259194582456,
+          0.0033237339356222417
+        ],
+        "peak_tilt_deg": 8.279559940699883,
+        "peak_torque_nm": 0.93163175,
+        "load_weighted_contact_point_slip_mean_mm_s": 5.8488209512348694,
+        "min_cad_sole_z_mm": [
+          -0.39887888088415213,
+          -0.33522603944446255
+        ],
+        "max_cad_sole_z_mm": [
+          16.88829558917819,
+          15.843068055557598
+        ],
+        "genuine_flights": 119,
+        "forward_landings_by_side": [
+          59,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 117,
+        "max_abs_normalized_action": 0.31854909658432007,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23427057408636354,
+          "peak_abs_Nm": 0.6459612226845078,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -4.130968041604006,
+          "q_max_deg": 1.8450872554331517
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.33708611140735556,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 0.055,
+          "longest_at_cap_ms": 6.0,
+          "q_min_deg": -8.077129053969118,
+          "q_max_deg": 6.620854470055304
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4755286878022067,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 4.614999999999999,
+          "longest_at_cap_ms": 115.0,
+          "q_min_deg": -0.1699232922730196,
+          "q_max_deg": 9.513677661429686
+        },
+        "left_knee": {
+          "rms_Nm": 0.5570810219219091,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 18.759999999999998,
+          "longest_at_cap_ms": 96.0,
+          "q_min_deg": -5.683599049453599,
+          "q_max_deg": 7.195541395988111
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4468499186579514,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 6.145,
+          "longest_at_cap_ms": 12.0,
+          "q_min_deg": 9.161038140237137,
+          "q_max_deg": 20.295009278319338
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49012435109746366,
+          "peak_abs_Nm": 0.8516548562164407,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.327479008175665,
+          "q_max_deg": 2.804141117728447
+        },
+        "head_pitch": {
+          "rms_Nm": 0.2030532062458271,
+          "peak_abs_Nm": 0.37815391136494875,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.5043281721268678,
+          "q_max_deg": 1.4591450176539789
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07342475126928787,
+          "peak_abs_Nm": 0.19673658582668288,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.2244326348727717,
+          "q_max_deg": 0.8745113748421158
+        },
+        "head_roll": {
+          "rms_Nm": 0.07203992977016571,
+          "peak_abs_Nm": 0.13895787214550598,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.444231116337453,
+          "q_max_deg": 0.41807500142322385
+        },
+        "mouth": {
+          "rms_Nm": 0.042260321310438956,
+          "peak_abs_Nm": 0.08446989126108662,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.013518332483165398,
+          "q_max_deg": 0.2607687539846454
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.2744231470196451,
+          "peak_abs_Nm": 0.6880422821965299,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.961160886688684,
+          "q_max_deg": 4.864730928376867
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.44625723221893554,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 2.215,
+          "longest_at_cap_ms": 15.0,
+          "q_min_deg": -7.284579418195896,
+          "q_max_deg": 9.976104884625014
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5114103021690214,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 12.879999999999999,
+          "longest_at_cap_ms": 131.0,
+          "q_min_deg": -11.528377133345325,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5652132619768868,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 13.425,
+          "longest_at_cap_ms": 79.0,
+          "q_min_deg": -10.524583484327177,
+          "q_max_deg": 5.523035036458944
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4871152256107429,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 4.575,
+          "longest_at_cap_ms": 8.0,
+          "q_min_deg": -21.00497652686991,
+          "q_max_deg": -7.361073096261494
+        }
+      },
+      "sha256": "e06828fd9e30fe130ff2d0d92fda52ca8d89403b596272d0291b5b8827f7dfc7",
+      "k_Nm_per_rad": 0.1,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.39425999999999994,
+        0.360909999996
+      ],
+      "spring_range_Nm": [
+        0.11008024832238146,
+        0.13836886342025265
+      ]
+    },
+    {
+      "model": "ks_0.200_ref_1.20.xml",
+      "ratio": 0.95,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.93163175,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468041,
+        71.17134254740466
+      ],
+      "physics_steps": 13480,
+      "samples_outside_walk_limits": 7,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 13.48,
+        "return_sum": 319.6121,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 23.4395700991582,
+        "cad_hits": [],
+        "displacement_m": [
+          0.9652272194098879,
+          0.1895001891523698,
+          0.004426395822875073
+        ],
+        "peak_tilt_deg": 8.484055414627127,
+        "peak_torque_nm": 0.93163175,
+        "load_weighted_contact_point_slip_mean_mm_s": 5.954092678854886,
+        "min_cad_sole_z_mm": [
+          -0.4204302364083576,
+          -0.4499655507770144
+        ],
+        "max_cad_sole_z_mm": [
+          15.492755266662641,
+          15.35886978781923
+        ],
+        "genuine_flights": 79,
+        "forward_landings_by_side": [
+          39,
+          40
+        ],
+        "alternating_adjacent_forward_landings": 78,
+        "max_abs_normalized_action": 0.31961682438850403,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23507821638793072,
+          "peak_abs_Nm": 0.6754319104389284,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.0126808857256,
+          "q_max_deg": 1.1577027548703303
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3245724657407323,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 0.08902077151335311,
+          "longest_at_cap_ms": 6.0,
+          "q_min_deg": -7.968464107142465,
+          "q_max_deg": 6.883461334195214
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4712827997945839,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 7.752225519287833,
+          "longest_at_cap_ms": 114.0,
+          "q_min_deg": -0.19608331489338285,
+          "q_max_deg": 9.417324731211876
+        },
+        "left_knee": {
+          "rms_Nm": 0.5087813071319306,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 11.632047477744807,
+          "longest_at_cap_ms": 64.0,
+          "q_min_deg": -5.998899656789823,
+          "q_max_deg": 8.22321247920468
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4569410307374864,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 7.655786350148368,
+          "longest_at_cap_ms": 24.0,
+          "q_min_deg": 9.183841382439299,
+          "q_max_deg": 21.04959315688786
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49447741745282003,
+          "peak_abs_Nm": 0.7991049967574511,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.8723951009606012,
+          "q_max_deg": 2.3654953803439667
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20677822847874283,
+          "peak_abs_Nm": 0.360338563807869,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.3907175789375148,
+          "q_max_deg": 1.7533233406510993
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07579844603483864,
+          "peak_abs_Nm": 0.1848577095096917,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.0474102108592158,
+          "q_max_deg": 1.0104984270755353
+        },
+        "head_roll": {
+          "rms_Nm": 0.07294651334134104,
+          "peak_abs_Nm": 0.1384849766584474,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.48919189623347825,
+          "q_max_deg": 0.41586573941679583
+        },
+        "mouth": {
+          "rms_Nm": 0.042697464782524695,
+          "peak_abs_Nm": 0.08762948177285323,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.017237950142805505,
+          "q_max_deg": 0.29244041390162406
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.26197150296419536,
+          "peak_abs_Nm": 0.7258370782027818,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.579667502846541,
+          "q_max_deg": 4.450596622087983
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.4550448209177437,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 3.2492581602373884,
+          "longest_at_cap_ms": 15.0,
+          "q_min_deg": -7.453345819477847,
+          "q_max_deg": 9.994322961490335
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5224880553895016,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 18.47181008902077,
+          "longest_at_cap_ms": 122.0,
+          "q_min_deg": -11.706180178619567,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5259127509714293,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 6.224035608308606,
+          "longest_at_cap_ms": 54.0,
+          "q_min_deg": -9.85526832339033,
+          "q_max_deg": 6.632747790668234
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4858727441840765,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 3.9762611275964392,
+          "longest_at_cap_ms": 10.0,
+          "q_min_deg": -20.309705872723562,
+          "q_max_deg": -7.236320627778561
+        }
+      },
+      "sha256": "851df209b7afd011e364e7f519c85f09e598bcefb1a473cf4a1a229e46242439",
+      "k_Nm_per_rad": 0.2,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.27425999999999995,
+        0.240909999996
+      ],
+      "spring_range_Nm": [
+        0.21684734251969193,
+        0.2744013761821325
+      ]
+    },
+    {
+      "model": "ks_0.300_ref_1.20.xml",
+      "ratio": 0.95,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.93163175,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.2036039646802,
+        71.17134254740444
+      ],
+      "physics_steps": 15720,
+      "samples_outside_walk_limits": 10,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 15.72,
+        "return_sum": 355.6512,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 25.215783871658445,
+        "cad_hits": [],
+        "displacement_m": [
+          1.0993139793256559,
+          0.22894081209906111,
+          0.00423373511877323
+        ],
+        "peak_tilt_deg": 8.848127476810319,
+        "peak_torque_nm": 0.93163175,
+        "load_weighted_contact_point_slip_mean_mm_s": 5.435406320878395,
+        "min_cad_sole_z_mm": [
+          -0.44462604627075464,
+          -0.25709039193958644
+        ],
+        "max_cad_sole_z_mm": [
+          14.396848693533398,
+          16.359016510588802
+        ],
+        "genuine_flights": 93,
+        "forward_landings_by_side": [
+          46,
+          47
+        ],
+        "alternating_adjacent_forward_landings": 92,
+        "max_abs_normalized_action": 0.28941500186920166,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23794369073906468,
+          "peak_abs_Nm": 0.723701905587185,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.016246062214694,
+          "q_max_deg": 1.1934015416861632
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3175655958064838,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 0.09541984732824427,
+          "longest_at_cap_ms": 6.0,
+          "q_min_deg": -7.8436747804961575,
+          "q_max_deg": 6.737611086230323
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.467119786826824,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 8.123409669211195,
+          "longest_at_cap_ms": 114.0,
+          "q_min_deg": -0.9944866170027827,
+          "q_max_deg": 10.624038824176003
+        },
+        "left_knee": {
+          "rms_Nm": 0.49058177806321795,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 7.837150127226463,
+          "longest_at_cap_ms": 45.0,
+          "q_min_deg": -6.5370928838071105,
+          "q_max_deg": 8.263350101639151
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4661655093346508,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 8.657760814249365,
+          "longest_at_cap_ms": 18.000000000000004,
+          "q_min_deg": 9.093728628033732,
+          "q_max_deg": 21.39916431754488
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49577010505232805,
+          "peak_abs_Nm": 0.8126842070067862,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.124747131220068,
+          "q_max_deg": 2.6267256864391078
+        },
+        "head_pitch": {
+          "rms_Nm": 0.2081550617664739,
+          "peak_abs_Nm": 0.3712419035847042,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.351183038647453,
+          "q_max_deg": 1.8744995996010756
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07616057958247753,
+          "peak_abs_Nm": 0.1867382617709377,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.9562053635486556,
+          "q_max_deg": 1.055985712613476
+        },
+        "head_roll": {
+          "rms_Nm": 0.07306175333488377,
+          "peak_abs_Nm": 0.13890788675107607,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.5353229279257179,
+          "q_max_deg": 0.41911506840930557
+        },
+        "mouth": {
+          "rms_Nm": 0.04301900993142764,
+          "peak_abs_Nm": 0.09075898958439844,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.022780139833661676,
+          "q_max_deg": 0.30951695693819287
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.26138170431554025,
+          "peak_abs_Nm": 0.7906136240434143,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.76286195179956,
+          "q_max_deg": 4.383892830558418
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.4584526090261246,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 3.6832061068702293,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": -8.072614968194033,
+          "q_max_deg": 9.997536073538882
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.523935204695153,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 19.24300254452926,
+          "longest_at_cap_ms": 123.0,
+          "q_min_deg": -12.792595904041399,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5041362667172132,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 2.932569974554707,
+          "longest_at_cap_ms": 37.0,
+          "q_min_deg": -9.452981326260733,
+          "q_max_deg": 7.054197121419163
+        },
+        "right_ankle": {
+          "rms_Nm": 0.489745420914998,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 4.325699745547073,
+          "longest_at_cap_ms": 33.0,
+          "q_min_deg": -20.48159427954199,
+          "q_max_deg": -7.158184712508387
+        }
+      },
+      "sha256": "ce9076d14b4da1c537395d022da49ed60621b7683dd00d3e7b18d582f1c5b07c",
+      "k_Nm_per_rad": 0.3,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.15425999999999998,
+        0.12090999999600002
+      ],
+      "spring_range_Nm": [
+        0.3230643102439588,
+        0.409495694481837
+      ]
+    },
+    {
+      "model": "ks_0.050_ref_1.20.xml",
+      "ratio": 0.95,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.93163175,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468052,
+        71.17134254740468
+      ],
+      "physics_steps": 20000,
+      "samples_outside_walk_limits": 0,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 20.0,
+        "return_sum": 693.1594,
+        "reason": "time_limit",
+        "termination_detail": null,
+        "peak_abs_heading_deg": 10.856236439935413,
+        "cad_hits": [],
+        "displacement_m": [
+          1.5855462868559076,
+          0.05914379446639099,
+          0.0046589798023420614
+        ],
+        "peak_tilt_deg": 8.250203845752335,
+        "peak_torque_nm": 0.93163175,
+        "load_weighted_contact_point_slip_mean_mm_s": 4.229127770001296,
+        "min_cad_sole_z_mm": [
+          -0.20933770275621474,
+          -0.16335027804359123
+        ],
+        "max_cad_sole_z_mm": [
+          17.00086024814009,
+          16.221092534742464
+        ],
+        "genuine_flights": 119,
+        "forward_landings_by_side": [
+          59,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 118,
+        "max_abs_normalized_action": 0.2871653139591217,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23658050588864615,
+          "peak_abs_Nm": 0.6342002990738249,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.2004697611162167,
+          "q_max_deg": 2.4233219890044966
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3428555254921586,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 0.055,
+          "longest_at_cap_ms": 6.0,
+          "q_min_deg": -8.150668165007566,
+          "q_max_deg": 6.463496602991449
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4666670805655113,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 2.94,
+          "longest_at_cap_ms": 117.0,
+          "q_min_deg": -0.7414732721157132,
+          "q_max_deg": 9.606994410586092
+        },
+        "left_knee": {
+          "rms_Nm": 0.5912007516333243,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 26.165,
+          "longest_at_cap_ms": 125.0,
+          "q_min_deg": -5.729638748734762,
+          "q_max_deg": 7.85041222138561
+        },
+        "left_ankle": {
+          "rms_Nm": 0.42191955757634386,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 4.17,
+          "longest_at_cap_ms": 11.0,
+          "q_min_deg": 9.161378721712001,
+          "q_max_deg": 20.11985829819992
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49271032643627277,
+          "peak_abs_Nm": 0.8133700112726281,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.0714614293436817,
+          "q_max_deg": 2.7207042031340105
+        },
+        "head_pitch": {
+          "rms_Nm": 0.2050981859156485,
+          "peak_abs_Nm": 0.3884882509241873,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.5692917143001024,
+          "q_max_deg": 1.3114726458976131
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07654936832424186,
+          "peak_abs_Nm": 0.20432086183608647,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.2124536242956057,
+          "q_max_deg": 0.8179527517594405
+        },
+        "head_roll": {
+          "rms_Nm": 0.07094417971796883,
+          "peak_abs_Nm": 0.1390390662866181,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.4521544133344722,
+          "q_max_deg": 0.417378841842076
+        },
+        "mouth": {
+          "rms_Nm": 0.04129323775305134,
+          "peak_abs_Nm": 0.08075212539336452,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.013067269679447503,
+          "q_max_deg": 0.2533261428312549
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.2807532156935295,
+          "peak_abs_Nm": 0.7289496484787309,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.0660899871837257,
+          "q_max_deg": 5.3814928835890585
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.44428972559845675,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 2.1399999999999997,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": -7.382298683708754,
+          "q_max_deg": 9.90260897497364
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5087917763486025,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 10.459999999999999,
+          "longest_at_cap_ms": 137.0,
+          "q_min_deg": -12.135908825026581,
+          "q_max_deg": -1.1999847038789278e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5958928053548015,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 14.26,
+          "longest_at_cap_ms": 117.0,
+          "q_min_deg": -11.020217123562958,
+          "q_max_deg": 5.567502910513684
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4864774304432726,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 4.44,
+          "longest_at_cap_ms": 9.000000000000002,
+          "q_min_deg": -21.703925625749417,
+          "q_max_deg": -7.532031734747447
+        }
+      },
+      "sha256": "6dd18e967966247317b2898baeb27395ff801276e570d8f14db4e49f7d6b764f",
+      "k_Nm_per_rad": 0.05,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.45426,
+        0.42090999999600004
+      ],
+      "spring_range_Nm": [
+        0.054999946944236516,
+        0.06961695365454161
+      ]
+    },
+    {
+      "model": "ks_0.150_ref_1.20.xml",
+      "ratio": 0.95,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.93163175,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468038,
+        71.17134254740456
+      ],
+      "physics_steps": 17960,
+      "samples_outside_walk_limits": 13,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 17.96,
+        "return_sum": 426.8491,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 23.35641196819293,
+        "cad_hits": [],
+        "displacement_m": [
+          1.3370697603495068,
+          0.2661125904265379,
+          0.004388567741990035
+        ],
+        "peak_tilt_deg": 8.62717148964597,
+        "peak_torque_nm": 0.93163175,
+        "load_weighted_contact_point_slip_mean_mm_s": 5.889611361476716,
+        "min_cad_sole_z_mm": [
+          -0.38966741788256515,
+          -0.42761892093753917
+        ],
+        "max_cad_sole_z_mm": [
+          16.05770740251734,
+          15.420155151272136
+        ],
+        "genuine_flights": 107,
+        "forward_landings_by_side": [
+          53,
+          54
+        ],
+        "alternating_adjacent_forward_landings": 106,
+        "max_abs_normalized_action": 0.31760531663894653,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23657930881214848,
+          "peak_abs_Nm": 0.6637590256352518,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.104885267567885,
+          "q_max_deg": 1.208917693728742
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.32806141216313706,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 0.061247216035634745,
+          "longest_at_cap_ms": 6.0,
+          "q_min_deg": -8.022739083540172,
+          "q_max_deg": 6.960556642375652
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.47502564981815126,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 7.210467706013363,
+          "longest_at_cap_ms": 114.0,
+          "q_min_deg": -0.12574088050242613,
+          "q_max_deg": 9.393512666429423
+        },
+        "left_knee": {
+          "rms_Nm": 0.5322688291000441,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 14.75501113585746,
+          "longest_at_cap_ms": 81.0,
+          "q_min_deg": -5.729984949538232,
+          "q_max_deg": 7.789535288502456
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4545629410248461,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 7.366369710467706,
+          "longest_at_cap_ms": 25.0,
+          "q_min_deg": 9.20870293539979,
+          "q_max_deg": 21.434491856017758
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49324816452322817,
+          "peak_abs_Nm": 0.825275161462674,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.711541098250971,
+          "q_max_deg": 2.546977455988776
+        },
+        "head_pitch": {
+          "rms_Nm": 0.2054708123421621,
+          "peak_abs_Nm": 0.36640853793848777,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.4293921450399882,
+          "q_max_deg": 1.6714524756825433
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07576559169262533,
+          "peak_abs_Nm": 0.18351988366324629,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.178512989500662,
+          "q_max_deg": 0.9845254082222448
+        },
+        "head_roll": {
+          "rms_Nm": 0.07265666179169102,
+          "peak_abs_Nm": 0.13869866417686047,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.45150084804557444,
+          "q_max_deg": 0.41633974617972513
+        },
+        "mouth": {
+          "rms_Nm": 0.04269948707496952,
+          "peak_abs_Nm": 0.08684493347297761,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.018895473425211574,
+          "q_max_deg": 0.2860337742041154
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.2656553649832232,
+          "peak_abs_Nm": 0.7188130106868923,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.654418436290323,
+          "q_max_deg": 4.615917863969051
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.45132641688124003,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 2.8062360801781736,
+          "longest_at_cap_ms": 15.0,
+          "q_min_deg": -7.387779275367322,
+          "q_max_deg": 9.97851867183742
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5201077780712637,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 15.8630289532294,
+          "longest_at_cap_ms": 128.0,
+          "q_min_deg": -11.285647632797986,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5482057493358343,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 9.67706013363029,
+          "longest_at_cap_ms": 61.0,
+          "q_min_deg": -10.06173236200801,
+          "q_max_deg": 6.303955039970026
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4880369205841331,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 4.031180400890869,
+          "longest_at_cap_ms": 8.0,
+          "q_min_deg": -20.49936353898209,
+          "q_max_deg": -7.288605168772242
+        }
+      },
+      "sha256": "b57aca407ed071296ed66141ca2edcc8a02e06971ea15331a766b3d50be5d8e0",
+      "k_Nm_per_rad": 0.15,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.33426,
+        0.300909999996
+      ],
+      "spring_range_Nm": [
+        0.16349628429822485,
+        0.20634155372572585
+      ]
+    },
+    {
+      "model": "ks_0.250_ref_1.20.xml",
+      "ratio": 0.95,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.93163175,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.2036039646804,
+        71.17134254740462
+      ],
+      "physics_steps": 14760,
+      "samples_outside_walk_limits": 8,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 14.76,
+        "return_sum": 336.4459,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 23.99982307480798,
+        "cad_hits": [],
+        "displacement_m": [
+          1.0491317872592534,
+          0.21783391515375666,
+          0.0044664549852486135
+        ],
+        "peak_tilt_deg": 8.828878791038484,
+        "peak_torque_nm": 0.93163175,
+        "load_weighted_contact_point_slip_mean_mm_s": 4.870758279833935,
+        "min_cad_sole_z_mm": [
+          -0.34502245443920543,
+          -0.39331179650695103
+        ],
+        "max_cad_sole_z_mm": [
+          14.955323359647714,
+          16.00857962541691
+        ],
+        "genuine_flights": 87,
+        "forward_landings_by_side": [
+          43,
+          44
+        ],
+        "alternating_adjacent_forward_landings": 86,
+        "max_abs_normalized_action": 0.31826239824295044,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.2367617153685641,
+          "peak_abs_Nm": 0.7036642748028711,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.022773166695071,
+          "q_max_deg": 1.152159750032762
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.31998820381656917,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 0.0948509485094851,
+          "longest_at_cap_ms": 6.0,
+          "q_min_deg": -7.901525067366384,
+          "q_max_deg": 6.871160524726955
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.46772463418916455,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 8.61111111111111,
+          "longest_at_cap_ms": 113.0,
+          "q_min_deg": -0.6921341202733017,
+          "q_max_deg": 9.747261107681648
+        },
+        "left_knee": {
+          "rms_Nm": 0.4964191085429092,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 9.512195121951219,
+          "longest_at_cap_ms": 49.0,
+          "q_min_deg": -6.2882795900213955,
+          "q_max_deg": 8.325464646082613
+        },
+        "left_ankle": {
+          "rms_Nm": 0.46174515498787627,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 8.326558265582657,
+          "longest_at_cap_ms": 19.0,
+          "q_min_deg": 9.144718332472284,
+          "q_max_deg": 20.963886740387405
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.4952890622455363,
+          "peak_abs_Nm": 0.7691433287437639,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.0076515512234234,
+          "q_max_deg": 2.438975397062118
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20752057966167628,
+          "peak_abs_Nm": 0.3604639448510409,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.3614461040401795,
+          "q_max_deg": 1.8227905112854657
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07625503050013124,
+          "peak_abs_Nm": 0.18426900868179866,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.9679484713488882,
+          "q_max_deg": 1.0318381257816873
+        },
+        "head_roll": {
+          "rms_Nm": 0.0730153598285546,
+          "peak_abs_Nm": 0.1386242561489408,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.513409069381595,
+          "q_max_deg": 0.4174516562529448
+        },
+        "mouth": {
+          "rms_Nm": 0.04288756786661598,
+          "peak_abs_Nm": 0.08867333205439881,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.02253155242711898,
+          "q_max_deg": 0.3023155123066663
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.2609540069539984,
+          "peak_abs_Nm": 0.7709758624227675,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.689147460183088,
+          "q_max_deg": 4.384564453031757
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.4567914726944864,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 3.4485094850948506,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": -7.863753806300475,
+          "q_max_deg": 9.993287107666273
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5233873181311365,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 18.868563685636857,
+          "longest_at_cap_ms": 122.0,
+          "q_min_deg": -12.365005545554993,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5120386629803813,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 4.363143631436314,
+          "longest_at_cap_ms": 40.0,
+          "q_min_deg": -9.570926330746515,
+          "q_max_deg": 6.829990735763844
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4878533402086033,
+          "peak_abs_Nm": 0.93163175,
+          "at_cap_pct": 4.071815718157182,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": -20.264388081297213,
+          "q_max_deg": -7.154127851701586
+        }
+      },
+      "sha256": "5dfd6c13450f8f41096395afb34a3e641d00066e7794dbb3a3cada314024e70c",
+      "k_Nm_per_rad": 0.25,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.21426,
+        0.18090999999600005
+      ],
+      "spring_range_Nm": [
+        0.27019854344505273,
+        0.3417610442343366
+      ]
+    },
+    {
+      "model": "one_face_keep_hips.xml",
+      "ratio": 0.9,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.8825985000000001,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468035,
+        71.17134254740462
+      ],
+      "physics_steps": 8340,
+      "samples_outside_walk_limits": 7,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 8.34,
+        "return_sum": 226.591,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 24.087585074605922,
+        "cad_hits": [],
+        "displacement_m": [
+          0.5154590800351293,
+          0.037034872548044315,
+          0.0012393784801218166
+        ],
+        "peak_tilt_deg": 9.915168488305698,
+        "peak_torque_nm": 0.8825985000000001,
+        "load_weighted_contact_point_slip_mean_mm_s": 6.195498789243549,
+        "min_cad_sole_z_mm": [
+          -0.29375841431797733,
+          -0.32999087028288965
+        ],
+        "max_cad_sole_z_mm": [
+          15.173770799447425,
+          13.495444024383849
+        ],
+        "genuine_flights": 47,
+        "forward_landings_by_side": [
+          23,
+          24
+        ],
+        "alternating_adjacent_forward_landings": 46,
+        "max_abs_normalized_action": 0.32187122106552124,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.24504487346692425,
+          "peak_abs_Nm": 0.6974203299696291,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.112429614944779,
+          "q_max_deg": 1.8856963210390327
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3357639813432245,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 0.2517985611510791,
+          "longest_at_cap_ms": 7.0,
+          "q_min_deg": -8.025943617060285,
+          "q_max_deg": 6.76999059719127
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.48476034310763044,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 15.203836930455635,
+          "longest_at_cap_ms": 132.0,
+          "q_min_deg": -1.1334890022565982,
+          "q_max_deg": 10.429177543745807
+        },
+        "left_knee": {
+          "rms_Nm": 0.6186986048815454,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 37.625899280575545,
+          "longest_at_cap_ms": 181.0,
+          "q_min_deg": -5.254066864291682,
+          "q_max_deg": 9.932858712499357
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4291141987087665,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 8.872901678657074,
+          "longest_at_cap_ms": 33.0,
+          "q_min_deg": 9.047609320792178,
+          "q_max_deg": 21.95901159569963
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.5064684597740082,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 2.7458033573141485,
+          "longest_at_cap_ms": 73.0,
+          "q_min_deg": -2.478569478746648,
+          "q_max_deg": 5.230962374036855
+        },
+        "head_pitch": {
+          "rms_Nm": 0.21817552895369438,
+          "peak_abs_Nm": 0.4684751556903858,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.1381627903473412,
+          "q_max_deg": 1.6730194628053727
+        },
+        "head_yaw": {
+          "rms_Nm": 0.08728913237401187,
+          "peak_abs_Nm": 0.2202996611528828,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.1344212282045174,
+          "q_max_deg": 1.2473038702129826
+        },
+        "head_roll": {
+          "rms_Nm": 0.071641549273145,
+          "peak_abs_Nm": 0.13650197231738026,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.4558608624722488,
+          "q_max_deg": 0.40327616911738406
+        },
+        "mouth": {
+          "rms_Nm": 0.04122867681842491,
+          "peak_abs_Nm": 0.08666150291350727,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.016496383925277067,
+          "q_max_deg": 0.28853987602822795
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.2543858118828951,
+          "peak_abs_Nm": 0.7045858156877531,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.509646489726228,
+          "q_max_deg": 4.048007661150611
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.4598443540038767,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 5.611510791366906,
+          "longest_at_cap_ms": 11.0,
+          "q_min_deg": -7.5773706887297285,
+          "q_max_deg": 9.857123039073903
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5493000898916808,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 23.045563549160672,
+          "longest_at_cap_ms": 160.0,
+          "q_min_deg": -14.272035017401118,
+          "q_max_deg": -1.1999847038789278e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.64007397874339,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 38.36930455635492,
+          "longest_at_cap_ms": 230.0,
+          "q_min_deg": -11.27029558306383,
+          "q_max_deg": 5.110032115206817
+        },
+        "right_ankle": {
+          "rms_Nm": 0.47477504970280343,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 5.935251798561151,
+          "longest_at_cap_ms": 14.0,
+          "q_min_deg": -20.917052607473906,
+          "q_max_deg": -6.8881165695918485
+        }
+      },
+      "sha256": "b805b3dee421d93ede68d9ffe669bab5d7c39f71a6d62401b9c8834414fb6855",
+      "k_Nm_per_rad": 0,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.5142599999999999,
+        0.48090999999600004
+      ],
+      "spring_range_Nm": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "ks_0.100_ref_1.20.xml",
+      "ratio": 0.9,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.8825985000000001,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468037,
+        71.1713425474046
+      ],
+      "physics_steps": 20000,
+      "samples_outside_walk_limits": 0,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 20.0,
+        "return_sum": 690.9616,
+        "reason": "time_limit",
+        "termination_detail": null,
+        "peak_abs_heading_deg": 10.669075180259313,
+        "cad_hits": [],
+        "displacement_m": [
+          1.5921993138399306,
+          0.05799204881247596,
+          0.00450508518901066
+        ],
+        "peak_tilt_deg": 8.444893937018163,
+        "peak_torque_nm": 0.8825985000000001,
+        "load_weighted_contact_point_slip_mean_mm_s": 4.601693253816628,
+        "min_cad_sole_z_mm": [
+          -0.2867032624518755,
+          -0.0847994220370546
+        ],
+        "max_cad_sole_z_mm": [
+          15.292378561231564,
+          16.03881246736137
+        ],
+        "genuine_flights": 119,
+        "forward_landings_by_side": [
+          59,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 118,
+        "max_abs_normalized_action": 0.28618356585502625,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.2346571699430275,
+          "peak_abs_Nm": 0.5917637668635408,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.2939405117761176,
+          "q_max_deg": 2.5322137645367846
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3416787597648968,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 0.325,
+          "longest_at_cap_ms": 8.0,
+          "q_min_deg": -7.9741042443489585,
+          "q_max_deg": 6.426731074669631
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4634612238414658,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 4.835,
+          "longest_at_cap_ms": 122.0,
+          "q_min_deg": -1.9890656433051899,
+          "q_max_deg": 10.164815594463711
+        },
+        "left_knee": {
+          "rms_Nm": 0.553259212497787,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 23.835,
+          "longest_at_cap_ms": 117.0,
+          "q_min_deg": -5.803707563878965,
+          "q_max_deg": 7.472787706582896
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4292300084639477,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 6.41,
+          "longest_at_cap_ms": 15.0,
+          "q_min_deg": 8.286158255025308,
+          "q_max_deg": 20.05998651175233
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.4907184089997059,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 0.21,
+          "longest_at_cap_ms": 42.0,
+          "q_min_deg": -1.8221253330529636,
+          "q_max_deg": 3.9725614640496976
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20363328877152756,
+          "peak_abs_Nm": 0.4395342392770819,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.8172813169265043,
+          "q_max_deg": 1.134488913998263
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07511267196296612,
+          "peak_abs_Nm": 0.22849396990232243,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.3824679440213552,
+          "q_max_deg": 0.8675315501238978
+        },
+        "head_roll": {
+          "rms_Nm": 0.07126369651512848,
+          "peak_abs_Nm": 0.1375152365091394,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.44200673121333606,
+          "q_max_deg": 0.4085675880513835
+        },
+        "mouth": {
+          "rms_Nm": 0.04166985457895919,
+          "peak_abs_Nm": 0.07998063288770585,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.012255304284232505,
+          "q_max_deg": 0.24531394123025066
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.28164549381745746,
+          "peak_abs_Nm": 0.7159753051809004,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -3.134540968639392,
+          "q_max_deg": 5.351492950639443
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.44163833593131757,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 4.35,
+          "longest_at_cap_ms": 16.0,
+          "q_min_deg": -7.598467658053487,
+          "q_max_deg": 9.776043586601023
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5042396701814035,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 15.555,
+          "longest_at_cap_ms": 161.0,
+          "q_min_deg": -13.249202140534168,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5569632116248914,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 15.39,
+          "longest_at_cap_ms": 98.0,
+          "q_min_deg": -10.366978367191347,
+          "q_max_deg": 5.26869860445239
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4824187820813391,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 6.7299999999999995,
+          "longest_at_cap_ms": 25.0,
+          "q_min_deg": -22.173477432957537,
+          "q_max_deg": -6.086927183384687
+        }
+      },
+      "sha256": "e06828fd9e30fe130ff2d0d92fda52ca8d89403b596272d0291b5b8827f7dfc7",
+      "k_Nm_per_rad": 0.1,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.39425999999999994,
+        0.360909999996
+      ],
+      "spring_range_Nm": [
+        0.10987061941874128,
+        0.13809379059905147
+      ]
+    },
+    {
+      "model": "ks_0.200_ref_1.20.xml",
+      "ratio": 0.9,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.8825985000000001,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468033,
+        71.17134254740455
+      ],
+      "physics_steps": 16040,
+      "samples_outside_walk_limits": 14,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 16.04,
+        "return_sum": 366.7042,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 23.765216840093736,
+        "cad_hits": [],
+        "displacement_m": [
+          1.1653322504421242,
+          0.2400263213886659,
+          0.004177732326188954
+        ],
+        "peak_tilt_deg": 8.713614440282512,
+        "peak_torque_nm": 0.8825985000000001,
+        "load_weighted_contact_point_slip_mean_mm_s": 6.843833502792491,
+        "min_cad_sole_z_mm": [
+          -0.42009169415707304,
+          -0.4400454049389782
+        ],
+        "max_cad_sole_z_mm": [
+          15.599828379366333,
+          15.294837953899492
+        ],
+        "genuine_flights": 94,
+        "forward_landings_by_side": [
+          46,
+          48
+        ],
+        "alternating_adjacent_forward_landings": 92,
+        "max_abs_normalized_action": 0.3199070692062378,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23711631412592976,
+          "peak_abs_Nm": 0.6419292977825554,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.113759772673575,
+          "q_max_deg": 1.0905235843706598
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.32415277926661556,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 0.1745635910224439,
+          "longest_at_cap_ms": 8.0,
+          "q_min_deg": -8.018748241677859,
+          "q_max_deg": 6.822279375834235
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.47035019129703426,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 10.193266832917706,
+          "longest_at_cap_ms": 121.0,
+          "q_min_deg": -0.39199904799379554,
+          "q_max_deg": 9.986121434560976
+        },
+        "left_knee": {
+          "rms_Nm": 0.5031234396364422,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 14.120947630922693,
+          "longest_at_cap_ms": 72.00000000000001,
+          "q_min_deg": -5.87503160896782,
+          "q_max_deg": 8.360534509147847
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4530194433779836,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 11.153366583541146,
+          "longest_at_cap_ms": 29.0,
+          "q_min_deg": 8.33820199876776,
+          "q_max_deg": 21.216549220537544
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.4940697360190857,
+          "peak_abs_Nm": 0.8692245890260111,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.0920587936634347,
+          "q_max_deg": 2.8037237972421147
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20615619618638165,
+          "peak_abs_Nm": 0.3739067184599408,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.34201821698451,
+          "q_max_deg": 1.402563246468504
+        },
+        "head_yaw": {
+          "rms_Nm": 0.0756624414519722,
+          "peak_abs_Nm": 0.19846708073019154,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.3071129682480578,
+          "q_max_deg": 0.9786131494794793
+        },
+        "head_roll": {
+          "rms_Nm": 0.07273006509274337,
+          "peak_abs_Nm": 0.1371233722441309,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.502862719967595,
+          "q_max_deg": 0.4082241885946713
+        },
+        "mouth": {
+          "rms_Nm": 0.042693171481127966,
+          "peak_abs_Nm": 0.08397041176315193,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.02584167827487013,
+          "q_max_deg": 0.2874425367312191
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.26491179624313616,
+          "peak_abs_Nm": 0.7298920160824783,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.680790337390688,
+          "q_max_deg": 4.3325816172895
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.452753036575564,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 5.685785536159601,
+          "longest_at_cap_ms": 19.0,
+          "q_min_deg": -7.495923656077046,
+          "q_max_deg": 9.86198309154159
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5156260762032803,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 19.426433915211973,
+          "longest_at_cap_ms": 149.0,
+          "q_min_deg": -12.034251610875879,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5256631047747677,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 9.83790523690773,
+          "longest_at_cap_ms": 59.00000000000001,
+          "q_min_deg": -9.83271175701045,
+          "q_max_deg": 6.859024003316099
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4851368135942722,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 6.483790523690773,
+          "longest_at_cap_ms": 23.0,
+          "q_min_deg": -20.93500945433457,
+          "q_max_deg": -6.259384280366108
+        }
+      },
+      "sha256": "851df209b7afd011e364e7f519c85f09e598bcefb1a473cf4a1a229e46242439",
+      "k_Nm_per_rad": 0.2,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.27425999999999995,
+        0.240909999996
+      ],
+      "spring_range_Nm": [
+        0.21605748953376233,
+        0.2743226389118778
+      ]
+    },
+    {
+      "model": "ks_0.300_ref_1.20.xml",
+      "ratio": 0.9,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.8825985000000001,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468034,
+        71.17134254740463
+      ],
+      "physics_steps": 9960,
+      "samples_outside_walk_limits": 11,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 9.96,
+        "return_sum": 237.5766,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 24.831339058070643,
+        "cad_hits": [],
+        "displacement_m": [
+          0.6603694994566052,
+          0.1205407577946178,
+          0.0041759233212592395
+        ],
+        "peak_tilt_deg": 8.794912319337632,
+        "peak_torque_nm": 0.8825985000000001,
+        "load_weighted_contact_point_slip_mean_mm_s": 6.828839342340748,
+        "min_cad_sole_z_mm": [
+          -0.34402999174628146,
+          -0.3779371615747589
+        ],
+        "max_cad_sole_z_mm": [
+          14.628853871722074,
+          16.404808271579746
+        ],
+        "genuine_flights": 57,
+        "forward_landings_by_side": [
+          28,
+          29
+        ],
+        "alternating_adjacent_forward_landings": 56,
+        "max_abs_normalized_action": 0.30527427792549133,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.2355377857602954,
+          "peak_abs_Nm": 0.6627544245344155,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.056451560022034,
+          "q_max_deg": 1.0703448189521279
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.32341265482903236,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 0.28112449799196787,
+          "longest_at_cap_ms": 8.0,
+          "q_min_deg": -7.938346056682394,
+          "q_max_deg": 6.680225046450299
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4642189625773996,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 10.833333333333334,
+          "longest_at_cap_ms": 120.0,
+          "q_min_deg": -0.5368128260504295,
+          "q_max_deg": 10.038257790740657
+        },
+        "left_knee": {
+          "rms_Nm": 0.4787772472681381,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 8.885542168674698,
+          "longest_at_cap_ms": 51.00000000000001,
+          "q_min_deg": -6.641221456063311,
+          "q_max_deg": 8.498565053177467
+        },
+        "left_ankle": {
+          "rms_Nm": 0.45476477629929407,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 12.409638554216867,
+          "longest_at_cap_ms": 82.0,
+          "q_min_deg": 8.3414336068998,
+          "q_max_deg": 21.183012433730273
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49496693905940686,
+          "peak_abs_Nm": 0.8012477615222263,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.3171429779060713,
+          "q_max_deg": 2.3280269479276847
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20738771820872148,
+          "peak_abs_Nm": 0.3423989295141111,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.2499126235477263,
+          "q_max_deg": 1.6402349204819635
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07416618873035263,
+          "peak_abs_Nm": 0.17973800614091898,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.1012989116092897,
+          "q_max_deg": 0.9946294795894773
+        },
+        "head_roll": {
+          "rms_Nm": 0.07268582151143237,
+          "peak_abs_Nm": 0.1370354134027363,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.5295332511594526,
+          "q_max_deg": 0.40890727419474704
+        },
+        "mouth": {
+          "rms_Nm": 0.04257740454287312,
+          "peak_abs_Nm": 0.08509468562477376,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.026064789541083006,
+          "q_max_deg": 0.29942168584572115
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.2601752422854133,
+          "peak_abs_Nm": 0.837867288312017,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.739455654971847,
+          "q_max_deg": 4.1092482803602195
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.45698249965550386,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 6.044176706827309,
+          "longest_at_cap_ms": 19.0,
+          "q_min_deg": -7.870928040138915,
+          "q_max_deg": 9.870244285885649
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5166245264617897,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 19.979919678714857,
+          "longest_at_cap_ms": 144.00000000000003,
+          "q_min_deg": -12.46865929597885,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.4973548478478851,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 4.849397590361446,
+          "longest_at_cap_ms": 38.0,
+          "q_min_deg": -9.110083896741704,
+          "q_max_deg": 7.358523001491058
+        },
+        "right_ankle": {
+          "rms_Nm": 0.48117057958355425,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 7.3192771084337345,
+          "longest_at_cap_ms": 46.0,
+          "q_min_deg": -21.002209332758554,
+          "q_max_deg": -5.722145434332017
+        }
+      },
+      "sha256": "ce9076d14b4da1c537395d022da49ed60621b7683dd00d3e7b18d582f1c5b07c",
+      "k_Nm_per_rad": 0.3,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.15425999999999998,
+        0.12090999999600002
+      ],
+      "spring_range_Nm": [
+        0.3214708636620736,
+        0.4077002877393174
+      ]
+    },
+    {
+      "model": "ks_0.050_ref_1.20.xml",
+      "ratio": 0.9,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.8825985000000001,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468025,
+        71.17134254740454
+      ],
+      "physics_steps": 20000,
+      "samples_outside_walk_limits": 0,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 20.0,
+        "return_sum": 658.9224,
+        "reason": "time_limit",
+        "termination_detail": null,
+        "peak_abs_heading_deg": 11.664152841680382,
+        "cad_hits": [],
+        "displacement_m": [
+          1.5663793819813574,
+          -0.08099729553705062,
+          0.002982427792507042
+        ],
+        "peak_tilt_deg": 8.32077414345112,
+        "peak_torque_nm": 0.8825985000000001,
+        "load_weighted_contact_point_slip_mean_mm_s": 5.14601528457688,
+        "min_cad_sole_z_mm": [
+          -0.3559145650495338,
+          -0.3846057121806128
+        ],
+        "max_cad_sole_z_mm": [
+          15.325220708405508,
+          15.487370057979142
+        ],
+        "genuine_flights": 120,
+        "forward_landings_by_side": [
+          60,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 119,
+        "max_abs_normalized_action": 0.31859391927719116,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23527290995651923,
+          "peak_abs_Nm": 0.5941224489270351,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.702530649907436,
+          "q_max_deg": 2.708886495920022
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3348052365545511,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 0.19,
+          "longest_at_cap_ms": 8.0,
+          "q_min_deg": -8.090796457467013,
+          "q_max_deg": 6.411945254046924
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4509625992758921,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 4.97,
+          "longest_at_cap_ms": 124.0,
+          "q_min_deg": -2.4305245528203088,
+          "q_max_deg": 10.294790878904777
+        },
+        "left_knee": {
+          "rms_Nm": 0.5993785038824905,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 32.16,
+          "longest_at_cap_ms": 162.0,
+          "q_min_deg": -5.50674160584041,
+          "q_max_deg": 7.7492376399605885
+        },
+        "left_ankle": {
+          "rms_Nm": 0.43703739933956504,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 8.085,
+          "longest_at_cap_ms": 39.0,
+          "q_min_deg": 8.4099813381002,
+          "q_max_deg": 20.191353532453675
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.4892666865607301,
+          "peak_abs_Nm": 0.8518228176389517,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.570407503333425,
+          "q_max_deg": 2.933139044911764
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20313116915451856,
+          "peak_abs_Nm": 0.41477884751293936,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.5706454729266008,
+          "q_max_deg": 1.1930375935876036
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07243382701981857,
+          "peak_abs_Nm": 0.21613641368186653,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.253492096260172,
+          "q_max_deg": 0.8385431664338194
+        },
+        "head_roll": {
+          "rms_Nm": 0.07067709343394417,
+          "peak_abs_Nm": 0.13696804795472622,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.45303061786313686,
+          "q_max_deg": 0.4052805406203222
+        },
+        "mouth": {
+          "rms_Nm": 0.04105236613104037,
+          "peak_abs_Nm": 0.08132867711364342,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.013340514262858977,
+          "q_max_deg": 0.27068049621154366
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.2828140065582712,
+          "peak_abs_Nm": 0.731546339027779,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.6844420267326203,
+          "q_max_deg": 5.330014440720193
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.4412551085171641,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 4.16,
+          "longest_at_cap_ms": 12.0,
+          "q_min_deg": -7.56001661332209,
+          "q_max_deg": 9.749832821811006
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5152170683706286,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 16.465,
+          "longest_at_cap_ms": 163.0,
+          "q_min_deg": -14.041882104122534,
+          "q_max_deg": -1.1999847038789278e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5885371860039206,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 25.3,
+          "longest_at_cap_ms": 152.0,
+          "q_min_deg": -10.932096401000251,
+          "q_max_deg": 5.455915006280887
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4878042738368964,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 8.559999999999999,
+          "longest_at_cap_ms": 54.0,
+          "q_min_deg": -22.464872460914624,
+          "q_max_deg": -6.872268309124013
+        }
+      },
+      "sha256": "6dd18e967966247317b2898baeb27395ff801276e570d8f14db4e49f7d6b764f",
+      "k_Nm_per_rad": 0.05,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.45426,
+        0.42090999999600004
+      ],
+      "spring_range_Nm": [
+        0.05519446139607625,
+        0.06954005381714383
+      ]
+    },
+    {
+      "model": "ks_0.150_ref_1.20.xml",
+      "ratio": 0.9,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.8825985000000001,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468035,
+        71.17134254740459
+      ],
+      "physics_steps": 20000,
+      "samples_outside_walk_limits": 0,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 20.0,
+        "return_sum": 545.6545,
+        "reason": "time_limit",
+        "termination_detail": null,
+        "peak_abs_heading_deg": 15.31087494293393,
+        "cad_hits": [],
+        "displacement_m": [
+          1.5368550887048533,
+          0.21663486637668591,
+          0.003227466376210242
+        ],
+        "peak_tilt_deg": 8.429265826915557,
+        "peak_torque_nm": 0.8825985000000001,
+        "load_weighted_contact_point_slip_mean_mm_s": 7.535049309198522,
+        "min_cad_sole_z_mm": [
+          -0.3519748010191899,
+          -0.3185098351671488
+        ],
+        "max_cad_sole_z_mm": [
+          15.862030611341803,
+          15.470445697090735
+        ],
+        "genuine_flights": 120,
+        "forward_landings_by_side": [
+          60,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 119,
+        "max_abs_normalized_action": 0.31680095195770264,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23536322493092485,
+          "peak_abs_Nm": 0.6040706385134432,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -4.382353269414639,
+          "q_max_deg": 1.4316360433751567
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.33454386864242147,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 0.105,
+          "longest_at_cap_ms": 8.0,
+          "q_min_deg": -7.966664238174809,
+          "q_max_deg": 6.568999586078592
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4707207139544081,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 7.165000000000001,
+          "longest_at_cap_ms": 122.0,
+          "q_min_deg": -1.0639938903150667,
+          "q_max_deg": 10.018880121269563
+        },
+        "left_knee": {
+          "rms_Nm": 0.5257705548924196,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 18.05,
+          "longest_at_cap_ms": 92.0,
+          "q_min_deg": -5.853615118425791,
+          "q_max_deg": 7.792982722622659
+        },
+        "left_ankle": {
+          "rms_Nm": 0.44754255242702956,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 8.15,
+          "longest_at_cap_ms": 17.0,
+          "q_min_deg": 8.330306312243012,
+          "q_max_deg": 20.19156425583928
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.48986072136411973,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 0.155,
+          "longest_at_cap_ms": 31.0,
+          "q_min_deg": -1.6417773643413096,
+          "q_max_deg": 3.525717391463508
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20292167770146213,
+          "peak_abs_Nm": 0.4169747717992154,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.6578572908233942,
+          "q_max_deg": 1.258252254886418
+        },
+        "head_yaw": {
+          "rms_Nm": 0.07346659085380336,
+          "peak_abs_Nm": 0.21631787078221917,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.375240400102266,
+          "q_max_deg": 0.8701731556687007
+        },
+        "head_roll": {
+          "rms_Nm": 0.07219507762682899,
+          "peak_abs_Nm": 0.13727019438842641,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.43024231572719523,
+          "q_max_deg": 0.4073933357262155
+        },
+        "mouth": {
+          "rms_Nm": 0.042465914248843724,
+          "peak_abs_Nm": 0.0820264888754226,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.012448878776275213,
+          "q_max_deg": 0.26613117171660367
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.27321563235297364,
+          "peak_abs_Nm": 0.6981610029723125,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -4.182738701113989,
+          "q_max_deg": 4.426315346491916
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.4454318687641626,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 4.83,
+          "longest_at_cap_ms": 18.000000000000004,
+          "q_min_deg": -7.373297327790881,
+          "q_max_deg": 9.81491774124548
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.509092359755512,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 17.135,
+          "longest_at_cap_ms": 151.0,
+          "q_min_deg": -12.302446105080298,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5372486573729391,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 13.669999999999998,
+          "longest_at_cap_ms": 76.0,
+          "q_min_deg": -10.224387345741626,
+          "q_max_deg": 5.889974949683529
+        },
+        "right_ankle": {
+          "rms_Nm": 0.48516538977572143,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 6.595,
+          "longest_at_cap_ms": 23.0,
+          "q_min_deg": -20.861261682898565,
+          "q_max_deg": -6.3924206294388535
+        }
+      },
+      "sha256": "b57aca407ed071296ed66141ca2edcc8a02e06971ea15331a766b3d50be5d8e0",
+      "k_Nm_per_rad": 0.15,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.33426,
+        0.300909999996
+      ],
+      "spring_range_Nm": [
+        0.16458008164020524,
+        0.20676738347736529
+      ]
+    },
+    {
+      "model": "ks_0.250_ref_1.20.xml",
+      "ratio": 0.9,
+      "mass_kg": 3.3859846412510004,
+      "cap_Nm": 0.8825985000000001,
+      "explicit_pairs": 1606,
+      "stand_proxy_distance_mm": {},
+      "pitch_axis_distances_mm": [
+        72.20360396468031,
+        71.17134254740454
+      ],
+      "physics_steps": 11240,
+      "samples_outside_walk_limits": 10,
+      "trial_50Hz": {
+        "seed": 42,
+        "initial_horizontal_velocity_m_s": [
+          0.0,
+          0.0
+        ],
+        "seconds": 11.24,
+        "return_sum": 264.3677,
+        "reason": "walk_envelope",
+        "termination_detail": "left_hip_yaw",
+        "peak_abs_heading_deg": 24.193234716653716,
+        "cad_hits": [],
+        "displacement_m": [
+          0.7689977799194307,
+          0.1481487459957823,
+          0.004234814656092739
+        ],
+        "peak_tilt_deg": 8.768263561001577,
+        "peak_torque_nm": 0.8825985000000001,
+        "load_weighted_contact_point_slip_mean_mm_s": 7.658953759334847,
+        "min_cad_sole_z_mm": [
+          -0.39066036093045664,
+          -0.3212167997183497
+        ],
+        "max_cad_sole_z_mm": [
+          14.546000750333324,
+          16.047266625996098
+        ],
+        "genuine_flights": 65,
+        "forward_landings_by_side": [
+          32,
+          33
+        ],
+        "alternating_adjacent_forward_landings": 64,
+        "max_abs_normalized_action": 0.31849604845046997,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      },
+      "axes_1kHz": {
+        "left_hip_yaw": {
+          "rms_Nm": 0.23555291107064286,
+          "peak_abs_Nm": 0.6540766448827444,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -6.048137996660456,
+          "q_max_deg": 1.0552119787368335
+        },
+        "left_hip_roll": {
+          "rms_Nm": 0.3230038088260025,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 0.2224199288256228,
+          "longest_at_cap_ms": 8.0,
+          "q_min_deg": -7.959769340053201,
+          "q_max_deg": 6.752942376207308
+        },
+        "left_hip_pitch": {
+          "rms_Nm": 0.4662301476175965,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 10.800711743772242,
+          "longest_at_cap_ms": 120.0,
+          "q_min_deg": -0.2124870105659611,
+          "q_max_deg": 10.063591893925764
+        },
+        "left_knee": {
+          "rms_Nm": 0.48661444599003423,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 11.263345195729539,
+          "longest_at_cap_ms": 55.0,
+          "q_min_deg": -6.494149421742166,
+          "q_max_deg": 8.565949063247647
+        },
+        "left_ankle": {
+          "rms_Nm": 0.4544423750608354,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 12.268683274021353,
+          "longest_at_cap_ms": 28.0,
+          "q_min_deg": 8.299876623363495,
+          "q_max_deg": 20.817500517685676
+        },
+        "neck_pitch": {
+          "rms_Nm": 0.49427628537307716,
+          "peak_abs_Nm": 0.8215478766512893,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -2.01650489159956,
+          "q_max_deg": 2.4310828900424943
+        },
+        "head_pitch": {
+          "rms_Nm": 0.20651954103621012,
+          "peak_abs_Nm": 0.3488770671543795,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.2761853257324514,
+          "q_max_deg": 1.5172153498459764
+        },
+        "head_yaw": {
+          "rms_Nm": 0.0743414218541772,
+          "peak_abs_Nm": 0.1820618827942356,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -1.15661668636012,
+          "q_max_deg": 0.9755319710775149
+        },
+        "head_roll": {
+          "rms_Nm": 0.07276140655815588,
+          "peak_abs_Nm": 0.1375342957220821,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.5293087396076638,
+          "q_max_deg": 0.41124361495951794
+        },
+        "mouth": {
+          "rms_Nm": 0.04256613448633731,
+          "peak_abs_Nm": 0.08513980229750123,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -0.02484520162180253,
+          "q_max_deg": 0.29634642201235645
+        },
+        "right_hip_yaw": {
+          "rms_Nm": 0.26150155858794066,
+          "peak_abs_Nm": 0.7860633157080994,
+          "at_cap_pct": 0.0,
+          "longest_at_cap_ms": 0.0,
+          "q_min_deg": -5.674620518999203,
+          "q_max_deg": 4.15558443765801
+        },
+        "right_hip_roll": {
+          "rms_Nm": 0.45538639558873306,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 5.845195729537367,
+          "longest_at_cap_ms": 18.000000000000004,
+          "q_min_deg": -7.763335169829855,
+          "q_max_deg": 9.81737785940759
+        },
+        "right_hip_pitch": {
+          "rms_Nm": 0.5154325640069808,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 19.519572953736656,
+          "longest_at_cap_ms": 147.0,
+          "q_min_deg": -12.426066283121509,
+          "q_max_deg": -1.1999847038781138e-06
+        },
+        "right_knee": {
+          "rms_Nm": 0.5081283278516396,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 6.192170818505338,
+          "longest_at_cap_ms": 42.0,
+          "q_min_deg": -9.075985790356667,
+          "q_max_deg": 7.244745237708697
+        },
+        "right_ankle": {
+          "rms_Nm": 0.4821439425550698,
+          "peak_abs_Nm": 0.8825985000000001,
+          "at_cap_pct": 6.948398576512456,
+          "longest_at_cap_ms": 44.0,
+          "q_min_deg": -20.930878560051028,
+          "q_max_deg": -5.674381536895314
+        }
+      },
+      "sha256": "5dfd6c13450f8f41096395afb34a3e641d00066e7794dbb3a3cada314024e70c",
+      "k_Nm_per_rad": 0.25,
+      "ref_rad": 1.2,
+      "stand_knee_motor_Nm": [
+        -0.21426,
+        0.18090999999600005
+      ],
+      "spring_range_Nm": [
+        0.268388835533451,
+        0.3396014587264859
+      ]
+    }
+  ]
+}

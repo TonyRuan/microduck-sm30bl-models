@@ -1,0 +1,240 @@
+{
+  "engine": "CuraEngine 5.11.0-alpha.0, @mosaicslicer/curaengine 0.0.3",
+  "definition_tags": [
+    "5.8.1",
+    "5.11.0"
+  ],
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 4,
+    "material_diameter": 1.75,
+    "infill_line_distance": 3.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10
+  },
+  "category": "skin",
+  "recoveries": [],
+  "parts": [
+    {
+      "name": "body_L",
+      "sha256": "a79ca1f96da2735f7e42a4f4ed66cecd70baebc62b7c808d3a19a1c947e13069",
+      "layers": 260,
+      "g1_moves_with_e": 406394,
+      "bounds_xy": [
+        [
+          41.534,
+          71.45
+        ],
+        [
+          178.554,
+          149.599
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 252
+    },
+    {
+      "name": "body_R",
+      "sha256": "2de0a30b8a9441217ab34548a0599eb2a7c103bb0dda387ce8ebd15c1c8a7bd4",
+      "layers": 260,
+      "g1_moves_with_e": 375977,
+      "bounds_xy": [
+        [
+          47.527,
+          70.412
+        ],
+        [
+          172.463,
+          148.112
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 252
+    },
+    {
+      "name": "camera_blank",
+      "sha256": "90f79f1a4b590d8ad4feae96cebf0818f4a0f986bbb322bc369e9fa45074c442",
+      "layers": 44,
+      "g1_moves_with_e": 17661,
+      "bounds_xy": [
+        [
+          96.521,
+          96.521
+        ],
+        [
+          123.479,
+          123.479
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0
+    },
+    {
+      "name": "eye_ring",
+      "sha256": "c53b05b424e18f22778e13c7d25bd8902887f7ae780a829b85949a20eb2d7638",
+      "layers": 70,
+      "g1_moves_with_e": 90180,
+      "bounds_xy": [
+        [
+          84.601,
+          84.601
+        ],
+        [
+          135.399,
+          135.399
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0
+    },
+    {
+      "name": "face",
+      "sha256": "55d4eeff1af390f88ffd60fdc1ac20ba4e2093afcf00ce88df3b91efc048875b",
+      "layers": 57,
+      "g1_moves_with_e": 74074,
+      "bounds_xy": [
+        [
+          74.329,
+          39.712
+        ],
+        [
+          145.684,
+          180.284
+        ]
+      ],
+      "supports_enabled": false,
+      "adhesion": "none",
+      "support_paths": 0
+    },
+    {
+      "name": "head_L",
+      "sha256": "22f03413e239df75b72ad7a25d34b56cda8dfb37d7aa8ed5e9d7a34b970530b6",
+      "layers": 366,
+      "g1_moves_with_e": 910084,
+      "bounds_xy": [
+        [
+          19.65,
+          18.618
+        ],
+        [
+          200.319,
+          201.043
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 357
+    },
+    {
+      "name": "head_R",
+      "sha256": "d760422fef6e674ea44658445aca00d98e1917dcefa7484d9332a18c0cb7ef77",
+      "layers": 366,
+      "g1_moves_with_e": 842288,
+      "bounds_xy": [
+        [
+          18.625,
+          19.65
+        ],
+        [
+          201.017,
+          200.323
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 357
+    },
+    {
+      "name": "lamp_blank",
+      "sha256": "9a2fc87171b9dbee9f5a18c706fc782937a0a92686102dc135c54eafbcd1cdb0",
+      "layers": 50,
+      "g1_moves_with_e": 13624,
+      "bounds_xy": [
+        [
+          102.963,
+          102.932
+        ],
+        [
+          117.037,
+          117.062
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 22
+    },
+    {
+      "name": "left_foot",
+      "sha256": "e12665306110c78e54819c84255e723799bd61be9b11ffd95ea6b7aea4499c4e",
+      "layers": 211,
+      "g1_moves_with_e": 235877,
+      "bounds_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          155.231,
+          147.948
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 131
+    },
+    {
+      "name": "lower_bill",
+      "sha256": "2ba3f2ff5ea7ce65d35bf8127bf2b1e205442516b6aad7548e417223de67ced1",
+      "layers": 230,
+      "g1_moves_with_e": 188610,
+      "bounds_xy": [
+        [
+          53.356,
+          34.35
+        ],
+        [
+          170.979,
+          185.702
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 215
+    },
+    {
+      "name": "right_foot",
+      "sha256": "2b0fff8fc549b289030f98cf88bacde58a267ebd4beba746eabc037e144f37de",
+      "layers": 211,
+      "g1_moves_with_e": 234474,
+      "bounds_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          154.935,
+          144.785
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 130
+    }
+  ]
+}

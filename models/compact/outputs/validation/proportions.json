@@ -1,0 +1,144 @@
+{
+  "measurements": {
+    "old": {
+      "XYZ_mm": [
+        357.761,
+        191.456,
+        715.788
+      ],
+      "head_XYZ_mm": [
+        154.179,
+        119.285,
+        73.788
+      ],
+      "head_width_ratio": 0.16665
+    },
+    "native": {
+      "XYZ_mm": [
+        143.951,
+        141.907,
+        264.319
+      ],
+      "head_XYZ_mm": [
+        122.766,
+        91.758,
+        59.07
+      ],
+      "head_width_ratio": 0.34715
+    },
+    "compact": {
+      "XYZ_mm": [
+        259.11,
+        271.2,
+        475.773
+      ],
+      "head_XYZ_mm": [
+        220.977,
+        165.164,
+        106.319
+      ],
+      "head_width_ratio": 0.34715
+    }
+  },
+  "scale": 1.8,
+  "design_foot_origin_offset_mm": [
+    0.0,
+    0.0,
+    191.747952
+  ],
+  "official_joint_landmarks": {
+    "left_hip_yaw": {
+      "reference_point_error_mm": 6.0,
+      "axis_line_offset_mm": 6.0,
+      "direction_error": 0.0
+    },
+    "left_hip_roll": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "left_hip_pitch": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "left_knee": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "left_ankle": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "neck_pitch": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "head_pitch": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "head_yaw": {
+      "reference_point_error_mm": 7.0,
+      "axis_line_offset_mm": 7.0,
+      "direction_error": 0.0
+    },
+    "head_roll": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "mouth": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "right_hip_yaw": {
+      "reference_point_error_mm": 6.0,
+      "axis_line_offset_mm": 6.0,
+      "direction_error": 0.0
+    },
+    "right_hip_roll": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "right_hip_pitch": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "right_knee": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    },
+    "right_ankle": {
+      "reference_point_error_mm": 0.0,
+      "axis_line_offset_mm": 0.0,
+      "direction_error": 0.0
+    }
+  },
+  "projections": {
+    "side": {
+      "reference_only": 11285,
+      "compact_only": 8300,
+      "intersection": 187722,
+      "union": 207307,
+      "iou": 0.9055
+    },
+    "front": {
+      "reference_only": 29966,
+      "compact_only": 13172,
+      "intersection": 208858,
+      "union": 251996,
+      "iou": 0.8288
+    }
+  },
+  "pixel_pitch_mm": 0.5,
+  "projection_note": "Filled orthographic triangles from every modeled part at q=0; intersections divided by unions. Native model includes visible battery and original actuators. Compact measurements include the physical structure, no battery mockup. Uses supplied design transform only; no view-dependent warping."
+}

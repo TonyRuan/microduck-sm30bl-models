@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck P3 · 运动训练 | R1</title>
+ <style>body{background:#f5f6f0;color:#183238;font:16px/1.8 system-ui,"PingFang SC",sans-serif;margin:0}main{width:min(1140px,92%);margin:auto;padding-bottom:96px}header{display:flex;justify-content:space-between;align-items:center;height:74px;border-bottom:2px solid #19383f;letter-spacing:.06em;font-size:14px;font-weight:700;color:#176a62}nav{padding-top:20px}h1{font-size:clamp(32px,4.3vw,52px);line-height:1.24;letter-spacing:-.035em;margin:42px 0 26px}h2{border-top:1px solid #bacac4;padding:21px 0 0;margin:42px 0 13px;font-size:27px}p{margin:13px 0}strong{color:#943923}a{color:#007268;text-decoration-thickness:1px;text-underline-offset:4px}section{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}figure{margin:0;background:#fff;padding-bottom:14px}video{display:block;width:100%;background:#143e45;aspect-ratio:1120/624}figcaption{padding:14px 18px 0;font-size:20px;font-weight:650}figure p{padding:0 18px;margin:6px 0;color:#536460;font-size:15px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;min-width:660px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c5d0c9;padding:11px 15px;text-align:left;vertical-align:top}th{background:#123e45;color:white}tr:nth-child(2n){background:#eaf0eb}td:first-child{font-weight:600;min-width:120px}li{margin-bottom:12px}code,pre{background:#e5ede9;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{padding:18px;background:#153b43;color:#eff9f2}pre code{background:none;padding:0}img{max-width:100%}p,li{overflow-wrap:anywhere}@media(max-width:800px){section{grid-template-columns:1fr}header{font-size:11px}body{font-size:15px}}</style><main><header><span>MICRODUCK &nbsp; / &nbsp; P3 &nbsp; · &nbsp; SM30BL</span><span>训练记录 &nbsp; R1</span></header><nav><a href="../index.html">← 返回动作总览</a></nav><h1>小幅无载响应的离线检查</h1>
+<p>只读取已经导出的 CSV。不连接设备，不发送指令。只需 Python 3.9 以上，使用标准库。<strong>synthetic.csv 和 synthetic_report.json 都是合成数据，不代表 SM30BL 实测表现。</strong> 每行都带合成标记。</p>
+<h2>使用</h2>
+<p>按一次记录一个舵机整理数据。需要同一时钟下的目标角、反馈角和采样时间，最好有实测母线电压。往复数据应有多次正反向变化，每次变化前后都有足够长的稳定平台。连续斜坡和正弦数据不适用。时间戳必须严格递增，角度跨零需先展开。保留原始导出文件，另存处理结果。</p>
+<p>进入本目录，先跑自测，再把示例文件名换成真实文件名。</p>
+<pre><code class="language-sh">python selftest.py
+python identify.py synthetic.csv --out example.json
+python identify.py recorded.csv --out measured.json
+</code></pre>
+<p>默认列名为 <code>time_ms,target_deg,actual_deg,voltage_V</code>。前三列必需，电压可省略。UTF-8 或 GB18030 均可。厂商工具表头不同可显式映射。例如时间为秒、角度均为度、电压为伏时可用以下格式。</p>
+<pre><code class="language-sh">python identify.py log.csv --time 时间 --ms-per-unit 1000 --cmd 目标角 --pos 反馈角 --voltage 电压 --id-col 舵机编号 --id 3 --out report.json
+</code></pre>
+<p>命令与反馈共用 <code>--deg-per-unit</code>，每个原始单位对应的角度必须来自确认过的导出格式。两列单位不同应先单独换算。电压倍率用 <code>--volts-per-unit</code>。默认单次指令变化至少 0.5° 才计为边沿，可用 <code>--min-step</code> 调整。未找到电压列时报告为 null，请检查映射。</p>
+<h2>读报告</h2>
+<ul>
+<li><code>feedback_sign_relative_to_command</code> 是反馈相对指令的符号。负值先排查通道与编码约定。它无法确定实体关节相对仿真坐标的正方向。</li>
+<li><code>gain</code> 为平台反馈变化量除以指令变化量。<code>offset_deg</code> 为稳态反馈减去修正符号后的指令的中位数。<code>abs_error_after_sign_offset_deg</code> 为去掉该偏置后的绝对误差。偏置只对本次小范围有意义。</li>
+<li>每次有效变化取前后平台末四分之一的中位数。以实际行程归一化，线性插值估算跨越 10%、50%、90% 行程的时刻，要求连续两个读数过线。<code>rise_ms</code> 是 10% 到 90% 的时间。</li>
+<li>一阶加延时近似采用 τ = (t90 − t10) / ln(9)，L = t10 + τ ln(0.9)。<code>tau_ms</code> 和 <code>delay_fit_ms</code> 为估计值，<code>fit_rms_deg</code> 为每段拟合误差。负延时、少于两帧的延时、明显超调或误差大时，不要直接写入仿真。时延包括记录、串行通信、轮询及传感器滤波，不能分离出纯电机延迟。</li>
+<li>核对 <code>warnings</code>、<code>skipped</code>、<code>steps</code> 与正反向一致性。汇总含中位数、绝对中位差、最小和最大值。按供电和舵机分组比较，记录试验条件，避免把多台舵机混为一条轨迹。</li>
+<li><strong>无载 CSV 无法识别堵转力矩、连续力矩、带载速度、热衰减或唯一的关节刚度与阻尼。</strong> 不要从电压或无载速度推算这些量。初步只用来核对符号、局部误差、响应时间量级及仿真随机化范围。</li>
+</ul>
+<p>自测包含正负两种符号、4 ms 采样、12 ms 合成延时、32 ms 时间常数及 0.98 倍响应。输出示例保留负符号组。</p>
+</main></html>

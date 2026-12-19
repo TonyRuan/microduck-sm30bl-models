@@ -1,0 +1,366 @@
+{
+ "samples": {
+  "neutral": 1,
+  "left_hip_yaw": 168,
+  "left_hip_roll": 144,
+  "left_hip_pitch": 560,
+  "left_knee": 544,
+  "left_ankle": 524,
+  "right_hip_yaw": 168,
+  "right_hip_roll": 96,
+  "right_hip_pitch": 560,
+  "right_knee": 544,
+  "right_ankle": 524
+ },
+ "scans": [
+  {
+   "d_mm": 0,
+   "ax_mm": 0,
+   "hits": {},
+   "clearances": {
+    "left_ankle/F01_fixed_saddle & left_thigh": [
+     0.7715039932019279,
+     "left_knee",
+     50.0
+    ],
+    "right_ankle/F01_fixed_saddle & right_thigh": [
+     0.7715039932207823,
+     "right_knee",
+     -50.0
+    ]
+   }
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": -6,
+   "hits": {},
+   "clearances": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": -4,
+   "hits": {},
+   "clearances": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": -2,
+   "hits": {},
+   "clearances": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": 0,
+   "hits": {},
+   "clearances": {}
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": 2,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.5777365025848207,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.5729945032557386,
+     "right_hip_pitch",
+     -86.0
+    ]
+   }
+  },
+  {
+   "d_mm": 8,
+   "ax_mm": 4,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & rear_tray": [
+     1.2774220774217788,
+     "left_hip_pitch",
+     86.0
+    ],
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.5297752816331833,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.5290891503650084,
+     "right_hip_pitch",
+     -86.0
+    ],
+    "right_ankle/rear_plugs & rear_tray": [
+     1.2774220774217788,
+     "right_hip_pitch",
+     -86.0
+    ]
+   }
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": -6,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.4868408868113294,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.5116903785923503,
+     "right_hip_pitch",
+     -86.0
+    ]
+   }
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": -4,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.5625840786267373,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.5717930766519612,
+     "right_hip_pitch",
+     -86.0
+    ]
+   }
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": -2,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.567220248971232,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.555130093156379,
+     "right_hip_pitch",
+     -86.0
+    ]
+   }
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": 0,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.5201462749125823,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.5067645076543341,
+     "right_hip_pitch",
+     -86.0
+    ]
+   }
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": 2,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.4652180825498475,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.459431895474812,
+     "right_hip_pitch",
+     -86.0
+    ]
+   }
+  },
+  {
+   "d_mm": 10,
+   "ax_mm": 4,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & rear_tray": [
+     1.2774220774217788,
+     "left_hip_pitch",
+     86.0
+    ],
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.434277506658646,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.4341065875650643,
+     "right_hip_pitch",
+     -86.0
+    ],
+    "right_ankle/rear_plugs & rear_tray": [
+     1.2774220774217788,
+     "right_hip_pitch",
+     -86.0
+    ]
+   }
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": -6,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.3711171643392943,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.3931431368684573,
+     "right_hip_pitch",
+     -86.0
+    ]
+   }
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": -4,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & rear_tray": [
+     1.4422717054348495,
+     "left_hip_pitch",
+     79.75
+    ],
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.4620310453236782,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.473979632085036,
+     "right_hip_pitch",
+     -86.0
+    ],
+    "right_ankle/rear_plugs & rear_tray": [
+     1.4422716986201407,
+     "right_hip_pitch",
+     -79.75
+    ]
+   }
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": -2,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & rear_tray": [
+     0.5492767054956837,
+     "left_hip_pitch",
+     80.75
+    ],
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.4625560472403585,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.4513192625787017,
+     "right_hip_pitch",
+     -86.0
+    ],
+    "right_ankle/rear_plugs & rear_tray": [
+     0.5492766876018577,
+     "right_hip_pitch",
+     -80.75
+    ]
+   }
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": 0,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & rear_tray": [
+     0.400004162285704,
+     "left_hip_pitch",
+     81.0
+    ],
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.4044999390698565,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.3932018998734217,
+     "right_hip_pitch",
+     -86.0
+    ],
+    "right_ankle/rear_plugs & rear_tray": [
+     0.4000041377143049,
+     "right_hip_pitch",
+     -82.0
+    ]
+   }
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": 2,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & rear_tray": [
+     0.400004162285704,
+     "left_hip_pitch",
+     80.25
+    ],
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.3578211378799692,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.3577568850711597,
+     "right_hip_pitch",
+     -86.0
+    ],
+    "right_ankle/rear_plugs & rear_tray": [
+     0.4000041377143049,
+     "right_hip_pitch",
+     -83.5
+    ]
+   }
+  },
+  {
+   "d_mm": 12,
+   "ax_mm": 4,
+   "hits": {},
+   "clearances": {
+    "left_ankle/rear_plugs & rear_tray": [
+     0.400004162285704,
+     "left_hip_pitch",
+     79.5
+    ],
+    "left_ankle/rear_plugs & skin/body_L": [
+     1.3387797316841081,
+     "left_hip_pitch",
+     86.0
+    ],
+    "right_ankle/rear_plugs & skin/body_R": [
+     1.339124024765106,
+     "right_hip_pitch",
+     -86.0
+    ],
+    "right_ankle/rear_plugs & rear_tray": [
+     0.4000041377143049,
+     "right_hip_pitch",
+     -85.0
+    ]
+   }
+  }
+ ]
+}

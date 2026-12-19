@@ -1,0 +1,266 @@
+{
+  "engine": "CuraEngine 5.11.0-alpha.0, @mosaicslicer/curaengine 0.0.3",
+  "definition_tags": [
+    "5.8.1",
+    "5.11.0"
+  ],
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 5,
+    "material_diameter": 1.75,
+    "infill_line_distance": 1.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10
+  },
+  "category": "frame",
+  "recoveries": [
+    {
+      "part": "right_yaw_roll",
+      "reported": "Reversing even wall line causes it to be printed CCW instead of CW!",
+      "remedy": "Opposite parallel bed face, 180 degrees about print X; same 36.23 mm height and 468.18 mm2 bed contact. Final stored print STL tested again with unchanged Cura settings.",
+      "final_sha256": "1db82894bad4ea822ef595061269e31f6ed1ffcc877e82f48d1c494499482602"
+    }
+  ],
+  "parts": [
+    {
+      "name": "head_carrier",
+      "sha256": "134419277101a83506fe0540506582250d9459d8296f03c244b14a3cc2468ebc",
+      "layers": 185,
+      "g1_moves_with_e": 460137,
+      "bounds_xy": [
+        [
+          62.38,
+          60.74
+        ],
+        [
+          154.588,
+          157.249
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 152
+    },
+    {
+      "name": "head_pitch_yaw",
+      "sha256": "04206d98b8d4d144aa9d8ed759a6ae4caa4238891ad61f4fb71ff34ab16699b9",
+      "layers": 269,
+      "g1_moves_with_e": 371533,
+      "bounds_xy": [
+        [
+          69.274,
+          80.638
+        ],
+        [
+          153.386,
+          137.779
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 262
+    },
+    {
+      "name": "head_yaw_roll",
+      "sha256": "1bdad21672758cbf294fafb20a708a9a92fe36f29c56d2a87f37e9f06e48ad2f",
+      "layers": 350,
+      "g1_moves_with_e": 784198,
+      "bounds_xy": [
+        [
+          45.422,
+          78.468
+        ],
+        [
+          174.452,
+          141.909
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 342
+    },
+    {
+      "name": "left_roll_pitch",
+      "sha256": "b8aa92ae1d8f4637c6a796684cc781ba115991e8e0a423bb2a6f5d289d24d450",
+      "layers": 198,
+      "g1_moves_with_e": 274549,
+      "bounds_xy": [
+        [
+          85.405,
+          67.746
+        ],
+        [
+          136.643,
+          156.315
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 192
+    },
+    {
+      "name": "left_shin",
+      "sha256": "1bacd0a09c519ec61da4b91718b2498f0c94d25a5c5fc89e71f4a5d2f2ae894a",
+      "layers": 231,
+      "g1_moves_with_e": 140525,
+      "bounds_xy": [
+        [
+          78.098,
+          87.408
+        ],
+        [
+          140.12,
+          131.362
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 201
+    },
+    {
+      "name": "left_yaw_roll",
+      "sha256": "7bc9c6ea5247ea31db2105b80554cdab6fe650be83abb9101c37689c9e08fd51",
+      "layers": 181,
+      "g1_moves_with_e": 582259,
+      "bounds_xy": [
+        [
+          49.58,
+          66.495
+        ],
+        [
+          169.566,
+          152.942
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 180
+    },
+    {
+      "name": "neck_front",
+      "sha256": "4ed128b53b3f516758fdffe0b62752781a4feb2cf585c0fbb015d7484f011eea",
+      "layers": 65,
+      "g1_moves_with_e": 34137,
+      "bounds_xy": [
+        [
+          65.13,
+          95.65
+        ],
+        [
+          155.871,
+          124.35
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 41
+    },
+    {
+      "name": "neck_rear",
+      "sha256": "e7bba85bec7fe20bbf8c55b95cca8ee9fe076d724c116b4e20107bdfb641f478",
+      "layers": 65,
+      "g1_moves_with_e": 34151,
+      "bounds_xy": [
+        [
+          65.13,
+          95.65
+        ],
+        [
+          155.871,
+          124.35
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 41
+    },
+    {
+      "name": "right_roll_pitch",
+      "sha256": "72ba42c4ecd53bf7d4562bfe56cfe01b83db56ba2ad4397e8c039c411e72cbf9",
+      "layers": 197,
+      "g1_moves_with_e": 272330,
+      "bounds_xy": [
+        [
+          84.93,
+          63.486
+        ],
+        [
+          136.651,
+          152.738
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 185
+    },
+    {
+      "name": "right_shin",
+      "sha256": "3e72b01da8e0b1015dbe3482336a9d87d018e16412c8e197a9f2dd66499b7a5c",
+      "layers": 231,
+      "g1_moves_with_e": 140518,
+      "bounds_xy": [
+        [
+          78.097,
+          88.621
+        ],
+        [
+          140.127,
+          132.644
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 202
+    },
+    {
+      "name": "right_yaw_roll",
+      "sha256": "1db82894bad4ea822ef595061269e31f6ed1ffcc877e82f48d1c494499482602",
+      "layers": 181,
+      "g1_moves_with_e": 651718,
+      "bounds_xy": [
+        [
+          50.838,
+          69.795
+        ],
+        [
+          169.194,
+          151.06
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 180
+    },
+    {
+      "name": "trunk",
+      "sha256": "378a3022e325d7f37a12a10ddce55a0984af9a838fbd4e0dcbdc9aaba223bb5b",
+      "layers": 465,
+      "g1_moves_with_e": 800534,
+      "bounds_xy": [
+        [
+          52.073,
+          53.701
+        ],
+        [
+          164.335,
+          166.302
+        ]
+      ],
+      "supports_enabled": true,
+      "adhesion": "brim",
+      "support_paths": 450
+    }
+  ]
+}

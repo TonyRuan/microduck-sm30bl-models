@@ -1,0 +1,48 @@
+{
+  "mujoco": "4.1.0",
+  "numpy": "2.5.5",
+  "selected_checkpoint": 95,
+  "selected_control_frames": 187302,
+  "selected_ppo_decisions": 37478,
+  "total_ppo_decisions": 80100,
+  "total_updates": 180,
+  "total_control_frames": 400264,
+  "selected_actor_l2_change": 1.9077836275100708,
+  "disjoint_seed_counts": {
+    "training": 1080,
+    "validation": 15,
+    "held": 32,
+    "hard": 12
+  },
+  "replay": {
+    "nominal": {
+      "controller_frames": 3000,
+      "physics_steps": 60000,
+      "max_qpos_diff": 0.0,
+      "max_target_diff_rad": 0.0,
+      "max_setpoint_rate_deg_s": 120.00000000000001
+    },
+    "zero": {
+      "controller_frames": 3000,
+      "physics_steps": 60000,
+      "max_qpos_diff": 0.0,
+      "max_target_diff_rad": 0.0,
+      "max_setpoint_rate_deg_s": 120.00000000000001
+    },
+    "takeover": {
+      "controller_frames": 1000,
+      "physics_steps": 20000,
+      "max_qpos_diff": 0.0,
+      "max_target_diff_rad": 0.0,
+      "max_setpoint_rate_deg_s": 120.00000000000001
+    }
+  },
+  "hashes": {
+    "checkpoint": 95,
+    "score": 1.5811489649965706,
+    "model_hash": "d9800f66d9a959d38d8bc2bd4f6496866e5085528c437966a806efa4b78bec69",
+    "control_hash": "856620eeda411f365198a0379bc918bec4f810851a294e458c44cb63fd38d702",
+    "reference_hash": "2ffac2a89dc9af84cb5636b62bd646df94dd003abe61d6384abb96d91dac8af7",
+    "weight_hash": "76545c51bcc0bab8d7fb30368fd52541e5078e9178019213dbb9de30c25d0f9a"
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "12": {
+    "moving": [
+      "left_shin"
+    ],
+    "fixed": [
+      "left_knee/F01_fixed_saddle",
+      "left_knee/F02_moving_fork",
+      "left_knee/F03_drive_cheek",
+      "left_knee/F04_bearing_cover",
+      "left_knee/REF_5x3p2x8_sleeve",
+      "left_knee/REF_MR105ZZ",
+      "left_knee/REF_SM30BL_case",
+      "left_knee/REF_SM30BL_shaft",
+      "left_knee/REF_SM30BL_horn",
+      "left_knee/fixed_hardware",
+      "left_knee/moving_hardware",
+      "left_knee/rear_plugs"
+    ],
+    "route": {
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "finish_mm": 3.2000094257812464,
+      "sample_spacing": 0.1,
+      "samples": 34,
+      "hit": {
+        "at_mm": 0.0,
+        "part": [
+          "left_shin",
+          "left_knee/F02_moving_fork"
+        ]
+      }
+    },
+    "trials": [
+      {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "finish_mm": 108.3500012553711,
+        "sample_spacing": 0.1,
+        "samples": 1085,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.024992191160203066,
+          0.0,
+          0.9996876464081226
+        ],
+        "finish_mm": 108.38385534188866,
+        "sample_spacing": 0.1,
+        "samples": 1085,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.04993761694389223,
+          0.0,
+          0.9987523388778446
+        ],
+        "finish_mm": 108.48535421414734,
+        "sample_spacing": 0.1,
+        "samples": 1086,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.09950371902099893,
+          0.0,
+          0.9950371902099893
+        ],
+        "finish_mm": 108.89040361647717,
+        "sample_spacing": 0.1,
+        "samples": 1090,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.19611613513818402,
+          0.0,
+          0.9805806756909201
+        ],
+        "finish_mm": 110.49575413978799,
+        "sample_spacing": 0.1,
+        "samples": 1106,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.4472135954999579,
+          0.0,
+          0.8944271909999159
+        ],
+        "finish_mm": 63.9515390401783,
+        "sample_spacing": 0.1,
+        "samples": 641,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "finish_mm": 40.44650464802836,
+        "sample_spacing": 0.1,
+        "samples": 406,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.8944271909999159,
+          0.0,
+          0.4472135954999579
+        ],
+        "finish_mm": 31.97576952008915,
+        "sample_spacing": 0.1,
+        "samples": 321,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.9805806756909202,
+          0.0,
+          0.19611613513818404
+        ],
+        "finish_mm": 29.16638928435176,
+        "sample_spacing": 0.1,
+        "samples": 293,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.9950371902099892,
+          0.0,
+          0.09950371902099892
+        ],
+        "finish_mm": 28.742641976907837,
+        "sample_spacing": 0.1,
+        "samples": 289,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "left_shin",
+            "left_knee/F02_moving_fork"
+          ]
+        }
+      }
+    ]
+  },
+  "13": {
+    "moving": [
+      "left_shin",
+      "left_knee/F01_fixed_saddle",
+      "left_knee/F02_moving_fork",
+      "left_knee/F03_drive_cheek",
+      "left_knee/F04_bearing_cover",
+      "left_knee/REF_5x3p2x8_sleeve",
+      "left_knee/REF_MR105ZZ",
+      "left_knee/REF_SM30BL_case",
+      "left_knee/REF_SM30BL_shaft",
+      "left_knee/REF_SM30BL_horn",
+      "left_knee/fixed_hardware",
+      "left_knee/moving_hardware",
+      "left_knee/rear_plugs",
+      "left_knee/moving_port_heads",
+      "left_knee/moving_port_shanks"
+    ],
+    "fixed": [
+      "left_ankle/F01_fixed_saddle",
+      "left_ankle/F02_moving_fork",
+      "left_ankle/F03_drive_cheek",
+      "left_ankle/F04_bearing_cover",
+      "left_ankle/REF_5x3p2x8_sleeve",
+      "left_ankle/REF_MR105ZZ",
+      "left_ankle/REF_SM30BL_case",
+      "left_ankle/REF_SM30BL_shaft",
+      "left_ankle/REF_SM30BL_horn",
+      "left_ankle/fixed_hardware",
+      "left_ankle/moving_hardware",
+      "left_ankle/rear_plugs"
+    ],
+    "route": {
+      "direction": [
+        0.009999500037496877,
+        0.0,
+        0.9999500037496877
+      ],
+      "finish_mm": 37.75188870824872,
+      "sample_spacing": 0.1,
+      "samples": 379,
+      "hit": null
+    }
+  },
+  "21": {
+    "moving": [
+      "right_shin"
+    ],
+    "fixed": [
+      "right_knee/F01_fixed_saddle",
+      "right_knee/F02_moving_fork",
+      "right_knee/F03_drive_cheek",
+      "right_knee/F04_bearing_cover",
+      "right_knee/REF_5x3p2x8_sleeve",
+      "right_knee/REF_MR105ZZ",
+      "right_knee/REF_SM30BL_case",
+      "right_knee/REF_SM30BL_shaft",
+      "right_knee/REF_SM30BL_horn",
+      "right_knee/fixed_hardware",
+      "right_knee/moving_hardware",
+      "right_knee/rear_plugs"
+    ],
+    "route": {
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "finish_mm": 3.2000094257812464,
+      "sample_spacing": 0.1,
+      "samples": 34,
+      "hit": {
+        "at_mm": 0.0,
+        "part": [
+          "right_shin",
+          "right_knee/F02_moving_fork"
+        ]
+      }
+    },
+    "trials": [
+      {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "finish_mm": 108.3500012553711,
+        "sample_spacing": 0.1,
+        "samples": 1085,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.024992191160203066,
+          0.0,
+          0.9996876464081226
+        ],
+        "finish_mm": 108.38385534188866,
+        "sample_spacing": 0.1,
+        "samples": 1085,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.04993761694389223,
+          0.0,
+          0.9987523388778446
+        ],
+        "finish_mm": 108.48535421414734,
+        "sample_spacing": 0.1,
+        "samples": 1086,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.09950371902099893,
+          0.0,
+          0.9950371902099893
+        ],
+        "finish_mm": 108.89040361647717,
+        "sample_spacing": 0.1,
+        "samples": 1090,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.19611613513818402,
+          0.0,
+          0.9805806756909201
+        ],
+        "finish_mm": 110.49575413978799,
+        "sample_spacing": 0.1,
+        "samples": 1106,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.4472135954999579,
+          0.0,
+          0.8944271909999159
+        ],
+        "finish_mm": 63.9515390401783,
+        "sample_spacing": 0.1,
+        "samples": 641,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.7071067811865475,
+          0.0,
+          0.7071067811865475
+        ],
+        "finish_mm": 40.44650464802836,
+        "sample_spacing": 0.1,
+        "samples": 406,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.8944271909999159,
+          0.0,
+          0.4472135954999579
+        ],
+        "finish_mm": 31.97576952008915,
+        "sample_spacing": 0.1,
+        "samples": 321,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.9805806756909202,
+          0.0,
+          0.19611613513818404
+        ],
+        "finish_mm": 29.16638928435176,
+        "sample_spacing": 0.1,
+        "samples": 293,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      },
+      {
+        "direction": [
+          0.9950371902099892,
+          0.0,
+          0.09950371902099892
+        ],
+        "finish_mm": 28.742641976907837,
+        "sample_spacing": 0.1,
+        "samples": 289,
+        "hit": {
+          "at_mm": 0.0,
+          "part": [
+            "right_shin",
+            "right_knee/F02_moving_fork"
+          ]
+        }
+      }
+    ]
+  },
+  "22": {
+    "moving": [
+      "right_shin",
+      "right_knee/F01_fixed_saddle",
+      "right_knee/F02_moving_fork",
+      "right_knee/F03_drive_cheek",
+      "right_knee/F04_bearing_cover",
+      "right_knee/REF_5x3p2x8_sleeve",
+      "right_knee/REF_MR105ZZ",
+      "right_knee/REF_SM30BL_case",
+      "right_knee/REF_SM30BL_shaft",
+      "right_knee/REF_SM30BL_horn",
+      "right_knee/fixed_hardware",
+      "right_knee/moving_hardware",
+      "right_knee/rear_plugs",
+      "right_knee/moving_port_heads",
+      "right_knee/moving_port_shanks"
+    ],
+    "fixed": [
+      "right_ankle/F01_fixed_saddle",
+      "right_ankle/F02_moving_fork",
+      "right_ankle/F03_drive_cheek",
+      "right_ankle/F04_bearing_cover",
+      "right_ankle/REF_5x3p2x8_sleeve",
+      "right_ankle/REF_MR105ZZ",
+      "right_ankle/REF_SM30BL_case",
+      "right_ankle/REF_SM30BL_shaft",
+      "right_ankle/REF_SM30BL_horn",
+      "right_ankle/fixed_hardware",
+      "right_ankle/moving_hardware",
+      "right_ankle/rear_plugs"
+    ],
+    "route": {
+      "direction": [
+        0.009999500037496877,
+        0.0,
+        0.9999500037496877
+      ],
+      "finish_mm": 37.75188870824872,
+      "sample_spacing": 0.1,
+      "samples": 379,
+      "hit": null
+    }
+  }
+}

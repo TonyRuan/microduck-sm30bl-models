@@ -1,0 +1,230 @@
+{
+  "method": "Fully dense homogeneous isotropic linear solid. Nominal assumed E=1500 MPa, nu=0.34. F02 drive-side upper bolt lands clamped; steel idler sleeve bore constrained only in local X and Y (Z sliding). Equal quarter loads on 4 output-face bolt lands, area-weighted within each land. X=20 N transverse creates approx 0.48 Nm about Z; Z=10 N pries axially. Mesh is actual F02 FDM CAD. Screw/nut/spline clearance, bolt slip, bearing flexibility, infill, layer anisotropy, creep, temperature, impact and fatigue not included. Results are stiffness screening, not rated strength or safety factors.",
+  "refined_before": {
+    "edge_target_mm": 1.2,
+    "tetrahedra": 29333,
+    "nodes": 7676,
+    "drive_patch_nodes": 123,
+    "idler_radial_nodes": 43,
+    "results": [
+      {
+        "applied_force_N": [
+          20.0,
+          0.0,
+          0.0
+        ],
+        "applied_moment_about_origin_Nmm": [
+          0.0,
+          340.296,
+          -480.0
+        ],
+        "drive_land_reaction_N": [
+          -12.6696,
+          0.0052,
+          -0.0
+        ],
+        "idler_journal_reaction_N": [
+          -7.3304,
+          -0.0052,
+          0.0
+        ],
+        "weighted_output_port_displacement_mm": [
+          0.0589,
+          -8e-05,
+          3e-05
+        ],
+        "max_displacement_mm": 0.0645,
+        "maximum_at_xyz_mm": [
+          10.0,
+          24.0,
+          15.642
+        ]
+      },
+      {
+        "applied_force_N": [
+          0.0,
+          0.0,
+          10.0
+        ],
+        "applied_moment_about_origin_Nmm": [
+          240.0,
+          -0.033,
+          0.0
+        ],
+        "drive_land_reaction_N": [
+          0.0039,
+          0.5554,
+          -10.0
+        ],
+        "idler_journal_reaction_N": [
+          -0.0039,
+          -0.5554,
+          -0.0
+        ],
+        "weighted_output_port_displacement_mm": [
+          2e-05,
+          0.00348,
+          0.00748
+        ],
+        "max_displacement_mm": 0.01263,
+        "maximum_at_xyz_mm": [
+          0.583,
+          -7.778,
+          -15.4
+        ]
+      }
+    ]
+  },
+  "meshes": [
+    {
+      "edge_target_mm": 1.7,
+      "tetrahedra": 14104,
+      "nodes": 4102,
+      "drive_patch_nodes": 92,
+      "idler_radial_nodes": 37,
+      "results": [
+        {
+          "applied_force_N": [
+            20.0,
+            0.0,
+            0.0
+          ],
+          "applied_moment_about_origin_Nmm": [
+            0.0,
+            339.731,
+            -480.0
+          ],
+          "drive_land_reaction_N": [
+            -12.7921,
+            0.0048,
+            0.0
+          ],
+          "idler_journal_reaction_N": [
+            -7.2079,
+            -0.0048,
+            -0.0
+          ],
+          "weighted_output_port_displacement_mm": [
+            0.05433,
+            0.00015,
+            3e-05
+          ],
+          "max_displacement_mm": 0.05951,
+          "maximum_at_xyz_mm": [
+            -10.0,
+            24.0,
+            14.15
+          ]
+        },
+        {
+          "applied_force_N": [
+            0.0,
+            0.0,
+            10.0
+          ],
+          "applied_moment_about_origin_Nmm": [
+            240.0,
+            -0.148,
+            0.0
+          ],
+          "drive_land_reaction_N": [
+            0.0055,
+            0.5628,
+            -10.0
+          ],
+          "idler_journal_reaction_N": [
+            -0.0055,
+            -0.5628,
+            -0.0
+          ],
+          "weighted_output_port_displacement_mm": [
+            1e-05,
+            0.00319,
+            0.00701
+          ],
+          "max_displacement_mm": 0.01117,
+          "maximum_at_xyz_mm": [
+            0.815,
+            -7.757,
+            -15.4
+          ]
+        }
+      ]
+    },
+    {
+      "edge_target_mm": 1.2,
+      "tetrahedra": 28261,
+      "nodes": 7452,
+      "drive_patch_nodes": 114,
+      "idler_radial_nodes": 43,
+      "results": [
+        {
+          "applied_force_N": [
+            20.0,
+            0.0,
+            0.0
+          ],
+          "applied_moment_about_origin_Nmm": [
+            0.0,
+            340.101,
+            -480.0
+          ],
+          "drive_land_reaction_N": [
+            -12.6476,
+            -0.008,
+            -0.0
+          ],
+          "idler_journal_reaction_N": [
+            -7.3524,
+            0.008,
+            -0.0
+          ],
+          "weighted_output_port_displacement_mm": [
+            0.05893,
+            3e-05,
+            3e-05
+          ],
+          "max_displacement_mm": 0.06456,
+          "maximum_at_xyz_mm": [
+            -10.0,
+            24.0,
+            15.642
+          ]
+        },
+        {
+          "applied_force_N": [
+            0.0,
+            0.0,
+            10.0
+          ],
+          "applied_moment_about_origin_Nmm": [
+            240.0,
+            -0.114,
+            0.0
+          ],
+          "drive_land_reaction_N": [
+            0.0004,
+            0.5551,
+            -10.0
+          ],
+          "idler_journal_reaction_N": [
+            -0.0004,
+            -0.5551,
+            0.0
+          ],
+          "weighted_output_port_displacement_mm": [
+            2e-05,
+            0.0035,
+            0.00749
+          ],
+          "max_displacement_mm": 0.01271,
+          "maximum_at_xyz_mm": [
+            0.583,
+            -7.778,
+            -15.4
+          ]
+        }
+      ]
+    }
+  ]
+}

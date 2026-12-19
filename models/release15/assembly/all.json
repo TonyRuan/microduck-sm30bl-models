@@ -1,0 +1,4033 @@
+{
+  "steps": [
+    {
+      "seq": 1,
+      "pairs": 12,
+      "moving_components": 1,
+      "fixed_components": 12,
+      "already_installed_bolts": 0,
+      "end_mm": 5.0,
+      "step_mm": 0.05,
+      "poses": 201,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 1
+    },
+    {
+      "seq": 2,
+      "pairs": 168,
+      "moving_components": 14,
+      "fixed_components": 12,
+      "already_installed_bolts": 4,
+      "end_mm": 56.0,
+      "step_mm": 0.05,
+      "poses": 1221,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 2
+    },
+    {
+      "seq": 3,
+      "pairs": 27,
+      "moving_components": 1,
+      "fixed_components": 27,
+      "already_installed_bolts": 8,
+      "end_mm": 45.0,
+      "step_mm": 0.05,
+      "poses": 1001,
+      "peak_mm3": 3.462598452408372e-08,
+      "collisions": {
+        "head_yaw_roll / head_yaw/F01_fixed_saddle": {
+          "mm3": 3.462598452408372e-08,
+          "q": 0.0,
+          "box": [
+            57.046321868896484,
+            7.5499604910628495,
+            382.5913900490246,
+            58.27278064632191,
+            8.27528533364431,
+            385.23638916015625
+          ]
+        }
+      },
+      "step": 3
+    },
+    {
+      "seq": 4,
+      "pairs": 348,
+      "moving_components": 29,
+      "fixed_components": 12,
+      "already_installed_bolts": 12,
+      "end_mm": 69.0,
+      "step_mm": 0.05,
+      "poses": 1481,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 4
+    },
+    {
+      "seq": 6,
+      "pairs": 42,
+      "moving_components": 1,
+      "fixed_components": 42,
+      "already_installed_bolts": 16,
+      "end_mm": 99.0,
+      "step_mm": 0.05,
+      "poses": 2081,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 5
+    },
+    {
+      "seq": 5,
+      "pairs": 528,
+      "moving_components": 44,
+      "fixed_components": 12,
+      "already_installed_bolts": 20,
+      "end_mm": 86.0,
+      "step_mm": 0.05,
+      "poses": 1821,
+      "peak_mm3": 2.751129812850195e-06,
+      "collisions": {
+        "head_carrier / mouth/F01_fixed_saddle": {
+          "mm3": 2.751129812850195e-06,
+          "q": 0.0,
+          "box": [
+            38.23893256731714,
+            59.63005619260069,
+            348.1205749511719,
+            39.88267517089844,
+            60.449944915822556,
+            348.5152415917289
+          ]
+        }
+      },
+      "step": 6
+    },
+    {
+      "seq": 7,
+      "pairs": 57,
+      "moving_components": 1,
+      "fixed_components": 57,
+      "already_installed_bolts": 24,
+      "end_mm": 116.0,
+      "step_mm": 0.05,
+      "poses": 2421,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 7
+    },
+    {
+      "seq": 8,
+      "pairs": 59,
+      "moving_components": 1,
+      "fixed_components": 59,
+      "already_installed_bolts": 28,
+      "end_mm": 87.0,
+      "step_mm": 0.05,
+      "poses": 1841,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 8
+    },
+    {
+      "seq": 9,
+      "pairs": 732,
+      "moving_components": 61,
+      "fixed_components": 12,
+      "already_installed_bolts": 32,
+      "end_mm": 107.0,
+      "step_mm": 0.05,
+      "poses": 2241,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 9
+    },
+    {
+      "seq": 10,
+      "pairs": 74,
+      "moving_components": 1,
+      "fixed_components": 74,
+      "already_installed_bolts": 36,
+      "end_mm": 76.0,
+      "step_mm": 0.05,
+      "poses": 1621,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 10
+    },
+    {
+      "seq": 12,
+      "pairs": 12,
+      "moving_components": 1,
+      "fixed_components": 12,
+      "already_installed_bolts": 0,
+      "end_mm": 2.0,
+      "step_mm": 0.05,
+      "poses": 81,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 12
+    },
+    {
+      "seq": 13,
+      "pairs": 168,
+      "moving_components": 14,
+      "fixed_components": 12,
+      "already_installed_bolts": 4,
+      "end_mm": 39.0,
+      "step_mm": 0.05,
+      "poses": 881,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 13
+    },
+    {
+      "seq": 14,
+      "pairs": 27,
+      "moving_components": 1,
+      "fixed_components": 27,
+      "already_installed_bolts": 8,
+      "end_mm": 53.0,
+      "step_mm": 0.05,
+      "poses": 1161,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 14
+    },
+    {
+      "seq": 15,
+      "pairs": 348,
+      "moving_components": 29,
+      "fixed_components": 12,
+      "already_installed_bolts": 12,
+      "end_mm": 40.0,
+      "step_mm": 0.05,
+      "poses": 901,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 15
+    },
+    {
+      "seq": 16,
+      "pairs": 12,
+      "moving_components": 1,
+      "fixed_components": 12,
+      "already_installed_bolts": 0,
+      "end_mm": 37.0,
+      "step_mm": 0.05,
+      "poses": 841,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 16
+    },
+    {
+      "seq": 17,
+      "pairs": 14,
+      "moving_components": 1,
+      "fixed_components": 14,
+      "already_installed_bolts": 4,
+      "end_mm": 61.0,
+      "step_mm": 0.05,
+      "poses": 1321,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 17
+    },
+    {
+      "seq": 18,
+      "pairs": 192,
+      "moving_components": 16,
+      "fixed_components": 12,
+      "already_installed_bolts": 8,
+      "end_mm": 51.0,
+      "step_mm": 0.05,
+      "poses": 1121,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 18
+    },
+    {
+      "seq": 19,
+      "pairs": 1218,
+      "moving_components": 29,
+      "fixed_components": 42,
+      "already_installed_bolts": 28,
+      "end_mm": 70.0,
+      "step_mm": 0.05,
+      "poses": 1501,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 19
+    },
+    {
+      "seq": 20,
+      "pairs": 72,
+      "moving_components": 1,
+      "fixed_components": 72,
+      "already_installed_bolts": 32,
+      "end_mm": 28.0,
+      "step_mm": 0.05,
+      "poses": 661,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 20
+    },
+    {
+      "seq": 21,
+      "pairs": 12,
+      "moving_components": 1,
+      "fixed_components": 12,
+      "already_installed_bolts": 0,
+      "end_mm": 2.0,
+      "step_mm": 0.05,
+      "poses": 81,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 21
+    },
+    {
+      "seq": 22,
+      "pairs": 168,
+      "moving_components": 14,
+      "fixed_components": 12,
+      "already_installed_bolts": 4,
+      "end_mm": 39.0,
+      "step_mm": 0.05,
+      "poses": 881,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 22
+    },
+    {
+      "seq": 23,
+      "pairs": 27,
+      "moving_components": 1,
+      "fixed_components": 27,
+      "already_installed_bolts": 8,
+      "end_mm": 53.0,
+      "step_mm": 0.05,
+      "poses": 1161,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 23
+    },
+    {
+      "seq": 24,
+      "pairs": 348,
+      "moving_components": 29,
+      "fixed_components": 12,
+      "already_installed_bolts": 12,
+      "end_mm": 40.0,
+      "step_mm": 0.05,
+      "poses": 901,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 24
+    },
+    {
+      "seq": 25,
+      "pairs": 12,
+      "moving_components": 1,
+      "fixed_components": 12,
+      "already_installed_bolts": 0,
+      "end_mm": 37.0,
+      "step_mm": 0.05,
+      "poses": 841,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 25
+    },
+    {
+      "seq": 26,
+      "pairs": 14,
+      "moving_components": 1,
+      "fixed_components": 14,
+      "already_installed_bolts": 4,
+      "end_mm": 61.0,
+      "step_mm": 0.05,
+      "poses": 1321,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 26
+    },
+    {
+      "seq": 27,
+      "pairs": 192,
+      "moving_components": 16,
+      "fixed_components": 12,
+      "already_installed_bolts": 8,
+      "end_mm": 51.0,
+      "step_mm": 0.05,
+      "poses": 1121,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 27
+    },
+    {
+      "seq": 28,
+      "pairs": 1218,
+      "moving_components": 29,
+      "fixed_components": 42,
+      "already_installed_bolts": 28,
+      "end_mm": 70.0,
+      "step_mm": 0.05,
+      "poses": 1501,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 28
+    },
+    {
+      "seq": 29,
+      "pairs": 72,
+      "moving_components": 1,
+      "fixed_components": 72,
+      "already_installed_bolts": 32,
+      "end_mm": 28.0,
+      "step_mm": 0.05,
+      "poses": 661,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 29
+    },
+    {
+      "seq": 30,
+      "pairs": 74,
+      "moving_components": 1,
+      "fixed_components": 74,
+      "already_installed_bolts": 36,
+      "end_mm": 83.0,
+      "step_mm": 0.05,
+      "poses": 1761,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 30
+    },
+    {
+      "seq": 31,
+      "pairs": 5624,
+      "moving_components": 76,
+      "fixed_components": 74,
+      "already_installed_bolts": 76,
+      "end_mm": 90.0,
+      "step_mm": 0.05,
+      "poses": 1901,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 31
+    },
+    {
+      "seq": 310,
+      "pairs": 302,
+      "moving_components": 2,
+      "fixed_components": 151,
+      "already_installed_bolts": 80,
+      "end_mm": 53.0,
+      "step_mm": 0.05,
+      "poses": 1161,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": "31A"
+    },
+    {
+      "seq": 32,
+      "pairs": 153,
+      "moving_components": 1,
+      "fixed_components": 153,
+      "already_installed_bolts": 80,
+      "end_mm": 131.0,
+      "step_mm": 0.05,
+      "poses": 2721,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 32
+    },
+    {
+      "seq": 33,
+      "pairs": 155,
+      "moving_components": 1,
+      "fixed_components": 155,
+      "already_installed_bolts": 84,
+      "end_mm": 131.0,
+      "step_mm": 0.05,
+      "poses": 2721,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 33
+    },
+    {
+      "seq": 34,
+      "pairs": 12166,
+      "moving_components": 158,
+      "fixed_components": 77,
+      "already_installed_bolts": 132,
+      "end_mm": 118.0,
+      "step_mm": 0.05,
+      "poses": 2461,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 34
+    },
+    {
+      "seq": 35,
+      "pairs": 236,
+      "moving_components": 1,
+      "fixed_components": 236,
+      "already_installed_bolts": 136,
+      "end_mm": 131.0,
+      "step_mm": 0.05,
+      "poses": 2721,
+      "peak_mm3": 5.531108289371324e-08,
+      "collisions": {
+        "skin/head_R / head_roll/F01_fixed_saddle": {
+          "mm3": 5.531108289371324e-08,
+          "q": 0.0,
+          "box": [
+            -9.515145301818848,
+            -1.427483531108312,
+            380.7167053222656,
+            -9.377180099487305,
+            -1.191037654876709,
+            380.7167663574219
+          ]
+        }
+      },
+      "step": 35
+    },
+    {
+      "seq": 36,
+      "pairs": 238,
+      "moving_components": 1,
+      "fixed_components": 238,
+      "already_installed_bolts": 140,
+      "end_mm": 130.0,
+      "step_mm": 0.05,
+      "poses": 2701,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 36
+    },
+    {
+      "seq": 370,
+      "pairs": 240,
+      "moving_components": 1,
+      "fixed_components": 240,
+      "already_installed_bolts": 144,
+      "end_mm": 24.0,
+      "step_mm": 0.05,
+      "poses": 581,
+      "peak_mm3": 0.0,
+      "collisions": {},
+      "step": 37
+    }
+  ],
+  "bolts": [
+    {
+      "seq": 1,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        49.87248760000001,
+        -9.0,
+        325.289172
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 1
+    },
+    {
+      "seq": 1,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        49.87248760000001,
+        3.0,
+        325.289172
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 1
+    },
+    {
+      "seq": 1,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        39.87248760000001,
+        -9.0,
+        325.289172
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 1
+    },
+    {
+      "seq": 1,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        39.87248760000001,
+        3.0,
+        325.289172
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 1
+    },
+    {
+      "seq": 2,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        21.669471873153505,
+        0.7332838429891897,
+        374.21675200000004
+      ],
+      "axis": [
+        -0.8607420270039436,
+        0.5090414157503712,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 2
+    },
+    {
+      "seq": 2,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        21.669471873153505,
+        0.7332838429891897,
+        386.21675200000004
+      ],
+      "axis": [
+        -0.8607420270039436,
+        0.5090414157503712,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 2
+    },
+    {
+      "seq": 2,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        26.759886030657213,
+        9.340704113028627,
+        374.21675200000004
+      ],
+      "axis": [
+        -0.8607420270039436,
+        0.5090414157503712,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 2
+    },
+    {
+      "seq": 2,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        26.759886030657213,
+        9.340704113028627,
+        386.21675200000004
+      ],
+      "axis": [
+        -0.8607420270039436,
+        0.5090414157503712,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 2
+    },
+    {
+      "seq": 3,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        68.57066763919534,
+        1.4598068745709636,
+        374.21675200000004
+      ],
+      "axis": [
+        0.5090414157503712,
+        0.8607420270039436,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 3
+    },
+    {
+      "seq": 3,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        68.57066763919534,
+        1.4598068745709636,
+        386.21675200000004
+      ],
+      "axis": [
+        0.5090414157503712,
+        0.8607420270039436,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 3
+    },
+    {
+      "seq": 3,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        58.24176331514801,
+        7.568303863575418,
+        374.21675200000004
+      ],
+      "axis": [
+        0.5090414157503712,
+        0.8607420270039436,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 3
+    },
+    {
+      "seq": 3,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        58.24176331514801,
+        7.568303863575418,
+        386.21675200000004
+      ],
+      "axis": [
+        0.5090414157503712,
+        0.8607420270039436,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 3
+    },
+    {
+      "seq": 4,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -25.0772524,
+        23.82,
+        366.21675200000004
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 4
+    },
+    {
+      "seq": 4,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -13.077252399999999,
+        23.82,
+        366.21675200000004
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 4
+    },
+    {
+      "seq": 4,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -25.0772524,
+        23.82,
+        356.21675200000004
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 4
+    },
+    {
+      "seq": 4,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -13.077252399999999,
+        23.82,
+        356.21675200000004
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 4
+    },
+    {
+      "seq": 6,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -25.0772524,
+        -16.18,
+        341.71675200000004
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 5
+    },
+    {
+      "seq": 6,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -13.077252399999999,
+        -16.18,
+        341.71675200000004
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 5
+    },
+    {
+      "seq": 6,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -25.0772524,
+        -4.18,
+        341.71675200000004
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 5
+    },
+    {
+      "seq": 6,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -13.077252399999999,
+        -4.18,
+        341.71675200000004
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 5
+    },
+    {
+      "seq": 5,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.762384278447023,
+        56.900000000000006,
+        351.75066437393986
+      ],
+      "axis": [
+        -0.23344536385590553,
+        0.0,
+        -0.9723699203976766
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 6
+    },
+    {
+      "seq": 5,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.762384278447023,
+        44.900000000000006,
+        351.75066437393986
+      ],
+      "axis": [
+        -0.23344536385590553,
+        0.0,
+        -0.9723699203976766
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 6
+    },
+    {
+      "seq": 5,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        36.430823323219144,
+        56.900000000000006,
+        348.949320007669
+      ],
+      "axis": [
+        -0.23344536385590553,
+        0.0,
+        -0.9723699203976766
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 6
+    },
+    {
+      "seq": 5,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        36.430823323219144,
+        44.900000000000006,
+        348.949320007669
+      ],
+      "axis": [
+        -0.23344536385590553,
+        0.0,
+        -0.9723699203976766
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 6
+    },
+    {
+      "seq": 7,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        69.37659250882378,
+        56.900000000000006,
+        366.23591286944674
+      ],
+      "axis": [
+        0.9723699203976766,
+        0.0,
+        -0.23344536385590553
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 7
+    },
+    {
+      "seq": 7,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        69.37659250882378,
+        44.900000000000006,
+        366.23591286944674
+      ],
+      "axis": [
+        0.9723699203976766,
+        0.0,
+        -0.23344536385590553
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 7
+    },
+    {
+      "seq": 7,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        67.04213887026471,
+        56.900000000000006,
+        356.5122136654699
+      ],
+      "axis": [
+        0.9723699203976766,
+        0.0,
+        -0.23344536385590553
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 7
+    },
+    {
+      "seq": 7,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        67.04213887026471,
+        44.900000000000006,
+        356.5122136654699
+      ],
+      "axis": [
+        0.9723699203976766,
+        0.0,
+        -0.23344536385590553
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 7
+    },
+    {
+      "seq": 8,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        25.372487600000007,
+        -9.0,
+        285.289172
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 8
+    },
+    {
+      "seq": 8,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        25.372487600000007,
+        3.0,
+        285.289172
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 8
+    },
+    {
+      "seq": 8,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        25.372487600000007,
+        -9.0,
+        297.289172
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 8
+    },
+    {
+      "seq": 8,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        25.372487600000007,
+        3.0,
+        297.289172
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 8
+    },
+    {
+      "seq": 9,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        33.35902,
+        -9.0,
+        234.24795199999997
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 9
+    },
+    {
+      "seq": 9,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        33.35902,
+        3.0,
+        234.24795199999997
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 9
+    },
+    {
+      "seq": 9,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        33.35902,
+        -9.0,
+        222.24795199999997
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 9
+    },
+    {
+      "seq": 9,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        33.35902,
+        3.0,
+        222.24795199999997
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 9
+    },
+    {
+      "seq": 10,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        64.3724876,
+        -9.0,
+        285.289172
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 10
+    },
+    {
+      "seq": 10,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        64.3724876,
+        3.0,
+        285.289172
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 10
+    },
+    {
+      "seq": 10,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        64.3724876,
+        -9.0,
+        297.289172
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 10
+    },
+    {
+      "seq": 10,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        64.3724876,
+        3.0,
+        297.289172
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 10
+    },
+    {
+      "seq": 11,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        72.35902,
+        -9.0,
+        234.24795199999997
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 11
+    },
+    {
+      "seq": 11,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        72.35902,
+        3.0,
+        234.24795199999997
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 11
+    },
+    {
+      "seq": 11,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        72.35902,
+        -9.0,
+        222.24795199999997
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 11
+    },
+    {
+      "seq": 11,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        72.35902,
+        3.0,
+        222.24795199999997
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 11
+    },
+    {
+      "seq": 12,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -52.959832,
+        98.0,
+        86.647952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 12
+    },
+    {
+      "seq": 12,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -52.959832,
+        86.0,
+        86.647952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 12
+    },
+    {
+      "seq": 12,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -62.959832,
+        98.0,
+        86.647952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 12
+    },
+    {
+      "seq": 12,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -62.959832,
+        86.0,
+        86.647952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 12
+    },
+    {
+      "seq": 13,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -29.459832,
+        72.9,
+        56.047952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 13
+    },
+    {
+      "seq": 13,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -29.459832,
+        84.9,
+        56.047952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 13
+    },
+    {
+      "seq": 13,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -29.459832,
+        72.9,
+        44.047952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 13
+    },
+    {
+      "seq": 13,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -29.459832,
+        84.9,
+        44.047952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 13
+    },
+    {
+      "seq": 14,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -38.459832,
+        98.0,
+        126.647952
+      ],
+      "axis": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 14
+    },
+    {
+      "seq": 14,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -38.459832,
+        86.0,
+        126.647952
+      ],
+      "axis": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 14
+    },
+    {
+      "seq": 14,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {
+        "left_thigh": 6.026046
+      },
+      "side": {
+        "outward": [
+          0.0,
+          116.287,
+          -319.495
+        ],
+        "above_seat_mm": 2.0
+      },
+      "point": [
+        -38.459832,
+        98.0,
+        114.647952
+      ],
+      "axis": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "head_extended": {},
+      "step": 14
+    },
+    {
+      "seq": 14,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {
+        "left_thigh": 6.026046
+      },
+      "side": {
+        "outward": [
+          0.0,
+          -116.287,
+          319.495
+        ],
+        "above_seat_mm": 2.0
+      },
+      "point": [
+        -38.459832,
+        86.0,
+        114.647952
+      ],
+      "axis": [
+        1.0,
+        -0.0,
+        -0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "head_extended": {},
+      "step": 14
+    },
+    {
+      "seq": 15,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -8.561052,
+        98.0,
+        121.747952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 15
+    },
+    {
+      "seq": 15,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -8.561052,
+        86.0,
+        121.747952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 15
+    },
+    {
+      "seq": 15,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        3.438948,
+        98.0,
+        121.747952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 15
+    },
+    {
+      "seq": 15,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        3.438948,
+        86.0,
+        121.747952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 15
+    },
+    {
+      "seq": 16,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        2.038947999999996,
+        31.47078103544747,
+        165.76323593170494
+      ],
+      "axis": [
+        0.0,
+        0.2027872953565125,
+        0.9792228106217657
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 16
+    },
+    {
+      "seq": 16,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        14.038947999999996,
+        31.47078103544747,
+        165.76323593170494
+      ],
+      "axis": [
+        0.0,
+        0.2027872953565125,
+        0.9792228106217657
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 16
+    },
+    {
+      "seq": 16,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        2.038947999999996,
+        41.26300914166512,
+        163.73536297813982
+      ],
+      "axis": [
+        0.0,
+        0.2027872953565125,
+        0.9792228106217657
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 16
+    },
+    {
+      "seq": 16,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        14.038947999999996,
+        41.26300914166512,
+        163.73536297813982
+      ],
+      "axis": [
+        0.0,
+        0.2027872953565125,
+        0.9792228106217657
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 16
+    },
+    {
+      "seq": 17,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        2.038947999999996,
+        47.35024808142023,
+        121.62603477059974
+      ],
+      "axis": [
+        0.0,
+        0.9792228106217657,
+        -0.2027872953565125
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 17
+    },
+    {
+      "seq": 17,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        14.038947999999996,
+        47.35024808142023,
+        121.62603477059974
+      ],
+      "axis": [
+        0.0,
+        0.9792228106217657,
+        -0.2027872953565125
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 17
+    },
+    {
+      "seq": 17,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        2.038947999999996,
+        49.783695625698385,
+        133.37670849806094
+      ],
+      "axis": [
+        0.0,
+        0.9792228106217657,
+        -0.2027872953565125
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 17
+    },
+    {
+      "seq": 17,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        14.038947999999996,
+        49.783695625698385,
+        133.37670849806094
+      ],
+      "axis": [
+        0.0,
+        0.9792228106217657,
+        -0.2027872953565125
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 17
+    },
+    {
+      "seq": 18,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -0.14105200000000018,
+        7.5,
+        214.44795200000002
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 18
+    },
+    {
+      "seq": 18,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -0.14105200000000018,
+        7.5,
+        202.44795200000002
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 18
+    },
+    {
+      "seq": 18,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        9.858948,
+        7.5,
+        214.44795200000002
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 18
+    },
+    {
+      "seq": 18,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        9.858948,
+        7.5,
+        202.44795200000002
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 18
+    },
+    {
+      "seq": 19,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        31.438948,
+        98.0,
+        146.247952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 19
+    },
+    {
+      "seq": 19,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        31.438948,
+        86.0,
+        146.247952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 19
+    },
+    {
+      "seq": 19,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        31.438948,
+        98.0,
+        136.247952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 19
+    },
+    {
+      "seq": 19,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        31.438948,
+        86.0,
+        136.247952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 19
+    },
+    {
+      "seq": 20,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -53.959832,
+        72.9,
+        16.047952000000002
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 20
+    },
+    {
+      "seq": 20,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -53.959832,
+        84.9,
+        16.047952000000002
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 20
+    },
+    {
+      "seq": 20,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -43.959832,
+        72.9,
+        16.047952000000002
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 20
+    },
+    {
+      "seq": 20,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -43.959832,
+        84.9,
+        16.047952000000002
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 20
+    },
+    {
+      "seq": 21,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -62.959832,
+        -98.0,
+        86.647952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 21
+    },
+    {
+      "seq": 21,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -62.959832,
+        -86.0,
+        86.647952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 21
+    },
+    {
+      "seq": 21,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -52.959832,
+        -98.0,
+        86.647952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 21
+    },
+    {
+      "seq": 21,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -52.959832,
+        -86.0,
+        86.647952
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 21
+    },
+    {
+      "seq": 22,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -29.459832,
+        -72.9,
+        56.047952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 22
+    },
+    {
+      "seq": 22,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -29.459832,
+        -84.9,
+        56.047952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 22
+    },
+    {
+      "seq": 22,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -29.459832,
+        -72.9,
+        44.047952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 22
+    },
+    {
+      "seq": 22,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -29.459832,
+        -84.9,
+        44.047952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 22
+    },
+    {
+      "seq": 23,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -38.459832,
+        -98.0,
+        126.647952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 23
+    },
+    {
+      "seq": 23,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -38.459832,
+        -86.0,
+        126.647952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 23
+    },
+    {
+      "seq": 23,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {
+        "right_thigh": 6.026046
+      },
+      "side": {
+        "outward": [
+          0.0,
+          -116.287,
+          319.495
+        ],
+        "above_seat_mm": 2.0
+      },
+      "point": [
+        -38.459832,
+        -98.0,
+        114.647952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "head_extended": {},
+      "step": 23
+    },
+    {
+      "seq": 23,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {
+        "right_thigh": 6.026046
+      },
+      "side": {
+        "outward": [
+          0.0,
+          170.0,
+          -294.449
+        ],
+        "above_seat_mm": 2.0
+      },
+      "point": [
+        -38.459832,
+        -86.0,
+        114.647952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "head_extended": {},
+      "step": 23
+    },
+    {
+      "seq": 24,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -8.561052,
+        -98.0,
+        121.747952
+      ],
+      "axis": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 24
+    },
+    {
+      "seq": 24,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -8.561052,
+        -86.0,
+        121.747952
+      ],
+      "axis": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 24
+    },
+    {
+      "seq": 24,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        3.438948,
+        -98.0,
+        121.747952
+      ],
+      "axis": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 24
+    },
+    {
+      "seq": 24,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        3.438948,
+        -86.0,
+        121.747952
+      ],
+      "axis": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 24
+    },
+    {
+      "seq": 25,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        2.038947999999996,
+        -41.26300914166512,
+        163.73536297813982
+      ],
+      "axis": [
+        0.0,
+        -0.2027872953565125,
+        0.9792228106217657
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 25
+    },
+    {
+      "seq": 25,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        14.038947999999996,
+        -41.26300914166512,
+        163.73536297813982
+      ],
+      "axis": [
+        0.0,
+        -0.2027872953565125,
+        0.9792228106217657
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 25
+    },
+    {
+      "seq": 25,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        2.038947999999996,
+        -31.47078103544747,
+        165.76323593170494
+      ],
+      "axis": [
+        0.0,
+        -0.2027872953565125,
+        0.9792228106217657
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 25
+    },
+    {
+      "seq": 25,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        14.038947999999996,
+        -31.47078103544747,
+        165.76323593170494
+      ],
+      "axis": [
+        0.0,
+        -0.2027872953565125,
+        0.9792228106217657
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 25
+    },
+    {
+      "seq": 26,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        2.038947999999996,
+        -47.35024808142023,
+        121.62603477059974
+      ],
+      "axis": [
+        0.0,
+        -0.9792228106217657,
+        -0.2027872953565125
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 26
+    },
+    {
+      "seq": 26,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        14.038947999999996,
+        -47.35024808142023,
+        121.62603477059974
+      ],
+      "axis": [
+        0.0,
+        -0.9792228106217657,
+        -0.2027872953565125
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 26
+    },
+    {
+      "seq": 26,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        2.038947999999996,
+        -49.783695625698385,
+        133.37670849806094
+      ],
+      "axis": [
+        0.0,
+        -0.9792228106217657,
+        -0.2027872953565125
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 26
+    },
+    {
+      "seq": 26,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        14.038947999999996,
+        -49.783695625698385,
+        133.37670849806094
+      ],
+      "axis": [
+        0.0,
+        -0.9792228106217657,
+        -0.2027872953565125
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 26
+    },
+    {
+      "seq": 27,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        9.858948,
+        -7.5,
+        214.44795200000002
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 27
+    },
+    {
+      "seq": 27,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        9.858948,
+        -7.5,
+        202.44795200000002
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 27
+    },
+    {
+      "seq": 27,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -0.14105200000000018,
+        -7.5,
+        214.44795200000002
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 27
+    },
+    {
+      "seq": 27,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -0.14105200000000018,
+        -7.5,
+        202.44795200000002
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 27
+    },
+    {
+      "seq": 28,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        31.438948,
+        -98.0,
+        136.247952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 28
+    },
+    {
+      "seq": 28,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        31.438948,
+        -86.0,
+        136.247952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 28
+    },
+    {
+      "seq": 28,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        31.438948,
+        -98.0,
+        146.247952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 28
+    },
+    {
+      "seq": 28,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        31.438948,
+        -86.0,
+        146.247952
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 28
+    },
+    {
+      "seq": 29,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -43.959832,
+        -72.9,
+        16.047952000000002
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 29
+    },
+    {
+      "seq": 29,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -43.959832,
+        -84.9,
+        16.047952000000002
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 29
+    },
+    {
+      "seq": 29,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -53.959832,
+        -72.9,
+        16.047952000000002
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 29
+    },
+    {
+      "seq": 29,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -53.959832,
+        -84.9,
+        16.047952000000002
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 29
+    },
+    {
+      "seq": 30,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -14.641052,
+        47.5,
+        214.44795200000002
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 30
+    },
+    {
+      "seq": 30,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -14.641052,
+        47.5,
+        202.44795200000002
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 30
+    },
+    {
+      "seq": 30,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -14.641052,
+        35.5,
+        214.44795200000002
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 30
+    },
+    {
+      "seq": 30,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -14.641052,
+        35.5,
+        202.44795200000002
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 30
+    },
+    {
+      "seq": 31,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -14.641052,
+        -47.5,
+        214.44795200000002
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 31
+    },
+    {
+      "seq": 31,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -14.641052,
+        -47.5,
+        202.44795200000002
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 31
+    },
+    {
+      "seq": 31,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -14.641052,
+        -35.5,
+        214.44795200000002
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 31
+    },
+    {
+      "seq": 31,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -14.641052,
+        -35.5,
+        202.44795200000002
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 31
+    },
+    {
+      "seq": 32,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.358947999999998,
+        47.5,
+        214.44795200000002
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 32
+    },
+    {
+      "seq": 32,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.358947999999998,
+        47.5,
+        202.44795200000002
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 32
+    },
+    {
+      "seq": 32,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.358947999999998,
+        35.5,
+        214.44795200000002
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 32
+    },
+    {
+      "seq": 32,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.358947999999998,
+        35.5,
+        202.44795200000002
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 32
+    },
+    {
+      "seq": 33,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.358947999999998,
+        -47.5,
+        214.44795200000002
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 33
+    },
+    {
+      "seq": 33,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.358947999999998,
+        -47.5,
+        202.44795200000002
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 33
+    },
+    {
+      "seq": 33,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.358947999999998,
+        -35.5,
+        214.44795200000002
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 33
+    },
+    {
+      "seq": 33,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        24.358947999999998,
+        -35.5,
+        202.44795200000002
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 33
+    },
+    {
+      "seq": 33,
+      "hole": 5,
+      "cover": true,
+      "point": [
+        -57.333333333333336,
+        40.88888888888889,
+        211.55555555555557
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft": {},
+      "head": {},
+      "step": 33
+    },
+    {
+      "seq": 33,
+      "hole": 6,
+      "cover": true,
+      "point": [
+        -36.53333333333334,
+        40.88888888888889,
+        176.0888888888889
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft": {},
+      "head": {},
+      "step": 33
+    },
+    {
+      "seq": 33,
+      "hole": 7,
+      "cover": true,
+      "point": [
+        -57.333333333333336,
+        -40.88888888888889,
+        211.55555555555557
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "shaft": {},
+      "head": {},
+      "step": 33
+    },
+    {
+      "seq": 33,
+      "hole": 8,
+      "cover": true,
+      "point": [
+        -36.53333333333334,
+        -40.88888888888889,
+        176.0888888888889
+      ],
+      "axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "shaft": {},
+      "head": {},
+      "step": 33
+    },
+    {
+      "seq": 34,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        47.85902,
+        -9.0,
+        194.24795199999997
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 34
+    },
+    {
+      "seq": 34,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        47.85902,
+        3.0,
+        194.24795199999997
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 34
+    },
+    {
+      "seq": 34,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        57.85902,
+        -9.0,
+        194.24795199999997
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 34
+    },
+    {
+      "seq": 34,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        57.85902,
+        3.0,
+        194.24795199999997
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 34
+    },
+    {
+      "seq": 35,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -25.0772524,
+        -16.18,
+        380.71675200000004
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 35
+    },
+    {
+      "seq": 35,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -13.077252399999999,
+        -16.18,
+        380.71675200000004
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 35
+    },
+    {
+      "seq": 35,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -25.0772524,
+        -4.18,
+        380.71675200000004
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 35
+    },
+    {
+      "seq": 35,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        -13.077252399999999,
+        -4.18,
+        380.71675200000004
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 35
+    },
+    {
+      "seq": 36,
+      "hole": 1,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        33.86675346882734,
+        56.900000000000006,
+        389.67309126944923
+      ],
+      "axis": [
+        0.23344536385590553,
+        0.0,
+        0.9723699203976766
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 36
+    },
+    {
+      "seq": 36,
+      "hole": 2,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        33.86675346882734,
+        44.900000000000006,
+        389.67309126944923
+      ],
+      "axis": [
+        0.23344536385590553,
+        0.0,
+        0.9723699203976766
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 36
+    },
+    {
+      "seq": 36,
+      "hole": 3,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        45.535192513599455,
+        56.900000000000006,
+        386.87174690317835
+      ],
+      "axis": [
+        0.23344536385590553,
+        0.0,
+        0.9723699203976766
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 36
+    },
+    {
+      "seq": 36,
+      "hole": 4,
+      "head": {},
+      "shaft": {},
+      "driver": {},
+      "long_approach": {},
+      "side": null,
+      "point": [
+        45.535192513599455,
+        44.900000000000006,
+        386.87174690317835
+      ],
+      "axis": [
+        0.23344536385590553,
+        0.0,
+        0.9723699203976766
+      ],
+      "shaft_head_axis": {},
+      "driver_40": {},
+      "shaft_extended": {},
+      "step": 36
+    },
+    {
+      "seq": 370,
+      "hole": 1,
+      "cover": true,
+      "point": [
+        130.0,
+        49.6,
+        369.642624
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft": {},
+      "head": {},
+      "step": 37
+    },
+    {
+      "seq": 370,
+      "hole": 2,
+      "cover": true,
+      "point": [
+        130.0,
+        49.6,
+        392.842624
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft": {},
+      "head": {},
+      "step": 37
+    },
+    {
+      "seq": 370,
+      "hole": 3,
+      "cover": true,
+      "point": [
+        130.0,
+        -49.6,
+        369.642624
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft": {},
+      "head": {},
+      "step": 37
+    },
+    {
+      "seq": 370,
+      "hole": 4,
+      "cover": true,
+      "point": [
+        130.0,
+        -49.6,
+        392.842624
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft": {},
+      "head": {},
+      "step": 37
+    }
+  ],
+  "sources": {
+    "head_L": "c376ba5bcea763fdbfc81b95d7420288a33cd185406a7584f8697bc4dfc81b14",
+    "head_R": "533abc65a6c30585ba7398fa672e7f186a92941939a692fb259f078fdd7fea49",
+    "lower_bill": "19d60821f6e8c9d1966f07e8890f0ec7fa40ba40d78e5804b6172ab1750ac2c6",
+    "F02_moving_fork": "7e88bd169ef235e8de15d21b47a48bd3b26773439fab970485f2da6a530773d2",
+    "F01_fixed_saddle": "196a1501fd9c33b5ed1eff9a53f7524415f4467a1d2071bc00ed4ddd9d216a06",
+    "head_carrier": "ae00a58d1eb0a4ea8d0cc796f3bd23c31ba9a811ba137d946c4526b1d7e7440c",
+    "head_yaw_roll": "d818cb08105ecfa5f5fc4ad904ac670de0b0c7b3f8c228de706f5edf4fb204cb",
+    "head_pitch_yaw": "f4550d63bfcfa17e0ebcd2d696814f177f9d3c98bf79ce5ee17986b2f1e56e79",
+    "face": "c558630365156d56da112ae5ea0301b62d7d01562368a6a70e7b71ba8211a78b"
+  }
+}

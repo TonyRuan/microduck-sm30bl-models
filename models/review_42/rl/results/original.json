@@ -1,0 +1,67 @@
+{
+  "mujoco": "4.1.0",
+  "configuration": {
+    "axis_component_error": 0.0,
+    "anchor_mm_error": 5.684341886080802e-14,
+    "range_deg_error": 8.98992880138394e-10,
+    "force_cap_error_Nm": 0.0,
+    "one_free_base": true,
+    "no_mocap_or_constraints": true
+  },
+  "walk": {
+    "samples": 20001,
+    "duration_s": 20.0,
+    "forward_com_m": 1.764243241230529,
+    "forward_steps": 119,
+    "all_swings": 119,
+    "min_swing_advance_mm": 12.798,
+    "alternations": 118,
+    "over_limit_deg": {
+      "mouth": 0.02164791362955027
+    },
+    "peak_vertical_force_per_foot_N": [
+      225.80124003005395,
+      239.73994483058297
+    ],
+    "max_combined_force_N": 264.0290684974773,
+    "p99_vertical_force_N": 47.074646110765656,
+    "max_torque_Nm": 0.980665,
+    "max_speed_rad_s": 6.53895399527784,
+    "max_motoring_speed_rad_s": 4.223445723715751,
+    "peak_omega_axis": "left_ankle",
+    "peak_omega_s": 19.685,
+    "peak_omega_power_W": -6.412523319779143
+  },
+  "ppo": {
+    "samples": 20001,
+    "duration_s": 20.0,
+    "forward_com_m": 1.7081573365456564,
+    "forward_steps": 119,
+    "all_swings": 119,
+    "min_swing_advance_mm": 15.274,
+    "alternations": 118,
+    "over_limit_deg": {
+      "mouth": 0.02205305713325766
+    },
+    "peak_vertical_force_per_foot_N": [
+      264.5938697759852,
+      253.56975415120456
+    ],
+    "max_combined_force_N": 287.0281684935187,
+    "p99_vertical_force_N": 47.313253240402126,
+    "max_torque_Nm": 0.980665,
+    "max_speed_rad_s": 8.33320724902775,
+    "max_motoring_speed_rad_s": 4.0184916187649105,
+    "peak_omega_axis": "left_ankle",
+    "peak_omega_s": 1.428,
+    "peak_omega_power_W": -8.172084686867798
+  },
+  "legacy_timing": {
+    "ticks": 1000,
+    "qpos_error": 0.0,
+    "clearance_error_same_t_mm": 0.4373767801083943,
+    "clearance_error_one_ms_earlier_mm": 0.0,
+    "max_abs_load_error_N": 161.70531340359264,
+    "false_support_count_gt_1N": 53
+  }
+}

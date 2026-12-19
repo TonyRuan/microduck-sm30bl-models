@@ -1,0 +1,83 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>核对范围与复算方法</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="../index.html">MICRODUCK　/　P4</a><span>SM30BL　·　FDM</span></header><main><h1>核对范围与复算方法</h1>
+<h2>几何、安装和质量</h2>
+<ul>
+<li>6 个打印件均为闭合单实体，打印朝向与总成坐标的变换矩阵见 print_mass.json。内侧定位凸台比配合槽单边小 0.3 mm，深度余量 0.35 mm。弧板主厚度为 7 mm，最外缘在侧视平面以半径 5 mm 圆弧封端。三维实物是平板，构型初筛用的名义胶囊沿横向为圆截面，侧倒时两者可能差异较大。交付版 trainer.xml 采用六件的网格接触代理，未逐件建模螺钉头对地接触。</li>
+<li>checks/fit.json 只列出静态实体相交，空对象表示本次筛查无条目。扣除了被替换的旧螺钉，把新增件及五金与机身三角网格、新后托、电池和电控逐一检查。五金以圆柱轴、圆头和六角螺母代替螺纹。没有包含线束、导线活动半径或实际扳手形状。</li>
+<li>checks/install.json 记录按装配次序、约每 0.1 mm 一次的离散直线移入检查。横撑滑入时前让 0.08 mm，螺母移入时离贴合面 0.05 mm，用于区分贴合面接触与穿透。这些数值是几何检测偏移，不是制造公差。螺钉与配对螺母的正常啮合不计作干涉。真实装配还取决于表面平整度和孔径。</li>
+<li>打印净质量 278.069 g，新增五金按简化实体估计 34.076 g，替换掉的短螺钉估计 5.304 g，净增加 306.841 g。金属件用钢 7.85 g/cm³ 和铝 2.70 g/cm³。未扣除螺纹、内六角凹槽。只看整机增量时，mass.json 中必须保留旧螺钉对应的负质量项。仿真引擎应在汇总刚体的惯量时抵消这些项，不应单独创建负质量刚体。</li>
+</ul>
+<h2>运动干涉与接触几何</h2>
+<p>对照四段前后向恢复记录，原机的运动件三角网格按每帧关节角更新，和新增护杠、螺钉、隔套、螺母逐帧做三角面相交检查。沿用同一套关节轴线，旧髋桥网格覆盖减料后的新件。仅统计运动件与护杠之间的干涉，整机各关节之间的检查由主项目负责。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>记录</th>
+<th style="text-align:right">帧数</th>
+<th style="text-align:right">与新增件发生干涉的帧数</th>
+<th style="text-align:right">末 1 秒最低点 mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ff</td>
+<td style="text-align:right">9,000</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">35.33</td>
+</tr>
+<tr>
+<td>fb</td>
+<td style="text-align:right">9,000</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">35.33</td>
+</tr>
+<tr>
+<td>prone</td>
+<td style="text-align:right">9,000</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">35.34</td>
+</tr>
+<tr>
+<td>back</td>
+<td style="text-align:right">9,000</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">35.34</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些数据与 checks/trial.json、checks/contour.json 所列 SHA-256 逐条对应。仰卧记录采用修正版 back.npz，哈希前八位为 2a7f56d3。为核对设计轮廓，每帧都将完整护杠顶点和初筛所用的名义接触胶囊分别投影到地面法向，最低点差值绝对值最大 0.017 mm。接触过程中实际 CAD 顶点的仿真坐标最低达地面下约 0.274 mm，包含接触求解器的压入。末 1 秒的离地高度指恢复后站立。数值不代表打印几何能达到此精度，也不能代替侧摔试验或覆盖未知策略。旧机大幅侧摆的部分恢复轨迹会使膝部碰弧板，不应直接复用。</p>
+<h2>单侧静载筛查</h2>
+<p>取左侧横撑和两片弧板。以横撑的三处安装孔附近为固定端，弧板与横撑配合面按理想粘结处理。材料取等效均匀线弹性 E = 1500 MPa、泊松比 0.34。分别沿前后弧的 20°、40°、65°、85°、105° 处施加指向圆心的径向合力。下表为 20 N 单点工况，位移按加载区域均值沿力投影，反力取三个紧固区各自的合力。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th style="text-align:right">体素尺寸 mm</th>
+<th style="text-align:right">六面体数</th>
+<th style="text-align:right">径向位移范围 mm</th>
+<th style="text-align:right">单个紧固区最大反力 N</th>
+<th style="text-align:right">单元中心最大等效应力 MPa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1.65</td>
+<td style="text-align:right">39,911</td>
+<td style="text-align:right">0.14 至 1.78</td>
+<td style="text-align:right">94.9</td>
+<td style="text-align:right">4.58</td>
+</tr>
+<tr>
+<td style="text-align:right">2.20</td>
+<td style="text-align:right">16,423</td>
+<td style="text-align:right">0.18 至 1.90</td>
+<td style="text-align:right">105.4</td>
+<td style="text-align:right">4.52</td>
+</tr>
+</tbody>
+</table></div>
+<p>20 N 是统一比较用的线性静载，不是允许载荷。两组网格的趋势相近，但没有完成应力收敛研究。尤其是外伸横撑使孔口附近的反力显著高于触地力。实机接头会滑动，螺钉、铝套、壳体和后托也会变形。本模型不求解这些接头、层间断裂、打印缺陷、压杆失稳或冲击。不能把静载结果线性外推为抗摔等级。原始单位载荷结果在 checks/screen_1.65.json 和 checks/screen_2.2.json 中。</p>
+<h2>重建和检查</h2>
+<p>使用 Python 3.12，依赖版本见 src/requirements.txt。在本目录运行下列命令，可在 src/work 重新生成 6 个件和两侧五金，比较哈希，并复算两套网格的静刚度。去掉 --fea 即只重建。未装本项目的 CuraEngine 时，脚本重用已切出的质量。checks/rocker_*.json 保留完整切片设置、包络、挤出长度、层数和文件指纹。</p>
+<pre><code class="language-sh">python3 src/verify.py --fea
+</code></pre>
+<p>profile.json 保存弧板名义中心线，坐标为 mm。若调整弧半径、端角、偏移或宽度，应重新验证切片尺寸、运动包络、刚度和仿真，原有检查结果随之失效。</p>
+</main></html>

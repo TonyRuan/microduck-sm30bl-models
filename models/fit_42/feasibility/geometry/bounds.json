@@ -1,0 +1,746 @@
+{
+  "all": {
+    "min": [
+      -80.8541,
+      -128.6,
+      -0.0061
+    ],
+    "max": [
+      149.4661,
+      128.6,
+      422.9047
+    ],
+    "span": [
+      230.3201,
+      257.2,
+      422.9108
+    ],
+    "limits": [
+      [
+        "skin/right_foot",
+        "skin/head_L"
+      ],
+      [
+        "right_thigh",
+        "left_thigh"
+      ],
+      [
+        "skin/left_foot",
+        "skin/head_L"
+      ]
+    ]
+  },
+  "no_skin": {
+    "min": [
+      -77.4598,
+      -128.6,
+      10.898
+    ],
+    "max": [
+      87.6791,
+      128.6,
+      414.4168
+    ],
+    "span": [
+      165.139,
+      257.2,
+      403.5188
+    ],
+    "limits": [
+      [
+        "left_knee/F01_fixed_saddle",
+        "head_yaw/F01_fixed_saddle"
+      ],
+      [
+        "right_thigh",
+        "left_thigh"
+      ],
+      [
+        "left_ankle/moving_port_heads",
+        "head_yaw/F03_drive_cheek"
+      ]
+    ]
+  },
+  "all_modules": {
+    "min": [
+      -77.4598,
+      -125.25,
+      10.898
+    ],
+    "max": [
+      87.6791,
+      125.25,
+      414.4168
+    ],
+    "span": [
+      165.139,
+      250.5,
+      403.5188
+    ],
+    "limits": [
+      [
+        "left_knee/F01_fixed_saddle",
+        "head_yaw/F01_fixed_saddle"
+      ],
+      [
+        "right_hip_pitch/moving_hardware",
+        "left_hip_pitch/moving_hardware"
+      ],
+      [
+        "left_ankle/moving_port_heads",
+        "head_yaw/F03_drive_cheek"
+      ]
+    ]
+  },
+  "servo_and_horns": {
+    "min": [
+      -71.9598,
+      -109.0,
+      23.048
+    ],
+    "max": [
+      81.8104,
+      109.0,
+      410.1168
+    ],
+    "span": [
+      153.7702,
+      218.0,
+      387.0688
+    ],
+    "limits": [
+      [
+        "left_knee/REF_SM30BL_case",
+        "head_yaw/REF_SM30BL_case"
+      ],
+      [
+        "right_hip_pitch/REF_SM30BL_case",
+        "left_hip_pitch/REF_SM30BL_case"
+      ],
+      [
+        "left_ankle/REF_SM30BL_case",
+        "head_yaw/REF_SM30BL_horn"
+      ]
+    ]
+  },
+  "head": {
+    "min": [
+      -52.3272,
+      -73.5665,
+      263.0892
+    ],
+    "max": [
+      149.4661,
+      84.15,
+      422.9047
+    ],
+    "span": [
+      201.7933,
+      157.7165,
+      159.8155
+    ],
+    "limits": [
+      [
+        "head_roll/moving_hardware",
+        "skin/head_L"
+      ],
+      [
+        "skin/head_R",
+        "mouth/moving_hardware"
+      ],
+      [
+        "head_pitch/F01_fixed_saddle",
+        "skin/head_L"
+      ]
+    ]
+  },
+  "body": {
+    "min": [
+      -75.0556,
+      -69.7,
+      102.2222
+    ],
+    "max": [
+      64.0,
+      69.7,
+      241.6979
+    ],
+    "span": [
+      139.0556,
+      139.4,
+      139.4757
+    ],
+    "limits": [
+      [
+        "rear_tray",
+        "trunk"
+      ],
+      [
+        "right_hip_yaw/F01_fixed_saddle",
+        "left_hip_yaw/F01_fixed_saddle"
+      ],
+      [
+        "rear_tray",
+        "left_hip_yaw/moving_hardware"
+      ]
+    ]
+  },
+  "leg": {
+    "min": [
+      -80.8532,
+      1.12,
+      -0.0061
+    ],
+    "max": [
+      46.9389,
+      128.6,
+      241.6979
+    ],
+    "span": [
+      127.7921,
+      127.48,
+      241.704
+    ],
+    "limits": [
+      [
+        "skin/left_foot",
+        "left_roll_pitch"
+      ],
+      [
+        "left_yaw_roll",
+        "left_thigh"
+      ],
+      [
+        "skin/left_foot",
+        "left_hip_yaw/moving_hardware"
+      ]
+    ]
+  },
+  "ankles": {
+    "min": [
+      -68.4598,
+      -113.1,
+      10.898
+    ],
+    "max": [
+      -24.3098,
+      113.1,
+      78.2479
+    ],
+    "span": [
+      44.15,
+      226.2,
+      67.35
+    ],
+    "limits": [
+      [
+        "left_ankle/F01_fixed_saddle",
+        "left_ankle/fixed_positive_port_heads"
+      ],
+      [
+        "right_ankle/F03_drive_cheek",
+        "left_ankle/F03_drive_cheek"
+      ],
+      [
+        "left_ankle/moving_port_heads",
+        "left_ankle/F01_fixed_saddle"
+      ]
+    ]
+  },
+  "feet": {
+    "min": [
+      -80.8541,
+      -113.5252,
+      -0.0061
+    ],
+    "max": [
+      5.5468,
+      113.524,
+      42.2158
+    ],
+    "span": [
+      86.4009,
+      227.0492,
+      42.2219
+    ],
+    "limits": [
+      [
+        "skin/right_foot",
+        "skin/left_foot"
+      ],
+      [
+        "skin/right_foot",
+        "skin/left_foot"
+      ],
+      [
+        "skin/left_foot",
+        "skin/left_foot"
+      ]
+    ]
+  },
+  "head_pitch": {
+    "min": [
+      20.2225,
+      -36.25,
+      263.0892
+    ],
+    "max": [
+      69.5225,
+      31.2,
+      330.4392
+    ],
+    "span": [
+      49.3,
+      67.45,
+      67.35
+    ],
+    "limits": [
+      [
+        "head_pitch/fixed_positive_port_heads",
+        "head_pitch/fixed_negative_port_heads"
+      ],
+      [
+        "head_pitch/moving_hardware",
+        "head_pitch/F03_drive_cheek"
+      ],
+      [
+        "head_pitch/F01_fixed_saddle",
+        "head_pitch/moving_port_heads"
+      ]
+    ]
+  },
+  "head_roll": {
+    "min": [
+      -52.3272,
+      -38.38,
+      336.5668
+    ],
+    "max": [
+      15.1227,
+      28.97,
+      385.8668
+    ],
+    "span": [
+      67.45,
+      67.35,
+      49.3
+    ],
+    "limits": [
+      [
+        "head_roll/moving_hardware",
+        "head_roll/F03_drive_cheek"
+      ],
+      [
+        "head_roll/F01_fixed_saddle",
+        "head_roll/moving_port_heads"
+      ],
+      [
+        "head_roll/fixed_positive_port_heads",
+        "head_roll/fixed_negative_port_heads"
+      ]
+    ]
+  },
+  "head_yaw": {
+    "min": [
+      15.786,
+      -43.4098,
+      346.9668
+    ],
+    "max": [
+      87.6791,
+      16.1406,
+      414.4168
+    ],
+    "span": [
+      71.8931,
+      59.5504,
+      67.45
+    ],
+    "limits": [
+      [
+        "head_yaw/moving_port_heads",
+        "head_yaw/F01_fixed_saddle"
+      ],
+      [
+        "head_yaw/F01_fixed_saddle",
+        "head_yaw/F02_moving_fork"
+      ],
+      [
+        "head_yaw/moving_hardware",
+        "head_yaw/F03_drive_cheek"
+      ]
+    ]
+  },
+  "left_ankle": {
+    "min": [
+      -68.4598,
+      45.65,
+      10.898
+    ],
+    "max": [
+      -24.3098,
+      113.1,
+      78.2479
+    ],
+    "span": [
+      44.15,
+      67.45,
+      67.35
+    ],
+    "limits": [
+      [
+        "left_ankle/F01_fixed_saddle",
+        "left_ankle/fixed_positive_port_heads"
+      ],
+      [
+        "left_ankle/moving_hardware",
+        "left_ankle/F03_drive_cheek"
+      ],
+      [
+        "left_ankle/moving_port_heads",
+        "left_ankle/F01_fixed_saddle"
+      ]
+    ]
+  },
+  "left_hip_pitch": {
+    "min": [
+      -30.761,
+      57.8,
+      116.598
+    ],
+    "max": [
+      36.5889,
+      125.25,
+      160.748
+    ],
+    "span": [
+      67.35,
+      67.45,
+      44.15
+    ],
+    "limits": [
+      [
+        "left_hip_pitch/F01_fixed_saddle",
+        "left_hip_pitch/moving_port_heads"
+      ],
+      [
+        "left_hip_pitch/F03_drive_cheek",
+        "left_hip_pitch/moving_hardware"
+      ],
+      [
+        "left_hip_pitch/fixed_positive_port_heads",
+        "left_hip_pitch/F01_fixed_saddle"
+      ]
+    ]
+  },
+  "left_hip_roll": {
+    "min": [
+      -25.211,
+      4.6587,
+      99.8873
+    ],
+    "max": [
+      42.2389,
+      55.4046,
+      171.3841
+    ],
+    "span": [
+      67.45,
+      50.7459,
+      71.4968
+    ],
+    "limits": [
+      [
+        "left_hip_roll/moving_hardware",
+        "left_hip_roll/F03_drive_cheek"
+      ],
+      [
+        "left_hip_roll/F01_fixed_saddle",
+        "left_hip_roll/fixed_positive_port_heads"
+      ],
+      [
+        "left_hip_roll/F01_fixed_saddle",
+        "left_hip_roll/moving_port_heads"
+      ]
+    ]
+  },
+  "left_hip_yaw": {
+    "min": [
+      -19.7911,
+      2.35,
+      174.248
+    ],
+    "max": [
+      29.5089,
+      69.7,
+      241.6979
+    ],
+    "span": [
+      49.3,
+      67.35,
+      67.45
+    ],
+    "limits": [
+      [
+        "left_hip_yaw/fixed_negative_port_heads",
+        "left_hip_yaw/fixed_positive_port_heads"
+      ],
+      [
+        "left_hip_yaw/moving_port_heads",
+        "left_hip_yaw/F01_fixed_saddle"
+      ],
+      [
+        "left_hip_yaw/F03_drive_cheek",
+        "left_hip_yaw/moving_hardware"
+      ]
+    ]
+  },
+  "left_knee": {
+    "min": [
+      -77.4598,
+      57.8,
+      81.498
+    ],
+    "max": [
+      -33.3098,
+      125.25,
+      148.8479
+    ],
+    "span": [
+      44.15,
+      67.45,
+      67.35
+    ],
+    "limits": [
+      [
+        "left_knee/F01_fixed_saddle",
+        "left_knee/fixed_negative_port_heads"
+      ],
+      [
+        "left_knee/F03_drive_cheek",
+        "left_knee/moving_hardware"
+      ],
+      [
+        "left_knee/moving_port_heads",
+        "left_knee/F01_fixed_saddle"
+      ]
+    ]
+  },
+  "mouth": {
+    "min": [
+      3.1758,
+      16.7,
+      343.2764
+    ],
+    "max": [
+      75.0495,
+      84.15,
+      395.346
+    ],
+    "span": [
+      71.8738,
+      67.45,
+      52.0697
+    ],
+    "limits": [
+      [
+        "mouth/F01_fixed_saddle",
+        "mouth/moving_port_heads"
+      ],
+      [
+        "mouth/F03_drive_cheek",
+        "mouth/moving_hardware"
+      ],
+      [
+        "mouth/fixed_positive_port_heads",
+        "mouth/fixed_negative_port_heads"
+      ]
+    ]
+  },
+  "neck_pitch": {
+    "min": [
+      28.209,
+      -36.25,
+      189.098
+    ],
+    "max": [
+      77.509,
+      31.2,
+      256.4479
+    ],
+    "span": [
+      49.3,
+      67.45,
+      67.35
+    ],
+    "limits": [
+      [
+        "neck_pitch/fixed_negative_port_heads",
+        "neck_pitch/fixed_positive_port_heads"
+      ],
+      [
+        "neck_pitch/moving_hardware",
+        "neck_pitch/F03_drive_cheek"
+      ],
+      [
+        "neck_pitch/moving_port_heads",
+        "neck_pitch/F01_fixed_saddle"
+      ]
+    ]
+  },
+  "right_ankle": {
+    "min": [
+      -68.4598,
+      -113.1,
+      10.898
+    ],
+    "max": [
+      -24.3098,
+      -45.65,
+      78.2479
+    ],
+    "span": [
+      44.15,
+      67.45,
+      67.35
+    ],
+    "limits": [
+      [
+        "right_ankle/F01_fixed_saddle",
+        "right_ankle/fixed_negative_port_heads"
+      ],
+      [
+        "right_ankle/F03_drive_cheek",
+        "right_ankle/moving_hardware"
+      ],
+      [
+        "right_ankle/moving_port_heads",
+        "right_ankle/F01_fixed_saddle"
+      ]
+    ]
+  },
+  "right_hip_pitch": {
+    "min": [
+      -30.761,
+      -125.25,
+      116.598
+    ],
+    "max": [
+      36.5889,
+      -57.8,
+      160.748
+    ],
+    "span": [
+      67.35,
+      67.45,
+      44.15
+    ],
+    "limits": [
+      [
+        "right_hip_pitch/F01_fixed_saddle",
+        "right_hip_pitch/moving_port_heads"
+      ],
+      [
+        "right_hip_pitch/moving_hardware",
+        "right_hip_pitch/F03_drive_cheek"
+      ],
+      [
+        "right_hip_pitch/fixed_negative_port_heads",
+        "right_hip_pitch/F01_fixed_saddle"
+      ]
+    ]
+  },
+  "right_hip_roll": {
+    "min": [
+      -25.211,
+      -55.4046,
+      99.8873
+    ],
+    "max": [
+      42.2389,
+      -4.6587,
+      171.3841
+    ],
+    "span": [
+      67.45,
+      50.7459,
+      71.4968
+    ],
+    "limits": [
+      [
+        "right_hip_roll/moving_hardware",
+        "right_hip_roll/F03_drive_cheek"
+      ],
+      [
+        "right_hip_roll/fixed_negative_port_heads",
+        "right_hip_roll/F01_fixed_saddle"
+      ],
+      [
+        "right_hip_roll/F01_fixed_saddle",
+        "right_hip_roll/moving_port_heads"
+      ]
+    ]
+  },
+  "right_hip_yaw": {
+    "min": [
+      -19.7911,
+      -69.7,
+      174.248
+    ],
+    "max": [
+      29.5089,
+      -2.35,
+      241.6979
+    ],
+    "span": [
+      49.3,
+      67.35,
+      67.45
+    ],
+    "limits": [
+      [
+        "right_hip_yaw/fixed_positive_port_heads",
+        "right_hip_yaw/fixed_negative_port_heads"
+      ],
+      [
+        "right_hip_yaw/F01_fixed_saddle",
+        "right_hip_yaw/moving_port_heads"
+      ],
+      [
+        "right_hip_yaw/F03_drive_cheek",
+        "right_hip_yaw/moving_hardware"
+      ]
+    ]
+  },
+  "right_knee": {
+    "min": [
+      -77.4598,
+      -125.25,
+      81.498
+    ],
+    "max": [
+      -33.3098,
+      -57.8,
+      148.8479
+    ],
+    "span": [
+      44.15,
+      67.45,
+      67.35
+    ],
+    "limits": [
+      [
+        "right_knee/F01_fixed_saddle",
+        "right_knee/fixed_positive_port_heads"
+      ],
+      [
+        "right_knee/moving_hardware",
+        "right_knee/F03_drive_cheek"
+      ],
+      [
+        "right_knee/moving_port_heads",
+        "right_knee/F01_fixed_saddle"
+      ]
+    ]
+  }
+}

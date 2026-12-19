@@ -1,0 +1,64 @@
+{
+  "check": 3,
+  "skips": [],
+  "first": {
+    "SKIRT": 319.07091,
+    "SUPPORT": 11.901039999999966,
+    "WALL-INNER": 149.3868399999999,
+    "WALL-OUTER": 39.49673000000007,
+    "SKIN": 107.52212000000009
+  },
+  "total_g": 50.852435794308505,
+  "profile": "grid35",
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 5,
+    "material_diameter": 1.75,
+    "infill_line_distance": 2.2857142857142856,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10,
+    "infill_pattern": "grid",
+    "infill_sparse_density": 35,
+    "infill_line_width": 0.4,
+    "support_enable": true,
+    "adhesion_type": "brim"
+  },
+  "name": "01_ankle",
+  "sha256": "1bb51850ed6a8bf13e09002081d16d8a0ece7332b546e1e783f4e5ae319923c4",
+  "layers": 231,
+  "lengths": {
+    "SKIRT": 319.07091,
+    "SUPPORT": 2940.191359999979,
+    "WALL-INNER": 7934.384540000191,
+    "WALL-OUTER": 2497.790649999995,
+    "SKIN": 1208.7433900000037,
+    "FILL": 1747.052240000013
+  },
+  "mass": 40.89634132347748,
+  "g1_moves_with_e": 301948,
+  "bounds_xy": [
+    [
+      15.881,
+      73.259
+    ],
+    [
+      204.119,
+      145.597
+    ]
+  ],
+  "supports_enabled": true,
+  "adhesion": "brim",
+  "support_paths": 228
+}

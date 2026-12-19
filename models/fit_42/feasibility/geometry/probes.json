@@ -1,0 +1,887 @@
+[
+  {
+    "label": "neck XZ",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "camera_blank",
+      "eye_ring",
+      "face",
+      "head_L",
+      "head_R",
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lamp_blank",
+      "lower_bill",
+      "mouth"
+    ],
+    "omitted": [
+      "neck_front",
+      "neck_rear"
+    ],
+    "vector": [
+      0.09573378191548554,
+      0.0,
+      -0.9954069735541129
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 6.6721,
+          "pair": [
+            "head_pitch/F01_fixed_saddle",
+            "neck_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 7.1721,
+          "overlap_mm3": 66.29615
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 6.6721,
+          "pair": [
+            "head_pitch/F01_fixed_saddle",
+            "neck_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 7.1721,
+          "overlap_mm3": 66.29615
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 9.083,
+          "pair": [
+            "head_pitch/REF_SM30BL_case",
+            "neck_pitch/REF_SM30BL_case"
+          ],
+          "sample_mm": 9.583,
+          "overlap_mm3": 24.79504
+        },
+        "baseline_pairs": []
+      }
+    },
+    "center_distance_xz_mm": 83.42439043148386
+  },
+  {
+    "label": "neck down",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "camera_blank",
+      "eye_ring",
+      "face",
+      "head_L",
+      "head_R",
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lamp_blank",
+      "lower_bill",
+      "mouth"
+    ],
+    "omitted": [
+      "neck_front",
+      "neck_rear"
+    ],
+    "vector": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 6.6414,
+          "pair": [
+            "head_pitch/F01_fixed_saddle",
+            "neck_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 7.1414,
+          "overlap_mm3": 65.14415
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 6.6414,
+          "pair": [
+            "head_pitch/F01_fixed_saddle",
+            "neck_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 7.1414,
+          "overlap_mm3": 65.14415
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 9.0415,
+          "pair": [
+            "head_pitch/REF_SM30BL_case",
+            "neck_pitch/REF_SM30BL_case"
+          ],
+          "sample_mm": 9.5415,
+          "overlap_mm3": 23.17778
+        },
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "head rear",
+    "search_limit_mm": 70.0,
+    "moving": [
+      "camera_blank",
+      "eye_ring",
+      "face",
+      "head_L",
+      "head_R",
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lamp_blank",
+      "lower_bill",
+      "mouth"
+    ],
+    "omitted": [
+      "neck_front",
+      "neck_rear"
+    ],
+    "vector": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "results": {
+      "all": {
+        "first": null,
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": null,
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": null,
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "head rear down",
+    "search_limit_mm": 30.0,
+    "moving": [
+      "camera_blank",
+      "eye_ring",
+      "face",
+      "head_L",
+      "head_R",
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lamp_blank",
+      "lower_bill",
+      "mouth"
+    ],
+    "omitted": [
+      "neck_front",
+      "neck_rear"
+    ],
+    "vector": [
+      -0.8944271909999159,
+      0.0,
+      -0.4472135954999579
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 14.8503,
+          "pair": [
+            "head_pitch/F01_fixed_saddle",
+            "neck_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 15.3503,
+          "overlap_mm3": 16.23482
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 14.8503,
+          "pair": [
+            "head_pitch/F01_fixed_saddle",
+            "neck_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 15.3503,
+          "overlap_mm3": 16.23482
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": null,
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "left thigh XZ",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "left_ankle",
+      "left_foot",
+      "left_knee",
+      "left_shin"
+    ],
+    "omitted": [
+      "left_thigh"
+    ],
+    "vector": [
+      0.9057550649686541,
+      0.0,
+      0.42380156002972547
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 2.8142,
+          "pair": [
+            "left_knee/fixed_negative_port_heads",
+            "left_hip_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 3.3142,
+          "overlap_mm3": 1.36191
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 2.8142,
+          "pair": [
+            "left_knee/fixed_negative_port_heads",
+            "left_hip_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 3.3142,
+          "overlap_mm3": 1.36191
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 15.8972,
+          "pair": [
+            "left_knee/REF_SM30BL_case",
+            "left_hip_pitch/REF_SM30BL_case"
+          ],
+          "sample_mm": 16.3972,
+          "overlap_mm3": 30.74345
+        },
+        "baseline_pairs": []
+      }
+    },
+    "center_distance_xz_mm": 72.20360396468033
+  },
+  {
+    "label": "left shin XZ",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "left_ankle",
+      "left_foot"
+    ],
+    "omitted": [
+      "left_shin"
+    ],
+    "vector": [
+      -0.12645539170496098,
+      0.0,
+      0.9919722949300273
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 3.2764,
+          "pair": [
+            "left_ankle/F01_fixed_saddle",
+            "left_knee/moving_port_heads"
+          ],
+          "sample_mm": 3.7764,
+          "overlap_mm3": 8.4599
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 3.2764,
+          "pair": [
+            "left_ankle/F01_fixed_saddle",
+            "left_knee/moving_port_heads"
+          ],
+          "sample_mm": 3.7764,
+          "overlap_mm3": 8.4599
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 23.791,
+          "pair": [
+            "left_ankle/REF_SM30BL_case",
+            "left_knee/REF_SM30BL_case"
+          ],
+          "sample_mm": 24.291,
+          "overlap_mm3": 68.45822
+        },
+        "baseline_pairs": []
+      }
+    },
+    "center_distance_xz_mm": 71.17134254740456
+  },
+  {
+    "label": "left feet inward",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "left_ankle",
+      "left_foot"
+    ],
+    "omitted": [
+      "left_shin"
+    ],
+    "vector": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "results": {
+      "all": {
+        "first": null,
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": null,
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": null,
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "left leg inward",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh",
+      "left_yaw_roll"
+    ],
+    "omitted": [
+      "body_L",
+      "body_R",
+      "trunk"
+    ],
+    "vector": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 2.2402,
+          "pair": [
+            "left_yaw_roll",
+            "right_yaw_roll"
+          ],
+          "sample_mm": 2.7402,
+          "overlap_mm3": 97.07943
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 4.7002,
+          "pair": [
+            "left_hip_yaw/moving_port_heads",
+            "right_hip_yaw/moving_port_heads"
+          ],
+          "sample_mm": 5.2002,
+          "overlap_mm3": 51.02458
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 22.928,
+          "pair": [
+            "left_hip_roll/REF_SM30BL_case",
+            "right_hip_roll/REF_SM30BL_case"
+          ],
+          "sample_mm": 23.428,
+          "overlap_mm3": 1.51698
+        },
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "left under hip inward",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_knee",
+      "left_shin",
+      "left_thigh"
+    ],
+    "omitted": [
+      "left_roll_pitch"
+    ],
+    "vector": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 3.1956,
+          "pair": [
+            "left_hip_pitch/F03_drive_cheek",
+            "left_hip_roll/fixed_positive_port_heads"
+          ],
+          "sample_mm": 3.6956,
+          "overlap_mm3": 4.50421
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 3.1956,
+          "pair": [
+            "left_hip_pitch/F03_drive_cheek",
+            "left_hip_roll/fixed_positive_port_heads"
+          ],
+          "sample_mm": 3.6956,
+          "overlap_mm3": 4.50421
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 14.863,
+          "pair": [
+            "left_hip_pitch/REF_SM30BL_horn",
+            "left_hip_roll/REF_SM30BL_case"
+          ],
+          "sample_mm": 15.363,
+          "overlap_mm3": 12.0326
+        },
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "left hip up",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "left_ankle",
+      "left_foot",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_knee",
+      "left_roll_pitch",
+      "left_shin",
+      "left_thigh"
+    ],
+    "omitted": [
+      "left_yaw_roll"
+    ],
+    "vector": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 2.6604,
+          "pair": [
+            "left_hip_roll/moving_port_heads",
+            "skin/body_L"
+          ],
+          "sample_mm": 3.1604,
+          "overlap_mm3": 0.04002
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 3.6665,
+          "pair": [
+            "left_hip_roll/moving_port_heads",
+            "left_hip_yaw/F03_drive_cheek"
+          ],
+          "sample_mm": 4.1665,
+          "overlap_mm3": 0.88623
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 24.7065,
+          "pair": [
+            "left_hip_roll/REF_SM30BL_case",
+            "left_hip_yaw/REF_SM30BL_horn"
+          ],
+          "sample_mm": 25.2065,
+          "overlap_mm3": 4.61437
+        },
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "right thigh XZ",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "right_ankle",
+      "right_foot",
+      "right_knee",
+      "right_shin"
+    ],
+    "omitted": [
+      "right_thigh"
+    ],
+    "vector": [
+      0.9057550649686541,
+      0.0,
+      0.42380156002972547
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 2.8142,
+          "pair": [
+            "right_knee/fixed_positive_port_heads",
+            "right_hip_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 3.3142,
+          "overlap_mm3": 1.36192
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 2.8142,
+          "pair": [
+            "right_knee/fixed_positive_port_heads",
+            "right_hip_pitch/F01_fixed_saddle"
+          ],
+          "sample_mm": 3.3142,
+          "overlap_mm3": 1.36192
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 15.8972,
+          "pair": [
+            "right_knee/REF_SM30BL_case",
+            "right_hip_pitch/REF_SM30BL_case"
+          ],
+          "sample_mm": 16.3972,
+          "overlap_mm3": 30.74345
+        },
+        "baseline_pairs": []
+      }
+    },
+    "center_distance_xz_mm": 72.20360396468033
+  },
+  {
+    "label": "right shin XZ",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "right_ankle",
+      "right_foot"
+    ],
+    "omitted": [
+      "right_shin"
+    ],
+    "vector": [
+      -0.12645539170496098,
+      0.0,
+      0.9919722949300273
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 3.2764,
+          "pair": [
+            "right_ankle/F01_fixed_saddle",
+            "right_knee/moving_port_heads"
+          ],
+          "sample_mm": 3.7764,
+          "overlap_mm3": 8.4599
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 3.2764,
+          "pair": [
+            "right_ankle/F01_fixed_saddle",
+            "right_knee/moving_port_heads"
+          ],
+          "sample_mm": 3.7764,
+          "overlap_mm3": 8.4599
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 23.791,
+          "pair": [
+            "right_ankle/REF_SM30BL_case",
+            "right_knee/REF_SM30BL_case"
+          ],
+          "sample_mm": 24.291,
+          "overlap_mm3": 68.45822
+        },
+        "baseline_pairs": []
+      }
+    },
+    "center_distance_xz_mm": 71.17134254740456
+  },
+  {
+    "label": "right feet inward",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "right_ankle",
+      "right_foot"
+    ],
+    "omitted": [
+      "right_shin"
+    ],
+    "vector": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "results": {
+      "all": {
+        "first": null,
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": null,
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": null,
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "right leg inward",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "right_ankle",
+      "right_foot",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_knee",
+      "right_roll_pitch",
+      "right_shin",
+      "right_thigh",
+      "right_yaw_roll"
+    ],
+    "omitted": [
+      "body_L",
+      "body_R",
+      "trunk"
+    ],
+    "vector": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 2.2402,
+          "pair": [
+            "right_yaw_roll",
+            "left_yaw_roll"
+          ],
+          "sample_mm": 2.7402,
+          "overlap_mm3": 97.07943
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 4.7002,
+          "pair": [
+            "right_hip_yaw/moving_port_heads",
+            "left_hip_yaw/moving_port_heads"
+          ],
+          "sample_mm": 5.2002,
+          "overlap_mm3": 51.02458
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 22.928,
+          "pair": [
+            "right_hip_roll/REF_SM30BL_case",
+            "left_hip_roll/REF_SM30BL_case"
+          ],
+          "sample_mm": 23.428,
+          "overlap_mm3": 1.51699
+        },
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "right under hip inward",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "right_ankle",
+      "right_foot",
+      "right_hip_pitch",
+      "right_knee",
+      "right_shin",
+      "right_thigh"
+    ],
+    "omitted": [
+      "right_roll_pitch"
+    ],
+    "vector": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 3.1956,
+          "pair": [
+            "right_hip_pitch/F03_drive_cheek",
+            "right_hip_roll/fixed_negative_port_heads"
+          ],
+          "sample_mm": 3.6956,
+          "overlap_mm3": 4.50421
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 3.1956,
+          "pair": [
+            "right_hip_pitch/F03_drive_cheek",
+            "right_hip_roll/fixed_negative_port_heads"
+          ],
+          "sample_mm": 3.6956,
+          "overlap_mm3": 4.50421
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 14.863,
+          "pair": [
+            "right_hip_pitch/REF_SM30BL_horn",
+            "right_hip_roll/REF_SM30BL_case"
+          ],
+          "sample_mm": 15.363,
+          "overlap_mm3": 12.03293
+        },
+        "baseline_pairs": []
+      }
+    }
+  },
+  {
+    "label": "right hip up",
+    "search_limit_mm": 40.0,
+    "moving": [
+      "right_ankle",
+      "right_foot",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_knee",
+      "right_roll_pitch",
+      "right_shin",
+      "right_thigh"
+    ],
+    "omitted": [
+      "right_yaw_roll"
+    ],
+    "vector": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "results": {
+      "all": {
+        "first": {
+          "first_contact_mm": 2.658,
+          "pair": [
+            "right_hip_roll/moving_port_heads",
+            "skin/body_R"
+          ],
+          "sample_mm": 3.158,
+          "overlap_mm3": 0.22242
+        },
+        "baseline_pairs": []
+      },
+      "modules": {
+        "first": {
+          "first_contact_mm": 3.6665,
+          "pair": [
+            "right_hip_roll/moving_port_heads",
+            "right_hip_yaw/F03_drive_cheek"
+          ],
+          "sample_mm": 4.1665,
+          "overlap_mm3": 0.88616
+        },
+        "baseline_pairs": []
+      },
+      "case_horn": {
+        "first": {
+          "first_contact_mm": 24.7065,
+          "pair": [
+            "right_hip_roll/REF_SM30BL_case",
+            "right_hip_yaw/REF_SM30BL_horn"
+          ],
+          "sample_mm": 25.2065,
+          "overlap_mm3": 4.61437
+        },
+        "baseline_pairs": []
+      }
+    }
+  }
+]

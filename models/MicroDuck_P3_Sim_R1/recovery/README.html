@@ -1,0 +1,107 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck P3 · 运动训练 | R1</title>
+ <style>body{background:#f5f6f0;color:#183238;font:16px/1.8 system-ui,"PingFang SC",sans-serif;margin:0}main{width:min(1140px,92%);margin:auto;padding-bottom:96px}header{display:flex;justify-content:space-between;align-items:center;height:74px;border-bottom:2px solid #19383f;letter-spacing:.06em;font-size:14px;font-weight:700;color:#176a62}nav{padding-top:20px}h1{font-size:clamp(32px,4.3vw,52px);line-height:1.24;letter-spacing:-.035em;margin:42px 0 26px}h2{border-top:1px solid #bacac4;padding:21px 0 0;margin:42px 0 13px;font-size:27px}p{margin:13px 0}strong{color:#943923}a{color:#007268;text-decoration-thickness:1px;text-underline-offset:4px}section{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}figure{margin:0;background:#fff;padding-bottom:14px}video{display:block;width:100%;background:#143e45;aspect-ratio:1120/624}figcaption{padding:14px 18px 0;font-size:20px;font-weight:650}figure p{padding:0 18px;margin:6px 0;color:#536460;font-size:15px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;min-width:660px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c5d0c9;padding:11px 15px;text-align:left;vertical-align:top}th{background:#123e45;color:white}tr:nth-child(2n){background:#eaf0eb}td:first-child{font-weight:600;min-width:120px}li{margin-bottom:12px}code,pre{background:#e5ede9;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{padding:18px;background:#153b43;color:#eff9f2}pre code{background:none;padding:0}img{max-width:100%}p,li{overflow-wrap:anywhere}@media(max-width:800px){section{grid-template-columns:1fr}header{font-size:11px}body{font-size:15px}}</style><main><header><span>MICRODUCK &nbsp; / &nbsp; P3 &nbsp; · &nbsp; SM30BL</span><span>训练记录 &nbsp; R1</span></header><nav><a href="../index.html">← 返回动作总览</a></nav><h1>失衡、倒地与起身</h1>
+<p>本目录的控制器输出均为 MuJoCo 仿真用弧度。<strong>所有起身波形都有实体干涉或执行器不可实现的问题。</strong> 外层控制器只加载 <code>brace.json</code> 和 <code>reflex.json</code>。它不会把 <code>recover_*.json</code> 送给机器人，也不会在地面上不断重试。所有模型保留浮动基座、重力、15 个实际关节和地面接触。</p>
+<h2>能用来继续仿真的两项训练</h2>
+<p><strong>提前纠偏</strong>使用躯干坐标系的重力投影和俯仰角速度，输出有界的双腿、颈和头部修正。CMA-ES 训练 40 轮，每轮 14 个候选，按未参与该轮训练的 8 组开发条件选择。相同的 64 组独立起始扰动下，固定站姿 4 次通过，反馈纠偏 39 次通过。这里测的是站立时给自由基座一个水平初速，正向 0.31–0.41 m/s 或反向 0.16–0.26 m/s，另有小幅横向扰动。每次 1.30 秒，检查末端重力向量误差小于 0.07、俯仰速度小于 0.25 rad/s、躯干基点高于 190 mm。严重倾斜提前判失败。该项没有要求随后迈步，也没有从地面开始。</p>
+<p><strong>四向倒地缓冲</strong>在四个起始倾斜姿态训练短时保护目标。控制上限为 120°/s，先向目标靠拢 0.5 秒再回站姿目标。每方向 16 轮、每轮 10 个候选，另有 7 个选模条件。代价函数包含 5 ms 平均冲击峰、瞬时峰、软限位过冲和目标幅度。开发使用 CAD 落地外形，留出测试另启用嘴部碰撞保护。相同初始状态、参数和延迟逐组配对，24 组 × 4 方向，观测前 0.92 秒。每组 5 ms 平均竖直地面反力的峰值都下降。这里的力取自由基座竖向约束力。瞬时接触力对时间步和接触柔度敏感，不能推断材料应力或舵机齿轮寿命。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>初始倾倒</th>
+<th style="text-align:right">站姿保持平均峰值</th>
+<th style="text-align:right">缓冲平均峰值</th>
+<th style="text-align:right">最大轴限过冲的组均值，前 → 后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前</td>
+<td style="text-align:right">448 N</td>
+<td style="text-align:right">345 N</td>
+<td style="text-align:right">0.09° → 0.13°</td>
+</tr>
+<tr>
+<td>后</td>
+<td style="text-align:right">409 N</td>
+<td style="text-align:right">348 N</td>
+<td style="text-align:right">0.07° → 0.09°</td>
+</tr>
+<tr>
+<td>左</td>
+<td style="text-align:right">483 N</td>
+<td style="text-align:right">344 N</td>
+<td style="text-align:right">0.10° → 0.51°</td>
+</tr>
+<tr>
+<td>右</td>
+<td style="text-align:right">463 N</td>
+<td style="text-align:right">313 N</td>
+<td style="text-align:right">1.05° → 1.09°</td>
+</tr>
+</tbody>
+</table></div>
+<p>留出集的姿态、质量、位置和速度增益、力矩保留率、摩擦及 0–9 ms 延迟由 <a href="blind.py">blind.py</a> 和 <a href="brace.py">brace.py</a> 生成。提前纠偏另含角度零位、IMU 偏差、白噪声与关节阻尼。见 <a href="blind.json">逐组配对数据</a>。这两项都没有在硬件上验证。</p>
+<h2>连续起身诊断</h2>
+<p>使用动力学可达状态树、末段捕获搜索和局部 CMA-ES 优化。树扩展从历史节点继续仿真，最终评估从初始状态完整重放。无中途重置、隐形支撑、非物理抬升或人为改写接触结果。站立初始俯仰为 −12.7°。前倒和后倒分别从 +28°、−41° 的倾斜初态释放，最下点距地 2 mm。俯卧和仰卧从 ±90° 放下。前 2 秒保持站姿指令，自由倒地、静置，随后播放<strong>针对各自初态单独搜索</strong>的高速轨迹。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>试验</th>
+<th style="text-align:right">起身指令时长</th>
+<th style="text-align:right">站稳后 4 秒平面位移</th>
+<th style="text-align:right">自交帧 / 总帧数</th>
+<th style="text-align:right">独立组合扰动通过</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="prone_nominal.json">俯卧</a></td>
+<td style="text-align:right">3.40 s</td>
+<td style="text-align:right">241 mm</td>
+<td style="text-align:right">80 / 9,900</td>
+<td style="text-align:right">0 / 32</td>
+</tr>
+<tr>
+<td><a href="back_nominal.json">仰卧</a></td>
+<td style="text-align:right">2.42 s</td>
+<td style="text-align:right">188 mm</td>
+<td style="text-align:right">474 / 8,920</td>
+<td style="text-align:right">0 / 32</td>
+</tr>
+<tr>
+<td><a href="ff_nominal.json">连续前倒</a></td>
+<td style="text-align:right">3.40 s</td>
+<td style="text-align:right">236 mm</td>
+<td style="text-align:right">132 / 11,900</td>
+<td style="text-align:right">0 / 32</td>
+</tr>
+<tr>
+<td><a href="../route/nominal.json">连续后倒</a></td>
+<td style="text-align:right">2.94 s</td>
+<td style="text-align:right">237 mm</td>
+<td style="text-align:right">591 / 11,440</td>
+<td style="text-align:right">0 / 12</td>
+</tr>
+</tbody>
+</table></div>
+<p>前两行从静置后记录，后两行含前 2 秒的跌倒。全部每 1 ms 检查。起身后保持 2.5 秒，最后 50 个控制周期都要求姿态误差小于 6°、躯干基点高差小于 14 mm、平移和角速度低于 0.10 m/s 与 0.50 rad/s、双足各承重超过 3 N、其他接触小于 1 N。通过后从当前朝向接管步行。两侧摔倒的最终姿势不唯一，未得到左右侧卧的自动恢复策略。全程片段使用固定等待时间，和缓冲控制是分开的试验。</p>
+<p><strong>为什么不接入自动恢复</strong></p>
+<ul>
+<li><a href="stress.json">原始卧姿压力测试</a>、<a href="ff_test.json">连续前倒</a>和<a href="../route/stress.json">连续后倒</a>均显示对等待时刻、步长和初始姿态敏感。组合扰动含每段质量、力矩、增益、摩擦、微小初始俯仰和侧倾及命令延迟。前倒仅延迟 20 ms 即失败，见录像末段。</li>
+<li><a href="motion_cad.json">干涉明细</a>与<a href="../geom/recovery_overlap.html">实体求交报告</a>指出，俯卧的主要问题是颈部过冲，仰卧时右踝后插头会撞后托，且膝机壳会撞髋座。仰卧的最大交叠约 286 mm³。连续前后倒另见 <a href="ff_cad.json">前倒 CAD</a> 和<a href="../route/cad.json">后倒 CAD</a>。FCL 帧数计入微小接触，不代表每帧均有同等严重的穿透。</li>
+<li>起身搜索允许 340°/s 的目标变化率，普通动作限制为 120°/s。原位置伺服器限扭模型不能保证轴速可实现。连续前后倒的起身阶段分别有 2,444 和 2,255 ms 至少一轴触限，正功转速峰值 20.7 和 21.4 rad/s，高于 73 rpm 对应的约 7.64 rad/s。目标变化率与实际角速度是两个量。</li>
+<li><a href="physical.json">重跑动力学</a>对照原模型、假设髋深折叠 63° 与颈部保留 1.5° 余隙并收紧软限位响应、加入近似扭矩转速约束、二者同时启用。后三种设置下，四条轨迹都未达到末段姿态要求。扭矩曲线按堵转点和空载点做线性近似，驱动侧再取额定上限，制动侧可被外力推动。没有实测电机曲线。这些不同的虚拟止挡只用于敏感性分析。</li>
+<li><a href="transfer.json">反馈再训练</a>用两条卧姿轨迹的关节角与重力方向误差做有界跟踪。14 轮，每种 8 个候选，每轮 2 组新参数，含观测噪声。每方向另留 24 组，俯卧跟踪误差均值 0.298 → 0.270，仰卧 0.519 → 0.441，最终两类均 0/24 达成末段稳定姿态。误差是方向差范数与 0.26 倍关节误差范数之和。局部跟踪改善没有解决站起问题。</li>
+</ul>
+<h2>复算</h2>
+<p>在独立副本的 recovery 目录执行。Python 3.12，按根目录依赖安装。冻结轨迹是核对回放的依据。不同求解器、库版本、硬件与浮点舍入可能改变有冲击的结果。脚本会写入同名结果，建议保留原包。</p>
+<pre><code class="language-bash">python blind.py
+python validate.py
+python stress.py
+python test_front.py
+python physical.py
+python delay.py
+</code></pre>
+<p><code>validate.py</code> 复算俯卧与仰卧。连续前倒可运行 <code>python -c &quot;from validate import simulate; print(simulate('ff','ff',record=True,restart=True))&quot;</code>，再用 <code>physical.py</code> 核对起点衔接，后倒见 <a href="../route/README.html">route</a>。NPZ 中 qpos 的前七项是机身位置和 wxyz 四元数，随后 15 个关节弧度。速度、质心、扭矩和竖直约束力用 SI 单位。恢复轨迹的行是 15 个目标弧度与末列持续秒数，内部还要做速率限制。</p>
+<p>完整重训需要额外安装 <code>requirements-training.txt</code>。纠偏按 <code>python train_brake.py 457</code>、<code>python select_brake.py</code> 顺序，缓冲为 <code>python brace.py</code>。起身从 <code>python pilot.py prone 340 200 26</code> 及将 prone 换为 back 开始。保留的 seed 文件是各自送入后段搜索的节点。仰卧用 <code>python capture.py seed_back_340_26.json</code> 后执行 <code>python terminal.py catch_seed_back_340_26.json</code>。俯卧用 <code>python center.py</code>，交付选择第 66 轮附近已站稳的候选，见 <code>recover_prone.json</code>，后续迭代可能改变输出。连续前倒使用 <code>python tune_ff.py</code>，迁移反馈训练用 <code>python transfer.py</code>。禁止将这些试验轨迹直接转换为舵机指令。</p>
+</main></html>

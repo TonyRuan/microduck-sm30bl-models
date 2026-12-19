@@ -1,0 +1,50 @@
+{
+  "training": {
+    "baseline": {
+      "n": 15,
+      "ready": 7,
+      "clean": 0,
+      "stop_free": 5,
+      "stop_peak": 7.747950211409527,
+      "mean_head5_N": 88.57678281401614,
+      "max_head5_N": 114.51255349065553,
+      "max_speed": 9.032638382422293,
+      "max_drive": 7.640510295600211
+    },
+    "updated": {
+      "n": 15,
+      "ready": 15,
+      "clean": 8,
+      "stop_free": 11,
+      "stop_peak": 2.5972497717619,
+      "mean_head5_N": 126.34966390440347,
+      "max_head5_N": 153.3131386453298,
+      "max_speed": 9.120666607389875,
+      "max_drive": 7.633227558899864
+    }
+  },
+  "new": {
+    "baseline": {
+      "n": 32,
+      "ready": 15,
+      "clean": 1,
+      "stop_free": 15,
+      "stop_peak": 5.989473742924681,
+      "mean_head5_N": 84.94370966758186,
+      "max_head5_N": 124.07989666943968,
+      "max_speed": 12.180476874589543,
+      "max_drive": 7.643379820730752
+    },
+    "updated": {
+      "n": 32,
+      "ready": 25,
+      "clean": 13,
+      "stop_free": 22,
+      "stop_peak": 2.8397729438890362,
+      "mean_head5_N": 118.98326147230665,
+      "max_head5_N": 162.52855720549576,
+      "max_speed": 13.53029803886283,
+      "max_drive": 7.643742828366652
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "all_previous_independent_ranges_retained": true,
+  "joints": {
+    "left_hip_yaw": {
+      "prior_deg": [
+        -22,
+        20
+      ],
+      "reduced_deg": [
+        -22,
+        20
+      ],
+      "covers_prior": true
+    },
+    "left_hip_roll": {
+      "prior_deg": [
+        -13,
+        22
+      ],
+      "reduced_deg": [
+        -14,
+        22
+      ],
+      "covers_prior": true
+    },
+    "left_hip_pitch": {
+      "prior_deg": [
+        -54,
+        86
+      ],
+      "reduced_deg": [
+        -54,
+        86
+      ],
+      "covers_prior": true
+    },
+    "left_knee": {
+      "prior_deg": [
+        -86,
+        50
+      ],
+      "reduced_deg": [
+        -86,
+        50
+      ],
+      "covers_prior": true
+    },
+    "left_ankle": {
+      "prior_deg": [
+        -55,
+        74
+      ],
+      "reduced_deg": [
+        -55,
+        76
+      ],
+      "covers_prior": true
+    },
+    "neck_pitch": {
+      "prior_deg": [
+        -18,
+        17
+      ],
+      "reduced_deg": [
+        -55,
+        17
+      ],
+      "covers_prior": true
+    },
+    "head_pitch": {
+      "prior_deg": [
+        -55,
+        55
+      ],
+      "reduced_deg": [
+        -55,
+        55
+      ],
+      "covers_prior": true
+    },
+    "head_yaw": {
+      "prior_deg": [
+        -10,
+        8
+      ],
+      "reduced_deg": [
+        -10,
+        8
+      ],
+      "covers_prior": true
+    },
+    "head_roll": {
+      "prior_deg": [
+        -8,
+        11
+      ],
+      "reduced_deg": [
+        -8,
+        11
+      ],
+      "covers_prior": true
+    },
+    "mouth": {
+      "prior_deg": [
+        0,
+        30
+      ],
+      "reduced_deg": [
+        0,
+        30
+      ],
+      "covers_prior": true
+    },
+    "right_hip_yaw": {
+      "prior_deg": [
+        -20,
+        22
+      ],
+      "reduced_deg": [
+        -20,
+        22
+      ],
+      "covers_prior": true
+    },
+    "right_hip_roll": {
+      "prior_deg": [
+        -13,
+        9
+      ],
+      "reduced_deg": [
+        -13,
+        11
+      ],
+      "covers_prior": true
+    },
+    "right_hip_pitch": {
+      "prior_deg": [
+        -86,
+        54
+      ],
+      "reduced_deg": [
+        -86,
+        54
+      ],
+      "covers_prior": true
+    },
+    "right_knee": {
+      "prior_deg": [
+        -50,
+        86
+      ],
+      "reduced_deg": [
+        -50,
+        86
+      ],
+      "covers_prior": true
+    },
+    "right_ankle": {
+      "prior_deg": [
+        -74,
+        55
+      ],
+      "reduced_deg": [
+        -76,
+        55
+      ],
+      "covers_prior": true
+    }
+  }
+}

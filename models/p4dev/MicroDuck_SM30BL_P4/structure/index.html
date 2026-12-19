@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>腰梁和髋桥的局部拓扑优化</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="../index.html">MICRODUCK　/　P4</a><span>SM30BL　·　FDM</span></header><main><h1>腰梁和髋桥的局部拓扑优化</h1>
+<p>这五件一起减了 <strong>15.84 g</strong>。按同一组 PETG 切片参数，净重从 277.74 g 减到 261.90 g。收益约占这五个件的 5.7%。这个数字不含护杠、电池和五金，也不能代表整机力矩下降的百分比。</p>
+<p><img src="comparison.png" alt="改形前后对照" /></p>
+<h2>如何选出这五个形状</h2>
+<ol>
+<li>在原件上固定一端接口，另一端按刚体施加三个平移和三个转动。腰梁固定两侧髋偏航接口，以颈部接口作加载端。髋桥固定第一组接口，以另一组接口加载。约束节点取螺钉孔周围的环面。</li>
+<li>用 1.6 mm 网格计算每个单元在六方向组合载荷下可能承担的相对应变能，以此筛选低贡献区域。在离散法向集合里搜索平面切削，优先保留紧固孔附近及首层支承区域。再对候选边界组合、重建和复算。左右髋桥分别求解。该方法有意将可制造的边界限制为平面，不保证全局最优。</li>
+<li>只从旧 STL 减料。腰梁和两个俯仰桥主要修形，两个偏航桥打开部分旧窗口。闭合曲面亏格分别由 14 降至 12、由 16 降至 15。五件都保持单一闭合实体。44 个安装孔的原有承压区保留，比较范围为直径 8.6 mm、沿安装法线 0.01 至 3.49 mm 的圆柱。直径 5.7 mm 的螺钉头通道从 5.15 至 120 mm 无新占用。仍需实测打印孔径和工具空间。</li>
+<li>按两套网格的复算结果、切片净质量和可制造性取舍。表中“单方向”取 6 个独立广义力下新旧单位柔度之比的倒数，“组合”取新旧凝聚刚度矩阵最小广义特征值。两列均取两套网格中较低的比值。</li>
+</ol>
+<div class="table"><table>
+<thead>
+<tr>
+<th>零件</th>
+<th style="text-align:right">P3 净重 g</th>
+<th style="text-align:right">P4 净重 g</th>
+<th style="text-align:right">单方向最低保留</th>
+<th style="text-align:right">组合最低保留</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>trunk</td>
+<td style="text-align:right">95.87</td>
+<td style="text-align:right">90.93</td>
+<td style="text-align:right">94.2%</td>
+<td style="text-align:right">92.6%</td>
+</tr>
+<tr>
+<td>left_yaw_roll</td>
+<td style="text-align:right">60.41</td>
+<td style="text-align:right">56.16</td>
+<td style="text-align:right">96.0%</td>
+<td style="text-align:right">92.0%</td>
+</tr>
+<tr>
+<td>left_roll_pitch</td>
+<td style="text-align:right">28.89</td>
+<td style="text-align:right">27.71</td>
+<td style="text-align:right">98.5%</td>
+<td style="text-align:right">96.7%</td>
+</tr>
+<tr>
+<td>right_yaw_roll</td>
+<td style="text-align:right">61.91</td>
+<td style="text-align:right">57.83</td>
+<td style="text-align:right">97.2%</td>
+<td style="text-align:right">95.4%</td>
+</tr>
+<tr>
+<td>right_roll_pitch</td>
+<td style="text-align:right">30.66</td>
+<td style="text-align:right">29.27</td>
+<td style="text-align:right">96.4%</td>
+<td style="text-align:right">95.5%</td>
+</tr>
+</tbody>
+</table></div>
+<h2>打印和验证边界</h2>
+<p>使用整机打印目录内的同名 P4 零件，每件一份。这里的 src/P3_inputs.zip 是旧版分析输入，请不要打印。基准为 0.4 mm 喷嘴和线宽，层高 0.2 mm，5 道壁，顶底各 4 层，网格填充，腰梁 35%，髋桥 66.7%。支撑阈值 50°，10 线附着边。切片结果按净挤出量乘以 1.27 g/cm³ 估重，包含支撑和附着边的总耗料约 388.94 g。改用其他线材或不同切片器，请用新切片数据重算。</p>
+<p>有限元使用 1.6 和 1.8 mm 体素六面体网格，均匀线弹性假设为 E = 1500 MPa、泊松比 0.34。每次取最大面连通域，舍弃的孤立体素数见 omitted。<strong>这里只比较相同边界下的相对刚度</strong>。实际填充路径、层间强度、接头间隙、后托施力和跌落载荷没有在这五个单件模型中直接求解。数据不能推出电池托承载上限、疲劳寿命或跌落安全性。试装时优先看左偏航桥切口、腰梁根部和所有螺钉座，若出现发白、裂纹或定位变化，停止带载试验。</p>
+<h2>复核文件</h2>
+<ul>
+<li>summary.json 记录切削平面、P3 原件哈希、P4 两种朝向 STL 哈希、重心和几何惯量。每组切面保留满足 n·x ≥ d 的一侧，坐标单位 mm。</li>
+<li>checks 中每个零件有初筛排名、改形前后切片数据及两组有限元矩阵。排名中的 saved 按全实心材料粗估，实际减重以切片表为准。</li>
+<li>src 里用 Python 3.12、numpy、scipy、trimesh、manifold3d 和 shapely。原复核版本见 requirements.txt。用下列命令在本目录重建五个件并做校验。生成文件位于 src/work、src/raw、src/stock 和 src/trial。只重建模型可去掉两个选项。</li>
+</ul>
+<pre><code class="language-sh">python3 src/rebuild.py --fea --rank
+</code></pre>
+<p>原切片驱动为 src/slice.mjs，需要项目独立的 CuraEngine WebAssembly 以及定义文件。整机使用的 5 份切片原始统计已保留，重建和有限元无需切片引擎。惯量由均匀体几何配合切片净质量近似，未追踪每条填充路径的空间分布。</p>
+</main></html>

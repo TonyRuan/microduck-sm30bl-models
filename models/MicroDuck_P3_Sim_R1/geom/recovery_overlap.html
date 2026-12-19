@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck P3 · 运动训练 | R1</title>
+ <style>body{background:#f5f6f0;color:#183238;font:16px/1.8 system-ui,"PingFang SC",sans-serif;margin:0}main{width:min(1140px,92%);margin:auto;padding-bottom:96px}header{display:flex;justify-content:space-between;align-items:center;height:74px;border-bottom:2px solid #19383f;letter-spacing:.06em;font-size:14px;font-weight:700;color:#176a62}nav{padding-top:20px}h1{font-size:clamp(32px,4.3vw,52px);line-height:1.24;letter-spacing:-.035em;margin:42px 0 26px}h2{border-top:1px solid #bacac4;padding:21px 0 0;margin:42px 0 13px;font-size:27px}p{margin:13px 0}strong{color:#943923}a{color:#007268;text-decoration-thickness:1px;text-underline-offset:4px}section{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}figure{margin:0;background:#fff;padding-bottom:14px}video{display:block;width:100%;background:#143e45;aspect-ratio:1120/624}figcaption{padding:14px 18px 0;font-size:20px;font-weight:650}figure p{padding:0 18px;margin:6px 0;color:#536460;font-size:15px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;min-width:660px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c5d0c9;padding:11px 15px;text-align:left;vertical-align:top}th{background:#123e45;color:white}tr:nth-child(2n){background:#eaf0eb}td:first-child{font-weight:600;min-width:120px}li{margin-bottom:12px}code,pre{background:#e5ede9;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{padding:18px;background:#153b43;color:#eff9f2}pre code{background:none;padding:0}img{max-width:100%}p,li{overflow-wrap:anywhere}@media(max-width:800px){section{grid-template-columns:1fr}header{font-size:11px}body{font-size:15px}}</style><main><header><span>MICRODUCK &nbsp; / &nbsp; P3 &nbsp; · &nbsp; SM30BL</span><span>训练记录 &nbsp; R1</span></header><nav><a href="../index.html">← 返回动作总览</a></nav><h1>两条起身轨迹为什么还不能上机</h1>
+<p><strong>俯卧优先处理颈部过冲，仰卧优先处理双髋深折叠。</strong> 对 <a href="../recovery/prone.npz">俯卧</a> 和 <a href="../recovery/back.npz">仰卧</a> 各按 1 ms 一帧复核。逐对取<a href="../recovery/motion_cad.json">实体相交日志</a>中所有命中时刻，在各零件自身坐标系下做三维实体布尔求交。俯卧 9,900 帧中 80 帧相交，仰卧 8,920 帧中 474 帧相交。不同零件对可能同时相交。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>动作</th>
+<th>最明显的接触</th>
+<th>时刻 s</th>
+<th>峰值交叠 mm³</th>
+<th>该帧的实际关节角</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>俯卧</td>
+<td>颈部后插头与右体壳</td>
+<td>2.407</td>
+<td>8.38</td>
+<td>颈俯仰 +18.62°</td>
+</tr>
+<tr>
+<td>俯卧</td>
+<td>右髋 F02 与大腿</td>
+<td>1.689</td>
+<td>0.022</td>
+<td>右髋俯仰 +54.84°</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td>右踝后插头与后托</td>
+<td>1.423</td>
+<td><strong>286.46</strong></td>
+<td>右髋偏航、侧摆、俯仰及膝依次为 −0.16、+1.23、−80.11、−18.90°</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td>左踝后插头与后托</td>
+<td>1.418</td>
+<td><strong>125.14</strong></td>
+<td>左侧对应 +0.37、−6.85、+79.72、+17.56°</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td>右膝舵机壳与髋偏航 F01</td>
+<td>1.249</td>
+<td>56.88</td>
+<td>右髋偏航、侧摆、俯仰依次为 +1.54、−0.73、−83.84°</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td>左膝舵机壳与髋偏航 F01</td>
+<td>1.094</td>
+<td>19.03</td>
+<td>左侧对应 −0.10、+0.27、+86.60°</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td>颈部后插头与右体壳</td>
+<td>0.744</td>
+<td>2.46</td>
+<td>颈俯仰 +17.97°</td>
+</tr>
+</tbody>
+</table></div>
+<p>时间从起身序列开始计算，省略先前的 2 s 静置，帧号从 0 开始，首帧为 0.001 s。后插头使用接头占位包络，未模拟可弯曲线束。交叠体积只能用来定位几何冲突，不能推算压坏程度或接触力。其余 9 组零件对的峰值均小于 0.2 mm³。<a href="recovery_volume.json">逐帧体积与峰值实际角、目标角</a>可查到全部 16 组结果。</p>
+<h2>改哪里最有用</h2>
+<ul>
+<li>俯卧最严重一帧，颈俯仰目标 +16.71°，实际角越过 +17° 上限 1.62°。将原始姿态离线裁到 XML 范围后，俯卧自交消失。下一次仿真应先降低末段颈部入限速度并提前制动，保留头颈支撑行程。</li>
+<li>仰卧最严重一帧，右髋俯仰指令已经回到 −12.25°，实际仍为 −80.11°。右膝机壳与髋座碰撞也出现在关节角仍在 XML 范围内时。只按指令角判断会漏掉受载后折叠。建议在起身搜索中同时检查实际角、角速度和上述部件对，避免双腿一起向后托收拢。</li>
+<li><a href="recovery_clipped.json">只裁到 XML 轴限</a>后仰卧仍有 438 帧相交。再限制左髋俯仰上界和右髋俯仰下界的绝对值，各取 70°、65°、63°，相交帧分别降为 272、2、0，见<a href="recovery_hip_sensitivity.json">灵敏度表</a>。63° 可作为这条轨迹下一轮的实际姿态筛选起点。测试只改变记录中的姿态，未重跑动力学，不能证明修改后的动作仍能站起或其他姿态同样无碰。</li>
+</ul>
+<h2>复算</h2>
+<p>在 CAD 复核环境另装 trimesh 5.2.4 和 manifold3d 4.0.0。于发布包根目录依次执行，结果写回 geom，建议使用副本。脚本会核对轨迹及模型的 SHA-256。</p>
+<pre><code class="language-sh">python geom/recovery_overlap.py
+python geom/recovery_overlap.py clip
+python geom/recovery_overlap.py hip
+</code></pre>
+</main></html>

@@ -1,0 +1,36 @@
+{
+ "left": {
+  "legacy_first_grid_hit_deg": 33.75,
+  "travel": [
+   -86,
+   50
+  ],
+  "n": 545,
+  "hits": 0,
+  "thigh": {
+   "contact_deg": 51.60644793510437,
+   "reference_deg": 51.60644781589508
+  },
+  "hip_F01": {
+   "contact_deg": 51.52925217151642,
+   "reference_deg": 51.529251873493195
+  }
+ },
+ "right": {
+  "legacy_first_grid_hit_deg": -33.75,
+  "travel": [
+   86,
+   -50
+  ],
+  "n": 545,
+  "hits": 0,
+  "thigh": {
+   "contact_deg": -51.60644793510437,
+   "reference_deg": -51.60644781589508
+  },
+  "hip_F01": {
+   "contact_deg": -51.52925217151642,
+   "reference_deg": -51.529251873493195
+  }
+ }
+}

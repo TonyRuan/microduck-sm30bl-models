@@ -1,0 +1,54 @@
+{
+  "seed": 709312,
+  "samples_per_task": 200,
+  "robot_xml_sha256": "e92410a8769f502b5f988a5b88022ef748b2ce616c7cb3a22b13d47bed1697bd",
+  "scope": "Independent uniform normalized policy targets, clipped to joint hard ranges about the loaded 14-degree reference. A kinematic sample; no claim that targets are reachable along an unobstructed path or dynamically followed. Positive if any non-ground surface contact.",
+  "tasks": {
+    "balance": {
+      "counts": {
+        "clear_in_both": 199,
+        "flagged_in_both": 0,
+        "missed_by_proxy": 1,
+        "proxy_only": 0
+      },
+      "examples": {
+        "missed_by_proxy": {
+          "i": 6,
+          "q_rad": [
+            -0.04019524120910858,
+            0.037693477067020205,
+            0.1036911905669516,
+            -0.06689724224076359,
+            0.21079805417067735,
+            -0.010032506753460289,
+            0.026820108902769237,
+            0.05950869126234136,
+            -0.05061548778220257,
+            0.0,
+            0.052359226586077744,
+            -0.06504315896750226,
+            -0.004555862016165151,
+            -0.1038231369211309,
+            -0.19355238790044743
+          ],
+          "cad": [
+            [
+              "right_hip_roll/F01_fixed_saddle",
+              "trunk"
+            ]
+          ],
+          "proxy": []
+        }
+      }
+    },
+    "track": {
+      "counts": {
+        "clear_in_both": 200,
+        "flagged_in_both": 0,
+        "missed_by_proxy": 0,
+        "proxy_only": 0
+      },
+      "examples": {}
+    }
+  }
+}

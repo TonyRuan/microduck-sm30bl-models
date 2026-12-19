@@ -1,0 +1,1430 @@
+[
+  {
+    "name": "head_carrier",
+    "sha256": "5c999bb01b2ed988e9c812ac1ce84cf22d1232922193102d84045d16a543fa8a",
+    "file": "STL/frame/head_carrier.stl",
+    "valid_single_shell": true,
+    "faces": 29924,
+    "dimensions_mm": [
+      87.848,
+      87.9056,
+      37.0192
+    ],
+    "volume_mm3": 57519.552,
+    "bed_contact_area_mm2": 34.515,
+    "downward_faces_beyond_50deg_mm2": 4366.36,
+    "source_mesh_sha256": "e28d9e87a29ea9222bad8a2fe4e02fc487085d5b2a3180140afad634a3f08a79",
+    "asset_path": "fit_42/revisions/head_carrier.stl",
+    "max_vertex_error_mm": 5.351645186695249e-06,
+    "cad_to_print": [
+      [
+        0.99999596,
+        0.00219603,
+        0.00180482,
+        42.13104018305718
+      ],
+      [
+        -0.00219999,
+        0.99999517,
+        0.00219603,
+        24.225651077140867
+      ],
+      [
+        -0.00179999,
+        -0.00219999,
+        0.99999596,
+        -328.87168441654984
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 2.392223974467811e-09,
+    "installed": 1
+  },
+  {
+    "name": "head_pitch_yaw",
+    "sha256": "402c967ff62f9639ba4b046a51d2471aade4cc3372e47253a514f079eeaa4cbb",
+    "file": "STL/frame/head_pitch_yaw.stl",
+    "valid_single_shell": true,
+    "faces": 20254,
+    "dimensions_mm": [
+      77.841,
+      47.73,
+      53.7849
+    ],
+    "volume_mm3": 16560.863,
+    "bed_contact_area_mm2": 0.0,
+    "downward_faces_beyond_50deg_mm2": 2135.997,
+    "source_mesh_sha256": "06a27771851d53740f99aa990b3040eae90eaea4d777c3e1017a821e8a5b8a44",
+    "asset_path": "fit_42/revisions/head_pitch_yaw.stl",
+    "max_vertex_error_mm": 4.309327325765593e-06,
+    "cad_to_print": [
+      [
+        -0.0011,
+        -6e-07,
+        0.9999994,
+        -320.99580145144654
+      ],
+      [
+        -0.0011,
+        0.9999994,
+        -6e-07,
+        20.85702509312134
+      ],
+      [
+        -0.99999879,
+        -0.0011,
+        -0.0011,
+        59.34908434971504
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 9.317106197670455e-09,
+    "installed": 1
+  },
+  {
+    "name": "head_yaw_roll",
+    "sha256": "53445b41cca59db5f8560a59be3873298b54e9f665380cc15f9aa8d70729862e",
+    "file": "STL/frame/head_yaw_roll.stl",
+    "valid_single_shell": true,
+    "faces": 42654,
+    "dimensions_mm": [
+      119.8328,
+      54.4873,
+      69.9193
+    ],
+    "volume_mm3": 43919.209,
+    "bed_contact_area_mm2": 10.34,
+    "downward_faces_beyond_50deg_mm2": 4538.037,
+    "source_mesh_sha256": "e70125867f42fd47a1cfbf6d08627ed4838825900c16eb37418a9822fbae7fa8",
+    "asset_path": "fit_42/revisions/head_yaw_roll.stl",
+    "max_vertex_error_mm": 5.3467794882607425e-06,
+    "cad_to_print": [
+      [
+        0.9999971,
+        0.00179711,
+        0.00160323,
+        36.31984668184105
+      ],
+      [
+        -0.00179999,
+        0.99999677,
+        0.00179711,
+        8.01848851207096
+      ],
+      [
+        -0.0016,
+        -0.00179999,
+        0.9999971,
+        -328.87684639971405
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 3.522930724919604e-09,
+    "installed": 1
+  },
+  {
+    "name": "left_roll_pitch",
+    "sha256": "36c8a5f4e72f1555d94fa2838396e99cd9b38a2db7db67f71eca4e583350b56c",
+    "file": "STL/frame/left_roll_pitch.stl",
+    "valid_single_shell": true,
+    "faces": 20072,
+    "dimensions_mm": [
+      40.118,
+      81.0873,
+      39.5315
+    ],
+    "volume_mm3": 27356.231,
+    "bed_contact_area_mm2": 388.491,
+    "downward_faces_beyond_50deg_mm2": 1129.124,
+    "source_mesh_sha256": "6ff0c33ded21b126f242f96f28c2f8dd8fae8d52776a6b0e27ac659e30d710fc",
+    "asset_path": "fit_42/revisions/left_roll_pitch.stl",
+    "max_vertex_error_mm": 3.915394182104159e-06,
+    "cad_to_print": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -132.14794921875
+      ],
+      [
+        0.2640988,
+        0.96449563,
+        0.0,
+        -26.08456992271124
+      ],
+      [
+        -0.96449563,
+        0.2640988,
+        0.0,
+        24.672705718935738
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 1.038954078325105e-08,
+    "installed": 1
+  },
+  {
+    "name": "left_shin",
+    "sha256": "93f7509ca908187c37ac61e33b8179691d3e5d1be434c1f60ee031bae4da80fa",
+    "file": "STL/frame/left_shin.stl",
+    "valid_single_shell": true,
+    "faces": 15672,
+    "dimensions_mm": [
+      52.6386,
+      35.1402,
+      46.1582
+    ],
+    "volume_mm3": 20218.483,
+    "bed_contact_area_mm2": 128.23,
+    "downward_faces_beyond_50deg_mm2": 959.356,
+    "source_mesh_sha256": "f0d15dc0feb4254177aa8d216f75d79586db00218f13c2f362e9ab01378dd77e",
+    "asset_path": "fit_42/revisions/left_shin.stl",
+    "max_vertex_error_mm": 2.677018538633946e-06,
+    "cad_to_print": [
+      [
+        -0.9999994,
+        0.0011,
+        1.21e-06,
+        -14.532953464993248
+      ],
+      [
+        0.0011,
+        0.99999879,
+        0.0011,
+        -67.92751629833458
+      ],
+      [
+        0.0,
+        0.0011,
+        -0.9999994,
+        86.55879722998047
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 9.507025611199538e-09,
+    "installed": 1
+  },
+  {
+    "name": "left_yaw_roll",
+    "sha256": "b8b78e3c58ea6efc4db6ffc545734792e1b6cf4e00f9b0dd034056828060170a",
+    "file": "STL/frame/left_yaw_roll.stl",
+    "valid_single_shell": true,
+    "faces": 64236,
+    "dimensions_mm": [
+      111.5674,
+      85.8933,
+      38.3187
+    ],
+    "volume_mm3": 55339.473,
+    "bed_contact_area_mm2": 0.0,
+    "downward_faces_beyond_50deg_mm2": 5644.363,
+    "source_mesh_sha256": "89205869a8b0ef0a7ff9d5db119c48ef4f3de52ddc59d597c8010ac3c2844e79",
+    "asset_path": "fit_42/revisions/left_yaw_roll.stl",
+    "max_vertex_error_mm": 5.455114573398932e-06,
+    "cad_to_print": [
+      [
+        0.28470446,
+        0.2727038,
+        -0.91900817,
+        200.83718743040274
+      ],
+      [
+        -0.95861501,
+        0.08179185,
+        -0.2727038,
+        86.01841384198248
+      ],
+      [
+        0.00080001,
+        0.95861501,
+        0.28470446,
+        -54.739874611784934
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 3.887613120312494e-09,
+    "installed": 1
+  },
+  {
+    "name": "neck_front",
+    "sha256": "4ed128b53b3f516758fdffe0b62752781a4feb2cf585c0fbb015d7484f011eea",
+    "file": "STL/frame/neck_front.stl",
+    "valid_single_shell": true,
+    "faces": 1496,
+    "dimensions_mm": [
+      82.1412,
+      19.1,
+      13.0884
+    ],
+    "volume_mm3": 4663.427,
+    "bed_contact_area_mm2": 328.726,
+    "downward_faces_beyond_50deg_mm2": 931.66,
+    "source_mesh_sha256": "185d0026ca26048b02c500469264cb1443f46900ee95a591af92ea5883326385",
+    "asset_path": "compact_small/walking/model/assets/neck_front.stl",
+    "max_vertex_error_mm": 9.544151573258683e-07,
+    "cad_to_print": [
+      [
+        0.0,
+        0.0,
+        -1.0,
+        300.83917236328125
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        12.550000190734863
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        -64.37248992919922
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 4.147398602327712e-08,
+    "installed": 1
+  },
+  {
+    "name": "neck_rear",
+    "sha256": "e7bba85bec7fe20bbf8c55b95cca8ee9fe076d724c116b4e20107bdfb641f478",
+    "file": "STL/frame/neck_rear.stl",
+    "valid_single_shell": true,
+    "faces": 1496,
+    "dimensions_mm": [
+      82.1412,
+      19.1,
+      13.0884
+    ],
+    "volume_mm3": 4663.426,
+    "bed_contact_area_mm2": 328.726,
+    "downward_faces_beyond_50deg_mm2": 931.66,
+    "source_mesh_sha256": "60e98f58d81b37a6aad724113fd8e0af465003b55a6d70146fb13dd45a9131ce",
+    "asset_path": "compact_small/walking/model/assets/neck_rear.stl",
+    "max_vertex_error_mm": 9.54414528537541e-07,
+    "cad_to_print": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -218.6979522705078
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        12.550000190734863
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        33.3590202331543
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 4.1473986245321726e-08,
+    "installed": 1
+  },
+  {
+    "name": "right_roll_pitch",
+    "sha256": "768f3f8302763243c4e4933d27de56cf24689fa2db603720e91798f8733adaab",
+    "file": "STL/frame/right_roll_pitch.stl",
+    "valid_single_shell": true,
+    "faces": 27678,
+    "dimensions_mm": [
+      40.1013,
+      81.087,
+      39.4977
+    ],
+    "volume_mm3": 29503.461,
+    "bed_contact_area_mm2": 388.491,
+    "downward_faces_beyond_50deg_mm2": 1100.153,
+    "source_mesh_sha256": "7a84f111d7e1c7c56cf07a32fdabe425af9d76e66b90b9a9c1b0d2e67a666f32",
+    "asset_path": "fit_42/revisions/right_roll_pitch.stl",
+    "max_vertex_error_mm": 4.221248958957806e-06,
+    "cad_to_print": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -132.14794921875
+      ],
+      [
+        -0.2640988,
+        0.96449563,
+        0.0,
+        107.17187557443566
+      ],
+      [
+        -0.96449563,
+        -0.2640988,
+        0.0,
+        24.672705718935738
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 1.5206581549520592e-09,
+    "installed": 1
+  },
+  {
+    "name": "right_shin",
+    "sha256": "8a0705f3e51426f5b47ae66d924c13d76968e9a3c8079a6f909e226760c79773",
+    "file": "STL/frame/right_shin.stl",
+    "valid_single_shell": true,
+    "faces": 14876,
+    "dimensions_mm": [
+      52.6538,
+      35.1585,
+      46.1619
+    ],
+    "volume_mm3": 20214.684,
+    "bed_contact_area_mm2": 37.898,
+    "downward_faces_beyond_50deg_mm2": 1052.177,
+    "source_mesh_sha256": "e5bc34ac413bce4e8d2dbd2d330eb11bf2d3eeb3b21ea7d8ebc2371aa8f941da",
+    "asset_path": "fit_42/revisions/right_shin.stl",
+    "max_vertex_error_mm": 2.5186377544385245e-06,
+    "cad_to_print": [
+      [
+        -0.99999872,
+        -0.0016,
+        2.56e-06,
+        -14.568604672755127
+      ],
+      [
+        -0.0016,
+        0.99999744,
+        -0.0016,
+        103.09843730876953
+      ],
+      [
+        0.0,
+        -0.0016,
+        -0.99999872,
+        86.5182811291504
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 7.621354880527065e-09,
+    "installed": 1
+  },
+  {
+    "name": "right_yaw_roll",
+    "sha256": "e8db03c708b753500bcf2e947ead8515406427f1f6c5e090fcbbcc927be6f360",
+    "file": "STL/frame/right_yaw_roll.stl",
+    "valid_single_shell": true,
+    "faces": 67060,
+    "dimensions_mm": [
+      109.7602,
+      69.2241,
+      38.2681
+    ],
+    "volume_mm3": 56674.96,
+    "bed_contact_area_mm2": 0.0,
+    "downward_faces_beyond_50deg_mm2": 5975.727,
+    "source_mesh_sha256": "9aef55f6df1fb96413a190e866e84be78d578a8af9a7e99548230c26e36c0e75",
+    "asset_path": "fit_42/revisions/right_yaw_roll.stl",
+    "max_vertex_error_mm": 5.471542079363218e-06,
+    "cad_to_print": [
+      [
+        0.28549417,
+        0.27358467,
+        0.91850123,
+        -93.74229691124384
+      ],
+      [
+        0.95838044,
+        -0.08159877,
+        -0.27358467,
+        77.81832947465942
+      ],
+      [
+        0.0001,
+        0.95838044,
+        -0.28549417,
+        93.15012683335327
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 4.68020522337298e-09,
+    "installed": 1
+  },
+  {
+    "name": "trunk",
+    "sha256": "47c3f179bc700b1e53d86aaffbb7cf73e945feb805e755811a38aa8d45b66077",
+    "file": "STL/frame/trunk.stl",
+    "valid_single_shell": true,
+    "faces": 49964,
+    "dimensions_mm": [
+      105.0317,
+      103.0038,
+      92.9949
+    ],
+    "volume_mm3": 102917.065,
+    "bed_contact_area_mm2": 121.419,
+    "downward_faces_beyond_50deg_mm2": 6658.421,
+    "source_mesh_sha256": "759ff4391f63d7c6f7276dcec0d0c28c6ebb78fbde569239805d7939cb60f09c",
+    "asset_path": "fit_42/revisions/trunk.stl",
+    "max_vertex_error_mm": 5.351910913278382e-06,
+    "cad_to_print": [
+      [
+        0.99999968,
+        9.992e-05,
+        -0.00080001,
+        41.15798788
+      ],
+      [
+        -0.0001,
+        0.99999999,
+        -9.992e-05,
+        51.52023993980209
+      ],
+      [
+        0.0008,
+        0.0001,
+        0.99999968,
+        -127.99078026302719
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 5.5628609496594095e-09,
+    "installed": 1
+  },
+  {
+    "name": "F01_fixed_saddle",
+    "sha256": "6c4ba20e2f07e7a30db9aa3e86c95cbc91e1d892c6f0fd7ed2463ddf121b7140",
+    "file": "STL/joint/F01_fixed_saddle.stl",
+    "valid_single_shell": true,
+    "faces": 10676,
+    "dimensions_mm": [
+      39.0,
+      56.0,
+      36.2
+    ],
+    "volume_mm3": 9905.754,
+    "bed_contact_area_mm2": 868.661,
+    "downward_faces_beyond_50deg_mm2": 476.525,
+    "source_mesh_sha256": "aa05f5475964bb1d32908d32f6ebb95c53a33049c628bcd4007f38004e3d0c06",
+    "asset_path": "compact_small/walking/model/assets/F01_fixed_saddle.stl",
+    "max_vertex_error_mm": 2.3960770657350755e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        19.5
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        17.799999237060547
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        29.049999237060547
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 1.0552385298900901e-07,
+    "installed": 15
+  },
+  {
+    "name": "F02_moving_fork",
+    "sha256": "c9910be01f417429b0178e90b29836da1a8acbab0aee53188328301958ae8794",
+    "file": "STL/joint/F02_moving_fork.stl",
+    "valid_single_shell": true,
+    "faces": 4330,
+    "dimensions_mm": [
+      25.8,
+      62.3,
+      31.8
+    ],
+    "volume_mm3": 7519.939,
+    "bed_contact_area_mm2": 1159.701,
+    "downward_faces_beyond_50deg_mm2": 69.22,
+    "source_mesh_sha256": "ae3068f42958713f86df6f8e37d58d4bc196ba3a769048d55d538dd0fda8a2a4",
+    "asset_path": "fit_42/servo/parts/F02_moving_fork.stl",
+    "max_vertex_error_mm": 1.750713325154099e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        12.900000000000006
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        15.400000000000006
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        24.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 2.0323197569283025e-08,
+    "installed": 15
+  },
+  {
+    "name": "F03_drive_cheek",
+    "sha256": "b2259eba95ae9af5e703a09b894bfe52658e49adb653e08171607191d16a98b0",
+    "file": "STL/joint/F03_drive_cheek.stl",
+    "valid_single_shell": true,
+    "faces": 7088,
+    "dimensions_mm": [
+      24.2939,
+      36.15,
+      4.3
+    ],
+    "volume_mm3": 2246.557,
+    "bed_contact_area_mm2": 624.975,
+    "downward_faces_beyond_50deg_mm2": 0.0,
+    "source_mesh_sha256": "2d82e9682f57a5d727cf56bb489eba878739bdfc8bbc92e96ad4744b056c5bdc",
+    "asset_path": "compact_small/walking/model/assets/F03_drive_cheek.stl",
+    "max_vertex_error_mm": 2.132480599880018e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        12.14694595336914
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        12.149999618530273
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -46.900001525878906
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 6.39108117539422e-08,
+    "installed": 15
+  },
+  {
+    "name": "F04_bearing_cover",
+    "sha256": "2f13a30cdcdc52a74fb0b6224af3af8c9d21d5ef0fbff22cbd480353b09dadab",
+    "file": "STL/joint/F04_bearing_cover.stl",
+    "valid_single_shell": true,
+    "faces": 2880,
+    "dimensions_mm": [
+      24.8,
+      14.5947,
+      1.7
+    ],
+    "volume_mm3": 301.836,
+    "bed_contact_area_mm2": 183.275,
+    "downward_faces_beyond_50deg_mm2": 0.0,
+    "source_mesh_sha256": "f7898e5ecec14d320040f4aae2df9e73498c7a9994f776b94d3bd0d7dcad8c1a",
+    "asset_path": "compact_small/walking/model/assets/F04_bearing_cover.stl",
+    "max_vertex_error_mm": 1.066240299940009e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        12.399999618530273
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.0,
+        7.297328948974609
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -7.150000095367432
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 1.5820184939840942e-08,
+    "installed": 15
+  },
+  {
+    "name": "body_L",
+    "sha256": "f760b858ebf47d122597f1521831ef956b56e755f80707589ac4633fd924f255",
+    "file": "STL/skin/body_L.stl",
+    "valid_single_shell": true,
+    "faces": 14124,
+    "dimensions_mm": [
+      127.1928,
+      69.5091,
+      51.9719
+    ],
+    "volume_mm3": 27779.084,
+    "bed_contact_area_mm2": 236.994,
+    "downward_faces_beyond_50deg_mm2": 4806.714,
+    "source_mesh_sha256": "be869fb389a2cd374e04b277f46cb83a977bf08d7b5a68e81a62d0cc828f873a",
+    "asset_path": "fit_42/revisions/body_L.stl",
+    "max_vertex_error_mm": 4.005613958759769e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        72.66651916503906
+      ],
+      [
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        237.67774963378906
+      ],
+      [
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        -0.17811462283138324
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 3.055732777923481e-08,
+    "installed": 1
+  },
+  {
+    "name": "body_R",
+    "sha256": "85d93d746c531d5ef115fea7dd72a47947ba76e0499c6ecb52393c85561a75cd",
+    "file": "STL/skin/body_R.stl",
+    "valid_single_shell": true,
+    "faces": 12814,
+    "dimensions_mm": [
+      115.2665,
+      69.4904,
+      51.97
+    ],
+    "volume_mm3": 27420.645,
+    "bed_contact_area_mm2": 112.493,
+    "downward_faces_beyond_50deg_mm2": 4705.251,
+    "source_mesh_sha256": "9b54e5f79c537653aae536dda74f5d6d6467297566bc6fc9dbc8c0e8cbe0a9a4",
+    "asset_path": "fit_42/revisions/body_R.stl",
+    "max_vertex_error_mm": 4.117468845936645e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        -0.0,
+        0.0,
+        72.66976928710938
+      ],
+      [
+        0.0,
+        2.220446049250313e-16,
+        1.0,
+        -168.1717987060547
+      ],
+      [
+        -0.0,
+        -1.0,
+        2.220446049250313e-16,
+        -0.17996060848240494
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 7.211927721684219e-08,
+    "installed": 1
+  },
+  {
+    "name": "camera_blank",
+    "sha256": "90f79f1a4b590d8ad4feae96cebf0818f4a0f986bbb322bc369e9fa45074c442",
+    "file": "STL/skin/camera_blank.stl",
+    "valid_single_shell": true,
+    "faces": 1038,
+    "dimensions_mm": [
+      27.36,
+      27.36,
+      8.8822
+    ],
+    "volume_mm3": 4425.936,
+    "bed_contact_area_mm2": 587.179,
+    "downward_faces_beyond_50deg_mm2": 0.0,
+    "source_mesh_sha256": "cca82c42e8897cd47cd82e96898e04be740973cb24512518a9d61f4e7f5af168",
+    "asset_path": "compact_small/walking/model/assets/camera_blank.stl",
+    "max_vertex_error_mm": 9.5367431640625e-07,
+    "cad_to_print": [
+      [
+        2.220446049250313e-16,
+        -0.0,
+        -1.0,
+        394.38821411132807
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        13.84000015258789
+      ],
+      [
+        1.0,
+        0.0,
+        2.220446049250313e-16,
+        -135.67999267578134
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 1.2919301406455475e-08,
+    "installed": 1
+  },
+  {
+    "name": "eye_ring",
+    "sha256": "c53b05b424e18f22778e13c7d25bd8902887f7ae780a829b85949a20eb2d7638",
+    "file": "STL/skin/eye_ring.stl",
+    "valid_single_shell": true,
+    "faces": 5030,
+    "dimensions_mm": [
+      51.2,
+      51.2,
+      14.0531
+    ],
+    "volume_mm3": 14117.794,
+    "bed_contact_area_mm2": 24.084,
+    "downward_faces_beyond_50deg_mm2": 1572.879,
+    "source_mesh_sha256": "627fc8b4902cbe35d7f0f22bf911049b3d02d8aa858d178282cbc4b1d4c3911d",
+    "asset_path": "compact_small/walking/model/assets/eye_ring.stl",
+    "max_vertex_error_mm": 1.9073486328125e-06,
+    "cad_to_print": [
+      [
+        2.220446049250313e-16,
+        -0.0,
+        -1.0,
+        406.30822753906244
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        25.76000213623047
+      ],
+      [
+        1.0,
+        0.0,
+        2.220446049250313e-16,
+        -133.0390930175782
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 3.3096556606437844e-08,
+    "installed": 1
+  },
+  {
+    "name": "face",
+    "sha256": "73f273e112edc5fa6e2d6911e0245db4c1199c1c33e1146d6ac629053e48bed8",
+    "file": "STL/skin/face.stl",
+    "valid_single_shell": true,
+    "faces": 12960,
+    "dimensions_mm": [
+      69.0524,
+      140.2789,
+      11.3642
+    ],
+    "volume_mm3": 23372.583,
+    "bed_contact_area_mm2": 639.633,
+    "downward_faces_beyond_50deg_mm2": 6387.288,
+    "source_mesh_sha256": "afcd3111a3ab352e495dccc79e32957cf22b5819872d4b37312fff5af534d980",
+    "asset_path": "fit_42/revisions/face.stl",
+    "max_vertex_error_mm": 7.62939453125e-06,
+    "cad_to_print": [
+      [
+        2.220446049250313e-16,
+        -0.0,
+        -1.0,
+        417.86474609374994
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        70.30247497558594
+      ],
+      [
+        1.0,
+        0.0,
+        2.220446049250313e-16,
+        -129.99798583984384
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 1.0804026562283298e-09,
+    "installed": 1
+  },
+  {
+    "name": "head_L",
+    "sha256": "403a3d5a11369d9ce25efcbd8ae4c1f5bc1374b0275e802badaa380fd98e01a7",
+    "file": "STL/skin/head_L.stl",
+    "valid_single_shell": true,
+    "faces": 20132,
+    "dimensions_mm": [
+      173.054,
+      174.4835,
+      73.2533
+    ],
+    "volume_mm3": 65311.477,
+    "bed_contact_area_mm2": 573.348,
+    "downward_faces_beyond_50deg_mm2": 11394.23,
+    "source_mesh_sha256": "111ca92b93605860c9c02d4c5287b6a68c0ec4ab80ba3a45a3f5893c6f6d8088",
+    "asset_path": "fit_42/revisions/head_L.stl",
+    "max_vertex_error_mm": 1.0415275872493983e-05,
+    "cad_to_print": [
+      [
+        0.48480962024633734,
+        -1.6653345369377348e-16,
+        0.8746197071393957,
+        -268.4186078728102
+      ],
+      [
+        0.8746197071393957,
+        1.1102230246251565e-16,
+        -0.48480962024633734,
+        219.07843273559428
+      ],
+      [
+        0.0,
+        1.0,
+        1.1102230246251565e-16,
+        0.007667565718255269
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 8.370786586109347e-08,
+    "installed": 1
+  },
+  {
+    "name": "head_R",
+    "sha256": "d75582de1a79af7f25b191462c39d8edd1af1189b74ea7b1d4c89ab023189903",
+    "file": "STL/skin/head_R.stl",
+    "valid_single_shell": true,
+    "faces": 24060,
+    "dimensions_mm": [
+      174.4827,
+      173.0543,
+      73.2122
+    ],
+    "volume_mm3": 69883.158,
+    "bed_contact_area_mm2": 760.057,
+    "downward_faces_beyond_50deg_mm2": 13127.188,
+    "source_mesh_sha256": "e84617d003344361c1a8f1613955c79fd416ff393a9e1e57dd52f3bd140a6073",
+    "asset_path": "fit_42/revisions/head_R.stl",
+    "max_vertex_error_mm": 1.0495797794399318e-05,
+    "cad_to_print": [
+      [
+        0.8746197071393957,
+        -8.326672684688674e-17,
+        -0.48480962024633706,
+        219.07767627898167
+      ],
+      [
+        0.484809620246337,
+        1.6653345369377348e-16,
+        0.8746197071393957,
+        -268.41963773958116
+      ],
+      [
+        0.0,
+        -1.0,
+        1.6653345369377348e-16,
+        -0.3543114662171114
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 1.1002805977433638e-07,
+    "installed": 1
+  },
+  {
+    "name": "lamp_blank",
+    "sha256": "9a2fc87171b9dbee9f5a18c706fc782937a0a92686102dc135c54eafbcd1cdb0",
+    "file": "STL/skin/lamp_blank.stl",
+    "valid_single_shell": true,
+    "faces": 2006,
+    "dimensions_mm": [
+      14.4,
+      14.4,
+      9.92
+    ],
+    "volume_mm3": 794.538,
+    "bed_contact_area_mm2": 6.105,
+    "downward_faces_beyond_50deg_mm2": 16.697,
+    "source_mesh_sha256": "4c067cd4a0c4dd239c2d10697cb65a743a65eab36c25a00d98c1f023c0c14ad7",
+    "asset_path": "compact_small/walking/model/assets/lamp_blank.stl",
+    "max_vertex_error_mm": 0.0,
+    "cad_to_print": [
+      [
+        2.220446049250313e-16,
+        -0.0,
+        -1.0,
+        399.1082153320312
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        45.7599983215332
+      ],
+      [
+        1.0,
+        0.0,
+        2.220446049250313e-16,
+        -128.08221435546884
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 0.0,
+    "installed": 1
+  },
+  {
+    "name": "left_foot",
+    "sha256": "4336ebe06c992da9fd86cbf24c8fab7755761e68ad25b41124583d7270d534e6",
+    "file": "STL/skin/left_foot.stl",
+    "valid_single_shell": true,
+    "faces": 12186,
+    "dimensions_mm": [
+      86.4,
+      65.7154,
+      42.2219
+    ],
+    "volume_mm3": 42658.992,
+    "bed_contact_area_mm2": 4099.295,
+    "downward_faces_beyond_50deg_mm2": 2316.309,
+    "source_mesh_sha256": "522335b9d13df74d02bcd5873608fecb59c63df076efbd301c7dca159c82ec8e",
+    "asset_path": "fit_42/revisions/left_foot.stl",
+    "max_vertex_error_mm": 3.830062248106706e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        80.85317993164062
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -47.80854034423828
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0060993582010269165
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 3.810805548898344e-08,
+    "installed": 1
+  },
+  {
+    "name": "lower_bill",
+    "sha256": "883e75c32458a5bd900223f95e6fa261620e6c8db78ef56948e85b5467a739c5",
+    "file": "STL/skin/lower_bill.stl",
+    "valid_single_shell": true,
+    "faces": 24916,
+    "dimensions_mm": [
+      111.3841,
+      146.173,
+      45.9165
+    ],
+    "volume_mm3": 51229.459,
+    "bed_contact_area_mm2": 750.845,
+    "downward_faces_beyond_50deg_mm2": 13073.492,
+    "source_mesh_sha256": "f447d6a014274f4ef94af2ff47d18147e14b0277719cb2ce29834ccf57e969fc",
+    "asset_path": "fit_42/revisions/lower_bill.stl",
+    "max_vertex_error_mm": 8.488214882609757e-06,
+    "cad_to_print": [
+      [
+        0.9999254934254365,
+        0.009929998115971839,
+        -0.0070994883839761245,
+        -25.7843720385212
+      ],
+      [
+        -0.010000254959750342,
+        0.999900690087849,
+        -0.009929998115971839,
+        77.99056450166783
+      ],
+      [
+        0.007000178471825191,
+        0.010000254959750342,
+        0.9999254934254365,
+        -328.9397267710055
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 2.27218580617361e-08,
+    "installed": 1
+  },
+  {
+    "name": "right_foot",
+    "sha256": "f1f3957b9cb663499cc5feae2b4f78401564c1455de13fb84733bcbbcaf076e0",
+    "file": "STL/skin/right_foot.stl",
+    "valid_single_shell": true,
+    "faces": 12048,
+    "dimensions_mm": [
+      86.4009,
+      65.7166,
+      42.2213
+    ],
+    "volume_mm3": 42664.949,
+    "bed_contact_area_mm2": 4099.208,
+    "downward_faces_beyond_50deg_mm2": 2324.934,
+    "source_mesh_sha256": "b336857c0e8ab984bd7ed78dd2b7b965e16fa9bb044193ddaaf470908a658195",
+    "asset_path": "fit_42/revisions/right_foot.stl",
+    "max_vertex_error_mm": 5.398256737185159e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        80.85405731201172
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        113.52523803710938
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0055702184326946735
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 1.3326646008948728e-08,
+    "installed": 1
+  },
+  {
+    "name": "left_thigh",
+    "sha256": "ce92fe64b9a7908a23c37585ff650319a850184da152a1a47f40fcee1eb355cb",
+    "file": "STL/thigh/left_thigh.stl",
+    "valid_single_shell": true,
+    "faces": 7874,
+    "dimensions_mm": [
+      91.5009,
+      70.2587,
+      46.6
+    ],
+    "volume_mm3": 19388.162,
+    "bed_contact_area_mm2": 3870.339,
+    "downward_faces_beyond_50deg_mm2": 562.81,
+    "source_mesh_sha256": "b55548879cc8f05e713370369f548bb57b5ec117c65c2ddf3407826c54af5ffc",
+    "asset_path": "compact_small/walking/model/assets/left_thigh.stl",
+    "max_vertex_error_mm": 3.814697265625e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        66.0096664428711
+      ],
+      [
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        -90.11414337158205
+      ],
+      [
+        0.0,
+        -1.0,
+        6.123233995736766e-17,
+        128.60000610351562
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 3.0074781554034757e-09,
+    "installed": 1
+  },
+  {
+    "name": "right_thigh",
+    "sha256": "16442299a575613b4cd177a496145bea98dee365a63b46757558e9a61c41d27d",
+    "file": "STL/thigh/right_thigh.stl",
+    "valid_single_shell": true,
+    "faces": 7874,
+    "dimensions_mm": [
+      91.5009,
+      70.2587,
+      46.6
+    ],
+    "volume_mm3": 19388.165,
+    "bed_contact_area_mm2": 3870.339,
+    "downward_faces_beyond_50deg_mm2": 562.807,
+    "source_mesh_sha256": "6694dee15bde0a07887471644f1172ebf4020282ac74907ef90d65a470dc3c30",
+    "asset_path": "compact_small/walking/model/assets/right_thigh.stl",
+    "max_vertex_error_mm": 3.814697265625e-06,
+    "cad_to_print": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        66.0096664428711
+      ],
+      [
+        0.0,
+        6.123233995736766e-17,
+        -1.0,
+        160.37281799316406
+      ],
+      [
+        0.0,
+        1.0,
+        6.123233995736766e-17,
+        128.60000610351562
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 3.023034933491431e-09,
+    "installed": 1
+  },
+  {
+    "name": "rear_tray",
+    "sha256": "9037346959bfe1d8d648ba5678300e093f23d6f1b09b482827cb2dbacd4bf5df",
+    "file": "STL/tray/rear_tray.stl",
+    "valid_single_shell": true,
+    "faces": 7568,
+    "dimensions_mm": [
+      116.1333,
+      81.7779,
+      45.3222
+    ],
+    "volume_mm3": 28747.698,
+    "bed_contact_area_mm2": 3619.5,
+    "downward_faces_beyond_50deg_mm2": 1422.7,
+    "source_mesh_sha256": "049b0238a1a0fcba79f7330a8392389748e366e962707aa3595449a1cd0d3cdf",
+    "asset_path": "fit_42/revisions/rear_tray.stl",
+    "max_vertex_error_mm": 3.814697265625e-06,
+    "cad_to_print": [
+      [
+        6.123233995736766e-17,
+        0.0,
+        -1.0,
+        218.35556030273438
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        40.88893508911133
+      ],
+      [
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        75.05555725097656
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "relative_volume_error": 3.688472205443105e-08,
+    "installed": 1
+  },
+  {
+    "name": "FIT_coupon",
+    "sha256": "f5b9b19ffa0c03946b06c19c2d0d4bfbcbd193ba323c178fedf1aaf49ef171d7",
+    "file": "fit/FIT_coupon.stl",
+    "valid_single_shell": true,
+    "faces": 4640,
+    "dimensions_mm": [
+      82.0,
+      18.0,
+      7.0
+    ],
+    "volume_mm3": 8337.815,
+    "bed_contact_area_mm2": 1215.426,
+    "downward_faces_beyond_50deg_mm2": 0.0,
+    "installed": 0
+  },
+  {
+    "name": "G1_ear_spacing",
+    "sha256": "5b2aa529ae9181b35670af11e612d660af6c38a8fae554d1fb8feef9c34cedd0",
+    "file": "fit/G1_ear_spacing.stl",
+    "valid_single_shell": true,
+    "faces": 2064,
+    "dimensions_mm": [
+      35.6,
+      55.6,
+      2.5
+    ],
+    "volume_mm3": 1843.478,
+    "bed_contact_area_mm2": 737.391,
+    "downward_faces_beyond_50deg_mm2": 0.0,
+    "installed": 0
+  },
+  {
+    "name": "G2_horn_PCD",
+    "sha256": "fc399c4ba01bfc1c10dac0d2983eb203ac4c5ced6e045bac323368545d14e286",
+    "file": "fit/G2_horn_PCD.stl",
+    "valid_single_shell": true,
+    "faces": 3040,
+    "dimensions_mm": [
+      23.6,
+      23.5927,
+      2.0
+    ],
+    "volume_mm3": 731.358,
+    "bed_contact_area_mm2": 365.679,
+    "downward_faces_beyond_50deg_mm2": 0.0,
+    "installed": 0
+  }
+]

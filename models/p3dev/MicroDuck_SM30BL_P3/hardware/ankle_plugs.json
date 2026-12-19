@@ -1,0 +1,2442 @@
+{
+  "left": [
+    {
+      "plug_exit_mm": [
+        -58.959830999999994,
+        35.9,
+        57.5979517138977
+      ],
+      "lead_path_mm": [
+        [
+          -58.959830999999994,
+          35.9,
+          57.5979517138977
+        ],
+        [
+          -58.959830999999994,
+          35.02844257252342,
+          57.63600473298025
+        ],
+        [
+          -58.959830999999994,
+          34.1635182233307,
+          57.74987418377562
+        ],
+        [
+          -58.959830999999994,
+          33.31180954897479,
+          57.93869345100702
+        ],
+        [
+          -58.959830999999994,
+          32.47979856674331,
+          58.20102550603862
+        ],
+        [
+          -58.959830999999994,
+          31.673817382593004,
+          58.5348738435312
+        ],
+        [
+          -58.959830999999994,
+          30.9,
+          58.93769767605331
+        ],
+        [
+          -58.959830999999994,
+          30.164235636489536,
+          59.40643127100778
+        ],
+        [
+          -58.959830999999994,
+          29.472123903134605,
+          59.93750728270792
+        ],
+        [
+          -58.959830999999994,
+          28.828932188134523,
+          60.526883902032225
+        ],
+        [
+          -58.959830999999994,
+          28.239555568810218,
+          61.17007561703231
+        ],
+        [
+          -58.959830999999994,
+          27.70847955711008,
+          61.86218735038724
+        ],
+        [
+          -58.959830999999994,
+          27.239745962155613,
+          62.5979517138977
+        ],
+        [
+          -58.959830999999994,
+          26.8369221296335,
+          63.37176909649071
+        ],
+        [
+          -58.959830999999994,
+          26.503073792140917,
+          64.177750280641
+        ],
+        [
+          -58.959830999999994,
+          26.240741737109317,
+          65.00976126287249
+        ],
+        [
+          -58.959830999999994,
+          26.05192246987792,
+          65.86146993722839
+        ],
+        [
+          -58.959830999999994,
+          25.938053019082545,
+          66.72639428642111
+        ],
+        [
+          -58.959830999999994,
+          25.9,
+          67.5979517138977
+        ],
+        [
+          -58.959830999999994,
+          25.9,
+          87.5979517138977
+        ]
+      ],
+      "distances": [
+        {
+          "name": "hip_pitch/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 68.82769905787784,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 70.4868487045197,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 116.7603414300505,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 111.65576310289241,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 117.04099205579949,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 114.75586840619559,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 69.579834174255,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_SM30BL_case",
+          "probe": "pull",
+          "gap_mm": 76.0079127050294,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 72.24932075747111,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 79.70646397046687,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/rear_plugs",
+          "probe": "lead",
+          "gap_mm": 100.31248115920953,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/rear_plugs",
+          "probe": "pull",
+          "gap_mm": 95.8000974022088,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_positive_port_heads",
+          "probe": "lead",
+          "gap_mm": 80.4740280889844,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_positive_port_heads",
+          "probe": "pull",
+          "gap_mm": 79.20469853143508,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 52.016110973976794,
+          "angle_deg": -48.5
+        },
+        {
+          "name": "knee/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 37.97581722336698,
+          "angle_deg": -29.5
+        },
+        {
+          "name": "knee/F02_moving_fork",
+          "probe": "lead",
+          "gap_mm": 34.099998474121094,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F02_moving_fork",
+          "probe": "pull",
+          "gap_mm": 24.294907896670463,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F03_drive_cheek",
+          "probe": "lead",
+          "gap_mm": 29.799999237060547,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F03_drive_cheek",
+          "probe": "pull",
+          "gap_mm": 22.825699659658724,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 88.0878765193007,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 72.68243932520838,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/REF_5x3p2x8_sleeve",
+          "probe": "lead",
+          "gap_mm": 86.18380185583847,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_5x3p2x8_sleeve",
+          "probe": "pull",
+          "gap_mm": 74.02228565966979,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 85.82737833379024,
+          "angle_deg": -28.0
+        },
+        {
+          "name": "knee/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 72.73998375306357,
+          "angle_deg": -18.0
+        },
+        {
+          "name": "knee/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 42.82475095716433,
+          "angle_deg": -44.0
+        },
+        {
+          "name": "knee/REF_SM30BL_case",
+          "probe": "pull",
+          "gap_mm": 34.711202979390144,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/REF_SM30BL_shaft",
+          "probe": "lead",
+          "gap_mm": 40.3032698270774,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_shaft",
+          "probe": "pull",
+          "gap_mm": 44.73239504770706,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_horn",
+          "probe": "lead",
+          "gap_mm": 35.9125200433771,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_horn",
+          "probe": "pull",
+          "gap_mm": 36.025223437094404,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 44.61639278759175,
+          "angle_deg": -16.5
+        },
+        {
+          "name": "knee/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 35.43837931297277,
+          "angle_deg": -21.0
+        },
+        {
+          "name": "knee/moving_hardware",
+          "probe": "lead",
+          "gap_mm": 37.93724907095296,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_hardware",
+          "probe": "pull",
+          "gap_mm": 39.17884685739331,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/rear_plugs",
+          "probe": "lead",
+          "gap_mm": 84.46879786546448,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/rear_plugs",
+          "probe": "pull",
+          "gap_mm": 71.6773159155549,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/moving_port_heads",
+          "probe": "lead",
+          "gap_mm": 51.00541958861024,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_port_heads",
+          "probe": "pull",
+          "gap_mm": 35.53058749092362,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/fixed_negative_port_heads",
+          "probe": "lead",
+          "gap_mm": 66.31768261250151,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_negative_port_heads",
+          "probe": "pull",
+          "gap_mm": 63.32380376573112,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "ankle/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 13.06410552687233,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 4.4917289532336,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F02_moving_fork",
+          "probe": "lead",
+          "gap_mm": 10.32245002511053,
+          "angle_deg": -7.5
+        },
+        {
+          "name": "ankle/F02_moving_fork",
+          "probe": "pull",
+          "gap_mm": 4.591630645301728,
+          "angle_deg": 2.5
+        },
+        {
+          "name": "ankle/F03_drive_cheek",
+          "probe": "lead",
+          "gap_mm": 61.32494120307238,
+          "angle_deg": 7.5
+        },
+        {
+          "name": "ankle/F03_drive_cheek",
+          "probe": "pull",
+          "gap_mm": 46.90062484565849,
+          "angle_deg": 3.0
+        },
+        {
+          "name": "ankle/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 12.653495433986995,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 5.09353680028147,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_5x3p2x8_sleeve",
+          "probe": "lead",
+          "gap_mm": 16.38392138967821,
+          "angle_deg": 5.0
+        },
+        {
+          "name": "ankle/REF_5x3p2x8_sleeve",
+          "probe": "pull",
+          "gap_mm": 9.899131126098508,
+          "angle_deg": 13.0
+        },
+        {
+          "name": "ankle/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 15.600705371499124,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 7.391888439024072,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 13.900000000000006,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_SM30BL_shaft",
+          "probe": "lead",
+          "gap_mm": 56.691400953246706,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_shaft",
+          "probe": "pull",
+          "gap_mm": 41.26370361842846,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_horn",
+          "probe": "lead",
+          "gap_mm": 57.209064006566045,
+          "angle_deg": 6.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_horn",
+          "probe": "pull",
+          "gap_mm": 42.00299317512931,
+          "angle_deg": 13.0
+        },
+        {
+          "name": "ankle/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 17.485761251557086,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 7.986487499995804,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_hardware",
+          "probe": "lead",
+          "gap_mm": 14.94553147912358,
+          "angle_deg": 1.0
+        },
+        {
+          "name": "ankle/moving_hardware",
+          "probe": "pull",
+          "gap_mm": 9.216217577116556,
+          "angle_deg": -1.5
+        },
+        {
+          "name": "ankle/fixed_positive_port_heads",
+          "probe": "lead",
+          "gap_mm": 38.82313416520214,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_positive_port_heads",
+          "probe": "pull",
+          "gap_mm": 30.605445405338333,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_port_heads",
+          "probe": "lead",
+          "gap_mm": 46.84955958680244,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/moving_port_heads",
+          "probe": "pull",
+          "gap_mm": 36.194042665468196,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "shin",
+          "probe": "lead",
+          "gap_mm": 30.23460236732449,
+          "angle_deg": 0
+        },
+        {
+          "name": "shin",
+          "probe": "pull",
+          "gap_mm": 16.654494917023708,
+          "angle_deg": 0
+        },
+        {
+          "name": "thigh",
+          "probe": "lead",
+          "gap_mm": 62.60913629735529,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "thigh",
+          "probe": "pull",
+          "gap_mm": 59.07155848300245,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "foot",
+          "probe": "lead",
+          "gap_mm": 36.267620688009174,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "foot",
+          "probe": "pull",
+          "gap_mm": 30.42021097967919,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "hip_pitch/fixed_positive_port_shanks",
+          "probe": "lead",
+          "gap_mm": 82.32106001871082,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_positive_port_shanks",
+          "probe": "pull",
+          "gap_mm": 81.30638560700893,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/moving_port_shanks",
+          "probe": "lead",
+          "gap_mm": 52.96266635752473,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_port_shanks",
+          "probe": "pull",
+          "gap_mm": 37.51149828837116,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/fixed_negative_port_shanks",
+          "probe": "lead",
+          "gap_mm": 64.88125763615396,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_negative_port_shanks",
+          "probe": "pull",
+          "gap_mm": 61.75226148327558,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "ankle/fixed_positive_port_shanks",
+          "probe": "lead",
+          "gap_mm": 33.64517980680634,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_positive_port_shanks",
+          "probe": "pull",
+          "gap_mm": 23.505319589756848,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_port_shanks",
+          "probe": "lead",
+          "gap_mm": 41.08454622719557,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/moving_port_shanks",
+          "probe": "pull",
+          "gap_mm": 29.352779770739094,
+          "angle_deg": 16.0
+        }
+      ]
+    },
+    {
+      "plug_exit_mm": [
+        -38.95983299999999,
+        35.9,
+        57.59795171389771
+      ],
+      "lead_path_mm": [
+        [
+          -38.95983299999999,
+          35.9,
+          57.59795171389771
+        ],
+        [
+          -38.95983299999999,
+          35.02844257252342,
+          57.636004732980254
+        ],
+        [
+          -38.95983299999999,
+          34.1635182233307,
+          57.749874183775624
+        ],
+        [
+          -38.95983299999999,
+          33.31180954897479,
+          57.938693451007026
+        ],
+        [
+          -38.95983299999999,
+          32.47979856674331,
+          58.201025506038626
+        ],
+        [
+          -38.95983299999999,
+          31.673817382593004,
+          58.53487384353121
+        ],
+        [
+          -38.95983299999999,
+          30.9,
+          58.93769767605332
+        ],
+        [
+          -38.95983299999999,
+          30.164235636489536,
+          59.40643127100779
+        ],
+        [
+          -38.95983299999999,
+          29.472123903134605,
+          59.93750728270793
+        ],
+        [
+          -38.95983299999999,
+          28.828932188134523,
+          60.52688390203223
+        ],
+        [
+          -38.95983299999999,
+          28.239555568810218,
+          61.17007561703231
+        ],
+        [
+          -38.95983299999999,
+          27.70847955711008,
+          61.862187350387245
+        ],
+        [
+          -38.95983299999999,
+          27.239745962155613,
+          62.59795171389771
+        ],
+        [
+          -38.95983299999999,
+          26.8369221296335,
+          63.37176909649071
+        ],
+        [
+          -38.95983299999999,
+          26.503073792140917,
+          64.17775028064102
+        ],
+        [
+          -38.95983299999999,
+          26.240741737109317,
+          65.0097612628725
+        ],
+        [
+          -38.95983299999999,
+          26.05192246987792,
+          65.8614699372284
+        ],
+        [
+          -38.95983299999999,
+          25.938053019082545,
+          66.72639428642113
+        ],
+        [
+          -38.95983299999999,
+          25.9,
+          67.5979517138977
+        ],
+        [
+          -38.95983299999999,
+          25.9,
+          87.5979517138977
+        ]
+      ],
+      "distances": [
+        {
+          "name": "hip_pitch/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 63.963881073453734,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 66.65331290262668,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 108.0012644479584,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 102.96700848347892,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 108.51769531671368,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 106.40012490604495,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 62.51139338685976,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_SM30BL_case",
+          "probe": "pull",
+          "gap_mm": 70.37561503654547,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 67.17279242363126,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 75.65892822594789,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/rear_plugs",
+          "probe": "lead",
+          "gap_mm": 94.38953236238392,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/rear_plugs",
+          "probe": "pull",
+          "gap_mm": 90.2177662989557,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_positive_port_heads",
+          "probe": "lead",
+          "gap_mm": 70.77879572668692,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_positive_port_heads",
+          "probe": "pull",
+          "gap_mm": 70.20588189500745,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 52.780557531594106,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "knee/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 39.73142996329451,
+          "angle_deg": -48.0
+        },
+        {
+          "name": "knee/F02_moving_fork",
+          "probe": "lead",
+          "gap_mm": 35.204500712644446,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F02_moving_fork",
+          "probe": "pull",
+          "gap_mm": 24.90968772501376,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F03_drive_cheek",
+          "probe": "lead",
+          "gap_mm": 31.052212662642653,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F03_drive_cheek",
+          "probe": "pull",
+          "gap_mm": 23.4789811917584,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 90.77507464406993,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 75.40711963610009,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/REF_5x3p2x8_sleeve",
+          "probe": "lead",
+          "gap_mm": 88.01145482151577,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_5x3p2x8_sleeve",
+          "probe": "pull",
+          "gap_mm": 75.54407811852533,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 87.47313268247959,
+          "angle_deg": -48.0
+        },
+        {
+          "name": "knee/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 74.20221811780509,
+          "angle_deg": -46.0
+        },
+        {
+          "name": "knee/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 45.06537587346601,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/REF_SM30BL_case",
+          "probe": "pull",
+          "gap_mm": 37.699899017928296,
+          "angle_deg": -49.0
+        },
+        {
+          "name": "knee/REF_SM30BL_shaft",
+          "probe": "lead",
+          "gap_mm": 44.06132851878977,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_shaft",
+          "probe": "pull",
+          "gap_mm": 47.34170620662216,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_horn",
+          "probe": "lead",
+          "gap_mm": 38.5075978031425,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_horn",
+          "probe": "pull",
+          "gap_mm": 38.46767927522561,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 46.04185526599338,
+          "angle_deg": -20.5
+        },
+        {
+          "name": "knee/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 37.469743094720144,
+          "angle_deg": -39.5
+        },
+        {
+          "name": "knee/moving_hardware",
+          "probe": "lead",
+          "gap_mm": 41.76598604523662,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_hardware",
+          "probe": "pull",
+          "gap_mm": 40.558378136644926,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/rear_plugs",
+          "probe": "lead",
+          "gap_mm": 88.40337635796713,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/rear_plugs",
+          "probe": "pull",
+          "gap_mm": 77.58635083799714,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/moving_port_heads",
+          "probe": "lead",
+          "gap_mm": 52.573712067464605,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_port_heads",
+          "probe": "pull",
+          "gap_mm": 36.92447507013631,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/fixed_negative_port_heads",
+          "probe": "lead",
+          "gap_mm": 62.250136100234016,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_negative_port_heads",
+          "probe": "pull",
+          "gap_mm": 60.03887051248323,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "ankle/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 13.064105526872337,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 4.4917289532336,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F02_moving_fork",
+          "probe": "lead",
+          "gap_mm": 10.322450025110541,
+          "angle_deg": 7.5
+        },
+        {
+          "name": "ankle/F02_moving_fork",
+          "probe": "pull",
+          "gap_mm": 4.5916306453017235,
+          "angle_deg": -2.5
+        },
+        {
+          "name": "ankle/F03_drive_cheek",
+          "probe": "lead",
+          "gap_mm": 61.32494120307238,
+          "angle_deg": -7.5
+        },
+        {
+          "name": "ankle/F03_drive_cheek",
+          "probe": "pull",
+          "gap_mm": 46.90062484565849,
+          "angle_deg": -3.0
+        },
+        {
+          "name": "ankle/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 12.653495433987008,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 5.0935368002814725,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_5x3p2x8_sleeve",
+          "probe": "lead",
+          "gap_mm": 16.383921522363504,
+          "angle_deg": 6.0
+        },
+        {
+          "name": "ankle/REF_5x3p2x8_sleeve",
+          "probe": "pull",
+          "gap_mm": 9.899130716217918,
+          "angle_deg": 10.5
+        },
+        {
+          "name": "ankle/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 15.60052302450233,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 7.393115367776394,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 13.900000000000006,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_SM30BL_shaft",
+          "probe": "lead",
+          "gap_mm": 56.68507471002481,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_shaft",
+          "probe": "pull",
+          "gap_mm": 41.275090758029975,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_horn",
+          "probe": "lead",
+          "gap_mm": 57.209064670098314,
+          "angle_deg": 5.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_horn",
+          "probe": "pull",
+          "gap_mm": 42.00299294258602,
+          "angle_deg": 10.5
+        },
+        {
+          "name": "ankle/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 17.485761251557093,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 7.9864874999958015,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_hardware",
+          "probe": "lead",
+          "gap_mm": 14.9455314791236,
+          "angle_deg": -1.0
+        },
+        {
+          "name": "ankle/moving_hardware",
+          "probe": "pull",
+          "gap_mm": 9.216217577116561,
+          "angle_deg": 1.5
+        },
+        {
+          "name": "ankle/fixed_positive_port_heads",
+          "probe": "lead",
+          "gap_mm": 25.379784705088923,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_positive_port_heads",
+          "probe": "pull",
+          "gap_mm": 12.51772140443889,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_port_heads",
+          "probe": "lead",
+          "gap_mm": 47.829056289301356,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "ankle/moving_port_heads",
+          "probe": "pull",
+          "gap_mm": 37.49501936643079,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "shin",
+          "probe": "lead",
+          "gap_mm": 18.673165141372447,
+          "angle_deg": 0
+        },
+        {
+          "name": "shin",
+          "probe": "pull",
+          "gap_mm": 7.002154509179167,
+          "angle_deg": 0
+        },
+        {
+          "name": "thigh",
+          "probe": "lead",
+          "gap_mm": 59.29209385389205,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "thigh",
+          "probe": "pull",
+          "gap_mm": 56.59780917322553,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "foot",
+          "probe": "lead",
+          "gap_mm": 37.65399576935253,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "foot",
+          "probe": "pull",
+          "gap_mm": 32.04547567012255,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "hip_pitch/fixed_positive_port_shanks",
+          "probe": "lead",
+          "gap_mm": 72.71091729465375,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_positive_port_shanks",
+          "probe": "pull",
+          "gap_mm": 72.33782055357696,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/moving_port_shanks",
+          "probe": "lead",
+          "gap_mm": 54.51701918660699,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_port_shanks",
+          "probe": "pull",
+          "gap_mm": 38.88924810694829,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/fixed_negative_port_shanks",
+          "probe": "lead",
+          "gap_mm": 63.22278028658884,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_negative_port_shanks",
+          "probe": "pull",
+          "gap_mm": 60.572034101691024,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "ankle/fixed_positive_port_shanks",
+          "probe": "lead",
+          "gap_mm": 23.933829468348645,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_positive_port_shanks",
+          "probe": "pull",
+          "gap_mm": 9.617694657678113,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_port_shanks",
+          "probe": "lead",
+          "gap_mm": 41.918858679062254,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "ankle/moving_port_shanks",
+          "probe": "pull",
+          "gap_mm": 30.347008834927433,
+          "angle_deg": -10.0
+        }
+      ]
+    }
+  ],
+  "right": [
+    {
+      "plug_exit_mm": [
+        -58.959830999999994,
+        -35.9,
+        57.59795171389771
+      ],
+      "lead_path_mm": [
+        [
+          -58.959830999999994,
+          -35.9,
+          57.59795171389771
+        ],
+        [
+          -58.959830999999994,
+          -35.02844257252342,
+          57.636004732980254
+        ],
+        [
+          -58.959830999999994,
+          -34.1635182233307,
+          57.749874183775624
+        ],
+        [
+          -58.959830999999994,
+          -33.31180954897479,
+          57.938693451007026
+        ],
+        [
+          -58.959830999999994,
+          -32.47979856674331,
+          58.201025506038626
+        ],
+        [
+          -58.959830999999994,
+          -31.673817382593004,
+          58.53487384353121
+        ],
+        [
+          -58.959830999999994,
+          -30.9,
+          58.93769767605332
+        ],
+        [
+          -58.959830999999994,
+          -30.164235636489536,
+          59.40643127100779
+        ],
+        [
+          -58.959830999999994,
+          -29.472123903134605,
+          59.93750728270793
+        ],
+        [
+          -58.959830999999994,
+          -28.828932188134523,
+          60.52688390203223
+        ],
+        [
+          -58.959830999999994,
+          -28.239555568810218,
+          61.17007561703231
+        ],
+        [
+          -58.959830999999994,
+          -27.70847955711008,
+          61.862187350387245
+        ],
+        [
+          -58.959830999999994,
+          -27.239745962155613,
+          62.59795171389771
+        ],
+        [
+          -58.959830999999994,
+          -26.8369221296335,
+          63.37176909649071
+        ],
+        [
+          -58.959830999999994,
+          -26.503073792140917,
+          64.17775028064102
+        ],
+        [
+          -58.959830999999994,
+          -26.240741737109317,
+          65.0097612628725
+        ],
+        [
+          -58.959830999999994,
+          -26.05192246987792,
+          65.8614699372284
+        ],
+        [
+          -58.959830999999994,
+          -25.938053019082545,
+          66.72639428642113
+        ],
+        [
+          -58.959830999999994,
+          -25.9,
+          67.5979517138977
+        ],
+        [
+          -58.959830999999994,
+          -25.9,
+          87.5979517138977
+        ]
+      ],
+      "distances": [
+        {
+          "name": "hip_pitch/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 68.82769905787784,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 70.4868487045197,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 116.7603414300505,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 111.65576310289241,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 117.04088148737361,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 114.75515382287786,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 69.579834174255,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_SM30BL_case",
+          "probe": "pull",
+          "gap_mm": 76.0079127050294,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 72.24932075747111,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 79.70646397046687,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/rear_plugs",
+          "probe": "lead",
+          "gap_mm": 100.31248115920953,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/rear_plugs",
+          "probe": "pull",
+          "gap_mm": 95.8000974022088,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_negative_port_heads",
+          "probe": "lead",
+          "gap_mm": 80.47493381581708,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_negative_port_heads",
+          "probe": "pull",
+          "gap_mm": 79.20420592734901,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 52.016110973976794,
+          "angle_deg": -48.5
+        },
+        {
+          "name": "knee/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 37.97581722336698,
+          "angle_deg": -29.5
+        },
+        {
+          "name": "knee/F02_moving_fork",
+          "probe": "lead",
+          "gap_mm": 34.099998474121094,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F02_moving_fork",
+          "probe": "pull",
+          "gap_mm": 24.294907896670463,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F03_drive_cheek",
+          "probe": "lead",
+          "gap_mm": 29.799999237060547,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F03_drive_cheek",
+          "probe": "pull",
+          "gap_mm": 22.825699659658724,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 88.0878765193007,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 72.68243932520838,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/REF_5x3p2x8_sleeve",
+          "probe": "lead",
+          "gap_mm": 86.18398980368545,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_5x3p2x8_sleeve",
+          "probe": "pull",
+          "gap_mm": 74.02228565966979,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 85.82737852309242,
+          "angle_deg": -51.5
+        },
+        {
+          "name": "knee/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 72.73998389187786,
+          "angle_deg": -41.5
+        },
+        {
+          "name": "knee/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 42.82475095716433,
+          "angle_deg": -44.0
+        },
+        {
+          "name": "knee/REF_SM30BL_case",
+          "probe": "pull",
+          "gap_mm": 34.711202979390144,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/REF_SM30BL_shaft",
+          "probe": "lead",
+          "gap_mm": 40.3032698270774,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_shaft",
+          "probe": "pull",
+          "gap_mm": 44.73239504770706,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_horn",
+          "probe": "lead",
+          "gap_mm": 35.913699385310686,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_horn",
+          "probe": "pull",
+          "gap_mm": 36.025223437094404,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 44.61636495872271,
+          "angle_deg": -16.5
+        },
+        {
+          "name": "knee/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 35.43837931297277,
+          "angle_deg": -21.0
+        },
+        {
+          "name": "knee/moving_hardware",
+          "probe": "lead",
+          "gap_mm": 37.937652446079,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_hardware",
+          "probe": "pull",
+          "gap_mm": 39.17884685739331,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/rear_plugs",
+          "probe": "lead",
+          "gap_mm": 84.46879786546448,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/rear_plugs",
+          "probe": "pull",
+          "gap_mm": 71.6773159155549,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/fixed_positive_port_heads",
+          "probe": "lead",
+          "gap_mm": 66.31651969842993,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_positive_port_heads",
+          "probe": "pull",
+          "gap_mm": 63.323800885719265,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/moving_port_heads",
+          "probe": "lead",
+          "gap_mm": 51.00541958861024,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_port_heads",
+          "probe": "pull",
+          "gap_mm": 35.53058749092362,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 13.064105526872343,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 4.4917289532336,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F02_moving_fork",
+          "probe": "lead",
+          "gap_mm": 10.322450025110536,
+          "angle_deg": -7.5
+        },
+        {
+          "name": "ankle/F02_moving_fork",
+          "probe": "pull",
+          "gap_mm": 4.591630645301728,
+          "angle_deg": 2.5
+        },
+        {
+          "name": "ankle/F03_drive_cheek",
+          "probe": "lead",
+          "gap_mm": 61.32494120307238,
+          "angle_deg": 7.5
+        },
+        {
+          "name": "ankle/F03_drive_cheek",
+          "probe": "pull",
+          "gap_mm": 46.90062484565849,
+          "angle_deg": 3.0
+        },
+        {
+          "name": "ankle/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 12.653495433987,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 5.0935368002814725,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_5x3p2x8_sleeve",
+          "probe": "lead",
+          "gap_mm": 16.383921522363504,
+          "angle_deg": -6.0
+        },
+        {
+          "name": "ankle/REF_5x3p2x8_sleeve",
+          "probe": "pull",
+          "gap_mm": 9.899130772882573,
+          "angle_deg": 2.0
+        },
+        {
+          "name": "ankle/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 15.600523024502325,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 7.393115367776394,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 13.900000000000006,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_SM30BL_shaft",
+          "probe": "lead",
+          "gap_mm": 56.691400953246706,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_shaft",
+          "probe": "pull",
+          "gap_mm": 41.263703618428465,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_horn",
+          "probe": "lead",
+          "gap_mm": 57.209064670098314,
+          "angle_deg": -5.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_horn",
+          "probe": "pull",
+          "gap_mm": 42.00299302026183,
+          "angle_deg": 2.0
+        },
+        {
+          "name": "ankle/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 17.485761251557093,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 7.986487499995804,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_hardware",
+          "probe": "lead",
+          "gap_mm": 14.945531479123588,
+          "angle_deg": 1.0
+        },
+        {
+          "name": "ankle/moving_hardware",
+          "probe": "pull",
+          "gap_mm": 9.216217577116556,
+          "angle_deg": -1.5
+        },
+        {
+          "name": "ankle/fixed_negative_port_heads",
+          "probe": "lead",
+          "gap_mm": 38.82237730238696,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_negative_port_heads",
+          "probe": "pull",
+          "gap_mm": 30.605105583301704,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_port_heads",
+          "probe": "lead",
+          "gap_mm": 46.84955958680245,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/moving_port_heads",
+          "probe": "pull",
+          "gap_mm": 36.194042665468196,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "shin",
+          "probe": "lead",
+          "gap_mm": 30.234602367324488,
+          "angle_deg": 0
+        },
+        {
+          "name": "shin",
+          "probe": "pull",
+          "gap_mm": 16.654494917023708,
+          "angle_deg": 0
+        },
+        {
+          "name": "thigh",
+          "probe": "lead",
+          "gap_mm": 62.60913629735529,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "thigh",
+          "probe": "pull",
+          "gap_mm": 59.07155848300245,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "foot",
+          "probe": "lead",
+          "gap_mm": 36.264792942123314,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "foot",
+          "probe": "pull",
+          "gap_mm": 30.420210979679187,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "hip_pitch/fixed_negative_port_shanks",
+          "probe": "lead",
+          "gap_mm": 82.32106001871082,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_negative_port_shanks",
+          "probe": "pull",
+          "gap_mm": 81.30638560700893,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_positive_port_shanks",
+          "probe": "lead",
+          "gap_mm": 64.88125763615396,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_positive_port_shanks",
+          "probe": "pull",
+          "gap_mm": 61.75226148327558,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/moving_port_shanks",
+          "probe": "lead",
+          "gap_mm": 52.962666357524725,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_port_shanks",
+          "probe": "pull",
+          "gap_mm": 37.51149828837116,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_negative_port_shanks",
+          "probe": "lead",
+          "gap_mm": 33.64517980680634,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_negative_port_shanks",
+          "probe": "pull",
+          "gap_mm": 23.505319589756848,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_port_shanks",
+          "probe": "lead",
+          "gap_mm": 41.08454622719557,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/moving_port_shanks",
+          "probe": "pull",
+          "gap_mm": 29.352779770739094,
+          "angle_deg": 16.0
+        }
+      ]
+    },
+    {
+      "plug_exit_mm": [
+        -38.959832999999996,
+        -35.9,
+        57.5979517138977
+      ],
+      "lead_path_mm": [
+        [
+          -38.959832999999996,
+          -35.9,
+          57.5979517138977
+        ],
+        [
+          -38.959832999999996,
+          -35.02844257252342,
+          57.63600473298025
+        ],
+        [
+          -38.959832999999996,
+          -34.1635182233307,
+          57.74987418377562
+        ],
+        [
+          -38.959832999999996,
+          -33.31180954897479,
+          57.93869345100702
+        ],
+        [
+          -38.959832999999996,
+          -32.47979856674331,
+          58.20102550603862
+        ],
+        [
+          -38.959832999999996,
+          -31.673817382593004,
+          58.5348738435312
+        ],
+        [
+          -38.959832999999996,
+          -30.9,
+          58.93769767605331
+        ],
+        [
+          -38.959832999999996,
+          -30.164235636489536,
+          59.40643127100778
+        ],
+        [
+          -38.959832999999996,
+          -29.472123903134605,
+          59.93750728270792
+        ],
+        [
+          -38.959832999999996,
+          -28.828932188134523,
+          60.526883902032225
+        ],
+        [
+          -38.959832999999996,
+          -28.239555568810218,
+          61.17007561703231
+        ],
+        [
+          -38.959832999999996,
+          -27.70847955711008,
+          61.86218735038724
+        ],
+        [
+          -38.959832999999996,
+          -27.239745962155613,
+          62.5979517138977
+        ],
+        [
+          -38.959832999999996,
+          -26.8369221296335,
+          63.37176909649071
+        ],
+        [
+          -38.959832999999996,
+          -26.503073792140917,
+          64.177750280641
+        ],
+        [
+          -38.959832999999996,
+          -26.240741737109317,
+          65.00976126287249
+        ],
+        [
+          -38.959832999999996,
+          -26.05192246987792,
+          65.86146993722839
+        ],
+        [
+          -38.959832999999996,
+          -25.938053019082545,
+          66.72639428642111
+        ],
+        [
+          -38.959832999999996,
+          -25.9,
+          67.5979517138977
+        ],
+        [
+          -38.959832999999996,
+          -25.9,
+          87.5979517138977
+        ]
+      ],
+      "distances": [
+        {
+          "name": "hip_pitch/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 63.963881073453734,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 66.65331290262668,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 108.0012644479584,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 102.96700848347892,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 108.51796492104963,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 106.40108579351859,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 62.51139338685976,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/REF_SM30BL_case",
+          "probe": "pull",
+          "gap_mm": 70.37561503654547,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 67.17279242363126,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 75.65892822594789,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/rear_plugs",
+          "probe": "lead",
+          "gap_mm": 94.38953236238392,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/rear_plugs",
+          "probe": "pull",
+          "gap_mm": 90.2177662989557,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_negative_port_heads",
+          "probe": "lead",
+          "gap_mm": 70.77784060047186,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_negative_port_heads",
+          "probe": "pull",
+          "gap_mm": 70.20594863574003,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 52.780557531594106,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "knee/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 39.73142996329451,
+          "angle_deg": -48.0
+        },
+        {
+          "name": "knee/F02_moving_fork",
+          "probe": "lead",
+          "gap_mm": 35.204500712644446,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F02_moving_fork",
+          "probe": "pull",
+          "gap_mm": 24.90968772501376,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F03_drive_cheek",
+          "probe": "lead",
+          "gap_mm": 31.052212662642653,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F03_drive_cheek",
+          "probe": "pull",
+          "gap_mm": 23.4789811917584,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 90.77507464406993,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 75.40711963610009,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/REF_5x3p2x8_sleeve",
+          "probe": "lead",
+          "gap_mm": 88.01135385457802,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_5x3p2x8_sleeve",
+          "probe": "pull",
+          "gap_mm": 75.54394061352426,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 87.4731327210154,
+          "angle_deg": -12.0
+        },
+        {
+          "name": "knee/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 74.20221803623627,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "knee/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 45.06537587346601,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/REF_SM30BL_case",
+          "probe": "pull",
+          "gap_mm": 37.699899017928296,
+          "angle_deg": -49.0
+        },
+        {
+          "name": "knee/REF_SM30BL_shaft",
+          "probe": "lead",
+          "gap_mm": 44.06132851878977,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_shaft",
+          "probe": "pull",
+          "gap_mm": 47.34170620662216,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_horn",
+          "probe": "lead",
+          "gap_mm": 38.50565514083042,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/REF_SM30BL_horn",
+          "probe": "pull",
+          "gap_mm": 38.46643341988515,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 46.04184268056742,
+          "angle_deg": -20.5
+        },
+        {
+          "name": "knee/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 37.469743094720144,
+          "angle_deg": -39.5
+        },
+        {
+          "name": "knee/moving_hardware",
+          "probe": "lead",
+          "gap_mm": 41.7658715781207,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_hardware",
+          "probe": "pull",
+          "gap_mm": 40.558378136644926,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/rear_plugs",
+          "probe": "lead",
+          "gap_mm": 88.40337635796713,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/rear_plugs",
+          "probe": "pull",
+          "gap_mm": 77.58635083799714,
+          "angle_deg": -53.0
+        },
+        {
+          "name": "knee/fixed_positive_port_heads",
+          "probe": "lead",
+          "gap_mm": 62.25098337951393,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_positive_port_heads",
+          "probe": "pull",
+          "gap_mm": 60.03958175290579,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/moving_port_heads",
+          "probe": "lead",
+          "gap_mm": 52.57371206746461,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_port_heads",
+          "probe": "pull",
+          "gap_mm": 36.92447507013631,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F01_fixed_saddle",
+          "probe": "lead",
+          "gap_mm": 13.064105526872337,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F01_fixed_saddle",
+          "probe": "pull",
+          "gap_mm": 4.4917289532336,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F02_moving_fork",
+          "probe": "lead",
+          "gap_mm": 10.32245002511053,
+          "angle_deg": 7.5
+        },
+        {
+          "name": "ankle/F02_moving_fork",
+          "probe": "pull",
+          "gap_mm": 4.5916306453017235,
+          "angle_deg": -2.5
+        },
+        {
+          "name": "ankle/F03_drive_cheek",
+          "probe": "lead",
+          "gap_mm": 61.32494120307238,
+          "angle_deg": -7.5
+        },
+        {
+          "name": "ankle/F03_drive_cheek",
+          "probe": "pull",
+          "gap_mm": 46.90062484565849,
+          "angle_deg": -3.0
+        },
+        {
+          "name": "ankle/F04_bearing_cover",
+          "probe": "lead",
+          "gap_mm": 12.653495433986999,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/F04_bearing_cover",
+          "probe": "pull",
+          "gap_mm": 5.09353680028147,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_5x3p2x8_sleeve",
+          "probe": "lead",
+          "gap_mm": 16.383921389678225,
+          "angle_deg": -5.0
+        },
+        {
+          "name": "ankle/REF_5x3p2x8_sleeve",
+          "probe": "pull",
+          "gap_mm": 9.899131964580132,
+          "angle_deg": -0.5
+        },
+        {
+          "name": "ankle/REF_MR105ZZ",
+          "probe": "lead",
+          "gap_mm": 15.600705371499128,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_MR105ZZ",
+          "probe": "pull",
+          "gap_mm": 7.391888439024072,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_SM30BL_case",
+          "probe": "lead",
+          "gap_mm": 13.900000000000006,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/REF_SM30BL_shaft",
+          "probe": "lead",
+          "gap_mm": 56.68507471002481,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_shaft",
+          "probe": "pull",
+          "gap_mm": 41.275090758029975,
+          "angle_deg": 16.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_horn",
+          "probe": "lead",
+          "gap_mm": 57.20906400656605,
+          "angle_deg": -6.0
+        },
+        {
+          "name": "ankle/REF_SM30BL_horn",
+          "probe": "pull",
+          "gap_mm": 42.00299354508732,
+          "angle_deg": -0.5
+        },
+        {
+          "name": "ankle/fixed_hardware",
+          "probe": "lead",
+          "gap_mm": 17.485761251557086,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_hardware",
+          "probe": "pull",
+          "gap_mm": 7.9864874999958015,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_hardware",
+          "probe": "lead",
+          "gap_mm": 14.945531479123591,
+          "angle_deg": -1.0
+        },
+        {
+          "name": "ankle/moving_hardware",
+          "probe": "pull",
+          "gap_mm": 9.216217577116561,
+          "angle_deg": 1.5
+        },
+        {
+          "name": "ankle/fixed_negative_port_heads",
+          "probe": "lead",
+          "gap_mm": 25.37869136170609,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_negative_port_heads",
+          "probe": "pull",
+          "gap_mm": 12.516890527005794,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_port_heads",
+          "probe": "lead",
+          "gap_mm": 47.82905628930134,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "ankle/moving_port_heads",
+          "probe": "pull",
+          "gap_mm": 37.49501936643079,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "shin",
+          "probe": "lead",
+          "gap_mm": 18.67316514137245,
+          "angle_deg": 0
+        },
+        {
+          "name": "shin",
+          "probe": "pull",
+          "gap_mm": 7.002154509179167,
+          "angle_deg": 0
+        },
+        {
+          "name": "thigh",
+          "probe": "lead",
+          "gap_mm": 59.29209385389205,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "thigh",
+          "probe": "pull",
+          "gap_mm": 56.59780917322553,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "foot",
+          "probe": "lead",
+          "gap_mm": 37.65411777764594,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "foot",
+          "probe": "pull",
+          "gap_mm": 32.04547567012255,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "hip_pitch/fixed_negative_port_shanks",
+          "probe": "lead",
+          "gap_mm": 72.71091729465375,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "hip_pitch/fixed_negative_port_shanks",
+          "probe": "pull",
+          "gap_mm": 72.33782055357696,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_positive_port_shanks",
+          "probe": "lead",
+          "gap_mm": 63.22278028658884,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/fixed_positive_port_shanks",
+          "probe": "pull",
+          "gap_mm": 60.572034101691024,
+          "angle_deg": -7.0
+        },
+        {
+          "name": "knee/moving_port_shanks",
+          "probe": "lead",
+          "gap_mm": 54.51701918660699,
+          "angle_deg": 0
+        },
+        {
+          "name": "knee/moving_port_shanks",
+          "probe": "pull",
+          "gap_mm": 38.88924810694829,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_negative_port_shanks",
+          "probe": "lead",
+          "gap_mm": 23.933829468348648,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/fixed_negative_port_shanks",
+          "probe": "pull",
+          "gap_mm": 9.617694657678113,
+          "angle_deg": 0
+        },
+        {
+          "name": "ankle/moving_port_shanks",
+          "probe": "lead",
+          "gap_mm": 41.91885867906225,
+          "angle_deg": -10.0
+        },
+        {
+          "name": "ankle/moving_port_shanks",
+          "probe": "pull",
+          "gap_mm": 30.347008834927433,
+          "angle_deg": -10.0
+        }
+      ]
+    }
+  ]
+}

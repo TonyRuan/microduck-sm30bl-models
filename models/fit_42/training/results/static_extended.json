@@ -1,0 +1,144 @@
+{
+  "pairs": 39340,
+  "candidates": 1204,
+  "intersections": [
+    {
+      "first": "head_roll/F01_fixed_saddle",
+      "second": "head_carrier",
+      "overlap_mm3": 0.0027235,
+      "max_sliver_thickness_mm": 1.342157258932275e-05
+    },
+    {
+      "first": "right_hip_pitch/moving_port_heads",
+      "second": "right_roll_pitch",
+      "overlap_mm3": 0.002387,
+      "max_sliver_thickness_mm": 0.0019085754196197513
+    },
+    {
+      "first": "head_roll/fixed_positive_port_heads",
+      "second": "head_carrier",
+      "overlap_mm3": 0.002058,
+      "max_sliver_thickness_mm": 0.0015081492873605384
+    },
+    {
+      "first": "mouth/fixed_negative_port_heads",
+      "second": "skin/head_L",
+      "overlap_mm3": 0.0015147,
+      "max_sliver_thickness_mm": 0.0023250112021173663
+    },
+    {
+      "first": "left_ankle/fixed_positive_port_heads",
+      "second": "left_shin",
+      "overlap_mm3": 0.0011372,
+      "max_sliver_thickness_mm": 0.0013863218690737256
+    },
+    {
+      "first": "head_pitch/moving_port_heads",
+      "second": "head_pitch_yaw",
+      "overlap_mm3": 0.0009231,
+      "max_sliver_thickness_mm": 0.0018038383970520044
+    },
+    {
+      "first": "mouth/fixed_positive_port_heads",
+      "second": "head_carrier",
+      "overlap_mm3": 0.0008887,
+      "max_sliver_thickness_mm": 0.0006827575432453159
+    },
+    {
+      "first": "head_roll/fixed_negative_port_heads",
+      "second": "skin/head_R",
+      "overlap_mm3": 0.0008654,
+      "max_sliver_thickness_mm": 1.3137081850800314e-05
+    },
+    {
+      "first": "right_knee/moving_port_heads",
+      "second": "right_shin",
+      "overlap_mm3": 0.0008427,
+      "max_sliver_thickness_mm": 0.0006974683563640838
+    },
+    {
+      "first": "mouth/moving_port_heads",
+      "second": "skin/lower_bill",
+      "overlap_mm3": 0.0006912,
+      "max_sliver_thickness_mm": 0.0005286812994480528
+    },
+    {
+      "first": "mouth/F01_fixed_saddle",
+      "second": "head_carrier",
+      "overlap_mm3": 0.0006646,
+      "max_sliver_thickness_mm": 1.895143134333921e-05
+    },
+    {
+      "first": "left_hip_pitch/F01_fixed_saddle",
+      "second": "left_thigh",
+      "overlap_mm3": 0.0006564,
+      "max_sliver_thickness_mm": 1.6467975711975669e-06
+    },
+    {
+      "first": "right_hip_pitch/F01_fixed_saddle",
+      "second": "right_thigh",
+      "overlap_mm3": 0.0006564,
+      "max_sliver_thickness_mm": 1.6480802145224516e-06
+    },
+    {
+      "first": "neck_pitch/F01_fixed_saddle",
+      "second": "neck_front",
+      "overlap_mm3": 0.0005915,
+      "max_sliver_thickness_mm": 1.8033903899095094e-06
+    },
+    {
+      "first": "head_yaw/moving_port_heads",
+      "second": "head_pitch_yaw",
+      "overlap_mm3": 0.0005785,
+      "max_sliver_thickness_mm": 0.0007188251644656418
+    },
+    {
+      "first": "head_yaw/fixed_positive_port_heads",
+      "second": "head_yaw_roll",
+      "overlap_mm3": 0.000509,
+      "max_sliver_thickness_mm": 0.00432973930406888
+    },
+    {
+      "first": "left_knee/moving_port_heads",
+      "second": "left_shin",
+      "overlap_mm3": 0.0004194,
+      "max_sliver_thickness_mm": 0.0006360739485273825
+    },
+    {
+      "first": "rear_tray",
+      "second": "cargo_and_nuts",
+      "overlap_mm3": 0.0003379,
+      "max_sliver_thickness_mm": 8.223293058051695e-06
+    },
+    {
+      "first": "right_ankle/fixed_negative_port_heads",
+      "second": "right_shin",
+      "overlap_mm3": 0.0002058,
+      "max_sliver_thickness_mm": 0.0004758444046970567
+    },
+    {
+      "first": "head_pitch/fixed_negative_port_heads",
+      "second": "neck_front",
+      "overlap_mm3": 0.0001666,
+      "max_sliver_thickness_mm": 2.526381621237306e-06
+    },
+    {
+      "first": "left_knee/fixed_negative_port_heads",
+      "second": "left_thigh",
+      "overlap_mm3": 0.0001342,
+      "max_sliver_thickness_mm": 2.017040529267433e-06
+    },
+    {
+      "first": "right_knee/fixed_positive_port_heads",
+      "second": "right_thigh",
+      "overlap_mm3": 0.0001342,
+      "max_sliver_thickness_mm": 2.016989718356399e-06
+    },
+    {
+      "first": "head_roll/moving_port_heads",
+      "second": "head_yaw_roll",
+      "overlap_mm3": 0.0001036,
+      "max_sliver_thickness_mm": 0.00045916437493787043
+    }
+  ]
+}

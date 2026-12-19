@@ -1,0 +1,355 @@
+[
+  {
+    "seq": 1,
+    "joint": "head_pitch",
+    "receiver": "head_pitch_yaw",
+    "already_assembled_heads": [],
+    "moving": [
+      "head_pitch_yaw"
+    ],
+    "fixed": [
+      "head_pitch"
+    ],
+    "d": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "samples": 171,
+    "distance": 4.231036013671883,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 2,
+    "joint": "head_yaw",
+    "receiver": "head_pitch_yaw",
+    "already_assembled_heads": [
+      "head_pitch/moving_port_heads"
+    ],
+    "moving": [
+      "head_pitch",
+      "head_pitch_yaw"
+    ],
+    "fixed": [
+      "head_yaw"
+    ],
+    "d": [
+      -0.8607420270039436,
+      0.5090414157503712,
+      0.0
+    ],
+    "samples": 2173,
+    "distance": 54.28390998837154,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 3,
+    "joint": "head_yaw",
+    "receiver": "head_yaw_roll",
+    "already_assembled_heads": [
+      "head_pitch/moving_port_heads",
+      "head_yaw/moving_port_heads"
+    ],
+    "moving": [
+      "head_yaw_roll"
+    ],
+    "fixed": [
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_yaw"
+    ],
+    "d": [
+      0.5090414157503712,
+      0.8607420270039436,
+      0.0
+    ],
+    "samples": 1848,
+    "distance": 46.166689457001716,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 4,
+    "joint": "head_roll",
+    "receiver": "head_yaw_roll",
+    "already_assembled_heads": [
+      "head_pitch/moving_port_heads",
+      "head_yaw/fixed_positive_port_heads",
+      "head_yaw/moving_port_heads"
+    ],
+    "moving": [
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_yaw",
+      "head_yaw_roll"
+    ],
+    "fixed": [
+      "head_roll"
+    ],
+    "d": [
+      0.04993761694389223,
+      0.9987523388778446,
+      0.0
+    ],
+    "samples": 2694,
+    "distance": 67.3138368538345,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 6,
+    "joint": "head_roll",
+    "receiver": "head_carrier",
+    "already_assembled_heads": [
+      "head_pitch/moving_port_heads",
+      "head_roll/moving_port_heads",
+      "head_yaw/fixed_positive_port_heads",
+      "head_yaw/moving_port_heads"
+    ],
+    "moving": [
+      "head_carrier"
+    ],
+    "fixed": [
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll"
+    ],
+    "d": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "samples": 4117,
+    "distance": 102.8919688996582,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 5,
+    "joint": "mouth",
+    "receiver": "head_carrier",
+    "already_assembled_heads": [
+      "head_pitch/moving_port_heads",
+      "head_roll/fixed_positive_port_heads",
+      "head_roll/moving_port_heads",
+      "head_yaw/fixed_positive_port_heads",
+      "head_yaw/moving_port_heads"
+    ],
+    "moving": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll"
+    ],
+    "fixed": [
+      "mouth"
+    ],
+    "d": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "samples": 3382,
+    "distance": 84.50336999161772,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 7,
+    "joint": "mouth",
+    "receiver": "lower_bill",
+    "already_assembled_heads": [
+      "head_pitch/moving_port_heads",
+      "head_roll/fixed_positive_port_heads",
+      "head_roll/moving_port_heads",
+      "head_yaw/fixed_positive_port_heads",
+      "head_yaw/moving_port_heads",
+      "mouth/fixed_positive_port_heads"
+    ],
+    "moving": [
+      "lower_bill"
+    ],
+    "fixed": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "mouth"
+    ],
+    "d": [
+      -0.14972880856024798,
+      0.13716385375169934,
+      -0.9791666666666666
+    ],
+    "samples": 4584,
+    "distance": 114.56583600723071,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 8,
+    "joint": "head_pitch",
+    "receiver": "neck_rear",
+    "already_assembled_heads": [
+      "head_pitch/moving_port_heads",
+      "head_roll/fixed_positive_port_heads",
+      "head_roll/moving_port_heads",
+      "head_yaw/fixed_positive_port_heads",
+      "head_yaw/moving_port_heads",
+      "mouth/fixed_positive_port_heads",
+      "mouth/moving_port_heads"
+    ],
+    "moving": [
+      "neck_rear"
+    ],
+    "fixed": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lower_bill",
+      "mouth"
+    ],
+    "d": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "samples": 3429,
+    "distance": 85.68627263315429,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 9,
+    "joint": "neck_pitch",
+    "receiver": "neck_rear",
+    "already_assembled_heads": [
+      "head_pitch/fixed_positive_port_heads",
+      "head_pitch/moving_port_heads",
+      "head_roll/fixed_positive_port_heads",
+      "head_roll/moving_port_heads",
+      "head_yaw/fixed_positive_port_heads",
+      "head_yaw/moving_port_heads",
+      "mouth/fixed_positive_port_heads",
+      "mouth/moving_port_heads"
+    ],
+    "moving": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lower_bill",
+      "mouth",
+      "neck_rear"
+    ],
+    "fixed": [
+      "neck_pitch"
+    ],
+    "d": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "samples": 4224,
+    "distance": 105.56349586914062,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 10,
+    "joint": "head_pitch",
+    "receiver": "neck_front",
+    "already_assembled_heads": [
+      "head_pitch/fixed_positive_port_heads",
+      "head_pitch/moving_port_heads",
+      "head_roll/fixed_positive_port_heads",
+      "head_roll/moving_port_heads",
+      "head_yaw/fixed_positive_port_heads",
+      "head_yaw/moving_port_heads",
+      "mouth/fixed_positive_port_heads",
+      "mouth/moving_port_heads",
+      "neck_pitch/fixed_negative_port_heads"
+    ],
+    "moving": [
+      "neck_front"
+    ],
+    "fixed": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lower_bill",
+      "mouth",
+      "neck_pitch",
+      "neck_rear"
+    ],
+    "d": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "samples": 2984,
+    "distance": 74.5500259399414,
+    "hits": [],
+    "tool_blockers": []
+  },
+  {
+    "seq": 11,
+    "joint": "neck_pitch",
+    "receiver": "neck_front",
+    "already_assembled_heads": [
+      "head_pitch/fixed_negative_port_heads",
+      "head_pitch/fixed_positive_port_heads",
+      "head_pitch/moving_port_heads",
+      "head_roll/fixed_positive_port_heads",
+      "head_roll/moving_port_heads",
+      "head_yaw/fixed_positive_port_heads",
+      "head_yaw/moving_port_heads",
+      "mouth/fixed_positive_port_heads",
+      "mouth/moving_port_heads",
+      "neck_pitch/fixed_negative_port_heads"
+    ],
+    "moving": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lower_bill",
+      "mouth",
+      "neck_front",
+      "neck_pitch",
+      "neck_rear"
+    ],
+    "fixed": [
+      "head_carrier",
+      "head_pitch",
+      "head_pitch_yaw",
+      "head_roll",
+      "head_yaw",
+      "head_yaw_roll",
+      "lower_bill",
+      "mouth",
+      "neck_front",
+      "neck_pitch",
+      "neck_rear"
+    ],
+    "tool_blockers": []
+  }
+]

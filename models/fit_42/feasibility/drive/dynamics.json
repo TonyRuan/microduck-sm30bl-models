@@ -1,0 +1,44 @@
+[
+  {
+    "knee": "left_knee",
+    "at_cap_signed_mean": {
+      "actuator": 0.980665,
+      "constraint": -1.0120762861651456,
+      "bias": -0.06868610260764484,
+      "passive": -0.017891745697347507,
+      "inertia": 0.019383070745151554
+    },
+    "effective_reaction_moment_arm_mm_10_50_90": [
+      24.29367015507619,
+      28.45156915104544,
+      35.445640302341886
+    ],
+    "settled_after_2s_at_cap_percent": 31.933333333333337,
+    "settled_peak_raw_PD": 2.646852123028697,
+    "settled_q99_raw_PD": 2.36891502611427,
+    "longest_settled_ms": 119,
+    "speed_deg_s_max": 340.55903941654435,
+    "excess_actuation_power_pct": 0.0
+  },
+  {
+    "knee": "right_knee",
+    "at_cap_signed_mean": {
+      "actuator": 0.980665,
+      "constraint": -1.0032688633749203,
+      "bias": -0.06460704773195682,
+      "passive": -0.018779368134975064,
+      "inertia": 0.023223816222061624
+    },
+    "effective_reaction_moment_arm_mm_10_50_90": [
+      24.4144260964806,
+      26.504906558343205,
+      37.498489091317126
+    ],
+    "settled_after_2s_at_cap_percent": 26.605555555555554,
+    "settled_peak_raw_PD": 2.3603072349451044,
+    "settled_q99_raw_PD": 1.9507858297314111,
+    "longest_settled_ms": 127,
+    "speed_deg_s_max": 365.7218383390505,
+    "excess_actuation_power_pct": 0.0
+  }
+]

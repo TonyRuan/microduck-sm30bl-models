@@ -1,0 +1,32 @@
+{
+  "name": "head_R",
+  "original_volume_mm3": 71453.05897764426,
+  "new_volume_mm3": 69883.15050222768,
+  "hidden_bridge_added_mm3": 42.30842128801247,
+  "removed_pct": 2.19711863687706,
+  "islands_mm3": [
+    282.80838942172926
+  ],
+  "port_losses_mm3": [
+    -2.992847470295601e-06,
+    0.0,
+    -6.982222444662511e-06,
+    1.1658676072556773e-05,
+    5.684341886080802e-14,
+    0.0,
+    0.00029324235174499336
+  ],
+  "retained_faces": 24060,
+  "volume": true,
+  "single_shell": true,
+  "seq": 35,
+  "angle_deg": 20.0,
+  "omit_bill": false,
+  "direction": [
+    0.1,
+    -1.0,
+    0.05
+  ],
+  "pitch": 0.135,
+  "margin": 0.22
+}

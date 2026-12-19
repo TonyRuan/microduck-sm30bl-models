@@ -1,0 +1,39 @@
+﻿装配步骤,旧接口号,接收件或另装件,相对固定件,接口,本步模组 M3×8 数量,从落座处退出的方向 XYZ（反向装入）,说明
+1,1,head_pitch_yaw,head_pitch,moving,4,0.00000 0.00000 1.00000,
+2,2,head_pitch_yaw,head_yaw,moving,4,-0.86074 0.50904 0.00000,
+3,3,head_yaw_roll,head_yaw,fixed+,4,0.50904 0.86074 0.00000,
+4,4,head_yaw_roll,head_roll,moving,4,0.04994 0.99875 0.00000,
+5,6,head_carrier,head_roll,fixed+,4,0.00000 0.00000 -1.00000,先安装空的头部承架
+6,5,head_carrier,mouth,fixed+,4,-1.00000 0.00000 0.00000,保持承架组不动时，喙模组从前向后移
+7,7,lower_bill,mouth,moving,4,-0.14973 0.13716 -0.97917,
+8,8,neck_rear,head_pitch,fixed+,4,-1.00000 0.00000 0.00000,
+9,9,neck_rear,neck_pitch,fixed-,4,-1.00000 0.00000 0.00000,
+10,10,neck_front,head_pitch,fixed-,4,1.00000 0.00000 0.00000,
+11,11,neck_front,neck_pitch,fixed+,4,补锁,闭环后补锁，无相对移动
+12,12,left_shin,left_knee,moving,4,0.00000 0.00000 -1.00000,
+13,13,left_shin,left_ankle,fixed+,4,0.01000 0.00000 0.99995,
+14,14,left_thigh,left_knee,fixed-,4,1.00000 -0.00000 -0.00000,第 3、4 孔侧向喂入
+15,15,left_thigh,left_hip_pitch,fixed+,4,0.00000 0.00000 -1.00000,
+16,16,left_roll_pitch,left_hip_roll,moving,4,0.00000 0.20279 0.97922,先装俯仰桥
+17,17,left_yaw_roll,left_hip_roll,fixed+,4,-0.99426 0.08451 0.06562,从后方滑入，留意上一组螺帽
+18,18,left_yaw_roll,left_hip_yaw,moving,4,沿 −Z 并绕 X 倾斜，详见双髋说明,从下方倾斜 11°，最后 4.4 mm 回正
+19,19,left_roll_pitch,left_hip_pitch,moving,4,0.44721 0.00000 0.89443,每下移 2 mm 同时后移 1 mm
+20,20,left_foot,left_ankle,moving,4,0.00000 0.00000 -1.00000,从下向上，注意驱动板上缘
+21,21,right_shin,right_knee,moving,4,0.00000 0.00000 -1.00000,
+22,22,right_shin,right_ankle,fixed-,4,0.01000 0.00000 0.99995,
+23,23,right_thigh,right_knee,fixed+,4,1.00000 0.00000 0.00000,第 3、4 孔侧向喂入
+24,24,right_thigh,right_hip_pitch,fixed-,4,0.00000 -0.00000 -1.00000,
+25,25,right_roll_pitch,right_hip_roll,moving,4,0.00000 -0.20279 0.97922,先装俯仰桥
+26,26,right_yaw_roll,right_hip_roll,fixed-,4,-0.99426 -0.08451 0.06562,从后方滑入，留意上一组螺帽
+27,27,right_yaw_roll,right_hip_yaw,moving,4,沿 −Z 并绕 X 倾斜，详见双髋说明,从下方倾斜 11°，最后 4.4 mm 回正
+28,28,right_roll_pitch,right_hip_pitch,moving,4,0.44721 0.00000 0.89443,每下移 2 mm 同时后移 1 mm
+29,29,right_foot,right_ankle,moving,4,0.00000 0.00000 -1.00000,从下向上，注意驱动板上缘
+30,30,trunk,left_hip_yaw,fixed-,4,-0.46852 -0.62470 0.62470,先连接左腿
+31,31,trunk,right_hip_yaw,fixed+,4,-0.43283 0.57711 0.69253,托住整条左腿和腰梁，与右腿合拢
+31A,,rear_tray,trunk,,0,-1.00000 0.00000 0.00000,预置 4 颗 M3 螺母与模拟载荷，临时托住
+32,32,body_L,left_hip_yaw,fixed+,4,0.00995 0.99499 0.09950,先装躯壳左半
+33,33,body_R,right_hip_yaw,fixed-,4,0.00995 -0.99499 0.09950,再装躯壳右半，另锁 4 颗托架 M3×14
+34,34,trunk,neck_pitch,moving,4,-1.00000 0.00000 0.00000,躯干与颈部结合
+35,35,head_R,head_roll,fixed-,4,0.09938 -0.99381 0.04969,下喙先开 20°，装右头壳
+36,36,head_L,mouth,fixed-,4,0.04992 0.99830 0.02995,下喙维持 20°，装左头壳后回零
+37,,face,head_L,,0,1.00000 0.00000 0.00000,面板锁 4 颗 M3×8 至预埋螺母

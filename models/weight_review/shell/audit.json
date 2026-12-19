@@ -1,0 +1,122 @@
+[
+  {
+    "side": "L",
+    "old_volume_mm3": 65311.48219911215,
+    "trial_volume_mm3": 61714.66474059585,
+    "excess_mm3": -3.06895354127133e-05,
+    "excess_after_stl_mm3": 0.027082359852647696,
+    "old_sha256": "403a3d5a11369d9ce25efcbd8ae4c1f5bc1374b0275e802badaa380fd98e01a7",
+    "trial_sha256": "c32177b128e9f52fc6c620bdec88f07f03c8953b65a096d5fdc483ce3727113d",
+    "bbox_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        173.0540313720703,
+        174.4834747314453,
+        73.2532958984375
+      ]
+    ],
+    "volume_single_shell": true,
+    "euler": -46,
+    "cut_gap_to_pad_4screws_2front_mm": [
+      11.641546349386218,
+      16.84639263341169,
+      12.900000000000006,
+      9.446927039483107,
+      6.782666551318924,
+      12.076525560167376,
+      12.0
+    ],
+    "ray_test": [
+      {
+        "direction": "top",
+        "hits": 36094,
+        "changed_surface": 0,
+        "thinned_chords": 12684,
+        "min_chord_mm": 1.3727652036306495
+      },
+      {
+        "direction": "side",
+        "hits": 22930,
+        "changed_surface": 0,
+        "thinned_chords": 13192,
+        "min_chord_mm": 1.338177577845272
+      }
+    ],
+    "baseline": {
+      "reference_g": 80.5133,
+      "trial_g": 76.66086790298968,
+      "saved_g": 3.852432097010322,
+      "support_and_brim_g": 140.2121891236409
+    },
+    "zoned": {
+      "reference_g": 61.65466433720278,
+      "trial_g": 60.68263915104109,
+      "saved_g": 0.9720251861616944,
+      "support_and_brim_g": 140.21224407783797
+    }
+  },
+  {
+    "side": "R",
+    "old_volume_mm3": 69883.1506671516,
+    "trial_volume_mm3": 64196.218129574794,
+    "excess_mm3": 0.0,
+    "excess_after_stl_mm3": 0.04095161511058404,
+    "old_sha256": "d75582de1a79af7f25b191462c39d8edd1af1189b74ea7b1d4c89ab023189903",
+    "trial_sha256": "e342a06505d96a653fe63f25804000ac486c21287c78ea337f0d4a50a61e57f8",
+    "bbox_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        174.4827117919922,
+        173.0542755126953,
+        73.21221923828125
+      ]
+    ],
+    "volume_single_shell": true,
+    "euler": -46,
+    "cut_gap_to_pad_4screws_2front_mm": [
+      9.82,
+      8.82,
+      8.82,
+      20.82,
+      20.82,
+      12.076525560167376,
+      12.0
+    ],
+    "ray_test": [
+      {
+        "direction": "top",
+        "hits": 36786,
+        "changed_surface": 0,
+        "thinned_chords": 20421,
+        "min_chord_mm": 1.3442702804771898
+      },
+      {
+        "direction": "side",
+        "hits": 25226,
+        "changed_surface": 0,
+        "thinned_chords": 21062,
+        "min_chord_mm": 1.33878622274203
+      }
+    ],
+    "baseline": {
+      "reference_g": 86.1372,
+      "trial_g": 80.03864778813693,
+      "saved_g": 6.09855221186308,
+      "support_and_brim_g": 146.25193874490304
+    },
+    "zoned": {
+      "reference_g": 66.97048222678082,
+      "trial_g": 65.19299228147581,
+      "saved_g": 1.7774899453050068,
+      "support_and_brim_g": 146.25191586513813
+    }
+  }
+]

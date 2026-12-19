@@ -1,0 +1,136 @@
+{
+  "pairs": 29161,
+  "candidates": 998,
+  "intersections": [
+    {
+      "first": "head_roll/F01_fixed_saddle",
+      "second": "head_carrier",
+      "overlap_mm3": 0.00273
+    },
+    {
+      "first": "right_hip_pitch/moving_port_heads",
+      "second": "right_roll_pitch",
+      "overlap_mm3": 0.00239
+    },
+    {
+      "first": "mouth/fixed_negative_port_heads",
+      "second": "skin/head_L",
+      "overlap_mm3": 0.00153
+    },
+    {
+      "first": "left_ankle/fixed_positive_port_heads",
+      "second": "left_shin",
+      "overlap_mm3": 0.00113
+    },
+    {
+      "first": "head_pitch/moving_port_heads",
+      "second": "head_pitch_yaw",
+      "overlap_mm3": 0.00094
+    },
+    {
+      "first": "head_roll/fixed_negative_port_heads",
+      "second": "skin/head_R",
+      "overlap_mm3": 0.00088
+    },
+    {
+      "first": "right_knee/moving_port_heads",
+      "second": "right_shin",
+      "overlap_mm3": 0.0008
+    },
+    {
+      "first": "head_roll/fixed_positive_port_heads",
+      "second": "head_carrier",
+      "overlap_mm3": 0.00073
+    },
+    {
+      "first": "mouth/moving_port_heads",
+      "second": "skin/lower_bill",
+      "overlap_mm3": 0.00069
+    },
+    {
+      "first": "mouth/F01_fixed_saddle",
+      "second": "head_carrier",
+      "overlap_mm3": 0.00067
+    },
+    {
+      "first": "left_hip_pitch/F01_fixed_saddle",
+      "second": "left_thigh",
+      "overlap_mm3": 0.00066
+    },
+    {
+      "first": "right_hip_pitch/F01_fixed_saddle",
+      "second": "right_thigh",
+      "overlap_mm3": 0.00066
+    },
+    {
+      "first": "trunk",
+      "second": "skin/body_R",
+      "overlap_mm3": 0.00066
+    },
+    {
+      "first": "skin/head_R",
+      "second": "skin/face",
+      "overlap_mm3": 0.00065
+    },
+    {
+      "first": "neck_pitch/F01_fixed_saddle",
+      "second": "neck_front",
+      "overlap_mm3": 0.00059
+    },
+    {
+      "first": "head_yaw/moving_port_heads",
+      "second": "head_pitch_yaw",
+      "overlap_mm3": 0.00058
+    },
+    {
+      "first": "head_yaw/fixed_positive_port_heads",
+      "second": "head_yaw_roll",
+      "overlap_mm3": 0.00051
+    },
+    {
+      "first": "skin/head_L",
+      "second": "skin/face",
+      "overlap_mm3": 0.00051
+    },
+    {
+      "first": "left_knee/moving_port_heads",
+      "second": "left_shin",
+      "overlap_mm3": 0.00041
+    },
+    {
+      "first": "left_hip_pitch/F02_moving_fork",
+      "second": "left_roll_pitch",
+      "overlap_mm3": 0.00037
+    },
+    {
+      "first": "trunk",
+      "second": "skin/body_L",
+      "overlap_mm3": 0.00027
+    },
+    {
+      "first": "right_ankle/fixed_negative_port_heads",
+      "second": "right_shin",
+      "overlap_mm3": 0.0002
+    },
+    {
+      "first": "mouth/fixed_positive_port_heads",
+      "second": "head_carrier",
+      "overlap_mm3": 0.00018
+    },
+    {
+      "first": "head_pitch/fixed_negative_port_heads",
+      "second": "neck_front",
+      "overlap_mm3": 0.00017
+    },
+    {
+      "first": "left_knee/fixed_negative_port_heads",
+      "second": "left_thigh",
+      "overlap_mm3": 0.00013
+    },
+    {
+      "first": "right_knee/fixed_positive_port_heads",
+      "second": "right_thigh",
+      "overlap_mm3": 0.00013
+    }
+  ]
+}

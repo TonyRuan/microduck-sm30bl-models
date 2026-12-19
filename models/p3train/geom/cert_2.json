@@ -1,0 +1,63 @@
+{
+  "axis": "left_hip_pitch",
+  "covered_rad": [
+    -0.968657734859915,
+    1.527163095479915
+  ],
+  "uncertain": [
+    [
+      [
+        "left_hip_pitch/F02_moving_fork",
+        "left_hip_pitch/F01_fixed_saddle"
+      ],
+      [
+        [
+          1.5052271702132562,
+          1.527163095479915
+        ]
+      ]
+    ],
+    [
+      [
+        "left_hip_pitch/F02_moving_fork",
+        "left_thigh"
+      ],
+      [
+        [
+          -0.968657734859915,
+          -0.9515964596525139
+        ]
+      ]
+    ],
+    [
+      [
+        "left_roll_pitch",
+        "left_hip_pitch/F01_fixed_saddle"
+      ],
+      [
+        [
+          1.4991338576391846,
+          1.527163095479915
+        ]
+      ]
+    ],
+    [
+      [
+        "left_roll_pitch",
+        "left_hip_pitch/REF_SM30BL_case"
+      ],
+      [
+        [
+          1.1298791156504302,
+          1.2590573422207534
+        ],
+        [
+          1.362643655979975,
+          1.527163095479915
+        ]
+      ]
+    ]
+  ],
+  "axial_separated": 211,
+  "distance_probes": 2266
+}

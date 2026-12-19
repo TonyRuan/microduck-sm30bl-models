@@ -1,0 +1,121 @@
+{
+ "case": "prone",
+ "after": 8.0,
+ "plan": "matched",
+ "planner": {
+  "log": [
+   {
+    "stable": true,
+    "score": 132.5637084715182,
+    "over": 0.2306313717857105,
+    "head": 63.58842313611878,
+    "key": "fixed"
+   }
+  ],
+  "best": {
+   "stable": true,
+   "score": 132.5637084715182,
+   "over": 0.2306313717857105,
+   "head": 63.58842313611878,
+   "key": "fixed"
+  },
+  "seconds": 0.9497799999080598
+ },
+ "route": [
+  "front"
+ ],
+ "entry": {
+  "up": [
+   -0.9308276452278939,
+   -0.00029847662282426546,
+   0.36545835028249374
+  ],
+  "height": 0.06954011963052435,
+  "omega": [
+   -3.0281654467634275e-05,
+   0.001118654783906292,
+   0.0001938287173995521
+  ]
+ },
+ "branch": "prone",
+ "down": true,
+ "stable": true,
+ "getup": true,
+ "settle": 1.94,
+ "rise_start": 100,
+ "within": false,
+ "fall": {
+  "max_ctrl_step_deg": 0.0,
+  "limit_ms": 1836,
+  "neck_ms": 1763,
+  "work_J": 0.387274297677724,
+  "neck_work_J": 0.025208669625708807,
+  "stop_Nm": 0.0,
+  "stop_ms": 0,
+  "stop_axis": "left_hip_yaw",
+  "peak5_ground": 331.3339446037139,
+  "peak5_head": 55.50723916351833,
+  "max_deg": 0.0,
+  "axis": "left_hip_yaw",
+  "max_speed": 12.38105978774178,
+  "drive_speed": 3.784296391991799,
+  "nonmouth_max": 0.0,
+  "max_head": 120.97428761976177,
+  "rms_torque": 0.9356714909744781,
+  "motor_ms": [
+   3,
+   0,
+   93,
+   0,
+   7,
+   1763,
+   3,
+   0,
+   0,
+   0,
+   3,
+   0,
+   93,
+   0,
+   8
+  ]
+ },
+ "rise": {
+  "max_ctrl_step_deg": 6.800000000000003,
+  "limit_ms": 1456,
+  "neck_ms": 1086,
+  "work_J": 13.59955222231613,
+  "neck_work_J": 1.437700137352834,
+  "stop_Nm": 1.2052071080234337,
+  "stop_ms": 329,
+  "stop_axis": "neck_pitch",
+  "peak5_ground": 141.57568019128888,
+  "peak5_head": 63.58842313611878,
+  "max_deg": 0.2306313717857105,
+  "axis": "neck_pitch",
+  "max_speed": 7.760166816535036,
+  "drive_speed": 7.597931740035672,
+  "nonmouth_max": 0.2306313717857105,
+  "max_head": 163.2474575621629,
+  "rms_torque": 0.4574017953835424,
+  "motor_ms": [
+   0,
+   0,
+   514,
+   959,
+   329,
+   1086,
+   820,
+   0,
+   0,
+   0,
+   0,
+   0,
+   488,
+   954,
+   316
+  ]
+ },
+ "elapsed": 10.0,
+ "walk_m": null
+}

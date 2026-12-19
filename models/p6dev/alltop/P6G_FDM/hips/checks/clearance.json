@@ -1,0 +1,366 @@
+{
+  "target_sha256": "080b8783cdce90d4a40e5749ca3b0172305290d02a0409e6e3e8a7bb65ec722b",
+  "assemblies": {
+    "left_roll_pitch": {
+      "cad_sha256": "bdff4f5053cb8456f216e9398f5ad71a348c134bb4c651732ebff4da67514e24",
+      "min_lower_bound_mm": 0.6069298457787582,
+      "targets": {
+        "left_hip_pitch/F01_fixed_saddle": {
+          "n_queries": 457,
+          "segments": 229,
+          "r_mm": 42.88927672843848,
+          "midpoint_min_mm_deg": [
+            0.689676885774913,
+            86.93115234375
+          ],
+          "lower_bound_mm": 0.6069298457787582,
+          "dense_sample_min_mm": 0.682977204385725,
+          "dense_sample_min_deg": 87.0
+        },
+        "left_hip_pitch/F04_bearing_cover": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 12.912009520322755,
+          "midpoint_min_mm_deg": [
+            22.191488334039956,
+            16.5
+          ],
+          "lower_bound_mm": 7.287279957301463
+        },
+        "left_hip_pitch/REF_MR105ZZ": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 5.00000020675484,
+          "midpoint_min_mm_deg": [
+            21.670630627519355,
+            16.5
+          ],
+          "lower_bound_mm": 15.899178488491895
+        },
+        "left_hip_pitch/REF_SM30BL_case": {
+          "n_queries": 839,
+          "segments": 420,
+          "r_mm": 38.3275357934736,
+          "midpoint_min_mm_deg": [
+            0.7099876403808452,
+            33.57421875
+          ],
+          "lower_bound_mm": 0.6112096737759747,
+          "dense_sample_min_mm": 0.7031842372670749,
+          "dense_sample_min_deg": 87.0
+        },
+        "left_hip_pitch/fixed_hardware": {
+          "n_queries": 77,
+          "segments": 39,
+          "r_mm": 37.5152337402803,
+          "midpoint_min_mm_deg": [
+            1.0021874067867977,
+            -19.30078125
+          ],
+          "lower_bound_mm": 0.6415568690694373
+        },
+        "left_hip_pitch/fixed_positive_port_heads": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 31.031160947826702,
+          "midpoint_min_mm_deg": [
+            21.996804251449312,
+            -18.75
+          ],
+          "lower_bound_mm": 3.2052163380562213
+        },
+        "left_hip_pitch/fixed_positive_port_shanks": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 28.90068958449541,
+          "midpoint_min_mm_deg": [
+            22.31258676397859,
+            -18.75
+          ],
+          "lower_bound_mm": 4.81115167433315
+        },
+        "left_hip_pitch/rear_plugs": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 28.017001833166937,
+          "midpoint_min_mm_deg": [
+            20.29080952895097,
+            51.75
+          ],
+          "lower_bound_mm": 3.3245105914784183
+        },
+        "left_knee/F01_fixed_saddle": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            31.350033279983094,
+            51.75
+          ],
+          "lower_bound_mm": 4.866817443302537
+        },
+        "left_knee/F04_bearing_cover": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            76.21911412942121,
+            16.5
+          ],
+          "lower_bound_mm": 25.738998618032
+        },
+        "left_knee/REF_MR105ZZ": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            79.43705791902474,
+            16.5
+          ],
+          "lower_bound_mm": 28.956942407635523
+        },
+        "left_knee/REF_SM30BL_case": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            33.429000018055085,
+            51.75
+          ],
+          "lower_bound_mm": 6.945784181374528
+        },
+        "left_knee/fixed_hardware": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            38.74494381567245,
+            51.75
+          ],
+          "lower_bound_mm": 12.261727978991892
+        },
+        "left_knee/fixed_negative_port_heads": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            35.28782443864363,
+            51.75
+          ],
+          "lower_bound_mm": 8.804608601963075
+        },
+        "left_knee/fixed_negative_port_shanks": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            37.4089278791482,
+            51.75
+          ],
+          "lower_bound_mm": 10.925712042467644
+        },
+        "left_knee/rear_plugs": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            62.34750810615351,
+            16.5
+          ],
+          "lower_bound_mm": 11.867392594764297
+        },
+        "left_thigh": {
+          "n_queries": 9,
+          "segments": 5,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            9.977764578960757,
+            -45.1875
+          ],
+          "lower_bound_mm": 3.2580071540507323
+        }
+      }
+    },
+    "right_roll_pitch": {
+      "cad_sha256": "38e6fe89c53333f0810d5ccf0d94a5ce545677920afacbce9e6e2d30dbbe293d",
+      "min_lower_bound_mm": 0.6007032223718975,
+      "targets": {
+        "right_hip_pitch/F01_fixed_saddle": {
+          "n_queries": 477,
+          "segments": 239,
+          "r_mm": 42.88927672843848,
+          "midpoint_min_mm_deg": [
+            0.6698900755920542,
+            86.0361328125
+          ],
+          "lower_bound_mm": 0.6069298457787582,
+          "dense_sample_min_mm": 0.6698965320105321,
+          "dense_sample_min_deg": 86.1
+        },
+        "right_hip_pitch/F04_bearing_cover": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 12.912009520322755,
+          "midpoint_min_mm_deg": [
+            22.191488334039956,
+            16.5
+          ],
+          "lower_bound_mm": 7.287279957301463
+        },
+        "right_hip_pitch/REF_MR105ZZ": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 5.00000020675484,
+          "midpoint_min_mm_deg": [
+            21.672131131183907,
+            16.5
+          ],
+          "lower_bound_mm": 15.900678992156447
+        },
+        "right_hip_pitch/REF_SM30BL_case": {
+          "n_queries": 857,
+          "segments": 429,
+          "r_mm": 38.3275357934736,
+          "midpoint_min_mm_deg": [
+            0.7099952697753764,
+            -30.591796875
+          ],
+          "lower_bound_mm": 0.6007032223718975,
+          "dense_sample_min_mm": 0.6930954842113066,
+          "dense_sample_min_deg": 87.0
+        },
+        "right_hip_pitch/fixed_hardware": {
+          "n_queries": 105,
+          "segments": 53,
+          "r_mm": 37.5152337402803,
+          "midpoint_min_mm_deg": [
+            0.9223578431462043,
+            -14.619140625
+          ],
+          "lower_bound_mm": 0.6073115072264375
+        },
+        "right_hip_pitch/fixed_negative_port_heads": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 31.031160947826702,
+          "midpoint_min_mm_deg": [
+            21.996804251449312,
+            -18.75
+          ],
+          "lower_bound_mm": 3.2052163380562213
+        },
+        "right_hip_pitch/fixed_negative_port_shanks": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 28.90068958449541,
+          "midpoint_min_mm_deg": [
+            22.31258676397859,
+            -18.75
+          ],
+          "lower_bound_mm": 4.81115167433315
+        },
+        "right_hip_pitch/rear_plugs": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 28.017001833166937,
+          "midpoint_min_mm_deg": [
+            21.34796228374122,
+            51.75
+          ],
+          "lower_bound_mm": 4.38166334626867
+        },
+        "right_knee/F01_fixed_saddle": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            30.289598820128614,
+            51.75
+          ],
+          "lower_bound_mm": 3.8063829834480565
+        },
+        "right_knee/F04_bearing_cover": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            77.9282248882374,
+            16.5
+          ],
+          "lower_bound_mm": 27.44810937684818
+        },
+        "right_knee/REF_MR105ZZ": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            81.49784832938919,
+            16.5
+          ],
+          "lower_bound_mm": 31.01773281799997
+        },
+        "right_knee/REF_SM30BL_case": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            32.777320596638006,
+            51.75
+          ],
+          "lower_bound_mm": 6.294104759957449
+        },
+        "right_knee/fixed_hardware": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            36.94513339649795,
+            51.75
+          ],
+          "lower_bound_mm": 10.461917559817394
+        },
+        "right_knee/fixed_positive_port_heads": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            38.84232142896817,
+            51.75
+          ],
+          "lower_bound_mm": 12.359105592287612
+        },
+        "right_knee/fixed_positive_port_shanks": {
+          "n_queries": 3,
+          "segments": 2,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            40.935139536890155,
+            51.75
+          ],
+          "lower_bound_mm": 14.451923700209598
+        },
+        "right_knee/rear_plugs": {
+          "n_queries": 1,
+          "segments": 1,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            65.02437829515482,
+            16.5
+          ],
+          "lower_bound_mm": 14.544262783765603
+        },
+        "right_thigh": {
+          "n_queries": 9,
+          "segments": 5,
+          "r_mm": 43.732596565634175,
+          "midpoint_min_mm_deg": [
+            9.977764578960757,
+            -45.1875
+          ],
+          "lower_bound_mm": 3.2580071540507323
+        }
+      }
+    }
+  },
+  "p5_surface_sig": "8cf89a718b63fa4aff63e15ab64792a1bb078acbd2094386332bdde89cac6e1f"
+}

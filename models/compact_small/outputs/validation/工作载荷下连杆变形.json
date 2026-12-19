@@ -1,0 +1,420 @@
+{
+  "method": "Nominal quasi-static A/2 stance-action interface wrenches, local port centroid, loads from distal masses and ground reaction. Apply to six-DOF stiffness condensed at rigid four-bolt terminal lands of isotropic dense PETG FE model, origin in neutral global frame. Two neck links act in parallel about upper carriage midpoint. No joint/bolt play, anisotropy, motor/compliance feedback, fatigue or dynamics.",
+  "ports": {
+    "neck_rear": {
+      "max_translation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": -8.0,
+          "neck_pitch": 2.0
+        },
+        "port_translation_mm": 0.219,
+        "port_rotation_deg": 0.1205,
+        "component_delta_mm_rad": [
+          -0.205826,
+          0.063246,
+          -0.039787,
+          -0.002043,
+          -0.000306,
+          0.0004
+        ]
+      },
+      "max_rotation": {
+        "action": "歪头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_roll": 4.0
+        },
+        "port_translation_mm": 0.2032,
+        "port_rotation_deg": 0.1215,
+        "component_delta_mm_rad": [
+          -0.189215,
+          0.06427,
+          -0.037076,
+          -0.002077,
+          -0.000219,
+          0.00037
+        ]
+      },
+      "hashes": {
+        "neck_front": "185d0026ca26048b02c500469264cb1443f46900ee95a591af92ea5883326385",
+        "neck_rear": "60e98f58d81b37a6aad724113fd8e0af465003b55a6d70146fb13dd45a9131ce"
+      },
+      "pitches_mm": {
+        "neck_front": 1.05,
+        "neck_rear": 1.05
+      }
+    },
+    "trunk": {
+      "max_translation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.2119,
+        "port_rotation_deg": 0.107,
+        "component_delta_mm_rad": [
+          -0.046952,
+          0.038052,
+          -0.203136,
+          -0.000828,
+          0.001652,
+          0.000271
+        ]
+      },
+      "max_rotation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.2119,
+        "port_rotation_deg": 0.107,
+        "component_delta_mm_rad": [
+          -0.046952,
+          0.038052,
+          -0.203136,
+          -0.000828,
+          0.001652,
+          0.000271
+        ]
+      },
+      "hashes": {
+        "trunk": "f85b693f9e8c431d8158d1c46eb702b1fb64ae652d40dc64d0c9bb840fc67663"
+      },
+      "pitches_mm": {
+        "trunk": 1.05
+      }
+    },
+    "head_pitch_yaw": {
+      "max_translation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.2481,
+        "port_rotation_deg": 0.5509,
+        "component_delta_mm_rad": [
+          0.21254,
+          -0.121832,
+          -0.039508,
+          0.004615,
+          0.00825,
+          0.001762
+        ]
+      },
+      "max_rotation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.2481,
+        "port_rotation_deg": 0.5509,
+        "component_delta_mm_rad": [
+          0.21254,
+          -0.121832,
+          -0.039508,
+          0.004615,
+          0.00825,
+          0.001762
+        ]
+      },
+      "hashes": {
+        "head_pitch_yaw": "e8e5d522b1cbefac8722e3b1fb20744cac3753938aa42ceffc130ccf500d8e9c"
+      },
+      "pitches_mm": {
+        "head_pitch_yaw": 1.0
+      }
+    },
+    "left_yaw_roll": {
+      "max_translation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.752,
+        "port_rotation_deg": 1.1276,
+        "component_delta_mm_rad": [
+          0.19108,
+          0.610864,
+          0.394828,
+          0.019353,
+          -0.003414,
+          -0.00105
+        ]
+      },
+      "max_rotation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.752,
+        "port_rotation_deg": 1.1276,
+        "component_delta_mm_rad": [
+          0.19108,
+          0.610864,
+          0.394828,
+          0.019353,
+          -0.003414,
+          -0.00105
+        ]
+      },
+      "hashes": {
+        "left_yaw_roll": "964b2ddc44ef8c9e175848429243f454b5d439cc9d9c1a348ac8ebb5edcb6dd4"
+      },
+      "pitches_mm": {
+        "left_yaw_roll": 1.05
+      }
+    },
+    "right_yaw_roll": {
+      "max_translation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.6242,
+        "port_rotation_deg": 0.9446,
+        "component_delta_mm_rad": [
+          0.114892,
+          -0.545563,
+          0.280604,
+          -0.016393,
+          -0.000834,
+          0.001546
+        ]
+      },
+      "max_rotation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.6242,
+        "port_rotation_deg": 0.9446,
+        "component_delta_mm_rad": [
+          0.114892,
+          -0.545563,
+          0.280604,
+          -0.016393,
+          -0.000834,
+          0.001546
+        ]
+      },
+      "hashes": {
+        "right_yaw_roll": "7bc191bebca58419bb800e92b4dcf5592ae9d068017cd6a84a2175906a2437e4"
+      },
+      "pitches_mm": {
+        "right_yaw_roll": 1.05
+      }
+    },
+    "left_roll_pitch": {
+      "max_translation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 1.3531,
+        "port_rotation_deg": 1.625,
+        "component_delta_mm_rad": [
+          0.011542,
+          0.598177,
+          1.213696,
+          0.028036,
+          0.003917,
+          -0.001754
+        ]
+      },
+      "max_rotation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": -8.0,
+          "neck_pitch": 2.0
+        },
+        "port_translation_mm": 1.2295,
+        "port_rotation_deg": 1.634,
+        "component_delta_mm_rad": [
+          -0.049262,
+          0.560332,
+          1.093334,
+          0.027147,
+          0.008375,
+          -0.002485
+        ]
+      },
+      "hashes": {
+        "left_roll_pitch": "18ba9f239a5374a8d1407d2c99c469310f61a8a251a28343e4f2d35a2db7f853"
+      },
+      "pitches_mm": {
+        "left_roll_pitch": 1.05
+      }
+    },
+    "right_roll_pitch": {
+      "max_translation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.7539,
+        "port_rotation_deg": 0.9151,
+        "component_delta_mm_rad": [
+          -0.018682,
+          -0.335847,
+          0.67474,
+          -0.01563,
+          0.003218,
+          0.00066
+        ]
+      },
+      "max_rotation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": -8.0,
+          "neck_pitch": 2.0
+        },
+        "port_translation_mm": 0.7199,
+        "port_rotation_deg": 0.9494,
+        "component_delta_mm_rad": [
+          -0.05271,
+          -0.330009,
+          0.637628,
+          -0.015629,
+          0.005438,
+          0.000863
+        ]
+      },
+      "hashes": {
+        "right_roll_pitch": "086c5bfac70e0c94377ce4f6c1df4003137fc6310c8b71fe4afe0e01f12a86a7"
+      },
+      "pitches_mm": {
+        "right_roll_pitch": 1.05
+      }
+    },
+    "left_shin": {
+      "max_translation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.0907,
+        "port_rotation_deg": 0.1234,
+        "component_delta_mm_rad": [
+          0.066377,
+          -0.033697,
+          0.051773,
+          -0.001074,
+          -0.001862,
+          0.000147
+        ]
+      },
+      "max_rotation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.0907,
+        "port_rotation_deg": 0.1234,
+        "component_delta_mm_rad": [
+          0.066377,
+          -0.033697,
+          0.051773,
+          -0.001074,
+          -0.001862,
+          0.000147
+        ]
+      },
+      "hashes": {
+        "left_shin": "b62b493254f3d07fab9d5f130043c11ef47648ea09c73d1976915b22a58bcea1"
+      },
+      "pitches_mm": {
+        "left_shin": 1.05
+      }
+    },
+    "right_shin": {
+      "max_translation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.083,
+        "port_rotation_deg": 0.1124,
+        "component_delta_mm_rad": [
+          0.062077,
+          0.028033,
+          0.04736,
+          0.000856,
+          -0.001765,
+          -5.9e-05
+        ]
+      },
+      "max_rotation": {
+        "action": "点头",
+        "q_deg": {
+          "left_ankle": 14.0,
+          "right_ankle": -14.0,
+          "head_pitch": 8.0,
+          "neck_pitch": -2.0
+        },
+        "port_translation_mm": 0.083,
+        "port_rotation_deg": 0.1124,
+        "component_delta_mm_rad": [
+          0.062077,
+          0.028033,
+          0.04736,
+          0.000856,
+          -0.001765,
+          -5.9e-05
+        ]
+      },
+      "hashes": {
+        "right_shin": "7d77e991415f5ae00caa7fce3f173311b3697ffda0afedb4eb880cf4f8f450dd"
+      },
+      "pitches_mm": {
+        "right_shin": 1.05
+      }
+    }
+  }
+}

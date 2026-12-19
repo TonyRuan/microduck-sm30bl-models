@@ -1,0 +1,471 @@
+{
+  "sig": "08bc111453acdc881cda0089c841f42085fbd16d8b6d9fd2be3a8e55560a1196",
+  "surface_sig": "8cf89a718b63fa4aff63e15ab64792a1bb078acbd2094386332bdde89cac6e1f",
+  "intervals": [
+    {
+      "axis": "left_hip_yaw",
+      "covered_rad": [
+        -0.4101523742199149,
+        0.3752457891799149
+      ],
+      "uncertain": [
+        [
+          [
+            "trunk",
+            "left_hip_roll/rear_plugs"
+          ],
+          [
+            [
+              -0.4101523742199149,
+              -0.38867664318945083
+            ],
+            [
+              -0.38560868161367023,
+              -0.37026887373476736
+            ],
+            [
+              -0.36720091215898676,
+              -0.35186110428008377
+            ],
+            [
+              -0.3495601330982484,
+              -0.3349873156132906
+            ],
+            [
+              -0.33268634443145517,
+              -0.3181135269464973
+            ],
+            [
+              -0.3150455653707167,
+              -0.2475504107035439
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 408,
+      "distance_probes": 882
+    },
+    {
+      "axis": "left_hip_roll",
+      "covered_rad": [
+        -0.27052603405991493,
+        0.4101523742199149
+      ],
+      "uncertain": [],
+      "axial_separated": 121,
+      "distance_probes": 605
+    },
+    {
+      "axis": "left_hip_pitch",
+      "covered_rad": [
+        -0.968657734859915,
+        1.527163095479915
+      ],
+      "uncertain": [
+        [
+          [
+            "left_hip_pitch/F02_moving_fork",
+            "left_hip_pitch/F01_fixed_saddle"
+          ],
+          [
+            [
+              1.5052271702132562,
+              1.527163095479915
+            ]
+          ]
+        ],
+        [
+          [
+            "left_hip_pitch/F02_moving_fork",
+            "left_thigh"
+          ],
+          [
+            [
+              -0.968657734859915,
+              -0.9515964596525139
+            ]
+          ]
+        ],
+        [
+          [
+            "left_roll_pitch",
+            "left_hip_pitch/F01_fixed_saddle"
+          ],
+          [
+            [
+              1.4991338576391846,
+              1.527163095479915
+            ]
+          ]
+        ],
+        [
+          [
+            "left_roll_pitch",
+            "left_hip_pitch/REF_SM30BL_case"
+          ],
+          [
+            [
+              1.5015711826688132,
+              1.527163095479915
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 211,
+      "distance_probes": 1883
+    },
+    {
+      "axis": "left_knee",
+      "covered_rad": [
+        -1.527163095479915,
+        0.7155849933176751
+      ],
+      "uncertain": [
+        [
+          [
+            "left_knee/F01_fixed_saddle",
+            "left_knee/F02_moving_fork"
+          ],
+          [
+            [
+              -1.527163095479915,
+              -1.505261258675251
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 175,
+      "distance_probes": 1548
+    },
+    {
+      "axis": "left_ankle",
+      "covered_rad": [
+        -0.986111027379915,
+        1.3526301702799148
+      ],
+      "uncertain": [],
+      "axial_separated": 63,
+      "distance_probes": 1300
+    },
+    {
+      "axis": "neck_pitch",
+      "covered_rad": [
+        -0.986111027379915,
+        0.3228859116199149
+      ],
+      "uncertain": [
+        [
+          [
+            "body_R",
+            "neck_pitch/F01_fixed_saddle"
+          ],
+          [
+            [
+              0.3113810557107367,
+              0.3228859116199149
+            ]
+          ]
+        ],
+        [
+          [
+            "body_R",
+            "neck_pitch/rear_plugs"
+          ],
+          [
+            [
+              0.30115451712480057,
+              0.3228859116199149
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 604,
+      "distance_probes": 1017
+    },
+    {
+      "axis": "head_pitch",
+      "covered_rad": [
+        -0.986111027379915,
+        0.986111027379915
+      ],
+      "uncertain": [],
+      "axial_separated": 144,
+      "distance_probes": 1135
+    },
+    {
+      "axis": "head_yaw",
+      "covered_rad": [
+        -0.20071286397991495,
+        0.16580627893991495
+      ],
+      "uncertain": [
+        [
+          [
+            "head_pitch_yaw",
+            "head_roll/F03_drive_cheek"
+          ],
+          [
+            [
+              -0.20071286397991495,
+              -0.17422612904234908
+            ]
+          ]
+        ],
+        [
+          [
+            "head_pitch_yaw",
+            "head_yaw_roll"
+          ],
+          [
+            [
+              0.14504640561047144,
+              0.16580627893991495
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 206,
+      "distance_probes": 320
+    },
+    {
+      "axis": "head_roll",
+      "covered_rad": [
+        -0.16580627893991495,
+        0.21816615649991494
+      ],
+      "uncertain": [
+        [
+          [
+            "head_roll/F02_moving_fork",
+            "head_carrier"
+          ],
+          [
+            [
+              -0.16580627893991495,
+              -0.15380714033242027
+            ]
+          ]
+        ],
+        [
+          [
+            "head_yaw_roll",
+            "mouth/REF_SM30BL_case"
+          ],
+          [
+            [
+              0.20541707172945184,
+              0.21816615649991494
+            ]
+          ]
+        ],
+        [
+          [
+            "head_yaw_roll",
+            "head_carrier"
+          ],
+          [
+            [
+              -0.16580627893991495,
+              -0.16430638661397812
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 246,
+      "distance_probes": 439
+    },
+    {
+      "axis": "mouth",
+      "covered_rad": [
+        -0.026179938779914945,
+        0.549778714379915
+      ],
+      "uncertain": [
+        [
+          [
+            "head_R",
+            "lower_bill"
+          ],
+          [
+            [
+              -0.026179938779914945,
+              -0.00818123086867026
+            ]
+          ]
+        ],
+        [
+          [
+            "head_L",
+            "lower_bill"
+          ],
+          [
+            [
+              -0.026179938779914945,
+              -0.00818123086867026
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 130,
+      "distance_probes": 647
+    },
+    {
+      "axis": "right_hip_yaw",
+      "covered_rad": [
+        -0.3752457891799149,
+        0.4101523742199149
+      ],
+      "uncertain": [
+        [
+          [
+            "trunk",
+            "right_hip_roll/rear_plugs"
+          ],
+          [
+            [
+              0.2475504107035439,
+              0.3150455653707167
+            ],
+            [
+              0.3181135269464973,
+              0.33268634443145517
+            ],
+            [
+              0.3349873156132906,
+              0.3495601330982484
+            ],
+            [
+              0.35186110428008377,
+              0.36720091215898676
+            ],
+            [
+              0.37026887373476736,
+              0.38560868161367023
+            ],
+            [
+              0.38867664318945083,
+              0.4101523742199149
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 408,
+      "distance_probes": 893
+    },
+    {
+      "axis": "right_hip_roll",
+      "covered_rad": [
+        -0.25307274153991494,
+        0.21816615649991494
+      ],
+      "uncertain": [
+        [
+          [
+            "right_yaw_roll",
+            "right_hip_roll/F02_moving_fork"
+          ],
+          [
+            [
+              0.20712149482710646,
+              0.21816615649991494
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 121,
+      "distance_probes": 401
+    },
+    {
+      "axis": "right_hip_pitch",
+      "covered_rad": [
+        -1.527163095479915,
+        0.968657734859915
+      ],
+      "uncertain": [
+        [
+          [
+            "right_hip_pitch/F02_moving_fork",
+            "right_hip_pitch/F01_fixed_saddle"
+          ],
+          [
+            [
+              -1.527163095479915,
+              -1.5052271702132562
+            ]
+          ]
+        ],
+        [
+          [
+            "right_hip_pitch/F02_moving_fork",
+            "right_thigh"
+          ],
+          [
+            [
+              0.9515964596525139,
+              0.968657734859915
+            ]
+          ]
+        ],
+        [
+          [
+            "right_roll_pitch",
+            "right_hip_pitch/F01_fixed_saddle"
+          ],
+          [
+            [
+              -1.527163095479915,
+              -1.4991338576391846
+            ]
+          ]
+        ],
+        [
+          [
+            "right_roll_pitch",
+            "right_hip_pitch/REF_SM30BL_case"
+          ],
+          [
+            [
+              -1.527163095479915,
+              -1.4991338576391846
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 211,
+      "distance_probes": 1899
+    },
+    {
+      "axis": "right_knee",
+      "covered_rad": [
+        -0.7155849933176751,
+        1.527163095479915
+      ],
+      "uncertain": [
+        [
+          [
+            "right_knee/F01_fixed_saddle",
+            "right_knee/F02_moving_fork"
+          ],
+          [
+            [
+              1.505261258675251,
+              1.527163095479915
+            ]
+          ]
+        ]
+      ],
+      "axial_separated": 175,
+      "distance_probes": 1548
+    },
+    {
+      "axis": "right_ankle",
+      "covered_rad": [
+        -1.3526301702799148,
+        0.986111027379915
+      ],
+      "uncertain": [],
+      "axial_separated": 63,
+      "distance_probes": 1300
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "seat": {
+    "xml_sha256": "6190c3b687b8bd336d747fb8b02716cb9869997212cab0b4385eaa7cfbaacb7c",
+    "pairs": {
+      "left_knee_thigh": {
+        "cad_gap_at_limit_mm": 0.9499519838990951,
+        "first_contact_from_points_deg": 51.60644781589508,
+        "first_contact_from_installed_cad_deg": 51.60644769668579,
+        "first_contact_from_xml_spheres_deg": 51.60644781589509
+      },
+      "left_knee_hip_F01": {
+        "cad_gap_at_limit_mm": 1.0879498395159586,
+        "first_contact_from_points_deg": 51.529251873493195,
+        "first_contact_from_installed_cad_deg": 51.52925205230713,
+        "first_contact_from_xml_spheres_deg": 51.52925187349319
+      },
+      "right_knee_thigh": {
+        "cad_gap_at_limit_mm": 0.9499293813999877,
+        "first_contact_from_points_deg": -51.60644781589508,
+        "first_contact_from_installed_cad_deg": -51.60644769668579,
+        "first_contact_from_xml_spheres_deg": -51.60644781589509
+      },
+      "right_knee_hip_F01": {
+        "cad_gap_at_limit_mm": 1.0879498395159586,
+        "first_contact_from_points_deg": -51.529251873493195,
+        "first_contact_from_installed_cad_deg": -51.52925205230713,
+        "first_contact_from_xml_spheres_deg": -51.52925187349319
+      }
+    }
+  },
+  "balance": {
+    "xml_sha256": "09f5f8cd0f2a43136a9a000a8c205842b2c3f0149347b458ea46032a1810b42c",
+    "pairs": {
+      "left_knee_thigh": {
+        "cad_gap_at_limit_mm": 0.9499519838990951,
+        "first_contact_from_points_deg": 51.60644781589508,
+        "first_contact_from_installed_cad_deg": 51.60644769668579,
+        "first_contact_from_xml_spheres_deg": 51.60644781589509
+      },
+      "left_knee_hip_F01": {
+        "cad_gap_at_limit_mm": 1.0879498395159586,
+        "first_contact_from_points_deg": 51.529251873493195,
+        "first_contact_from_installed_cad_deg": 51.52925205230713,
+        "first_contact_from_xml_spheres_deg": 51.52925187349319
+      },
+      "right_knee_thigh": {
+        "cad_gap_at_limit_mm": 0.9499293813999877,
+        "first_contact_from_points_deg": -51.60644781589508,
+        "first_contact_from_installed_cad_deg": -51.60644769668579,
+        "first_contact_from_xml_spheres_deg": -51.60644781589509
+      },
+      "right_knee_hip_F01": {
+        "cad_gap_at_limit_mm": 1.0879498395159586,
+        "first_contact_from_points_deg": -51.529251873493195,
+        "first_contact_from_installed_cad_deg": -51.52925205230713,
+        "first_contact_from_xml_spheres_deg": -51.52925187349319
+      }
+    }
+  }
+}

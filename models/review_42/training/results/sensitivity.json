@@ -1,0 +1,465 @@
+{
+  "baseline": {
+    "scene_sha256": "375d542b329c9ad12ce7997382cc4c5472a14dd26f49765af19865b5fce3db42",
+    "robot_sha256": "eedd5d4e2d12a03fc8388530eb0a962e41d132703a6655503a4a38db31edbef2",
+    "teacher_sha256": "6318a98a51fa2ffd142afbbf5e9301c82f912324686e0f880f9764273a3e7f47",
+    "residual_deg": 0.65,
+    "cad_guard": false,
+    "walk_limits": true,
+    "walk_limits_sha256": "37485a52b892cf8cbd04d1c441afa0384f311a0fc9fded16e0b484b5cbb68d1f",
+    "episode_s": 12.0,
+    "speed_command_m_s": 0.08,
+    "physics_dt_s": 0.001,
+    "control_dt_s": 0.02,
+    "observation_size": 80,
+    "action_size": 15,
+    "mujoco": "4.1.0",
+    "gymnasium": "1.4.0",
+    "sb3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "policy_sha256": "57f84c9472e8ea58d408c942af73b65953ce0a613108b5fa837926f146736580",
+  "tests": {
+    "baseline": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 12.0,
+      "return_sum": 439.3837,
+      "reason": "time_limit",
+      "termination_detail": null,
+      "peak_abs_heading_deg": 6.228672429835849,
+      "cad_hits": [],
+      "displacement_m": [
+        0.9917154046548294,
+        -0.005449800530830772,
+        0.004926587812379729
+      ],
+      "peak_tilt_deg": 7.639537347512668,
+      "peak_torque_nm": 0.980665,
+      "load_weighted_contact_point_slip_mean_mm_s": 3.105969493152722,
+      "min_cad_sole_z_mm": [
+        -0.060021588220937616,
+        -0.3765685680379265
+      ],
+      "max_cad_sole_z_mm": [
+        14.3909034738092,
+        15.211214262997288
+      ],
+      "genuine_flights": 69,
+      "forward_landings_by_side": [
+        34,
+        35
+      ],
+      "alternating_adjacent_forward_landings": 68,
+      "max_abs_normalized_action": 0.20553110539913177,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {}
+    },
+    "delay5": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 12.0,
+      "return_sum": 418.448,
+      "reason": "time_limit",
+      "termination_detail": null,
+      "peak_abs_heading_deg": 8.943927378806976,
+      "cad_hits": [],
+      "displacement_m": [
+        0.8825856276375598,
+        -0.028409032806589535,
+        0.0033166327668603113
+      ],
+      "peak_tilt_deg": 7.428860265953278,
+      "peak_torque_nm": 0.980665,
+      "load_weighted_contact_point_slip_mean_mm_s": 5.176547255846929,
+      "min_cad_sole_z_mm": [
+        -0.25656876679368973,
+        -0.3589615345761764
+      ],
+      "max_cad_sole_z_mm": [
+        14.129829959978558,
+        16.085179206363023
+      ],
+      "genuine_flights": 68,
+      "forward_landings_by_side": [
+        33,
+        35
+      ],
+      "alternating_adjacent_forward_landings": 66,
+      "max_abs_normalized_action": 0.21370701491832733,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {
+        "lag_ms": 5
+      }
+    },
+    "delay10": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 2.34,
+      "return_sum": 54.1359,
+      "reason": "walk_envelope",
+      "termination_detail": "right_ankle",
+      "peak_abs_heading_deg": 8.255029367743935,
+      "cad_hits": [],
+      "displacement_m": [
+        0.10282914185997455,
+        -0.01491607355932286,
+        0.0030451791394401906
+      ],
+      "peak_tilt_deg": 7.42096298282933,
+      "peak_torque_nm": 0.980665,
+      "load_weighted_contact_point_slip_mean_mm_s": 5.4147174415986505,
+      "min_cad_sole_z_mm": [
+        -0.1349762628199344,
+        -0.3678905917373354
+      ],
+      "max_cad_sole_z_mm": [
+        14.422175485846966,
+        15.222867674693722
+      ],
+      "genuine_flights": 9,
+      "forward_landings_by_side": [
+        4,
+        5
+      ],
+      "alternating_adjacent_forward_landings": 8,
+      "max_abs_normalized_action": 0.20873765647411346,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {
+        "lag_ms": 10
+      }
+    },
+    "delay20": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 3.1,
+      "return_sum": 83.3785,
+      "reason": "walk_envelope",
+      "termination_detail": "right_knee",
+      "peak_abs_heading_deg": 9.042872243677706,
+      "cad_hits": [],
+      "displacement_m": [
+        0.1699459853064206,
+        -0.0005799957296298986,
+        -0.005173708803660498
+      ],
+      "peak_tilt_deg": 7.635295646432016,
+      "peak_torque_nm": 0.980665,
+      "load_weighted_contact_point_slip_mean_mm_s": 3.0323990818589164,
+      "min_cad_sole_z_mm": [
+        -0.32049087159097095,
+        -0.3072134470382612
+      ],
+      "max_cad_sole_z_mm": [
+        14.403414849362854,
+        15.755518425364052
+      ],
+      "genuine_flights": 14,
+      "forward_landings_by_side": [
+        7,
+        7
+      ],
+      "alternating_adjacent_forward_landings": 13,
+      "max_abs_normalized_action": 0.2070320099592209,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {
+        "lag_ms": 20
+      }
+    },
+    "torque95": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 12.0,
+      "return_sum": 410.4942,
+      "reason": "time_limit",
+      "termination_detail": null,
+      "peak_abs_heading_deg": 7.646700579180475,
+      "cad_hits": [],
+      "displacement_m": [
+        0.9703934698152449,
+        -0.062111167577088684,
+        0.003834959895335527
+      ],
+      "peak_tilt_deg": 7.302708605029984,
+      "peak_torque_nm": 0.93163175,
+      "load_weighted_contact_point_slip_mean_mm_s": 5.930430665672956,
+      "min_cad_sole_z_mm": [
+        -0.23132123265133184,
+        -0.23190943422901275
+      ],
+      "max_cad_sole_z_mm": [
+        14.430523380616258,
+        15.740113604494413
+      ],
+      "genuine_flights": 69,
+      "forward_landings_by_side": [
+        34,
+        35
+      ],
+      "alternating_adjacent_forward_landings": 68,
+      "max_abs_normalized_action": 0.2054181843996048,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {
+        "torque_ratio": 0.95
+      }
+    },
+    "torque90": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 2.88,
+      "return_sum": 66.0124,
+      "reason": "walk_envelope",
+      "termination_detail": "right_hip_pitch",
+      "peak_abs_heading_deg": 12.677396056054944,
+      "cad_hits": [],
+      "displacement_m": [
+        0.13947903504942963,
+        0.006916162572068645,
+        0.003727759693701732
+      ],
+      "peak_tilt_deg": 7.322510090095305,
+      "peak_torque_nm": 0.8825985000000001,
+      "load_weighted_contact_point_slip_mean_mm_s": 4.4348174948164605,
+      "min_cad_sole_z_mm": [
+        -0.26213397275342065,
+        -0.08944346365943184
+      ],
+      "max_cad_sole_z_mm": [
+        12.86377425951666,
+        15.26676846539542
+      ],
+      "genuine_flights": 12,
+      "forward_landings_by_side": [
+        6,
+        6
+      ],
+      "alternating_adjacent_forward_landings": 10,
+      "max_abs_normalized_action": 0.20379634201526642,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {
+        "torque_ratio": 0.9
+      }
+    },
+    "torque80": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 0.86,
+      "return_sum": 4.5655,
+      "reason": "walk_envelope",
+      "termination_detail": "left_hip_pitch",
+      "peak_abs_heading_deg": 2.531615108264357,
+      "cad_hits": [],
+      "displacement_m": [
+        0.002523808122625551,
+        0.012925987924864598,
+        -0.0006384985131241694
+      ],
+      "peak_tilt_deg": 7.2237888572101285,
+      "peak_torque_nm": 0.784532,
+      "load_weighted_contact_point_slip_mean_mm_s": 0.9487991625008891,
+      "min_cad_sole_z_mm": [
+        -0.03891087353020267,
+        -0.011320395959002125
+      ],
+      "max_cad_sole_z_mm": [
+        -0.001558986990418676,
+        0.4734374769062404
+      ],
+      "genuine_flights": 0,
+      "forward_landings_by_side": [
+        0,
+        0
+      ],
+      "alternating_adjacent_forward_landings": 0,
+      "max_abs_normalized_action": 0.18752579391002655,
+      "max_applied_target_change_deg_s": 119.99999999999997,
+      "changes": {
+        "torque_ratio": 0.8
+      }
+    },
+    "mu_050": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 3.22,
+      "return_sum": 74.5623,
+      "reason": "walk_envelope",
+      "termination_detail": "left_knee",
+      "peak_abs_heading_deg": 11.483830371059241,
+      "cad_hits": [],
+      "displacement_m": [
+        0.165231542164994,
+        -0.023995446491516016,
+        -0.004332178945841952
+      ],
+      "peak_tilt_deg": 7.7280419406993905,
+      "peak_torque_nm": 0.980665,
+      "load_weighted_contact_point_slip_mean_mm_s": 11.266374058433382,
+      "min_cad_sole_z_mm": [
+        -0.12491481791233015,
+        -0.3144605451778255
+      ],
+      "max_cad_sole_z_mm": [
+        14.020591259918437,
+        15.572749838053419
+      ],
+      "genuine_flights": 14,
+      "forward_landings_by_side": [
+        6,
+        8
+      ],
+      "alternating_adjacent_forward_landings": 12,
+      "max_abs_normalized_action": 0.2067805379629135,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {
+        "mu": 0.5
+      }
+    },
+    "mu_095": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 12.0,
+      "return_sum": 437.9793,
+      "reason": "time_limit",
+      "termination_detail": null,
+      "peak_abs_heading_deg": 7.822187003717609,
+      "cad_hits": [],
+      "displacement_m": [
+        0.9893945606909373,
+        -0.003963020533318088,
+        0.005075582496477188
+      ],
+      "peak_tilt_deg": 7.5343741017021975,
+      "peak_torque_nm": 0.980665,
+      "load_weighted_contact_point_slip_mean_mm_s": 3.1228884332957914,
+      "min_cad_sole_z_mm": [
+        -0.24054339965973864,
+        -0.13921675790172852
+      ],
+      "max_cad_sole_z_mm": [
+        14.810191273394755,
+        15.364848106756298
+      ],
+      "genuine_flights": 67,
+      "forward_landings_by_side": [
+        32,
+        35
+      ],
+      "alternating_adjacent_forward_landings": 64,
+      "max_abs_normalized_action": 0.20479951798915863,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {
+        "mu": 0.95
+      }
+    },
+    "speed_cap": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 12.0,
+      "return_sum": 439.3837,
+      "reason": "time_limit",
+      "termination_detail": null,
+      "peak_abs_heading_deg": 6.228672429835849,
+      "cad_hits": [],
+      "displacement_m": [
+        0.9917154046548294,
+        -0.005449800530830772,
+        0.004926587812379729
+      ],
+      "peak_tilt_deg": 7.639537347512668,
+      "peak_torque_nm": 0.980665,
+      "load_weighted_contact_point_slip_mean_mm_s": 3.105969493152722,
+      "min_cad_sole_z_mm": [
+        -0.060021588220937616,
+        -0.3765685680379265
+      ],
+      "max_cad_sole_z_mm": [
+        14.3909034738092,
+        15.211214262997288
+      ],
+      "genuine_flights": 69,
+      "forward_landings_by_side": [
+        34,
+        35
+      ],
+      "alternating_adjacent_forward_landings": 68,
+      "max_abs_normalized_action": 0.20553110539913177,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {
+        "taper": true
+      }
+    },
+    "combined": {
+      "seed": 42,
+      "initial_horizontal_velocity_m_s": [
+        0.0,
+        0.0
+      ],
+      "seconds": 2.0,
+      "return_sum": 26.8532,
+      "reason": "walk_envelope",
+      "termination_detail": "right_hip_pitch",
+      "peak_abs_heading_deg": 11.440289827442328,
+      "cad_hits": [],
+      "displacement_m": [
+        0.062449083151893625,
+        -0.031413240386143904,
+        0.0004896800756516995
+      ],
+      "peak_tilt_deg": 8.170492134987464,
+      "peak_torque_nm": 0.8825985000000001,
+      "load_weighted_contact_point_slip_mean_mm_s": 15.063230922004768,
+      "min_cad_sole_z_mm": [
+        -0.08749440256613193,
+        -0.1235915240927199
+      ],
+      "max_cad_sole_z_mm": [
+        11.407479321474671,
+        11.380308424741997
+      ],
+      "genuine_flights": 3,
+      "forward_landings_by_side": [
+        2,
+        1
+      ],
+      "alternating_adjacent_forward_landings": 1,
+      "max_abs_normalized_action": 0.20946413278579712,
+      "max_applied_target_change_deg_s": 120.00000000000001,
+      "changes": {
+        "taper": true,
+        "torque_ratio": 0.9,
+        "lag_ms": 10,
+        "mu": 0.5
+      }
+    }
+  }
+}

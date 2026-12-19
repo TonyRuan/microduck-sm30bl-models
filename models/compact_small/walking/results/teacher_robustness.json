@@ -1,0 +1,243 @@
+{
+  "method": "50Hz post-step sample; whole visible sole CAD vertices for flight and overlapping opposite support. MuJoCo rigid contact remains active. Baseline gait policy; nonzero sustained start velocities are a reset perturbation, and each pulse is 0.12 s at the torso COM.",
+  "scene_robot_sha256": "703b3f75dcbdf38807c4134f3435bdc165b1419c40ce0e08453e3f7270d31715",
+  "policy_parameters_sha256": "6318a98a51fa2ffd142afbbf5e9301c82f912324686e0f880f9764273a3e7f47",
+  "results": [
+    {
+      "case": "nominal",
+      "friction": null,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.0186712317994495,
+        -0.03789049150567547,
+        0.004623839960031378
+      ],
+      "feet_lift_counts": [
+        34,
+        35
+      ],
+      "alternating_transitions": 68,
+      "eligible_transitions": 68,
+      "positive_swing_advances": 69,
+      "total_swings": 69,
+      "max_lateral_error_m": 0.046590548663387674,
+      "max_abs_heading_deg": 7.580823949702496,
+      "max_tilt_from_stand_deg": 7.32272792550673,
+      "mean_loaded_contact_slip_mm_s": 3.7045226506320215,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.980665,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    },
+    {
+      "case": "start_A",
+      "friction": null,
+      "initial_vxy_m_s": [
+        0.012,
+        -0.008
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.0178028365197507,
+        -0.043459131352664285,
+        0.00486010406620746
+      ],
+      "feet_lift_counts": [
+        34,
+        35
+      ],
+      "alternating_transitions": 68,
+      "eligible_transitions": 68,
+      "positive_swing_advances": 69,
+      "total_swings": 69,
+      "max_lateral_error_m": 0.051429149519386284,
+      "max_abs_heading_deg": 9.375526364263605,
+      "max_tilt_from_stand_deg": 7.285246117504422,
+      "mean_loaded_contact_slip_mm_s": 4.063145252369293,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.980665,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    },
+    {
+      "case": "start_B",
+      "friction": null,
+      "initial_vxy_m_s": [
+        -0.012,
+        0.008
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.0207760803388575,
+        -0.03969740537678717,
+        0.005111444728579634
+      ],
+      "feet_lift_counts": [
+        34,
+        35
+      ],
+      "alternating_transitions": 68,
+      "eligible_transitions": 68,
+      "positive_swing_advances": 69,
+      "total_swings": 69,
+      "max_lateral_error_m": 0.04731261658621833,
+      "max_abs_heading_deg": 6.079180581425075,
+      "max_tilt_from_stand_deg": 7.48234499903481,
+      "mean_loaded_contact_slip_mm_s": 3.292036987975895,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.980665,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    },
+    {
+      "case": "lower_friction",
+      "friction": 0.5,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 9.82,
+      "dcom_m": [
+        0.7527221684764261,
+        -0.14393226831354583,
+        -0.08918529612138405
+      ],
+      "feet_lift_counts": [
+        20,
+        26
+      ],
+      "alternating_transitions": 40,
+      "eligible_transitions": 45,
+      "positive_swing_advances": 45,
+      "total_swings": 46,
+      "max_lateral_error_m": 0.14393226831354583,
+      "max_abs_heading_deg": 19.144717988382688,
+      "max_tilt_from_stand_deg": 32.79885834720367,
+      "mean_loaded_contact_slip_mm_s": 14.920416027531498,
+      "peak_other_ground_N": 320.66590431832265,
+      "max_torque_Nm": 0.980665,
+      "cad_pose_samples": 491,
+      "cad_positive_samples": 2,
+      "first_cad_pairs": [
+        [
+          "left_hip_pitch/fixed_hardware",
+          "left_roll_pitch"
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "case": "higher_friction",
+      "friction": 0.9,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": 0.0,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.018239397089793,
+        -0.03756074991139524,
+        0.005341072097136801
+      ],
+      "feet_lift_counts": [
+        32,
+        35
+      ],
+      "alternating_transitions": 64,
+      "eligible_transitions": 66,
+      "positive_swing_advances": 67,
+      "total_swings": 67,
+      "max_lateral_error_m": 0.04483912811693075,
+      "max_abs_heading_deg": 8.607007116242666,
+      "max_tilt_from_stand_deg": 7.302838237813403,
+      "mean_loaded_contact_slip_mm_s": 2.7433805029189293,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.980665,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    },
+    {
+      "case": "left_push",
+      "friction": null,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": 0.24,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.023744248094831,
+        -0.027716506048130723,
+        0.005082085464153369
+      ],
+      "feet_lift_counts": [
+        34,
+        35
+      ],
+      "alternating_transitions": 68,
+      "eligible_transitions": 68,
+      "positive_swing_advances": 69,
+      "total_swings": 69,
+      "max_lateral_error_m": 0.03514865154569604,
+      "max_abs_heading_deg": 7.580823949702496,
+      "max_tilt_from_stand_deg": 7.32272792550673,
+      "mean_loaded_contact_slip_mm_s": 4.460143513000193,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.980665,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    },
+    {
+      "case": "right_push",
+      "friction": null,
+      "initial_vxy_m_s": [
+        0.0,
+        0.0
+      ],
+      "lateral_impulse_Ns": -0.24,
+      "seconds": 12.0,
+      "dcom_m": [
+        1.0031934983388122,
+        -0.0527333858367337,
+        0.004905292260722116
+      ],
+      "feet_lift_counts": [
+        34,
+        35
+      ],
+      "alternating_transitions": 68,
+      "eligible_transitions": 68,
+      "positive_swing_advances": 69,
+      "total_swings": 69,
+      "max_lateral_error_m": 0.0602172514645087,
+      "max_abs_heading_deg": 7.580823949702496,
+      "max_tilt_from_stand_deg": 7.32272792550673,
+      "mean_loaded_contact_slip_mm_s": 4.8196270315553065,
+      "peak_other_ground_N": 0.0,
+      "max_torque_Nm": 0.980665,
+      "cad_pose_samples": 600,
+      "cad_positive_samples": 0,
+      "first_cad_pairs": null,
+      "passed": true
+    }
+  ]
+}

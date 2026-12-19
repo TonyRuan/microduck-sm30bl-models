@@ -1,0 +1,21 @@
+{
+  "method": "Fully dense, homogeneous isotropic linear PETG reference E=1500 MPa, nu=0.34; flat shell mating annuli at all four bolt centres rigidly held. Static 250 g equivalent pressure on horizontal shelf over sample cargo footprint. Layer adhesion, wall flex of chassis, fasteners, straps, impacts and fatigue omitted.",
+  "trials": [
+    {
+      "target_edge_mm": 2.8,
+      "tets": 19473,
+      "loaded_area_mm2": 1538.4,
+      "perpendicular_force_N": 2.4517,
+      "fixed_bolt_land_nodes": 238,
+      "maximum_displacement_mm": 0.3553
+    },
+    {
+      "target_edge_mm": 2.1,
+      "tets": 31286,
+      "loaded_area_mm2": 1539.86,
+      "perpendicular_force_N": 2.4517,
+      "fixed_bolt_land_nodes": 373,
+      "maximum_displacement_mm": 0.37326
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "units": "g, mm. com_mm = world CAD neutral pose, motion null = torso.",
+  "counts": {
+    "M3×12 沉头": 60,
+    "M3 普通六角螺母": 223,
+    "M2×8 沉头": 30,
+    "M2 普通六角螺母": 30,
+    "M3×8 低圆头": 148,
+    "M3×14 低圆头": 19,
+    "M3 小平垫": 15,
+    "原配中心螺钉": 15,
+    "M3×6 沉头": 60,
+    "M3×8 沉头": 30,
+    "M3 热熔铜螺母": 30,
+    "M3 短热熔铜螺母": 4
+  },
+  "totals_g": {
+    "fasteners": 277.91684894728115,
+    "wires": 57.077539431228196,
+    "combined": 334.99438837850937
+  },
+  "sensitivity_g": {
+    "light": {
+      "fasteners": 249.11502311373923,
+      "wires": 33.45594009881547,
+      "combined": 282.5709632125547
+    },
+    "nominal": {
+      "fasteners": 277.91684894728115,
+      "wires": 57.077539431228196,
+      "combined": 334.99438837850937
+    },
+    "heavy": {
+      "fasteners": 318.17943209037986,
+      "wires": 121.03206511254106,
+      "combined": 439.2114972029209
+    }
+  },
+  "nominal_per_piece_g": {
+    "M3×12 沉头": 0.608581421321906,
+    "M3 普通六角螺母": 0.35728252341386035,
+    "M2×8 沉头": 0.1803204211324166,
+    "M2 普通六角螺母": 0.13143518010265812,
+    "M3×8 低圆头": 0.5523016506656412,
+    "M3×14 低圆头": 0.8153165730223421,
+    "M3 小平垫": 0.07941003750478919,
+    "原配中心螺钉": 0.46463000988007436,
+    "M3×6 沉头": 0.3455664989652051,
+    "M3×8 沉头": 0.4332381397507721,
+    "M3 热熔铜螺母": 0.40393488572252667,
+    "M3 短热熔铜螺母": 0.28346307770001866
+  },
+  "joints": {
+    "left_hip_yaw": {
+      "fixed_g": 11.763640374049228,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "moving",
+        "fixed-",
+        "fixed+"
+      ]
+    },
+    "left_hip_roll": {
+      "fixed_g": 8.125303677731221,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "moving",
+        "fixed+"
+      ]
+    },
+    "left_hip_pitch": {
+      "fixed_g": 8.125303677731221,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "fixed+",
+        "moving"
+      ]
+    },
+    "left_knee": {
+      "fixed_g": 8.125303677731221,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "moving",
+        "fixed-"
+      ]
+    },
+    "left_ankle": {
+      "fixed_g": 8.125303677731221,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "fixed+",
+        "moving"
+      ]
+    },
+    "neck_pitch": {
+      "fixed_g": 11.763640374049228,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "fixed-",
+        "fixed+",
+        "moving"
+      ]
+    },
+    "head_pitch": {
+      "fixed_g": 11.763640374049228,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "moving",
+        "fixed+",
+        "fixed-"
+      ]
+    },
+    "head_yaw": {
+      "fixed_g": 8.125303677731221,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "moving",
+        "fixed+"
+      ]
+    },
+    "head_roll": {
+      "fixed_g": 11.763640374049228,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "moving",
+        "fixed+",
+        "fixed-"
+      ]
+    },
+    "mouth": {
+      "fixed_g": 11.763640374049228,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "fixed+",
+        "moving",
+        "fixed-"
+      ]
+    },
+    "right_hip_yaw": {
+      "fixed_g": 11.763640374049228,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "moving",
+        "fixed+",
+        "fixed-"
+      ]
+    },
+    "right_hip_roll": {
+      "fixed_g": 8.125303677731221,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "moving",
+        "fixed-"
+      ]
+    },
+    "right_hip_pitch": {
+      "fixed_g": 8.125303677731221,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "fixed-",
+        "moving"
+      ]
+    },
+    "right_knee": {
+      "fixed_g": 8.125303677731221,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "moving",
+        "fixed+"
+      ]
+    },
+    "right_ankle": {
+      "fixed_g": 8.125303677731221,
+      "moving_g": 8.41158788694649,
+      "wire_g": 3.805169295415213,
+      "ports": [
+        "fixed-",
+        "moving"
+      ]
+    }
+  },
+  "lumps": [
+    {
+      "name": "left_hip_yaw__fasteners_fixed",
+      "motion": null,
+      "mass_g": 11.763640374049228,
+      "com_mm": [
+        4.858948000000001,
+        40.96996747380545,
+        204.84746397831833
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_hip_yaw__fasteners_moving",
+      "motion": "left_hip_yaw",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        4.858948000000002,
+        17.565593217541238,
+        199.8283042498865
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_hip_yaw__wire",
+      "motion": null,
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        4.858948,
+        49.05,
+        233.44795200000002
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "left_hip_roll__fasteners_fixed",
+      "motion": "left_hip_yaw",
+      "mass_g": 8.125303677731221,
+      "com_mm": [
+        13.251657326079226,
+        37.94635123384289,
+        130.48444823430134
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_hip_roll__fasteners_moving",
+      "motion": "left_hip_roll",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        16.65859575011364,
+        34.32572066381226,
+        154.89284097386624
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_hip_roll__wire",
+      "motion": "left_hip_yaw",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        -16.961052000000002,
+        27.941082966493205,
+        124.062591673588
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "left_hip_pitch__fasteners_fixed",
+      "motion": "left_hip_pitch",
+      "mass_g": 8.125303677731221,
+      "com_mm": [
+        -1.7936822779562716,
+        86.78729067392077,
+        132.75283600933557
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_hip_pitch__fasteners_moving",
+      "motion": "left_hip_roll",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        21.373354782458772,
+        83.38035224988637,
+        141.24795200000003
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_hip_pitch__wire",
+      "motion": "left_hip_pitch",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        -10.111052,
+        116.99999999999999,
+        141.247952
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "left_knee__fasteners_fixed",
+      "motion": "left_hip_pitch",
+      "mass_g": 8.125303677731221,
+      "com_mm": [
+        -49.464716009335575,
+        86.78729067392077,
+        119.88058227795625
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_knee__fasteners_moving",
+      "motion": "left_knee",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        -57.959832000000006,
+        83.38035224988637,
+        96.71354521754122
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_knee__wire",
+      "motion": "left_hip_pitch",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        -57.959832,
+        116.99999999999999,
+        128.19795200000002
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "left_ankle__fasteners_fixed",
+      "motion": "left_knee",
+      "mass_g": 8.125303677731221,
+      "com_mm": [
+        -40.4647160093356,
+        84.11270932607923,
+        49.280582277956256
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_ankle__fasteners_moving",
+      "motion": "left_ankle",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        -48.959832,
+        87.51964775011365,
+        26.113545217541237
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "left_ankle__wire",
+      "motion": "left_knee",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        -48.959832,
+        53.900000000000006,
+        57.59795200000001
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "neck_pitch__fasteners_fixed",
+      "motion": "neck_pitch",
+      "mass_g": 11.763640374049228,
+      "com_mm": [
+        52.859019999999994,
+        0.6004880216816962,
+        227.71791947380547
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "neck_pitch__fasteners_moving",
+      "motion": null,
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        52.859020000000015,
+        5.619647750113641,
+        204.31354521754125
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "neck_pitch__wire",
+      "motion": "neck_pitch",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        52.85902,
+        -28.0,
+        235.79795199999998
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "head_pitch__fasteners_fixed",
+      "motion": "neck_pitch",
+      "mass_g": 11.763640374049228,
+      "com_mm": [
+        44.87248760000001,
+        0.6004880216816962,
+        291.81920452619454
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "head_pitch__fasteners_moving",
+      "motion": "head_pitch",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        44.8724876,
+        5.619647750113641,
+        315.2235787824588
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "head_pitch__wire",
+      "motion": "neck_pitch",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        44.87248760000001,
+        -28.0,
+        283.739172
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "head_yaw__fasteners_fixed",
+      "motion": "head_yaw",
+      "mass_g": 8.125303677731221,
+      "com_mm": [
+        57.14376637087751,
+        -4.567687830352509,
+        385.42946132607926
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "head_yaw__fasteners_moving",
+      "motion": "head_pitch",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        32.87855806096896,
+        -0.08680984381561441,
+        388.8363997501138
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "head_yaw__wire",
+      "motion": "head_yaw",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        59.97851017391922,
+        -16.113676846419015,
+        355.21675200000004
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "head_roll__fasteners_fixed",
+      "motion": "head_roll",
+      "mass_g": 11.763640374049228,
+      "com_mm": [
+        -15.476764378318304,
+        -9.649967473805452,
+        361.21675199999993
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "head_roll__fasteners_moving",
+      "motion": "head_yaw",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        -10.45760464988636,
+        13.754406782458766,
+        361.21675200000004
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "head_roll__wire",
+      "motion": "head_roll",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        -44.0772524,
+        -17.73,
+        361.21675200000004
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "mouth__fasteners_fixed",
+      "motion": "head_roll",
+      "mass_g": 11.763640374049228,
+      "com_mm": [
+        35.66417608132721,
+        47.299511978318314,
+        369.1874720026262
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "mouth__fasteners_moving",
+      "motion": "mouth",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        58.421885613848296,
+        42.28035224988637,
+        363.72382933855283
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "mouth__wire",
+      "motion": "head_roll",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        27.80739549702078,
+        75.9,
+        371.0737181356712
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "right_hip_yaw__fasteners_fixed",
+      "motion": null,
+      "mass_g": 11.763640374049228,
+      "com_mm": [
+        4.858948000000001,
+        -40.96996747380545,
+        204.84746397831833
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_hip_yaw__fasteners_moving",
+      "motion": "right_hip_yaw",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        4.858948,
+        -17.565593217541238,
+        199.8283042498865
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_hip_yaw__wire",
+      "motion": null,
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        4.858948,
+        -49.05,
+        233.44795200000002
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "right_hip_roll__fasteners_fixed",
+      "motion": "right_hip_yaw",
+      "mass_g": 8.125303677731221,
+      "com_mm": [
+        13.251657326079226,
+        -37.9463512338429,
+        130.48444823430134
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_hip_roll__fasteners_moving",
+      "motion": "right_hip_roll",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        16.65859575011364,
+        -34.32572066381226,
+        154.89284097386627
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_hip_roll__wire",
+      "motion": "right_hip_yaw",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        -16.961052000000002,
+        -27.941082966493205,
+        124.062591673588
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "right_hip_pitch__fasteners_fixed",
+      "motion": "right_hip_pitch",
+      "mass_g": 8.125303677731221,
+      "com_mm": [
+        -1.7936822779562716,
+        -86.78729067392077,
+        132.75283600933557
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_hip_pitch__fasteners_moving",
+      "motion": "right_hip_roll",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        21.373354782458772,
+        -83.38035224988637,
+        141.247952
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_hip_pitch__wire",
+      "motion": "right_hip_pitch",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        -10.111052,
+        -116.99999999999999,
+        141.247952
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "right_knee__fasteners_fixed",
+      "motion": "right_hip_pitch",
+      "mass_g": 8.125303677731221,
+      "com_mm": [
+        -49.464716009335575,
+        -86.78729067392077,
+        119.88058227795625
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_knee__fasteners_moving",
+      "motion": "right_knee",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        -57.959832000000006,
+        -83.38035224988637,
+        96.71354521754122
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_knee__wire",
+      "motion": "right_hip_pitch",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        -57.959832,
+        -116.99999999999999,
+        128.19795200000002
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "right_ankle__fasteners_fixed",
+      "motion": "right_knee",
+      "mass_g": 8.125303677731221,
+      "com_mm": [
+        -40.464716009335596,
+        -84.11270932607923,
+        49.280582277956256
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_ankle__fasteners_moving",
+      "motion": "right_ankle",
+      "mass_g": 8.41158788694649,
+      "com_mm": [
+        -48.959832,
+        -87.51964775011365,
+        26.113545217541237
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "right_ankle__wire",
+      "motion": "right_knee",
+      "mass_g": 3.805169295415213,
+      "com_mm": [
+        -48.959832,
+        -53.900000000000006,
+        57.59795200000001
+      ],
+      "kind": "wires"
+    },
+    {
+      "name": "rear_tray__fasteners",
+      "motion": null,
+      "mass_g": 4.69039638574481,
+      "com_mm": [
+        -46.93333333333333,
+        3.787221150005586e-16,
+        193.82222222222222
+      ],
+      "kind": "fasteners"
+    },
+    {
+      "name": "face__fasteners",
+      "motion": "head_roll",
+      "mass_g": 3.3430589134626394,
+      "com_mm": [
+        129.91641826051028,
+        0.0,
+        381.242624
+      ],
+      "kind": "fasteners"
+    }
+  ]
+}

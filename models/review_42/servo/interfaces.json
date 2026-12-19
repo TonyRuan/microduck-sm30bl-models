@@ -1,0 +1,257 @@
+{
+  "feature_format": "design [x_mm,y_mm,diameter_mm] matched against each exported STEP cylindrical surface. REF = reconstructed hardware, not a supplier STEP or measured part.",
+  "steps": {
+    "F01_fixed_saddle": {
+      "expected_matched": [
+        [
+          -4.9,
+          -34.2,
+          3.4
+        ],
+        [
+          -4.9,
+          14.2,
+          3.4
+        ],
+        [
+          4.9,
+          -34.2,
+          3.4
+        ],
+        [
+          4.9,
+          14.2,
+          3.4
+        ],
+        [
+          0,
+          0,
+          10.15
+        ],
+        [
+          0,
+          0,
+          8.3
+        ],
+        [
+          -9.35,
+          0,
+          2.24
+        ],
+        [
+          9.35,
+          0,
+          2.24
+        ]
+      ],
+      "extents_z_mm": [
+        -7.15,
+        29.050000000000004
+      ],
+      "valid": true
+    },
+    "REF_SM30BL_case": {
+      "expected_matched": [
+        [
+          -4.9,
+          -34.2,
+          3.5
+        ],
+        [
+          -4.9,
+          14.2,
+          3.5
+        ],
+        [
+          4.9,
+          -34.2,
+          3.5
+        ],
+        [
+          4.9,
+          14.2,
+          3.5
+        ]
+      ],
+      "extents_z_mm": [
+        0.0,
+        40.1
+      ],
+      "valid": true
+    },
+    "REF_SM30BL_horn": {
+      "expected_matched": [
+        [
+          -8.25,
+          0,
+          3.0
+        ],
+        [
+          8.25,
+          0,
+          3.0
+        ],
+        [
+          0,
+          -8.25,
+          3.0
+        ],
+        [
+          0,
+          8.25,
+          3.0
+        ],
+        [
+          0,
+          0,
+          23.0
+        ],
+        [
+          0,
+          0,
+          3.2
+        ]
+      ],
+      "extents_z_mm": [
+        41.4,
+        46.9
+      ],
+      "valid": true
+    },
+    "F02_moving_fork": {
+      "expected_matched": [
+        [
+          0,
+          0,
+          5.12
+        ],
+        [
+          0,
+          0,
+          3.4
+        ],
+        [
+          -5,
+          19,
+          4.0
+        ],
+        [
+          5,
+          19,
+          4.0
+        ]
+      ],
+      "extents_z_mm": [
+        -15.4,
+        46.9
+      ],
+      "valid": true
+    },
+    "F03_drive_cheek": {
+      "expected_matched": [
+        [
+          -8.25,
+          0,
+          3.4
+        ],
+        [
+          8.25,
+          0,
+          3.4
+        ],
+        [
+          0,
+          -8.25,
+          3.4
+        ],
+        [
+          0,
+          8.25,
+          3.4
+        ],
+        [
+          0,
+          0,
+          7.1
+        ],
+        [
+          -5,
+          19,
+          3.4
+        ],
+        [
+          5,
+          19,
+          3.4
+        ]
+      ],
+      "extents_z_mm": [
+        46.9,
+        51.2
+      ],
+      "valid": true
+    },
+    "F04_bearing_cover": {
+      "expected_matched": [
+        [
+          0,
+          0,
+          8.3
+        ],
+        [
+          -9.35,
+          0,
+          2.24
+        ],
+        [
+          9.35,
+          0,
+          2.24
+        ]
+      ],
+      "extents_z_mm": [
+        -8.85,
+        -7.15
+      ],
+      "valid": true
+    },
+    "REF_5x3p2x8_sleeve": {
+      "expected_matched": [
+        [
+          0,
+          0,
+          4.985
+        ],
+        [
+          0,
+          0,
+          3.2
+        ]
+      ],
+      "extents_z_mm": [
+        -10.75,
+        -2.75
+      ],
+      "valid": true
+    },
+    "REF_MR105ZZ": {
+      "expected_matched": [
+        [
+          0,
+          0,
+          10.0
+        ],
+        [
+          0,
+          0,
+          5.0
+        ]
+      ],
+      "extents_z_mm": [
+        -6.95,
+        -2.95
+      ],
+      "valid": true
+    }
+  }
+}

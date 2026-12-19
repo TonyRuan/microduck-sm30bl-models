@@ -1,0 +1,207 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck P3　SM30BL 工程样机</title><style>*{box-sizing:border-box}body{font:16px/1.8 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;background:#f3f5f1;color:#122f32;margin:0}main{max-width:1040px;padding:32px clamp(15px,4vw,58px) 52px;background:#fff;margin:auto}h1{font-size:clamp(25px,4vw,41px);line-height:1.26;margin:15px 0 21px}h2{margin:42px 0 14px;line-height:1.45;border-top:1px solid #dbe7df;padding-top:20px;font-size:24px}a{color:#006d63;text-decoration-thickness:1px;text-underline-offset:4px}img,video{width:100%;display:block;border-radius:10px}figure{margin:18px 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px;border-bottom:1px solid #e2eae5}th{color:white;background:#174344;text-align:left}tr:nth-child(even){background:#f1f7f5}li{margin-bottom:12px}section{display:grid;grid-template-columns:1fr 1fr;gap:12px}pre{overflow:auto;background:#edf3f2;padding:14px;font-size:14px}nav{font:600 13px/1.6 system-ui;color:#467471;letter-spacing:1px}strong{color:#094c47}figure{overflow:auto}main>p:first-of-type{font-size:18px} @media(max-width:650px){section{grid-template-columns:1fr}table{min-width:480px}svg{min-width:560px}} img{max-height:950px;object-fit:contain} video{background:#183e42} td{vertical-align:top} </style><main><nav>MICRODUCK　/　SM30BL　　 P3　·　2026.12.12</nav><h1>MicroDuck P3　SM30BL 工程样机</h1>
+<p><strong>推荐分批打印一台，用于平地双足步行、头颈协同和强化学习实验。</strong> 先验证左踝、双髋与电池后托。小腿已补强，仍需实物核准偏载、紧固和线束。跑跳、抗跌倒、用喙撑起整机以及长期耐久均未在实物上验证。设计根据现有 SM30BL、桌面 FDM、直驱结构与测试姿态折中选择，未证明全局最优。</p>
+<p><a href="guide/index.html">装配手册</a>　<a href="%E5%88%86%E7%9B%98%E6%B8%85%E5%8D%95.csv">逐盘切片清单</a>　<a href="guide/%E4%BA%94%E9%87%91%E6%B8%85%E5%8D%95.csv">五金清单</a>　<a href="P3.glb">整机三维模型</a>　<a href="simulation/index.html">训练与复验</a></p>
+<p><img src="preview.png" alt="同一台 P3 的两个站姿视角" /></p>
+<p>初姿外廓约前后 209、左右 257、高 466 mm。15 颗单输出轴 SM30BL，每个关节均保留 MR105ZZ 从动支撑。双腿各 5 轴，另有颈根俯仰、头部俯仰、偏航、横滚和活动下喙。三维预览省略部分五金、线束和实际电控。两侧踝轴各向内收 10 mm，离地 31.5 mm，斜跟抬高 0.8 mm。没有额外弹簧、滑轨或专用加工件。</p>
+<h2>打印顺序</h2>
+<figure><table>
+<thead>
+<tr>
+<th>先后</th>
+<th>打印内容</th>
+<th>继续前检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="plates/00_fit.3mf">00 量规</a></td>
+<td>自己的舵机安装耳、金属盘螺纹、轴承、铜嵌件和螺母槽</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="plates/01_ankle.3mf">01 左踝模组与小腿</a>及<a href="plates/02_feet.3mf">02 双脚和前脸</a></td>
+<td>先用左脚，手托检查同轴、孔座平整、四个螺钉头全部沉入脚底和插头弯线空间</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="plates/03_hips.3mf">03 髋桥</a>、<a href="plates/04_core.3mf">04 腰梁和后托</a>、<a href="plates/05_joints4.3mf">05 四套单轴件</a>一盘</td>
+<td>按<a href="guide/hips.html">双髋合拢</a>和<a href="guide/shell.html">后托说明</a>装入，带实际插头与电池试配</td>
+</tr>
+<tr>
+<td>4</td>
+<td>补两盘 05，再各打一盘 06–12</td>
+<td>依次<a href="guide/%E9%A2%84%E8%A3%85%E8%9E%BA%E6%AF%8D.csv">预装螺母</a>、<a href="guide/%E8%A3%85%E9%85%8D%E9%A1%BA%E5%BA%8F.csv">总装</a>、<a href="guide/%E5%AE%9E%E7%A7%B0%E8%AE%B0%E5%BD%95.csv">称重</a>和<a href="guide/%E8%88%B5%E6%9C%BA%E6%A0%87%E5%AE%9A%E8%AE%B0%E5%BD%95.csv">标定舵机</a></td>
+</tr>
+</tbody>
+</table></figure>
+<p><strong>若已打印独立左踝首件包</strong>，跳过 00、01，从 02 中移除左脚，只打右脚及前脸。若已经有 P2，换左右小腿即可沿用 P2 脚掌和其余件。旧躯壳保留原 4 墙时会比本版的 3 墙合计重约 7.9 g，请按实称校正。不要混用 P1 脚掌、旧小腿或其他版本的关节桥。</p>
+<p>13 份 3MF 合计打印 15 盘，05 共打 3 次，其余各 1 次。整机 27 种共 83 件，另有 3 件量规。STL 与分盘二选一。<a href="%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">单件清单</a>含数量、尺寸、净重、墙数及哈希。使用 print 和 gauges 下的单件，simulation/assets 含碰撞代理，不能直接切片。</p>
+<p><img src="%E5%88%86%E7%9B%98%E5%9B%BE.png" alt="各盘摆位和参数" /></p>
+<h3>家用 FDM 设置</h3>
+<p>3MF 含几何与摆位。导入后保留原朝向和独立物体，按层同时打印，单位 mm，比例 100%。以 220 × 220 mm 热床、PETG 1.75 mm、0.4 mm 喷嘴与线宽、0.20 mm 首层及层高试切。耗材密度按 1.27 g/cm³，质量由实际切片的挤出量估算。温度和速度沿用已校准的机器与材料设置。</p>
+<figure><table>
+<thead>
+<tr>
+<th>盘</th>
+<th style="text-align:right">外壁圈数</th>
+<th style="text-align:right">顶底各层</th>
+<th style="text-align:right">网格填充</th>
+<th>支撑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">35%</td>
+<td>无</td>
+</tr>
+<tr>
+<td>01、04、05、06、07、08</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">35%</td>
+<td>有</td>
+</tr>
+<tr>
+<td>02</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">25%</td>
+<td>无</td>
+</tr>
+<tr>
+<td>03</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">66.7%</td>
+<td>有</td>
+</tr>
+<tr>
+<td>09</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">15%</td>
+<td>有</td>
+</tr>
+<tr>
+<td>10、11、12</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">12%</td>
+<td>有</td>
+</tr>
+</tbody>
+</table></figure>
+<p>有支撑的盘按全域 50° 支撑和 10 圈 Brim 估算。检查热床夹具、擦嘴线、支撑底和外沿，尤其是 11、12。空间不够时按同朝向拆盘。整机打印净重约 1.115 kg，含量规、支撑和附着边约 1.571 kg，建议备 2 kg。00–02 按整盘约 133 g。已核对单件闭合、单连通、首层、盘内数量与回读几何，实际打印仍须检查桥接、拆支撑和孔口外扩。<a href="checks/manufacturing.json">制造检查</a></p>
+<h2>本版重点</h2>
+<p><img src="ankles.png" alt="左侧 P2，右侧 P3" /></p>
+<p>上图左边是 P2，右边是 P3。保留低脚掌，强化膝下连板、踝座前壁和外侧转角。两条小腿净增 10.57 g，躯壳减去 7.87 g。按同样 250 g 电池电控预留，P3 为 3296.56 g，比 P2 增 2.70 g，比 P1 轻 24.15 g。选这组几何是为了补强小腿，未以进一步减重为优先。</p>
+<ul>
+<li>双侧、两档网格静力分析中，38 个指定工况有 37 个比 P1 刚。内缘承重 40 N 同时向外推 12 N 的工况仍为 P1 的 89.9%–90.6%。任意六维力和力矩组合的最弱方向约七成。均质实心近似只评价几何刚度。不能据此推算 FDM 断裂强度、疲劳或冲击寿命。<a href="hardware/index.html">小腿及踝复核</a></li>
+<li><a href="guide/%E5%90%88%E6%8B%A2%E6%A3%80%E6%9F%A5.csv">37 段装入路径</a>检查了 52,787 个姿态和 152 个螺钉位置。<strong>右膝第 23 步第 4 孔改从内侧下方沿 (0, −0.86603, +0.50000) 送至孔口。</strong> <a href="guide/%E8%86%9D%E9%83%A8%E4%BE%A7%E5%90%91%E9%80%81%E9%92%89.csv">四个侧送孔</a>均要先送入再对孔。安装工具只模拟了细杆。</li>
+<li>小腿到踝固定五金局部净距约 0.45 mm，外壳装入途中部分位置约 0.16 mm。先查翘曲、毛刺、线束和螺钉头。不能靠拧紧把硬干涉压到位。承托下逐步加重，出现卡滞、轴承偏磨、插头受力、孔座发白或残余变形时停止。首件有问题时先保留未打印的盘。</li>
+</ul>
+<p><a href="guide/assembly.mp4">装配视频</a>　<a href="guide/pictures.html">逐步装入图</a>　<a href="guide/module.html">单轴说明</a>　<a href="guide/shell_fit.png">外壳清理位置</a></p>
+<h2>步行与力矩</h2>
+<p><a href="walk.mp4">完整 20 秒</a>　<a href="feet.mp4">踝部慢放</a>　<a href="jump.mp4">小跳慢放</a></p>
+<section><video controls muted playsinline preload="none" poster="walk.png" src="walk.mp4"></video><video controls muted playsinline preload="none" poster="feet.png" src="feet.mp4"></video></section>
+<figure><table>
+<thead>
+<tr>
+<th>各自配套步态，20 秒平地</th>
+<th style="text-align:right">P1</th>
+<th style="text-align:right">P2</th>
+<th style="text-align:right">P3 训练参考</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前进 m</td>
+<td style="text-align:right">1.588</td>
+<td style="text-align:right">1.633</td>
+<td style="text-align:right">1.613</td>
+</tr>
+<tr>
+<td>有效左右交替</td>
+<td style="text-align:right">105</td>
+<td style="text-align:right">105</td>
+<td style="text-align:right">107</td>
+</tr>
+<tr>
+<td>最大单轴实际力矩均方根 N·m</td>
+<td style="text-align:right">0.396</td>
+<td style="text-align:right">0.360</td>
+<td style="text-align:right">0.363</td>
+</tr>
+<tr>
+<td>最大单轴请求绝对值 P99 N·m</td>
+<td style="text-align:right">1.315</td>
+<td style="text-align:right">0.814</td>
+<td style="text-align:right">0.810</td>
+</tr>
+<tr>
+<td>最大请求 N·m</td>
+<td style="text-align:right">1.843</td>
+<td style="text-align:right">1.255</td>
+<td style="text-align:right">1.204</td>
+</tr>
+<tr>
+<td>任一轴触限时间占比</td>
+<td style="text-align:right">5.255%</td>
+<td style="text-align:right">0.305%</td>
+<td style="text-align:right">0.155%</td>
+</tr>
+<tr>
+<td>任一踝触限时间</td>
+<td style="text-align:right">904 ms</td>
+<td style="text-align:right">16 ms</td>
+<td style="text-align:right">12 ms</td>
+</tr>
+</tbody>
+</table></figure>
+<p><a href="https://ftservo.github.io/ftservo-wiki/products/models/sm-30bl-c001/main/">飞特型号页</a>与 <a href="https://www.feetechrc.com/Data/feetechrc/upload/file/20260622/6391773557722774916658958.pdf">A/2 图纸和规格</a>列出 12 V 额定 10 kgf·cm。步行按该值约 0.981 N·m 限制，未用堵转值。表中是结构与步态的合计效果。P3 在 P99 请求口径下剩约 17%，瞬时峰值仍超过上限。把上限降至 80%，20 秒仍能走完，限幅增加至 5.94%。P3 持续负担与 P2 相近，不能把降低触限占比理解为同等比例的扭矩储备。</p>
+<figure><table>
+<thead>
+<tr>
+<th>60 秒无附加延迟</th>
+<th style="text-align:right">前进</th>
+<th style="text-align:right">终点横移</th>
+<th style="text-align:right">任一轴限幅</th>
+<th>取舍</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="checks/tuned.csv">训练参考 tuned</a></td>
+<td style="text-align:right">5.055 m</td>
+<td style="text-align:right">−338 mm</td>
+<td style="text-align:right">0.080%</td>
+<td>340 ms，抖动容忍性相对好，长距离偏航</td>
+</tr>
+<tr>
+<td><a href="checks/straight.csv">航向修正 straight</a></td>
+<td style="text-align:right">5.029 m</td>
+<td style="text-align:right">−83 mm</td>
+<td style="text-align:right">0.125%</td>
+<td>340 ms，增加有界的膝部航向修正</td>
+</tr>
+<tr>
+<td><a href="quick/index.html">快步 sprint</a></td>
+<td style="text-align:right">5.195 m</td>
+<td style="text-align:right">−64 mm</td>
+<td style="text-align:right">0.237%</td>
+<td>320 ms，速度略高，对延迟波动敏感</td>
+</tr>
+</tbody>
+</table></figure>
+<p>控制器在第 1 和第 2 套各测 67 组。逐帧随机附加延迟 0–5 ms 时两者均 20/20 完成 60 秒。范围增至 0–10 ms 时分别 18/20 和 16/20。快步在另选的 6 个种子中分别为 6/6 和 2/6。固定延迟的结果不能代表抖动。默认步态另做 21 组敏感性检查，含 12 位指令量化，均完成 20 秒。<a href="checks/bench_balance_tuned_20.json">详细结果</a></p>
+<h2>跳跃与强化学习</h2>
+<video controls muted playsinline preload="none" poster="jump.png" src="jump.mp4"></video>
+<p><strong>暂不建议照仿真动作实跳。</strong> 在 120°/s 的原指令变化率和额定限幅下，用头颈与双腿配合，保持位置目标时主腾空 57 ms，质心离地后再升 2.83 mm，双脚最低点最大净空 2.99 mm。改为线性插值后分别为 51 ms、1.92 mm 和 2.27 mm。两种方式都能在仿真中连续三次小跳后回稳。P2 与本版用的动作不同，结果包含控制改进。</p>
+<p>降低 10% 可用力矩后，双足净空不足 1 mm。保持目标时落地单脚瞬时法向力约 277 N，受接触模型与步长影响很大。它超出了静力对比工况，当前资料不足以承诺跳跃强度、持续跑步和跌倒恢复。<a href="jump/index.html">40 组起跳复核</a></p>
+<p><strong>训练环境可用于平地残差学习。</strong> Gymnasium 零动作逐帧核对通过，PPO 已从头短训 8192 帧并重载评估。还没有训练出脱离参考步态的独立策略。默认场景由近似接触点处理地面，自碰撞用 CAD 另外筛查。实机训练前先用<a href="guide/%E5%AE%9E%E7%A7%B0%E8%AE%B0%E5%BD%95.csv">称重表</a>回填模型，校正舵机零点、响应和供电，核对足底摩擦与通信时序。<a href="simulation/index.html">训练环境与校正说明</a></p>
+<p>基于 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics MicroDuck</a> 改制。保留上游署名，三维模型按 <a href="licenses/UPSTREAM_MODELS.md">CC BY-NC-SA 4.0</a> 非商业使用。上游代码许可见 <a href="licenses/UPSTREAM_APACHE_2_0.txt">Apache 2.0</a>。改动涵盖 SM30BL 安装、双侧支撑、关节桥、小腿、外壳、接触点、质量惯量和控制。</p>
+</main></html>

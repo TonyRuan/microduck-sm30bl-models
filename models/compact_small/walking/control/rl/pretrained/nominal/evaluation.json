@@ -1,0 +1,222 @@
+{
+  "scene_sha256": "375d542b329c9ad12ce7997382cc4c5472a14dd26f49765af19865b5fce3db42",
+  "robot_sha256": "703b3f75dcbdf38807c4134f3435bdc165b1419c40ce0e08453e3f7270d31715",
+  "teacher_sha256": "6318a98a51fa2ffd142afbbf5e9301c82f912324686e0f880f9764273a3e7f47",
+  "residual_deg": 2.0,
+  "cad_guard": false,
+  "episode_s": 20.0,
+  "speed_command_m_s": 0.05,
+  "physics_dt_s": 0.001,
+  "control_dt_s": 0.02,
+  "observation_size": 80,
+  "action_size": 15,
+  "mujoco": "4.1.0",
+  "gymnasium": "1.4.0",
+  "sb3": "2.9.2",
+  "torch": "2.15.0",
+  "policy_sha256": "6552bd5d7457025ea2f73f6bedbde9ebb73c8f479058a058ac64a14a2200efe8",
+  "controllers": {
+    "ppo": [
+      {
+        "seed": 81,
+        "seconds": 20.0,
+        "return_sum": 629.9165,
+        "reason": "time_limit",
+        "cad_hits": [],
+        "displacement_m": [
+          1.7081130007908056,
+          0.12908392842985517,
+          0.005235322819026222
+        ],
+        "peak_tilt_deg": 7.526788576161989,
+        "peak_torque_nm": 0.980665,
+        "load_weighted_contact_point_slip_mean_mm_s": 3.516955817788625,
+        "min_cad_sole_z_mm": [
+          -0.11700086923988051,
+          -0.22598256224953123
+        ],
+        "max_cad_sole_z_mm": [
+          14.426501230026451,
+          15.872535164050669
+        ],
+        "genuine_flights": 116,
+        "forward_landings_by_side": [
+          56,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 112,
+        "example_footfalls": [
+          {
+            "side": "right",
+            "lift_s": 0.76,
+            "land_s": 0.94,
+            "duration_s": 0.18,
+            "fully_clear_mm": 4.494,
+            "foot_swing_dx_mm": 14.901,
+            "landing_x_m": -0.02265,
+            "leading_relative_other_at_landing_mm": 15.58,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "left",
+            "lift_s": 0.98,
+            "land_s": 1.16,
+            "duration_s": 0.18,
+            "fully_clear_mm": 12.691,
+            "foot_swing_dx_mm": 25.609,
+            "landing_x_m": -0.01325,
+            "leading_relative_other_at_landing_mm": 9.3,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "right",
+            "lift_s": 1.2,
+            "land_s": 1.28,
+            "duration_s": 0.08,
+            "fully_clear_mm": 7.487,
+            "foot_swing_dx_mm": 22.961,
+            "landing_x_m": -0.00413,
+            "leading_relative_other_at_landing_mm": 9.56,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "left",
+            "lift_s": 1.34,
+            "land_s": 1.44,
+            "duration_s": 0.1,
+            "fully_clear_mm": 7.405,
+            "foot_swing_dx_mm": 23.108,
+            "landing_x_m": 0.00908,
+            "leading_relative_other_at_landing_mm": 15.97,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "right",
+            "lift_s": 1.46,
+            "land_s": 1.62,
+            "duration_s": 0.16,
+            "fully_clear_mm": 15.873,
+            "foot_swing_dx_mm": 34.554,
+            "landing_x_m": 0.0277,
+            "leading_relative_other_at_landing_mm": 17.82,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "left",
+            "lift_s": 1.64,
+            "land_s": 1.8,
+            "duration_s": 0.16,
+            "fully_clear_mm": 14.427,
+            "foot_swing_dx_mm": 21.595,
+            "landing_x_m": 0.03084,
+            "leading_relative_other_at_landing_mm": 7.97,
+            "other_foot_support_fraction": 1.0
+          }
+        ],
+        "max_abs_normalized_action": 0.22161372005939484,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      }
+    ],
+    "teacher": [
+      {
+        "seed": 81,
+        "seconds": 20.0,
+        "return_sum": 677.1414,
+        "reason": "time_limit",
+        "cad_hits": [],
+        "displacement_m": [
+          1.7641426645819587,
+          -0.06251544485337927,
+          0.004823926379538934
+        ],
+        "peak_tilt_deg": 7.32272792550673,
+        "peak_torque_nm": 0.980665,
+        "load_weighted_contact_point_slip_mean_mm_s": 3.9157019151218253,
+        "min_cad_sole_z_mm": [
+          -0.07875874670491487,
+          -0.17545584979406295
+        ],
+        "max_cad_sole_z_mm": [
+          14.190286211533921,
+          14.782718098533245
+        ],
+        "genuine_flights": 119,
+        "forward_landings_by_side": [
+          59,
+          60
+        ],
+        "alternating_adjacent_forward_landings": 118,
+        "example_footfalls": [
+          {
+            "side": "right",
+            "lift_s": 0.78,
+            "land_s": 0.94,
+            "duration_s": 0.16,
+            "fully_clear_mm": 3.715,
+            "foot_swing_dx_mm": 13.68,
+            "landing_x_m": -0.02442,
+            "leading_relative_other_at_landing_mm": 14.08,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "left",
+            "lift_s": 1.0,
+            "land_s": 1.16,
+            "duration_s": 0.16,
+            "fully_clear_mm": 13.254,
+            "foot_swing_dx_mm": 36.475,
+            "landing_x_m": -0.00362,
+            "leading_relative_other_at_landing_mm": 19.64,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "right",
+            "lift_s": 1.18,
+            "land_s": 1.3,
+            "duration_s": 0.12,
+            "fully_clear_mm": 9.936,
+            "foot_swing_dx_mm": 17.318,
+            "landing_x_m": -0.00887,
+            "leading_relative_other_at_landing_mm": -3.8,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "left",
+            "lift_s": 1.34,
+            "land_s": 1.44,
+            "duration_s": 0.1,
+            "fully_clear_mm": 8.654,
+            "foot_swing_dx_mm": 24.857,
+            "landing_x_m": 0.0192,
+            "leading_relative_other_at_landing_mm": 31.5,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "right",
+            "lift_s": 1.48,
+            "land_s": 1.6,
+            "duration_s": 0.12,
+            "fully_clear_mm": 14.783,
+            "foot_swing_dx_mm": 35.607,
+            "landing_x_m": 0.02251,
+            "leading_relative_other_at_landing_mm": 3.37,
+            "other_foot_support_fraction": 1.0
+          },
+          {
+            "side": "left",
+            "lift_s": 1.64,
+            "land_s": 1.78,
+            "duration_s": 0.14,
+            "fully_clear_mm": 14.19,
+            "foot_swing_dx_mm": 25.341,
+            "landing_x_m": 0.04436,
+            "leading_relative_other_at_landing_mm": 26.13,
+            "other_foot_support_fraction": 1.0
+          }
+        ],
+        "max_abs_normalized_action": 0.0,
+        "max_applied_target_change_deg_s": 120.00000000000001
+      }
+    ]
+  }
+}

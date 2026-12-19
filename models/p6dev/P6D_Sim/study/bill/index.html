@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>下喙开窗</title><style>*{box-sizing:border-box}body{font:16px/1.8 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1060px;margin:0 auto;padding:30px 4vw 60px;color:#173538;background:#fbfcf9}h1,h2,h3{line-height:1.36;color:#073f40}h1{font-size:clamp(25px,4vw,36px);border-top:5px solid #006b62;padding-top:18px}h2{margin-top:36px}p{margin:14px 0}a{color:#007267;text-underline-offset:.17em}img{max-width:100%;height:auto;border-radius:9px}table{border-collapse:collapse;display:block;overflow:auto;max-width:100%;font-size:15px}th,td{border:1px solid #d0dfd9;padding:.52em .8em}th{color:#fff;background:#104949;text-align:left}tr:nth-child(even){background:#edf3f1}pre{padding:1em;background:#edf3f1;overflow:auto}h1+p strong{color:#ad4618}code{overflow-wrap:anywhere}</style><body><h1>下喙开窗</h1>
+<p>建议采用 <code>small</code>，在原有三块薄底板内各开一个 R7 mm 圆角贯穿窗。左右 23 × 26 mm，中间 23 × 24 mm，窗间距 14 mm。保留两条横肋、上沿夹持面、侧壁、铰接耳和舵机连接面。单壳闭合网格与原 STL 具有相同外包围盒、坐标和打印方向。三个孔会使小物件漏出，若要用下喙兜物，沿用原下喙。</p>
+<p>筛选覆盖 18 个几何参数组合，包括三圆角孔、分窗、对角肋。筛选偏向前缘夹持方向的抗弯刚度，同时兼顾前向挤压。以 1.55 mm 网格先比较各方案，对部分候选进一步复核。候选 <code>small</code> 三档网格最差的竖向相对刚度约 95%，沿前后方向约 80%。<code>wide</code> 在 1.2 mm 网格的前后方向相对刚度最低约 63%，尽管减重更多，仍选择保留更多实体。结果按每个方案各自的刚度与同网格原件刚度之比计算，列于 <code>comparison.csv</code>。减材体积不直接代表打印减重。</p>
+<h2>计算范围</h2>
+<ul>
+<li>几何检查使用三角面对应关系拟合刚体变换，所有匹配顶点残差小于 0.00001 mm。由原件直接做布尔差集，检查移除区范围、体积和欧拉数。</li>
+<li><code>ground.py</code> 读取原 P6C 八种标准动作，逐毫秒统计 148000 帧。用删掉实体在装配坐标系中的包围盒作保守界，全程与地面间隙至少 11.83 mm。原件下喙右侧后铰接耳在两种跌倒中接近地面，保留该处。这是原轨迹几何筛查。</li>
+<li>相对刚度计算采用各向同性线弹性体素六面体单元，E 取 1500 MPa，泊松比取 0.34。固定四孔耳板区域，对侧铰轴近中心区域限制径向位移。对前缘中心、横向 ±45 mm 三个部位分别施加 1 N 竖向与 1 N 前后方向单位分布力。粗网格中心采样在体素化时剔除了少量非主体单元，每档网格原件和选中版本剔除数相同。未模拟打印层间强度、填充、紧固件柔度、非线性接触、局部应力集中、撞击或耐久性，不能据此认定承载上限。</li>
+</ul>
+<h2>原项目目录内复核</h2>
+<p>在 <code>p6dev/light/bill</code> 使用已安装 trimesh、manifold3d、numpy、scipy、shapely、python-fcl 的 CAD Python 环境。数据来自 <code>p6dev/P6B_FDM/print/lower_bill.stl</code> 和 <code>p6dev/P6C</code>。</p>
+<pre><code class="language-sh">python ground.py
+python build.py
+python screening.py 1.55
+python screening.py 1.2 base small soft wing fan chevron wide regular
+python screening.py 1.05 base small soft
+python build.py small --publish
+</code></pre>
+</body></html>

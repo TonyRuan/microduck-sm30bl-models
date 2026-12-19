@@ -1,0 +1,123 @@
+[
+  {
+    "n": 5,
+    "contact": [
+      "guard",
+      "skin/right_foot",
+      "belly"
+    ],
+    "paired": false,
+    "real_BC_gap_mm": 16.54661577999974,
+    "conservative_ring_gap_mm": 16.5305
+  },
+  {
+    "n": 5,
+    "contact": [
+      "BC",
+      "skin/left_foot",
+      "belly"
+    ],
+    "paired": false,
+    "real_BC_gap_mm": 2.1377725109386603,
+    "conservative_ring_gap_mm": 0.0
+  },
+  {
+    "n": 5,
+    "contact": [
+      "BC",
+      "belly",
+      "guard"
+    ],
+    "paired": false,
+    "real_BC_gap_mm": 1.6468339169285287,
+    "conservative_ring_gap_mm": 0.0
+  },
+  {
+    "n": 5,
+    "contact": [
+      "belly",
+      "guard",
+      "guard"
+    ],
+    "paired": true,
+    "real_BC_gap_mm": 1.087877146269534,
+    "conservative_ring_gap_mm": 1.0803
+  },
+  {
+    "n": 0,
+    "contact": [
+      "guard",
+      "belly",
+      "skin/left_foot"
+    ],
+    "paired": false,
+    "real_BC_gap_mm": 4.686495310336923,
+    "conservative_ring_gap_mm": 3.1442
+  },
+  {
+    "n": 0,
+    "contact": [
+      "guard",
+      "belly",
+      "guard"
+    ],
+    "paired": true,
+    "real_BC_gap_mm": 4.409042383783827,
+    "conservative_ring_gap_mm": 4.3496
+  },
+  {
+    "n": -5,
+    "contact": [
+      "belly",
+      "belly",
+      "guard"
+    ],
+    "paired": true,
+    "real_BC_gap_mm": 7.5276815883531185,
+    "conservative_ring_gap_mm": 7.5225
+  },
+  {
+    "n": -10,
+    "contact": [
+      "belly",
+      "belly",
+      "guard"
+    ],
+    "paired": true,
+    "real_BC_gap_mm": 10.58625507934687,
+    "conservative_ring_gap_mm": 10.5869
+  },
+  {
+    "n": -12,
+    "contact": [
+      "guard",
+      "guard",
+      "skin/left_foot"
+    ],
+    "paired": true,
+    "real_BC_gap_mm": 12.313245474337577,
+    "conservative_ring_gap_mm": 12.3032
+  },
+  {
+    "n": -15,
+    "contact": [
+      "guard",
+      "skin/left_foot",
+      "guard"
+    ],
+    "paired": true,
+    "real_BC_gap_mm": 16.282196002303152,
+    "conservative_ring_gap_mm": 16.2779
+  },
+  {
+    "n": -20,
+    "contact": [
+      "skin/left_foot",
+      "guard",
+      "guard"
+    ],
+    "paired": true,
+    "real_BC_gap_mm": 22.8704114458509,
+    "conservative_ring_gap_mm": 22.8501
+  }
+]

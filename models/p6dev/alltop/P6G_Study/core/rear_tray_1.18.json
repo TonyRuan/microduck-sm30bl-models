@@ -1,0 +1,38 @@
+{
+ "dx": 1.18,
+ "cases": [
+  "payload345g",
+  "rear40N",
+  "rearL40N",
+  "rearR40N",
+  "rear40N_up12N",
+  "lateral40N"
+ ],
+ "land_nodes": [
+  74,
+  88,
+  74,
+  88
+ ],
+ "omitted": 0,
+ "cells": 30082,
+ "compliance": [
+  0.10653297518917486,
+  11.796737174567363,
+  20.645065634407352,
+  20.645065634384846,
+  10.01924878263375,
+  134.90893713981504
+ ],
+ "relative": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "min_ratio": 1.0,
+ "mesh_sha256": "d25cb9d38f2eab7f87446d295b2bd9c806ef1cdaf24ec4a0b5de132ae113a2b3",
+ "same_patch_sizes": true
+}

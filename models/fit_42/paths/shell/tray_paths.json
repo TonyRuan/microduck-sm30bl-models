@@ -1,0 +1,187 @@
+{
+  "before32": {
+    "moving": [
+      "rear_tray"
+    ],
+    "direction": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "travel": 180.0,
+    "step_mm": 0.1,
+    "checked": [
+      "rear_tray \u2192 trunk",
+      "rear_tray \u2192 left_yaw_roll",
+      "rear_tray \u2192 right_yaw_roll"
+    ],
+    "contacts": {}
+  },
+  "32": {
+    "moving": [
+      "skin/body_L"
+    ],
+    "direction": [
+      0.01,
+      1.0,
+      0.1
+    ],
+    "travel": 180.0,
+    "step_mm": 0.05,
+    "checked": [
+      "skin/body_L \u2192 rear_tray"
+    ],
+    "contacts": {
+      "skin/body_L \u2192 rear_tray": {
+        "n": 1,
+        "enter": 0.0,
+        "exit": 0.0,
+        "peak_sample_mm3": 0.0,
+        "samples": [
+          {
+            "step": 0.0,
+            "vol_mm3": 0.0,
+            "bbox_mm": null
+          }
+        ]
+      }
+    }
+  },
+  "33": {
+    "moving": [
+      "skin/body_R"
+    ],
+    "direction": [
+      0.01,
+      -1.0,
+      0.1
+    ],
+    "travel": 180.0,
+    "step_mm": 0.05,
+    "checked": [
+      "skin/body_R \u2192 rear_tray"
+    ],
+    "contacts": {
+      "skin/body_R \u2192 rear_tray": {
+        "n": 1,
+        "enter": 0.0,
+        "exit": 0.0,
+        "peak_sample_mm3": 0.0,
+        "samples": [
+          {
+            "step": 0.0,
+            "vol_mm3": 0.0,
+            "bbox_mm": null
+          }
+        ]
+      }
+    }
+  },
+  "34": {
+    "moving": [
+      "neck_pitch/F01_fixed_saddle",
+      "neck_pitch/F02_moving_fork",
+      "neck_pitch/F03_drive_cheek",
+      "neck_pitch/F04_bearing_cover",
+      "neck_pitch/REF_5x3p2x8_sleeve",
+      "neck_pitch/REF_MR105ZZ",
+      "neck_pitch/REF_SM30BL_case",
+      "neck_pitch/REF_SM30BL_shaft",
+      "neck_pitch/REF_SM30BL_horn",
+      "neck_pitch/fixed_hardware",
+      "neck_pitch/moving_hardware",
+      "neck_pitch/rear_plugs",
+      "head_pitch/F01_fixed_saddle",
+      "head_pitch/F02_moving_fork",
+      "head_pitch/F03_drive_cheek",
+      "head_pitch/F04_bearing_cover",
+      "head_pitch/REF_5x3p2x8_sleeve",
+      "head_pitch/REF_MR105ZZ",
+      "head_pitch/REF_SM30BL_case",
+      "head_pitch/REF_SM30BL_shaft",
+      "head_pitch/REF_SM30BL_horn",
+      "head_pitch/fixed_hardware",
+      "head_pitch/moving_hardware",
+      "head_pitch/rear_plugs",
+      "head_yaw/F01_fixed_saddle",
+      "head_yaw/F02_moving_fork",
+      "head_yaw/F03_drive_cheek",
+      "head_yaw/F04_bearing_cover",
+      "head_yaw/REF_5x3p2x8_sleeve",
+      "head_yaw/REF_MR105ZZ",
+      "head_yaw/REF_SM30BL_case",
+      "head_yaw/REF_SM30BL_shaft",
+      "head_yaw/REF_SM30BL_horn",
+      "head_yaw/fixed_hardware",
+      "head_yaw/moving_hardware",
+      "head_yaw/rear_plugs",
+      "head_roll/F01_fixed_saddle",
+      "head_roll/F02_moving_fork",
+      "head_roll/F03_drive_cheek",
+      "head_roll/F04_bearing_cover",
+      "head_roll/REF_5x3p2x8_sleeve",
+      "head_roll/REF_MR105ZZ",
+      "head_roll/REF_SM30BL_case",
+      "head_roll/REF_SM30BL_shaft",
+      "head_roll/REF_SM30BL_horn",
+      "head_roll/fixed_hardware",
+      "head_roll/moving_hardware",
+      "head_roll/rear_plugs",
+      "mouth/F01_fixed_saddle",
+      "mouth/F02_moving_fork",
+      "mouth/F03_drive_cheek",
+      "mouth/F04_bearing_cover",
+      "mouth/REF_5x3p2x8_sleeve",
+      "mouth/REF_MR105ZZ",
+      "mouth/REF_SM30BL_case",
+      "mouth/REF_SM30BL_shaft",
+      "mouth/REF_SM30BL_horn",
+      "mouth/fixed_hardware",
+      "mouth/moving_hardware",
+      "mouth/rear_plugs",
+      "neck_rear",
+      "neck_front",
+      "head_pitch_yaw",
+      "head_yaw_roll",
+      "head_carrier",
+      "skin/lower_bill"
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "travel": 180.0,
+    "step_mm": 0.2,
+    "checked": [],
+    "contacts": {}
+  },
+  "35": {
+    "moving": [
+      "skin/head_R"
+    ],
+    "direction": [
+      0.1,
+      -1.0,
+      0.05
+    ],
+    "travel": 180.0,
+    "step_mm": 0.2,
+    "checked": [],
+    "contacts": {}
+  },
+  "36": {
+    "moving": [
+      "skin/head_L"
+    ],
+    "direction": [
+      0.05,
+      1.0,
+      0.03
+    ],
+    "travel": 180.0,
+    "step_mm": 0.2,
+    "checked": [],
+    "contacts": {}
+  }
+}

@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck P3 · 运动训练 | R1</title>
+ <style>body{background:#f5f6f0;color:#183238;font:16px/1.8 system-ui,"PingFang SC",sans-serif;margin:0}main{width:min(1140px,92%);margin:auto;padding-bottom:96px}header{display:flex;justify-content:space-between;align-items:center;height:74px;border-bottom:2px solid #19383f;letter-spacing:.06em;font-size:14px;font-weight:700;color:#176a62}nav{padding-top:20px}h1{font-size:clamp(32px,4.3vw,52px);line-height:1.24;letter-spacing:-.035em;margin:42px 0 26px}h2{border-top:1px solid #bacac4;padding:21px 0 0;margin:42px 0 13px;font-size:27px}p{margin:13px 0}strong{color:#943923}a{color:#007268;text-decoration-thickness:1px;text-underline-offset:4px}section{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}figure{margin:0;background:#fff;padding-bottom:14px}video{display:block;width:100%;background:#143e45;aspect-ratio:1120/624}figcaption{padding:14px 18px 0;font-size:20px;font-weight:650}figure p{padding:0 18px;margin:6px 0;color:#536460;font-size:15px}.scroll,pre{overflow:auto}table{width:100%;border-collapse:collapse;min-width:660px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c5d0c9;padding:11px 15px;text-align:left;vertical-align:top}th{background:#123e45;color:white}tr:nth-child(2n){background:#eaf0eb}td:first-child{font-weight:600;min-width:120px}li{margin-bottom:12px}code,pre{background:#e5ede9;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{padding:18px;background:#153b43;color:#eff9f2}pre code{background:none;padding:0}img{max-width:100%}p,li{overflow-wrap:anywhere}@media(max-width:800px){section{grid-template-columns:1fr}header{font-size:11px}body{font-size:15px}}</style><main><header><span>MICRODUCK &nbsp; / &nbsp; P3 &nbsp; · &nbsp; SM30BL</span><span>训练记录 &nbsp; R1</span></header><h1>MicroDuck P3 动作训练包 R1</h1>
+<p><strong>适用于 SM30BL 的 P3 仿真验证版。当前没有可直接下发给实机的自动爬起策略。</strong> 按 P3 原版打印文件建模，未修改任何打印件。行走与小跳可以作为下一轮仿真训练的起点。起身时存在干涉、超速和过度依赖接触时刻的问题，两条连续起身录像仅作诊断。如果可靠自起是打印前提，建议暂缓整机打印。</p>
+<p><a href="media/recovery.mp4">起身与失败对照视频</a>　<a href="media/skills.mp4">步行、小跳、纠偏与失衡视频</a>　<a href="geom/recovery_overlap.html">干涉定位</a>　<a href="observer/README.html">装配后日志检查</a></p>
+<section><figure><video controls preload="metadata" playsinline poster="media/recovery.png" src="media/recovery.mp4"></video><figcaption>01　倒地、爬起与失败对照</figcaption><p>前倒从片头开始，　11.92 秒开始后倒，23.36 秒开始延迟试验。全程含机械干涉，仅供诊断。</p></figure><figure><video controls preload="metadata" playsinline poster="media/skills.png" src="media/skills.mp4"></video><figcaption>02　步行、小跳与失衡处理</figcaption><p>13 秒开始小跳慢放，随后展示轻微失衡纠偏和严重失衡时的动作锁定。</p></figure></section><h2>重点结果</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>动作</th>
+<th>这次达成的结果</th>
+<th>限制与默认处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前倒与后倒后起身</td>
+<td>标称工况下各有一条连续轨迹，站稳后再走 4 秒约 24 cm</td>
+<td>随机扰动前倒 0/32、后倒 0/12。轨迹有实体交叠，默认禁用</td>
+</tr>
+<tr>
+<td>平放后起身</td>
+<td>俯卧和仰卧能在特定初态下起身并接步行</td>
+<td>分别 0/32 通过扰动。再训练反馈后两侧各 0/24，侧卧恢复未跑通</td>
+</tr>
+<tr>
+<td>提前纠偏</td>
+<td>站立受前后扰动 39/64 恢复，固定站姿 4/64</td>
+<td>仅覆盖指定初速度范围，仍可能跌倒</td>
+</tr>
+<tr>
+<td>四向缓冲</td>
+<td>96 组中 5 ms 平均冲击峰值都降低</td>
+<td>部分方向关节过冲增大。倒地锁住后续动作</td>
+</tr>
+<tr>
+<td>稳健基准步态</td>
+<td>20 秒独立测试 28/32，通过率较高</td>
+<td>外层控制器默认使用，仍有横漂</td>
+</tr>
+<tr>
+<td>残差 PPO 步行</td>
+<td>标称 60 秒前进 4.994 m，341 次有效交替，终点横漂约 50 mm，基准 338 mm</td>
+<td>独立测试 25/32，7 次失败均触及踝角度边界。可显式选择</td>
+</tr>
+<tr>
+<td>反馈小跳</td>
+<td>同批独立参数中 41/64 → 58/64，标称保持模式的净空约 3.03 mm，腾空 55 ms</td>
+<td>毫米级，着地有短时超速，全机限幅时间增加</td>
+</tr>
+<tr>
+<td>连续动作</td>
+<td>走路、停稳、小跳、再走，16 组新组合中基准 11 组通过，PPO 10 组通过</td>
+<td>与独立单项测试条件不同，主要问题是小跳高度不足及步行失衡</td>
+</tr>
+</tbody>
+</table></div>
+<p>以上是仿真样本结果，不能外推成实机成功概率。每项分母、状态初始化和验收条件都不同。没有同时使用这些分数计算综合成功率。</p>
+<h2>起身为什么被禁用</h2>
+<p>从地面恢复是这次重点。前倒从初始俯仰 +28°、后倒从 −41° 开始，放手后依靠重力倒地。静置到第 2 秒时使用针对该方向搜索的波形。连续 1 秒检查双脚承重、姿态和速度，再由当前朝向开始步行。没有中途搬动机身或重置。<strong>前倒时多静置 20 ms 即失败</strong>，视频最后一段保留了这次失败。两段标称连续动作的动态实体检查分别出现 132 和 591 个自交帧。虚拟限位收紧、加入高速扭矩衰减或将时间步减半，均无法复现站稳。</p>
+<p>仰卧深折叠时，右踝后出插头与后托的最大重叠约 286 mm³。指令角和实际受载角可以相差很大。俯卧时主要风险是颈部过冲。用原 CAD 复查，现有普通步行和小跳轨迹没有发现这些自交。<strong>不建议据此削薄髋座或剪掉插头让位</strong>。起身需要重新设计受力和支撑方式，再用实际舵机响应复核。</p>
+<p><a href="recovery/README.html">训练方法和失败列表</a> · <a href="route/README.html">后倒连续轨迹</a> · <a href="geom/README.html">接触和几何修正</a> · <a href="recovery/physical.json">速度及止挡复验</a></p>
+<h2>如何运行</h2>
+<p>Python 3.12，测试平台为 Apple Silicon。解压后在本文件所在目录执行。快速验证只需要 NumPy 和 MuJoCo，不用 PyTorch、显卡或串口。先验证归档再做重训，部分脚本会覆盖同名结果。原始数据请保留一份。</p>
+<pre><code class="language-bash">python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -B verify.py
+</code></pre>
+<p><code>verify.py</code> 先检查归档哈希，再从头计算 8 个场景，比较控制输出和实际姿态。项目中的控制周期为 20 ms，仿真步长为 1 ms。跨平台求解器差异可能改变跌倒后的最终方向。重新生成动作请在副本运行 <code>python demo.py</code>，整链扰动测试为 <code>python sequence_test.py</code>。录像依赖见 <code>requirements-video.txt</code>，运行 <code>python render.py skills</code> 和 <code>python render.py recovery</code>。中文渲染需要相应字体。视频回放直接使用采样状态，不经过插帧补动作。</p>
+<ul>
+<li><a href="skills.py">联动控制器</a> 的 <code>Duck(m)</code> 默认采用基准步态，<code>Duck(m,ppo=True)</code> 采用训练的残差权重。先调用一次 <code>reset(d)</code>，再按 50 Hz 调用 <code>act(d, request)</code>。新请求为 walk、stand 或 hop，只在切换时传入，其余周期传 None。输出是按 MJCF 执行器顺序排列的 15 个绝对角度，单位弧度。</li>
+<li>控制器等待双足站稳后才允许起步、起跳。轻微失衡先尝试纠偏，继续倾倒则进入缓冲、等待和倒地锁定。down 状态阻止后续动作，仿真中维持站姿目标，实机必须另外设计卸载、故障和断电逻辑。<strong>不会自动调用任何高速起身波形。</strong></li>
+<li><a href="runs/episodes.json">联动日志</a> 和 <a href="runs/chain.json">整链随机测试</a> 分别记录各次状态切换、随机条件和角度误差。视频选用 PPO 连续动作，腾空约 45 ms。单独小跳从静止站姿开始，腾空时间与联动不同。8 个标称场景的 <a href="runs/cad.json">50,700 帧 CAD 复核</a> 未发现不同刚体之间自交。软限位仍有轻微过冲，连续步行小跳时下喙最多约 0.017°，右侧缓冲时头部横滚最多约 0.78°。瞬时穿地、线束、装配公差、打印变形与冲击承载仍需另测。</li>
+<li><a href="walk/README.html">步行训练</a> 和 <a href="walk/HOWTO.html">复现指南</a> 包含 400,264 个训练控制帧、选中权重、基准对照和估计器误差测试。只有行走偏置使用残差 PPO。小跳、纠偏和缓冲采用直接策略搜索，起身采用动力学搜索与轨迹优化。<a href="hop/README.html">小跳结果与复算</a> 包含所有 64 个工况和额外 24 个带误差的工况。</li>
+<li>训练依赖和 CAD 依赖见 <code>requirements-training.txt</code> 和 <code>requirements-cad.txt</code>。旧的 <code>simulation/</code> 与 <code>jump/</code> 是原 P3 仿真和对照资料。本次入口在根目录。第三方模型授权见 <a href="licenses/UPSTREAM_MODELS.md">原模型声明</a>。</li>
+</ul>
+<h2>从仿真到实机还差什么</h2>
+<p>按 <a href="https://ftservo.github.io/ftservo-wiki/products/models/sm-30bl-c001/main/">飞特 SM-30BL-C001</a> 的 12 V 额定 10 kgf·cm 取 0.980665 N·m 上限。空载 73 rpm 按 <a href="https://www.feetechrc.com/Data/feetechrc/upload/file/20260622/6391773557722774916658958.pdf">A/2 规格书</a> 作为筛查点，堵转值不能持续使用。实际购入版本、机械零点和驱动内部参数尚未确认。热、电源压降和线路弯折均未完整建模。</p>
+<ol>
+<li><strong>用实物替换假设。</strong> 先核对型号、15 轴 ID、正负方向、机械中位和限位，记录分件质量、整机重心、电池及控制板位置。收集厂商工具输出的小幅无载响应，使用 <a href="observer/README.html">离线辨识</a> 检查方向、延迟和响应时间。附带 CSV 标明为合成样例，不得用作真实参数。无载日志不能推算带载力矩。</li>
+<li><strong>补齐状态估计。</strong> 步行用到航向、水平质心位移和速度；换动作还依赖躯干姿态、速度以及双脚接触载荷。现有仿真能直接读取这些状态。真实机器需要 IMU、编码器及经验证的接触和里程计估计。四倍误差测试 PPO 只通过 1/6，基准 4/6。</li>
+<li><strong>用新参数复跑。</strong> 步行、跳跃、缓冲与恢复各有不同的训练域。整链测试还叠加逐轴零位 ±0.15°、载荷、质量和惯量、摩擦、角度增益、阻尼、力矩、延迟与抖动，并按速度限制驱动扭矩。验收要求两次进入行走、没有跳过小跳、离地至少 25 ms、质心上升至少 0.8 mm、前进超过 24 cm、最终稳定及全程角度在步态边界内。整链未替代逐动作的严格验收。</li>
+<li><strong>保留上机边界。</strong> 包内无电机驱动和发包脚本。实物应先在独立保护支撑下核对零位、限流与急停，然后验证站立和单步。小跳、故意摔倒和高速起身都没有获得实机放行。</li>
+</ol>
+</main></html>

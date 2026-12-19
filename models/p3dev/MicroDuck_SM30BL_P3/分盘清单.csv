@@ -1,0 +1,14 @@
+﻿文件,内容,打印次数,每次件数,每盘设置，墙数 · 顶底各层 · 网格填充率 · 支撑,层数,每盘零件 g,每盘含支撑 g,全部次数含支撑 g,模型离床边 mm,每盘物体,SHA256
+plates/00_fit.3mf,量规,1,3,5墙 · 4层 · 35% · 无支撑,35,11.89,11.89,11.89,44.7,FIT_coupon ×1 / G1_ear_spacing ×1 / G2_horn_PCD ×1,ce23fd3d962581320daa834eb33e1fd4b8cf2824a6e2e4cfc6fa49e7d6d41885
+plates/01_ankle.3mf,单轴与左小腿,1,5,5墙 · 4层 · 35% · 支撑,231,53.23,62.63,62.63,19.7,F01_fixed_saddle ×1 / F02_moving_fork ×1 / F03_drive_cheek ×1 / F04_bearing_cover ×1 / left_shin ×1,55193f9f81f13018dea96153a07d691ad16ac81b4f57de585d993c9d85b1d4f9
+plates/02_feet.3mf,左右脚掌与面板,1,3,4墙 · 4层 · 25% · 无支撑,37,58.77,58.77,58.77,20.19,left_foot ×1 / right_foot ×1 / face ×1,70b1b85ac36f00ba27a06dddc7a80a15649b1afaa893dd32a54687d255022a3c
+plates/03_hips.3mf,左右髋桥,1,4,5墙 · 4层 · 66.7% · 支撑,198,181.86,252.12,252.12,21.96,left_yaw_roll ×1 / right_yaw_roll ×1 / left_roll_pitch ×1 / right_roll_pitch ×1,c314ac12230a70f86ad22747aff5fe664df6086334a7872feae8c9be69d4d425
+plates/04_core.3mf,腰梁与后托,1,2,5墙 · 4层 · 35% · 支撑,465,130.02,210.68,210.68,11.11,trunk ×1 / rear_tray ×1,bd464502f62f8a3447dbaa5d29ab7e74ae591147047ba43d11dcc3e1560395b2
+plates/05_joints4.3mf,四套单轴件,3,16,5墙 · 4层 · 35% · 支撑,181,89.61,116.7,350.11,12.5,F01_fixed_saddle ×4 / F02_moving_fork ×4 / F03_drive_cheek ×4 / F04_bearing_cover ×4,0e2f3a634589143df92ea7c11c745b1bb043c1e65e5a93625adc45d690578397
+plates/06_joints2.3mf,两套单轴件,1,8,5墙 · 4层 · 35% · 支撑,181,44.79,58.39,58.39,19.67,F01_fixed_saddle ×2 / F02_moving_fork ×2 / F03_drive_cheek ×2 / F04_bearing_cover ×2,65f6eaa3008247991c8a92957f64f0d5b2b39b90f44aef880aab83e328466eff
+plates/07_legs.3mf,大腿与右小腿,1,3,5墙 · 4层 · 35% · 支撑,233,73.18,91.54,91.54,11.75,left_thigh ×1 / right_thigh ×1 / right_shin ×1,55ee3409e200f7a23d1174bf2143b708b6083e12168ac4e6365859f168238339
+plates/08_neck.3mf,头部内架与颈杆,1,5,5墙 · 4层 · 35% · 支撑,313,100.27,142.62,142.62,17.33,head_carrier ×1 / head_pitch_yaw ×1 / head_yaw_roll ×1 / neck_front ×1 / neck_rear ×1,e22f225ca7f610d4b3e8ed4a082989ac77d9d376a7c66d37186c839636a27df8
+plates/09_body.3mf,躯壳,1,2,3墙 · 4层 · 15% · 支撑,261,57.04,79.06,79.06,33.75,body_L ×1 / body_R ×1,3295e21c9831b5c67e07627a878fe6e707332a468d89bacfc4c9a54bb2e5c0e6
+plates/10_bill.3mf,活动下喙,1,1,2墙 · 3层 · 12% · 支撑,230,34.84,46.62,46.62,36.91,lower_bill ×1,ef03a16752812b2b688cf88a5af77f3c047d387a4a47b66d36a0202d4e69afeb
+plates/11_head_L.3mf,左头壳,1,1,2墙 · 3层 · 12% · 支撑,368,52.98,98.88,98.88,8.12,head_L ×1,d47d4a5e25acee0fe846b29f3707eaf990caea61f7505d77dc9eda2e3d4315ee
+plates/12_head_R.3mf,右头壳,1,1,2墙 · 3层 · 12% · 支撑,368,58.93,107.33,107.33,8.18,head_R ×1,46c8884719e30e83f46a4d699ba793da9e2ae5598f16e90af2c205672d8d4c46

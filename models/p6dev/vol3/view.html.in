@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MicroDuck · 打印件三维拓扑审查</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f7f3;color:#17383c;margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}header{background:#11383c;color:#f6faf4;padding:23px max(4%,(100% - 1330px)/2);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}h1,h2,h3,p{margin:0}header small{color:#abe2cf;letter-spacing:2px}h1{font-size:24px;font-weight:600}header b{font-size:24px;color:#b9e9ac}header p{color:#c4ded8;font-size:13px}main{max-width:1390px;margin:auto;display:grid;grid-template-columns:225px 1fr;gap:23px;padding:22px 3vw}aside{max-height:calc(100vh - 40px);position:sticky;top:20px;overflow:auto}article{min-width:0}button,select{border:0;border-radius:7px;background:#e5ece6;cursor:pointer;color:inherit;font:inherit;padding:6px 12px}button:hover{background:#d1e5dc}button.on,aside button.on{color:white;background:#12695e}aside button{font-size:14px;width:100%;text-align:left;background:none;display:flex;align-items:center;justify-content:space-between;padding:7px 11px}aside button span{font-size:12px;opacity:.78}aside h3{font-size:12px;letter-spacing:2px;color:#687b78;margin:13px 11px 4px}aside h3:first-child{margin-top:1px}.flex{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap;justify-content:space-between}.muted,small{color:#5a7373;font-size:13px}h2{font-size:24px}#badge{font-size:13px;color:#0e6459;background:#dcf2df;padding:3px 12px;border-radius:30px}.panel{border:1px solid #d9e2dc;background:white;border-radius:13px;padding:16px 19px;margin:13px 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:12px 0 8px}.stats div{border-left:3px solid #b4cebf;padding-left:12px}.stats strong{display:block;font-size:clamp(16px,1.55vw,21px);font-weight:600}.col{display:grid;grid-template-columns:1fr 1fr;gap:10px}.photo{background:#eef4f2;position:relative;border-radius:10px;overflow:hidden}.photo span{position:absolute;font-size:13px;left:9px;top:6px;background:#f8faf9df;border-radius:4px;padding:2px 8px}.photo img{display:block;width:100%}.panel button{font-size:14px;padding:5px 10px}canvas{display:block;width:100%;height:clamp(225px,33vh,360px);margin-top:5px}input{accent-color:#116d64;flex:1;min-width:4em}i{width:11px;height:11px;display:inline-block;border-radius:2px;margin-right:5px}.legend{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;font-size:13px;color:#4c6260}.slider{display:flex;gap:9px;align-items:center;font-size:14px;margin:9px 0}.slider span{min-width:106px;text-align:right}.info{display:grid;grid-template-columns:1fr 1fr;gap:24px}.info h3{font-size:15px;margin-bottom:4px}.info p{font-size:14px;line-height:1.7}.alert{background:#f6ecd9;color:#784424;font-size:14px;padding:10px 13px;border-radius:7px;margin:10px 0}a{color:#196c67}footer{font-size:13px;color:#607677;margin:14px 0 25px}#which{display:none}#play{min-width:58px}#hint{margin-top:13px}.wide{font-size:13px} @media(max-width:900px){aside{display:none}main{display:block}#which{display:block;width:100%;margin:0 0 10px}.row{gap:7px}.stats{grid-template-columns:1fr 1fr}header{padding:16px}h1{font-size:21px}.panel{padding:13px}.photo span{top:2px;left:3px;font-size:11px}.info{display:block}.info div+div{margin-top:11px}.slider{font-size:12px}.flex{gap:4px}button{font-size:13px}.legend{gap:9px}canvas{height:245px}}
+</style><header><div><small>MICRODUCK　/　SM30BL　　计算审查</small><h1>打印件三维拓扑优化</h1></div><div><b>−52.04 g</b>　19 种换件 · 8 种沿用<p>83 个装机件　 1,070.07 → 1,018.03 g　·　试配估算</p></div></header>
+<main><aside id="list"></aside><article><select id="which" aria-label="选择零件"></select>
+<div class="row"><div class="flex"><h2 id="name"></h2><span id="badge"></span></div><div class="flex"><small id="count"></small><button id="swap">查看另一侧</button></div></div>
+<div class="stats" id="metrics"></div>
+<div class="col"><div class="photo"><span>P6G 基准</span><img id="a" alt="基准件"></div><div class="photo"><span>三维优化候选</span><img id="b" alt="此件新方案"></div></div>
+<div class="panel">
+<div class="row"><div class="flex"><button id="sec">实体剖面</button><button id="den">密度迭代</button></div><div class="flex"><small>剖切方向</small><div class="flex" id="axis"></div></div></div>
+<canvas id="cv" aria-label="同坐标截面对照或迭代密度分布"></canvas>
+<div class="legend" id="legend"></div>
+<div class="slider">截面位置<input id="pos" type="range" min="0" value="19" aria-label="截面位置"><span id="read"></span></div>
+<div id="iters" class="slider"><button id="play">播放</button><input id="iter" type="range" min="1" aria-label="迭代轮次"><span id="ir"></span></div>
+<p class="muted" id="hint"></p></div>
+<div class="panel info"><div><h3>原孔与设计空间</h3><p id="audit"></p></div><div><h3>取舍与限制</h3><p id="why"></p></div></div>
+<p class="alert">仅供试配研究。双膝朝左膝正向、右膝负向弯曲时，大小腿在约 41.14° 接触。原仿真限位的 50° 已超出几何行程。不要直接执行旧控制策略。</p>
+<footer>刚度取各自工况和网格中的最低比值，基准为 P6G 同件。切片净重不含支撑与外沿。几何复核不覆盖层间强度、线束、动态冲击和实物公差。<br>基于 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics · MicroDuck</a> 的 SM30BL 改型，模型按 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 共享。</footer>
+</article></main>
+<script>
+const db=@@DATA@@, all=db.parts, el=id=>document.getElementById(id), cv=el('cv'),ctx=cv.getContext('2d'),pos=el('pos'),it=el('iter'),abc='XYZ';
+let selection=0,ax=0,mode=0,x,rev=0,tm,pt,rh;
+function node(t,label,par){let e=document.createElement(t);e.innerText=label;el(par).append(e);return e}
+let group='',nav=all.map((d,n)=>{if(group!==d.group){node('h3',d.group,'list');group=d.group}let b=node('button',d.name,'list');b.onclick=()=>pick(n);let m=document.createElement('span');m.innerText=d.selected?'−'+d.delta.toFixed(2):'沿用';b.append(m);node('option',d.name+'　·　'+(d.selected?'换件':'沿用 P6G'),'which').value=n;return b});
+let axes=Array.from(abc,(s,n)=>{let b=node('button',s,'axis');b.onclick=()=>axis(n);return b});
+function photo(){for(let j=0;j<2;j++)el('ab'[j]).src='data:image/jpeg;base64,'+x.img[rev][j];el('swap').innerText=rev?'返回第一视角':'查看另一侧'}
+function pick(n){selection=n;x=all[n];rev=0;pt=rh=null;nav.forEach((b,i)=>b.classList.toggle('on',i===n));el('which').value=n;el('name').innerText=x.name;el('badge').innerText=x.selected?'试配候选':'保留 P6G';el('badge').style.background=x.selected?'#dcf2df':'#f9e7d0';el('count').innerText=(n+1)+' / 27　× '+x.n+' 件';photo();
+ el('metrics').innerHTML=[['单件切片净重 · g',x.old.toFixed(2)+' → '+x.trial.toFixed(2)],['最低相对刚度',(100*x.min_ratio).toFixed(2)+'%'],['独立密度变量',x.variables.toLocaleString('en-US')],['候选合计变化 · g',(x.delta<0?'+':'−')+Math.abs(x.delta).toFixed(2)]].map(z=>'<div><small>'+z[0]+'</small><strong>'+z[1]+'</strong></div>').join('');
+ el('audit').innerText=x.audit;el('why').innerText=x.reason+x.note;it.max=x.iterations;it.value=it.max;setmode(mode);location.hash=x.id}
+function stop(){clearInterval(tm);tm=0;el('play').innerText='播放'}
+function axis(n){ax=n;axes.forEach((b,i)=>b.classList.toggle('on',n===i));pos.max=mode?x.density.dim[n]-1:38;pos.value=Math.round(.5*pos.max);redraw()}
+function setmode(n){stop();mode=n;el('den').classList.toggle('on',n);el('sec').classList.toggle('on',!n);el('iters').style.display=n?'flex':'none';
+ let cols=n?['#89939e','#f7d7ac','#147b6a']:['#2a5364','#27b583','#ec894a'],ls=n?['固定保留','低密度','高密度']:['共同保留','新增材料','去除材料'];
+ el('legend').innerHTML=cols.map((c,i)=>'<span><i style="background:'+c+'"></i>'+ls[i]+'</span>').join('');
+ el('hint').innerText=n?'每轮直接读取求解记录，颜色量化至 8 位。网格间距 '+x.density.step.toFixed(3)+' mm。密度代表材料分布倾向，成品还经过等值面提取和接口裁切。'+(x.id==='face'?'此处面板使用打印坐标。':x.id==='body_R'?'此处右躯壳使用镜像求解坐标。':''):'两份 STL 在同一零件坐标下切片，每轴 39 层。相对 P6G，整件新增 '+(x.added/1000).toFixed(2)+' cm³，去除 '+(x.removed/1000).toFixed(2)+' cm³。上方图片按各自外框适配。';
+ axis(x.density.axis)}
+function decode(s){let a=atob(s),b=new Uint8Array(a.length);for(let i=0;i<a.length;i++)b[i]=a.charCodeAt(i);return b}
+function redraw(){
+ if(!x)return;let W=cv.clientWidth,H=cv.clientHeight,dpr=window.devicePixelRatio||1;cv.width=W*dpr;cv.height=H*dpr;ctx.scale(dpr,dpr);
+ let u=(ax+1)%3,v=(ax+2)%3,z=Number(pos.value),den=x.density,ds=den.dim,sw=mode?ds[u]*den.step:x.b[1][u]-x.b[0][u],sh=mode?ds[v]*den.step:x.b[1][v]-x.b[0][v],s=Math.min((W-26)/sw,(H-36)/sh),ox=(W-s*sw)/2,oy=(H+s*sh)/2-7;
+ ctx.fillStyle='#516266';ctx.font='12px system-ui';ctx.fillText('→ '+abc[u]+'   ↑ '+abc[v],7,H-4);
+ let ruler=[50,20,10,5,2,1,.5].find(l=>l*s<Math.min(W*.29,115))||.25;ctx.fillRect(W-10-ruler*s,H-10,ruler*s,2);ctx.textAlign='right';ctx.fillText(ruler+' mm',W-11-ruler*s,H-5);
+ if(mode){
+ if(!pt){pt=decode(den.pts);rh=decode(den.r)}
+ let p=+it.value-1,n=x.variables,h=den.step*s;
+ for(let i=pt.length/3-1;i>=0;i--){if(pt[3*i+ax]!==z)continue;
+ let f=i<n?rh[p*n+i]/255:1;ctx.fillStyle=i<n?'rgb('+[247-227*f,215-92*f,172-66*f].map(Math.round).join(',')+')':'#89939e';
+ ctx.fillRect(ox+h*pt[3*i+u],oy-h*(pt[3*i+v]+1),h+.14,h+.14)}
+ el('read').innerText=abc[ax]+' '+(den.base[ax]+z*den.step).toFixed(2)+' mm';el('ir').innerText='第 '+(p+1)+' / '+x.iterations+' 轮'
+ }else{
+ let sec=x.seq[ax][z];el('read').innerText=abc[ax]+' '+Number(sec[0]).toFixed(2)+' mm';
+ function path(pol){let q=new Path2D();for(let line of pol){line.forEach((a,i)=>q[i?'lineTo':'moveTo'](ox+(a[0]-x.b[0][u])*s,oy-(a[1]-x.b[0][v])*s));q.closePath()}return q}
+ let old=path(sec[1]),nw=path(sec[2]);ctx.fillStyle='#ec894a';ctx.fill(old,'evenodd');ctx.fillStyle='#27b583';ctx.fill(nw,'evenodd');ctx.save();ctx.clip(nw,'evenodd');ctx.fillStyle='#2a5364';ctx.fill(old,'evenodd');ctx.restore()
+ }}
+el('swap').onclick=()=>{rev=1-rev;photo()};el('which').onchange=e=>pick(+e.target.value);
+el('sec').onclick=()=>setmode(0);el('den').onclick=()=>setmode(1);
+pos.oninput=redraw;it.oninput=()=>{stop();redraw()};el('play').onclick=()=>{if(tm)return stop();if(+it.value===+it.max)it.value=1;el('play').innerText='暂停';redraw();tm=setInterval(()=>{it.value=1+Number(it.value);redraw();if(+it.value>=+it.max)stop()},140)};
+window.onresize=redraw;window.onhashchange=()=>{let j=all.findIndex(d=>d.id===location.hash.slice(1));if(j>=0&&selection!==j)pick(j)};pick(Math.max(0,all.findIndex(d=>d.id===location.hash.slice(1))));
+</script></html>

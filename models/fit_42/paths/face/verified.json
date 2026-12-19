@@ -1,0 +1,222 @@
+{
+  "bolts": [
+    {
+      "point": [
+        130.0,
+        49.6,
+        369.642624
+      ],
+      "contacts": {},
+      "entry": {}
+    },
+    {
+      "point": [
+        130.0,
+        49.6,
+        392.842624
+      ],
+      "contacts": {},
+      "entry": {}
+    },
+    {
+      "point": [
+        130.0,
+        -49.6,
+        369.642624
+      ],
+      "contacts": {},
+      "entry": {}
+    },
+    {
+      "point": [
+        130.0,
+        -49.6,
+        392.842624
+      ],
+      "contacts": {},
+      "entry": {}
+    }
+  ],
+  "motions": [
+    {
+      "moving": "skin/face",
+      "exit": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "checks": [
+        {
+          "obstacle": "skin/head_R",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 0.0,
+          "smallest_sample_mm": 0.16486315250395478,
+          "at_mm": 0.16486315250396727,
+          "tests": 73,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 20.467483520507812
+        },
+        {
+          "obstacle": "skin/head_L",
+          "rest_common_mm3": 4.281439648764086e-06,
+          "rest_surface_distance_mm": 0.0,
+          "smallest_sample_mm": 0.16472436407726357,
+          "at_mm": 0.1648679208755493,
+          "tests": 73,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 20.468093872070312
+        },
+        {
+          "obstacle": "skin/lower_bill",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 5.652227313789538,
+          "smallest_sample_mm": 6.359630591146001,
+          "at_mm": 4.964765014648438,
+          "tests": 1,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 9.924530029296875
+        }
+      ]
+    },
+    {
+      "moving": "skin/eye_ring",
+      "exit": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "checks": [
+        {
+          "obstacle": "skin/head_R",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 6.563048197265678,
+          "smallest_sample_mm": 6.563048197265678,
+          "at_mm": 4.3603440856933595,
+          "tests": 3,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 17.426376342773438
+        },
+        {
+          "obstacle": "skin/head_L",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 6.561951053962079,
+          "smallest_sample_mm": 6.561951053962079,
+          "at_mm": 4.3604966735839845,
+          "tests": 3,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 17.426986694335938
+        },
+        {
+          "obstacle": "skin/face",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 0.1255538234509438,
+          "smallest_sample_mm": 0.21315696228906586,
+          "at_mm": 3.3536994171142585,
+          "tests": 57,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 9.3231201171875
+        },
+        {
+          "obstacle": "skin/lower_bill",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 12.018600566703153,
+          "smallest_sample_mm": 12.854298713180219,
+          "at_mm": 3.44421142578125,
+          "tests": 1,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 6.8834228515625
+        }
+      ]
+    },
+    {
+      "moving": "skin/camera_blank",
+      "exit": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "checks": [
+        {
+          "obstacle": "skin/head_R",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 18.481094573191733,
+          "smallest_sample_mm": 18.850938444608754,
+          "at_mm": 7.395238342285157,
+          "tests": 1,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 14.785476684570312
+        },
+        {
+          "obstacle": "skin/head_L",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 18.480704981546562,
+          "smallest_sample_mm": 18.85061665462451,
+          "at_mm": 7.395543518066407,
+          "tests": 1,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 14.786087036132812
+        },
+        {
+          "obstacle": "skin/face",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 2.4480573325992587,
+          "smallest_sample_mm": 2.4593894188245486,
+          "at_mm": 3.3436102294921874,
+          "tests": 3,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 6.682220458984375
+        },
+        {
+          "obstacle": "skin/eye_ring",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 0.029999330697279447,
+          "smallest_sample_mm": 0.1319307071544813,
+          "at_mm": 0.10193137645721435,
+          "tests": 89,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 12.412216186523438
+        },
+        {
+          "obstacle": "skin/lower_bill",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 24.121413001941107,
+          "smallest_sample_mm": 24.518320322145584,
+          "at_mm": 2.1237615966796874,
+          "tests": 1,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 4.242523193359375
+        }
+      ]
+    },
+    {
+      "moving": "skin/lamp_blank",
+      "exit": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "checks": [
+        {
+          "obstacle": "skin/head_R",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 2.023538074639691,
+          "smallest_sample_mm": 3.504210800876276,
+          "at_mm": 2.8022818756103516,
+          "tests": 5,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 22.383255004882812
+        },
+        {
+          "obstacle": "skin/face",
+          "rest_common_mm3": 0.0,
+          "rest_surface_distance_mm": 0.1959317238367581,
+          "smallest_sample_mm": 0.1959317238367581,
+          "at_mm": 1.7893748474121094,
+          "tests": 29,
+          "checked_start_mm": 0.005,
+          "checked_end_mm": 14.279998779296875
+        }
+      ]
+    }
+  ]
+}

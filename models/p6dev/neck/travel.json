@@ -1,0 +1,534 @@
+{
+  "boundaries": {
+    "body_R <> neck_pitch/rear_plugs | physical": {
+      "pair": [
+        "body_R",
+        "neck_pitch/rear_plugs"
+      ],
+      "lower_mm": 0.9959100182092956,
+      "closest_mm": 0.9972029763726428,
+      "angle_deg": 17.00000000005523,
+      "probes": 29,
+      "axis": "neck_pitch",
+      "lo": -55.000000000178694,
+      "hi": 17.00000000005523,
+      "type": "physical"
+    },
+    "body_R <> neck_pitch/rear_plugs | observed_P5": {
+      "pair": [
+        "body_R",
+        "neck_pitch/rear_plugs"
+      ],
+      "lower_mm": 0.8720953013921565,
+      "closest_mm": 0.8733907202249759,
+      "angle_deg": 17.630426487280435,
+      "probes": 29,
+      "axis": "neck_pitch",
+      "lo": -55.19338201009517,
+      "hi": 17.630426487280435,
+      "type": "observed_P5"
+    },
+    "body_R <> neck_pitch/rear_plugs | suggested": {
+      "pair": [
+        "body_R",
+        "neck_pitch/rear_plugs"
+      ],
+      "lower_mm": 1.188715393073815,
+      "closest_mm": 1.1899914564461418,
+      "angle_deg": 16.0,
+      "probes": 29,
+      "axis": "neck_pitch",
+      "lo": -54,
+      "hi": 16,
+      "type": "suggested"
+    },
+    "body_R <> neck_pitch/F01_fixed_saddle | physical": {
+      "pair": [
+        "body_R",
+        "neck_pitch/F01_fixed_saddle"
+      ],
+      "lower_mm": 0.25154093920297277,
+      "closest_mm": 0.25357394242764253,
+      "angle_deg": 17.00000000005523,
+      "probes": 149,
+      "axis": "neck_pitch",
+      "lo": -55.000000000178694,
+      "hi": 17.00000000005523,
+      "type": "physical"
+    },
+    "body_R <> neck_pitch/F01_fixed_saddle | observed_P5": {
+      "pair": [
+        "body_R",
+        "neck_pitch/F01_fixed_saddle"
+      ],
+      "lower_mm": 0.0717052507308574,
+      "closest_mm": 0.07376996315899678,
+      "angle_deg": 17.630426487280435,
+      "probes": 113,
+      "axis": "neck_pitch",
+      "lo": -55.19338201009517,
+      "hi": 17.630426487280435,
+      "type": "observed_P5"
+    },
+    "body_R <> neck_pitch/F01_fixed_saddle | suggested": {
+      "pair": [
+        "body_R",
+        "neck_pitch/F01_fixed_saddle"
+      ],
+      "lower_mm": 0.5392502271945886,
+      "closest_mm": 0.5412141918111785,
+      "angle_deg": 16.0,
+      "probes": 421,
+      "axis": "neck_pitch",
+      "lo": -54,
+      "hi": 16,
+      "type": "suggested"
+    },
+    "head_pitch_yaw <> head_roll/F03_drive_cheek | physical": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_roll/F03_drive_cheek"
+      ],
+      "lower_mm": 0.013865468285498684,
+      "closest_mm": 0.01581877113681555,
+      "angle_deg": -10.00000000003249,
+      "probes": 47,
+      "axis": "head_yaw",
+      "lo": -10.00000000003249,
+      "hi": 8.000000000025992,
+      "type": "physical"
+    },
+    "head_pitch_yaw <> head_roll/F03_drive_cheek | observed_P5": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_roll/F03_drive_cheek"
+      ],
+      "lower_mm": 0.005569134044075952,
+      "closest_mm": 0.007300689442849764,
+      "angle_deg": -10.026691824683132,
+      "probes": 45,
+      "axis": "head_yaw",
+      "lo": -10.02669182468313,
+      "hi": 5.920452350600044,
+      "type": "observed_P5"
+    },
+    "head_pitch_yaw <> head_roll/F03_drive_cheek | suggested": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_roll/F03_drive_cheek"
+      ],
+      "lower_mm": 0.5651976201250078,
+      "closest_mm": 0.567695363670432,
+      "angle_deg": -3.705322265625,
+      "probes": 823,
+      "axis": "head_yaw",
+      "lo": -8,
+      "hi": 6,
+      "type": "suggested"
+    },
+    "head_pitch_yaw <> head_yaw_roll | physical": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ],
+      "lower_mm": 0.05632508356662715,
+      "closest_mm": 0.05786028214953782,
+      "angle_deg": 8.000000000025992,
+      "probes": 67,
+      "axis": "head_yaw",
+      "lo": -10.00000000003249,
+      "hi": 8.000000000025992,
+      "type": "physical"
+    },
+    "head_pitch_yaw <> head_yaw_roll | observed_P5": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ],
+      "lower_mm": 0.37005623896322665,
+      "closest_mm": 0.37240915172373634,
+      "angle_deg": 5.920452350600044,
+      "probes": 75,
+      "axis": "head_yaw",
+      "lo": -10.02669182468313,
+      "hi": 5.920452350600044,
+      "type": "observed_P5"
+    },
+    "head_pitch_yaw <> head_yaw_roll | suggested": {
+      "pair": [
+        "head_pitch_yaw",
+        "head_yaw_roll"
+      ],
+      "lower_mm": 0.35768538516861514,
+      "closest_mm": 0.3597533261301923,
+      "angle_deg": 6.000000000000001,
+      "probes": 75,
+      "axis": "head_yaw",
+      "lo": -8,
+      "hi": 6,
+      "type": "suggested"
+    },
+    "head_roll/F02_moving_fork <> head_carrier | physical": {
+      "pair": [
+        "head_roll/F02_moving_fork",
+        "head_carrier"
+      ],
+      "lower_mm": 0.35247849695440914,
+      "closest_mm": 0.35420075461138106,
+      "angle_deg": -8.000000000025992,
+      "probes": 23,
+      "axis": "head_roll",
+      "lo": -8.000000000025992,
+      "hi": 11.000000000035739,
+      "type": "physical"
+    },
+    "head_roll/F02_moving_fork <> head_carrier | observed_P5": {
+      "pair": [
+        "head_roll/F02_moving_fork",
+        "head_carrier"
+      ],
+      "lower_mm": 0.0,
+      "closest_mm": -1.0,
+      "angle_deg": -9.401613987928965,
+      "probes": 3,
+      "axis": "head_roll",
+      "lo": -9.401613987928965,
+      "hi": 8.888874277427727,
+      "type": "observed_P5"
+    },
+    "head_roll/F02_moving_fork <> head_carrier | suggested": {
+      "pair": [
+        "head_roll/F02_moving_fork",
+        "head_carrier"
+      ],
+      "lower_mm": 1.0873978139360612,
+      "closest_mm": 1.08912097288207,
+      "angle_deg": -6.000000000000001,
+      "probes": 41,
+      "axis": "head_roll",
+      "lo": -6,
+      "hi": 9,
+      "type": "suggested"
+    },
+    "head_yaw_roll <> head_carrier | physical": {
+      "pair": [
+        "head_yaw_roll",
+        "head_carrier"
+      ],
+      "lower_mm": 0.8699562665213124,
+      "closest_mm": 0.872058742294135,
+      "angle_deg": -8.000000000025992,
+      "probes": 73,
+      "axis": "head_roll",
+      "lo": -8.000000000025992,
+      "hi": 11.000000000035739,
+      "type": "physical"
+    },
+    "head_yaw_roll <> head_carrier | observed_P5": {
+      "pair": [
+        "head_yaw_roll",
+        "head_carrier"
+      ],
+      "lower_mm": 0.015723647473025824,
+      "closest_mm": 0.017880140294824595,
+      "angle_deg": -9.401613987928965,
+      "probes": 31,
+      "axis": "head_roll",
+      "lo": -9.401613987928965,
+      "hi": 8.888874277427727,
+      "type": "observed_P5"
+    },
+    "head_yaw_roll <> head_carrier | suggested": {
+      "pair": [
+        "head_yaw_roll",
+        "head_carrier"
+      ],
+      "lower_mm": 1.1338497974283799,
+      "closest_mm": 1.1363255231962228,
+      "angle_deg": 2.2196044921875,
+      "probes": 427,
+      "axis": "head_roll",
+      "lo": -6,
+      "hi": 9,
+      "type": "suggested"
+    },
+    "head_yaw_roll <> mouth/REF_SM30BL_case | physical": {
+      "pair": [
+        "head_yaw_roll",
+        "mouth/REF_SM30BL_case"
+      ],
+      "lower_mm": 0.19997333621848912,
+      "closest_mm": 0.20241386272685152,
+      "angle_deg": 11.00000000003574,
+      "probes": 83,
+      "axis": "head_roll",
+      "lo": -8.000000000025992,
+      "hi": 11.000000000035739,
+      "type": "physical"
+    },
+    "head_yaw_roll <> mouth/REF_SM30BL_case | observed_P5": {
+      "pair": [
+        "head_yaw_roll",
+        "mouth/REF_SM30BL_case"
+      ],
+      "lower_mm": 0.38049171844534846,
+      "closest_mm": 0.38269773623138975,
+      "angle_deg": 8.888874277427727,
+      "probes": 103,
+      "axis": "head_roll",
+      "lo": -9.401613987928965,
+      "hi": 8.888874277427727,
+      "type": "observed_P5"
+    },
+    "head_yaw_roll <> mouth/REF_SM30BL_case | suggested": {
+      "pair": [
+        "head_yaw_roll",
+        "mouth/REF_SM30BL_case"
+      ],
+      "lower_mm": 0.37259525092492574,
+      "closest_mm": 0.3749077053787179,
+      "angle_deg": 9.0,
+      "probes": 103,
+      "axis": "head_roll",
+      "lo": -6,
+      "hi": 9,
+      "type": "suggested"
+    },
+    "head_R <> lower_bill | physical": {
+      "pair": [
+        "head_R",
+        "lower_bill"
+      ],
+      "lower_mm": 0.43576725486198065,
+      "closest_mm": 0.4381458277527759,
+      "angle_deg": 13.143310546917704,
+      "probes": 403,
+      "axis": "mouth",
+      "lo": 0.0,
+      "hi": 30.00000000009747,
+      "type": "physical"
+    },
+    "head_R <> lower_bill | observed_P5": {
+      "pair": [
+        "head_R",
+        "lower_bill"
+      ],
+      "lower_mm": 0.37247322427169416,
+      "closest_mm": 0.3737700133991092,
+      "angle_deg": -0.25830135576795377,
+      "probes": 65,
+      "axis": "mouth",
+      "lo": -0.25830135576795377,
+      "hi": 9.348440047067823,
+      "type": "observed_P5"
+    },
+    "head_R <> lower_bill | suggested": {
+      "pair": [
+        "head_R",
+        "lower_bill"
+      ],
+      "lower_mm": 0.4356978392834185,
+      "closest_mm": 0.4381458070340287,
+      "angle_deg": 13.143188476562502,
+      "probes": 377,
+      "axis": "mouth",
+      "lo": 1,
+      "hi": 29,
+      "type": "suggested"
+    },
+    "head_L <> lower_bill | physical": {
+      "pair": [
+        "head_L",
+        "lower_bill"
+      ],
+      "lower_mm": 0.4335691360632128,
+      "closest_mm": 0.43596264550867025,
+      "angle_deg": 13.135070800823925,
+      "probes": 391,
+      "axis": "mouth",
+      "lo": 0.0,
+      "hi": 30.00000000009747,
+      "type": "physical"
+    },
+    "head_L <> lower_bill | observed_P5": {
+      "pair": [
+        "head_L",
+        "lower_bill"
+      ],
+      "lower_mm": 0.36284597141842295,
+      "closest_mm": 0.36417119537166576,
+      "angle_deg": -0.25830135576795377,
+      "probes": 65,
+      "axis": "mouth",
+      "lo": -0.25830135576795377,
+      "hi": 9.348440047067823,
+      "type": "observed_P5"
+    },
+    "head_L <> lower_bill | suggested": {
+      "pair": [
+        "head_L",
+        "lower_bill"
+      ],
+      "lower_mm": 0.4334830123070932,
+      "closest_mm": 0.43596253489694514,
+      "angle_deg": 13.135498046875004,
+      "probes": 369,
+      "axis": "mouth",
+      "lo": 1,
+      "hi": 29,
+      "type": "suggested"
+    }
+  },
+  "files": [
+    {
+      "path": "retry/pushL1.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.203306275767932
+    },
+    {
+      "path": "verified/back.npz",
+      "recorded_bodyR_plug_intersection": 15,
+      "neck_max_deg": 17.41406378913446
+    },
+    {
+      "path": "verified/back0_unseen.npz",
+      "recorded_bodyR_plug_intersection": 39,
+      "neck_max_deg": 17.591174988650483
+    },
+    {
+      "path": "verified/fb.npz",
+      "recorded_bodyR_plug_intersection": 20,
+      "neck_max_deg": 17.528488570340265
+    },
+    {
+      "path": "verified/ff.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 10.460629693272958
+    },
+    {
+      "path": "verified/ff_walk.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 10.460629693272958
+    },
+    {
+      "path": "verified/fl.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.286308210726688
+    },
+    {
+      "path": "verified/fr.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.22657630190136
+    },
+    {
+      "path": "verified/left.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.179486148760788
+    },
+    {
+      "path": "verified/left1_edge.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.24357397369324
+    },
+    {
+      "path": "verified/left1_unseen.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": -4.377671682625249
+    },
+    {
+      "path": "verified/left_walk.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.179486148760788
+    },
+    {
+      "path": "verified/prone.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 5.377282461399016
+    },
+    {
+      "path": "verified/prone0_unseen.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 5.390155301008945
+    },
+    {
+      "path": "verified/prone_walk.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 5.377282461399016
+    },
+    {
+      "path": "verified/pushB0.npz",
+      "recorded_bodyR_plug_intersection": 23,
+      "neck_max_deg": 17.630426487280435
+    },
+    {
+      "path": "verified/pushB1.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.216379678733777
+    },
+    {
+      "path": "verified/pushF0.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 10.229003832496097
+    },
+    {
+      "path": "verified/pushF0_walk.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 10.229003832496097
+    },
+    {
+      "path": "verified/pushF1.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 10.142047668242466
+    },
+    {
+      "path": "verified/pushL0.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.1778725999988
+    },
+    {
+      "path": "verified/pushL1.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 13.373332823630612
+    },
+    {
+      "path": "verified/pushR0.npz",
+      "recorded_bodyR_plug_intersection": 4,
+      "neck_max_deg": 17.30269378567018
+    },
+    {
+      "path": "verified/pushR1.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 10.856054072259731
+    },
+    {
+      "path": "verified/pushR1_walk.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 10.856054072259731
+    },
+    {
+      "path": "verified/right.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.2003682433958
+    },
+    {
+      "path": "verified/right0_unseen.npz",
+      "recorded_bodyR_plug_intersection": 0,
+      "neck_max_deg": 17.193605756646793
+    }
+  ],
+  "timesteps": 303220,
+  "samples_min_deg": [
+    -55.19338201009517,
+    -55.221645442145515,
+    -10.02669182468313,
+    -9.401613987928965,
+    -0.25830135576795377
+  ],
+  "samples_max_deg": [
+    17.630426487280435,
+    53.240740341867145,
+    5.920452350600044,
+    8.888874277427727,
+    9.348440047067823
+  ]
+}

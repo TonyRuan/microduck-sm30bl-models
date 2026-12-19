@@ -1,0 +1,178 @@
+{
+  "count": 4240,
+  "clashes": 0,
+  "hits": {},
+  "geometry_sha256": "34e35c92d1dfdafd41ce09894f32a03bbeaaf7a99345f62eaeec2d73d3421c37",
+  "interval_cache": true,
+  "joint_order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "mouth",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "range_observed_deg": [
+    [
+      -2.1727508804018325,
+      3.4218770727918004
+    ],
+    [
+      -1.8917210839591125,
+      7.392711077992372
+    ],
+    [
+      -39.23686339366829,
+      33.16354358377457
+    ],
+    [
+      -53.79199232466439,
+      -13.780221992904702
+    ],
+    [
+      3.008008362635402,
+      9.787902124328335
+    ],
+    [
+      -13.995052755958792,
+      12.674105781970646
+    ],
+    [
+      -8.676878099249,
+      6.515919676886253
+    ],
+    [
+      -7.49817081307804,
+      5.350873116522744
+    ],
+    [
+      -5.807955590959823,
+      1.3229052321005133
+    ],
+    [
+      0.07608394297814436,
+      0.8092662897726602
+    ],
+    [
+      -4.4530154854575,
+      8.747848606485544
+    ],
+    [
+      -8.410389985095739,
+      3.1261046210543215
+    ],
+    [
+      -36.92456357589571,
+      32.10617590889633
+    ],
+    [
+      -4.116414039255455,
+      44.97209570408411
+    ],
+    [
+      -11.190923727968004,
+      0.650384392234656
+    ]
+  ],
+  "over_limit_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "outside_xml": 0,
+  "max_joint_step_deg": 0.3733961391561351,
+  "contacts": [],
+  "seat_hits": {},
+  "nonseat_hits": {},
+  "early_hits": {},
+  "secondary_hits": {},
+  "other_hits": {},
+  "other": 0,
+  "other_frames": [],
+  "nonseat_count": 0,
+  "early_count": 0,
+  "secondary_count": 0,
+  "seat_count": 0,
+  "summary_py_other": 0,
+  "confirmed_secondary_hits": {},
+  "confirmed_secondary_count": 0,
+  "crosschecked_seat_pairs": 0,
+  "stock_sha256": {
+    "neck_front": "185d0026ca26048b02c500469264cb1443f46900ee95a591af92ea5883326385",
+    "left_thigh": "b55548879cc8f05e713370369f548bb57b5ec117c65c2ddf3407826c54af5ffc",
+    "right_thigh": "6694dee15bde0a07887471644f1172ebf4020282ac74907ef90d65a470dc3c30"
+  },
+  "confirmed_secondary_ms": [],
+  "schema": "p6b-seat-v2",
+  "sha256": "7cec6eb9baf126a5d0e3f409ac24530d090c107bbc924aa2455974cdced557f6",
+  "source_sha256": "7cec6eb9baf126a5d0e3f409ac24530d090c107bbc924aa2455974cdced557f6",
+  "step_ms": 1.0,
+  "stride": 1,
+  "source_step_ms": 1.0,
+  "source_count": 4240,
+  "ground_checked": false,
+  "index_convention": "hits and ground_near.frame use sampled indices. source_ms = index * stride",
+  "start_recovery_ms": 2000,
+  "start_recovery_source": "P6 default",
+  "fall_overlap": 0,
+  "recovery_overlap": 0,
+  "all_overlaps": 0,
+  "ground": null,
+  "other_ms": [],
+  "angle_screen_all_frames": {
+    "neck_pitch/F02_moving_fork <> neck_front": {
+      "axis": 5,
+      "sign": -1,
+      "on_deg": 55.0249,
+      "threshold_deg": 56.948,
+      "max_angle_deg": 13.99505275595879,
+      "max_ms": 103,
+      "remaining_deg": 42.95294724404121,
+      "at_or_beyond_ms": []
+    },
+    "left_hip_pitch/F02_moving_fork <> left_thigh": {
+      "axis": 2,
+      "sign": -1,
+      "on_deg": 54.0249,
+      "threshold_deg": 54.578,
+      "max_angle_deg": 39.23686339366829,
+      "max_ms": 339,
+      "remaining_deg": 15.341136606331716,
+      "at_or_beyond_ms": []
+    },
+    "right_hip_pitch/F02_moving_fork <> right_thigh": {
+      "axis": 12,
+      "sign": 1,
+      "on_deg": 54.0249,
+      "threshold_deg": 54.578,
+      "max_angle_deg": 32.10617590889633,
+      "max_ms": 507,
+      "remaining_deg": 22.47182409110367,
+      "at_or_beyond_ms": []
+    }
+  },
+  "seat_tolerance_deg": 0.002,
+  "nominal_arm_mm": 21.65,
+  "secondary_risk_ms": []
+}

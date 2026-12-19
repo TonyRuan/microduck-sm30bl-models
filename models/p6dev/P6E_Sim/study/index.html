@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>六件外壳 · 有限元拓扑优化工作记录</title><style>*{box-sizing:border-box}body{font:16px/1.8 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1060px;margin:0 auto;padding:30px 4vw 60px;color:#173538;background:#fbfcf9}h1,h2,h3{line-height:1.36;color:#073f40}h1{font-size:clamp(25px,4vw,36px);border-top:5px solid #006b62;padding-top:18px}h2{margin-top:36px}p{margin:14px 0}a{color:#007267;text-underline-offset:.17em}img{max-width:100%;height:auto;border-radius:9px}table{border-collapse:collapse;display:block;overflow:auto;max-width:100%;font-size:15px}th,td{border:1px solid #d0dfd9;padding:.52em .8em}th{color:#fff;background:#104949;text-align:left}tr:nth-child(even){background:#edf3f1}pre{padding:1em;background:#edf3f1;overflow:auto}h1+p strong{color:#ad4618}code{overflow-wrap:anywhere}</style><body><h1>六件外壳 · 有限元拓扑优化工作记录</h1>
+<p><a href="../index.html">仿真说明</a> · <a href="../review.html">试验结果与限制</a> · <a href="../density.html">拖动查看各轮密度场</a> · <a href="../overlay.png">实体对照</a></p>
+<h2>独立复核旧孔</h2>
+<p>geometry 目录只含对照用几何及两个脚本，按下列命令可单独核算三维差集和交集。先复制到工作副本，输出会重写 geometry/topo/restore.json。P6B、P6D、P6E、P6F 网格依次对应 sha256_BDEF。核算需要 NumPy、Trimesh、SciPy 与 manifold3d。装配坐标网格不用于打印。</p>
+<pre><code class="language-sh">python -B geometry/topo/restore.py
+</code></pre>
+<h2>原始求解记录</h2>
+<ul>
+<li><a href="face/index.html">面板</a>、<a href="body/index.html">躯壳</a>和<a href="bill/index.html">下喙</a>共用同一组结果。相同零件的说明沿用 P6E 名称。</li>
+<li>头壳 head/v38、head/v59 对应轻量与加强版。fieldL.npz、fieldR.npz 中 xyz 为单元中心，fixed 为保留掩码，rho 为逐轮密度。traceL.json、traceR.json 记录载荷、相对刚度、目标、密度变化和导数核对。v38_30 左与 v38_40 右为 P6E，v59_73 双侧为 P6F。后缀代表提取阈值的百分数。selected 和 firm 含最终轮廓及间距检查。</li>
+<li><a href="comparison/P6D_results.csv">P6D 回归</a>、<a href="comparison/P6E_results.csv">P6E 回归</a>、<a href="comparison/P6F_results.csv">P6F 回归</a>逐行保留各次结果，both 为站稳并通过几何复核，strict 为更严格的关节判据。</li>
+</ul>
+<h2>在原始工程副本中复算</h2>
+<p>单独运行仿真或三维旧孔核算无需原工程。重做拓扑优化、制图和切片的脚本沿用原项目相对路径，需要原工作区中的 P6B_FDM、P6C、P6D_FDM、light、head_review 和本地切片环境。将本目录下各研究子目录放回 p6dev/topo 的副本。CuraEngine WASM 和打印机定义未重复分发。图表还使用 macOS 字体、Pillow、Shapely、scikit-image 与 contourpy。以下操作会更新副本中的求解记录。</p>
+<p>进入 p6dev/topo/head 后执行以下命令。其余三组见各自说明，仿真同步见 sim/sync.py 与 strong/sim/sync.py。</p>
+<pre><code class="language-sh">export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+c++ -O3 -std=c++17 -fPIC -shared spd.cpp -o spd.so -framework Accelerate
+for side in L R
+do
+  python -B simp.py &quot;$side&quot; 38
+  python -B simp.py &quot;$side&quot; 59
+done
+python -B batch.py LR
+python -B tune.py L
+python -B check.py 0.8 v38_30 v38_40 v59_73
+python -B choose.py
+python -B firm.py
+</code></pre>
+</body></html>

@@ -1,0 +1,153 @@
+{
+  "method": "Actual CAD foot vertices; max over every physics sample. Plane z=0; loaded if foot normal force >3 N. Same C feedback controller, no push, from stand; static uses fixed stand targets.",
+  "results": [
+    {
+      "scene": "hip_only",
+      "physics_dt_s": 0.002,
+      "steps": 6000,
+      "timestep_subdivides_servo_tick": true,
+      "mass_kg": 3.5830538580234172,
+      "positive_mass_and_inertias": true,
+      "n_angular_actuators": 15,
+      "n_hinge_joints": 15,
+      "max_swing_height_mm": [
+        13.731993635495991,
+        16.497333797146293
+      ],
+      "max_ground_penetration_mm": [
+        2.0223420241581165,
+        1.9108972955115267
+      ],
+      "loaded_sole_penetration_quantiles_mm": {
+        "p50": 0.49492797824841894,
+        "p95": 1.344297620326515,
+        "p99": 1.6990540620324488,
+        "max": 2.0223420241581165
+      },
+      "final_com_delta_m": [
+        1.0076180455830828,
+        -0.004290300042452431,
+        0.00413246621586788
+      ],
+      "peak_vertical_ground_force_N": [
+        73.38123769308785,
+        72.33069488709337
+      ],
+      "mean_ground_load_last_2s_N": [
+        17.042192970908307,
+        17.728940433485178
+      ]
+    },
+    {
+      "scene": "corrected",
+      "physics_dt_s": 0.001,
+      "steps": 12000,
+      "timestep_subdivides_servo_tick": true,
+      "mass_kg": 3.5830538580234172,
+      "positive_mass_and_inertias": true,
+      "n_angular_actuators": 15,
+      "n_hinge_joints": 15,
+      "max_swing_height_mm": [
+        14.397387439552176,
+        14.95354698002107
+      ],
+      "max_ground_penetration_mm": [
+        0.427551494457952,
+        0.46615168195493495
+      ],
+      "loaded_sole_penetration_quantiles_mm": {
+        "p50": 0.011803532044069726,
+        "p95": 0.06687153505963855,
+        "p99": 0.18306056483573585,
+        "max": 0.46615168195493495
+      },
+      "final_com_delta_m": [
+        1.0186712317994495,
+        -0.03789049150567547,
+        0.004623839960031378
+      ],
+      "peak_vertical_ground_force_N": [
+        224.41257471403293,
+        239.73994483058297
+      ],
+      "mean_ground_load_last_2s_N": [
+        16.967322069446766,
+        17.81136729009359
+      ]
+    },
+    {
+      "scene": "half_step",
+      "physics_dt_s": 0.0005,
+      "steps": 24000,
+      "timestep_subdivides_servo_tick": true,
+      "mass_kg": 3.5830538580234172,
+      "positive_mass_and_inertias": true,
+      "n_angular_actuators": 15,
+      "n_hinge_joints": 15,
+      "max_swing_height_mm": [
+        14.689821132096384,
+        14.971064848799134
+      ],
+      "max_ground_penetration_mm": [
+        0.36218052289224356,
+        0.37146147533890717
+      ],
+      "loaded_sole_penetration_quantiles_mm": {
+        "p50": 0.01114458154347596,
+        "p95": 0.03870116462859098,
+        "p99": 0.22546839653981468,
+        "max": 0.37146147533890717
+      },
+      "final_com_delta_m": [
+        1.0376991296181701,
+        -0.037942008304622576,
+        0.004418284713878395
+      ],
+      "peak_vertical_ground_force_N": [
+        224.6502554127184,
+        203.8581990528093
+      ],
+      "mean_ground_load_last_2s_N": [
+        16.99392370992683,
+        17.77197336078283
+      ]
+    },
+    {
+      "scene": "static",
+      "physics_dt_s": 0.001,
+      "steps": 8000,
+      "timestep_subdivides_servo_tick": true,
+      "mass_kg": 3.5830538580234172,
+      "positive_mass_and_inertias": true,
+      "n_angular_actuators": 15,
+      "n_hinge_joints": 15,
+      "max_swing_height_mm": [
+        -0.0060990362328317005,
+        -0.00557014041803125
+      ],
+      "max_ground_penetration_mm": [
+        0.006307138164336409,
+        0.005748650127821234
+      ],
+      "loaded_sole_penetration_quantiles_mm": {
+        "p50": 0.005923843180326467,
+        "p95": 0.006307137426464927,
+        "p99": 0.006307137868454913,
+        "max": 0.006307138164336409
+      },
+      "final_com_delta_m": [
+        -9.43622961888102e-06,
+        -1.9210760514917075e-08,
+        7.999053058260763e-07
+      ],
+      "peak_vertical_ground_force_N": [
+        18.156358416457586,
+        17.106595286024824
+      ],
+      "mean_ground_load_last_2s_N": [
+        18.103074182060286,
+        17.034680934716885
+      ]
+    }
+  ]
+}

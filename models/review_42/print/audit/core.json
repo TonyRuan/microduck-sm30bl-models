@@ -1,0 +1,825 @@
+[
+  {
+    "name": "head_carrier",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 0.0608,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          57593.39
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          48546.76,
+          13.81
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          40088.34,
+          0.47,
+          0.04,
+          0.04,
+          0.04
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 2,
+        "max_five_mm3": [
+          32205.77,
+          119.92,
+          0.17,
+          0.17,
+          0.17
+        ]
+      }
+    }
+  },
+  {
+    "name": "head_pitch_yaw",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 0.1072,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          16795.08
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          11990.34,
+          51.32,
+          7.2,
+          4.2,
+          2.36
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          8183.77,
+          0.21,
+          0.04,
+          0.04,
+          0.04
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          5054.83,
+          2.06,
+          1.93,
+          0.81,
+          0.13
+        ]
+      }
+    }
+  },
+  {
+    "name": "head_yaw_roll",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 2,
+    "raster_volume_error_percent": 0.1656,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          44299.22,
+          0.09,
+          0.09,
+          0.04
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          33696.49,
+          5.06,
+          1.76,
+          1.71,
+          1.24
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          24751.39,
+          12.82,
+          9.22,
+          8.92,
+          8.49
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          17960.08,
+          5.23,
+          2.66,
+          1.67,
+          1.24
+        ]
+      }
+    }
+  },
+  {
+    "name": "left_roll_pitch",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 8,
+    "raster_volume_error_percent": 0.1422,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          28271.35,
+          0.56,
+          0.17,
+          0.17,
+          0.13
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          23689.72,
+          13.68,
+          0.69,
+          0.09,
+          0.04
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 2,
+        "max_five_mm3": [
+          19578.35,
+          128.24,
+          1.37,
+          0.04,
+          0.04
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          16163.79,
+          61.78,
+          0.13,
+          0.13,
+          0.13
+        ]
+      }
+    }
+  },
+  {
+    "name": "left_shin",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 3,
+    "raster_volume_error_percent": 0.4502,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          20309.5
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          16907.24
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          13784.61
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          10945.56,
+          0.69,
+          0.17,
+          0.17,
+          0.09
+        ]
+      }
+    }
+  },
+  {
+    "name": "left_yaw_roll",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 3,
+    "raster_volume_error_percent": 0.0889,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          55626.8,
+          4.12,
+          1.5,
+          1.33,
+          1.33
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          43142.67,
+          1.2,
+          0.34,
+          0.3,
+          0.3
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 3,
+        "max_five_mm3": [
+          32229.09,
+          280.45,
+          143.97,
+          36.14,
+          31.34
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 2,
+        "max_five_mm3": [
+          22474.86,
+          1614.07,
+          72.89,
+          41.25,
+          6.17
+        ]
+      }
+    }
+  },
+  {
+    "name": "neck_front",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 2.1606,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          4764.18
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          3390.64
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          2173.85
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          1130.53,
+          0.51,
+          0.51,
+          0.17,
+          0.17
+        ]
+      }
+    }
+  },
+  {
+    "name": "neck_rear",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 2.1606,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          4764.18
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          3390.64
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          2173.85
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          1130.53,
+          0.51,
+          0.51,
+          0.17,
+          0.17
+        ]
+      }
+    }
+  },
+  {
+    "name": "right_roll_pitch",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 10,
+    "raster_volume_error_percent": 0.0838,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          30443.91,
+          0.34,
+          0.3,
+          0.17,
+          0.17
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          25879.22,
+          13.85,
+          0.17,
+          0.04
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 2,
+        "max_five_mm3": [
+          21784.14,
+          120.86,
+          1.63,
+          0.43,
+          0.04
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          18369.36,
+          58.91,
+          38.03,
+          0.39,
+          0.21
+        ]
+      }
+    }
+  },
+  {
+    "name": "right_shin",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 0.6828,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          20352.63,
+          0.09
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          16955.99,
+          0.09
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          13828.3
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          10978.53,
+          0.17,
+          0.17,
+          0.17,
+          0.17
+        ]
+      }
+    }
+  },
+  {
+    "name": "right_yaw_roll",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 4,
+    "raster_volume_error_percent": 0.1972,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          57372.92,
+          1.54,
+          1.29,
+          1.24,
+          1.16
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          44514.45,
+          0.13,
+          0.13,
+          0.13,
+          0.13
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          33496.39,
+          90.64,
+          73.4,
+          7.42,
+          0.13
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 3,
+        "max_five_mm3": [
+          22677.14,
+          1573.38,
+          443.07,
+          24.48,
+          15.86
+        ]
+      }
+    }
+  },
+  {
+    "name": "trunk",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 7,
+    "raster_volume_error_percent": -0.0025,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          102914.06,
+          0.13,
+          0.09,
+          0.09,
+          0.04
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          84650.86,
+          0.21,
+          0.09,
+          0.04
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          68033.28,
+          0.09,
+          0.09
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          52975.92,
+          3.22,
+          1.24
+        ]
+      }
+    }
+  },
+  {
+    "name": "F01_fixed_saddle",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 3.7968,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          10281.85
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          7493.74
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          5035.07
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 2,
+        "max_five_mm3": [
+          1411.19,
+          1409.69,
+          41.46,
+          41.03,
+          32.33
+        ]
+      }
+    }
+  },
+  {
+    "name": "F02_moving_fork",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 2.8951,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          7737.65
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          5922.58
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          4279.7
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 2,
+        "max_five_mm3": [
+          2284.64,
+          589.32
+        ]
+      }
+    }
+  },
+  {
+    "name": "F03_drive_cheek",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 3.4184,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          2323.35
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          1591.39
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          968.37
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          479.56
+        ]
+      }
+    }
+  },
+  {
+    "name": "F04_bearing_cover",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 2.132,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          308.27
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          129.74
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 0,
+        "max_five_mm3": [
+          21.57,
+          0.3,
+          0.17
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 0,
+        "max_five_mm3": []
+      }
+    }
+  },
+  {
+    "name": "left_foot",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 1.2301,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          43183.83
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          32140.9,
+          55.74
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 2,
+        "max_five_mm3": [
+          21327.83,
+          439.13,
+          25.12,
+          7.5,
+          4.5
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 5,
+        "max_five_mm3": [
+          13121.38,
+          617.36,
+          594.63,
+          194.48,
+          103.46
+        ]
+      }
+    }
+  },
+  {
+    "name": "right_foot",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 1.5522,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          43327.25
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          32254.91,
+          55.27
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 3,
+        "max_five_mm3": [
+          20897.27,
+          528.05,
+          440.15,
+          6.43,
+          5.1
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 5,
+        "max_five_mm3": [
+          13138.27,
+          683.51,
+          615.38,
+          194.82,
+          103.24
+        ]
+      }
+    }
+  },
+  {
+    "name": "left_thigh",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 3.4053,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          20048.39
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          14979.75
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          10371.59
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          6250.79
+        ]
+      }
+    }
+  },
+  {
+    "name": "right_thigh",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 2.9462,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          19959.38
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          14908.67
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          10321.08
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          6219.19
+        ]
+      }
+    }
+  },
+  {
+    "name": "rear_tray",
+    "voxel_size_mm": 0.35,
+    "discarded_ambiguous_columns": 0,
+    "raster_volume_error_percent": 4.4326,
+    "cubic_erosion": {
+      "0.00": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          27905.37
+        ]
+      },
+      "0.35": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          20475.3
+        ]
+      },
+      "0.70": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          13707.74
+        ]
+      },
+      "1.05": {
+        "core_groups_above_100mm3": 1,
+        "max_five_mm3": [
+          7616.57
+        ]
+      }
+    }
+  }
+]

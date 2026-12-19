@@ -1,0 +1,6 @@
+﻿suite,case,tag,stage,getup,retry,within,duration_ms,cap_Nm,peak_actual_Nm,peak_request_Nm,rms_axis,max_rms_Nm,rms_margin_percent,rms1_axis,max_rms1_Nm,rms1_margin_percent,rms1_start_s,max_sat_axis,max_sat_ms,any_sat_ms,any_sat_percent,any_cap_sat_ms,any_speed_sat_ms,any_clipped_ms,peak_stop_Nm,head5_N,cad_pass,stand_and_cad
+derate,back,back_98,fall,1,0,0,2000,0.9610517,0.9610517,5.827621798,neck_pitch,0.940260944,2.163333762,neck_pitch,0.9610517,-0.0,1.0,neck_pitch,1847,1980,99.0,1977,51,1980,0.0,60.529279763,,
+derate,back,back_98,rise,1,0,0,16500,0.9610517,0.9610517,9.956952143,neck_pitch,0.550638138,42.704628938,neck_pitch,0.9610517,-0.0,3.655,neck_pitch,4078,5928,35.927272727,5458,1287,5928,0.919060603,59.073314274,,
+derate,back,back_98,first,1,0,0,8100,0.9610517,0.9610517,9.956952143,neck_pitch,0.744120414,22.572280536,neck_pitch,0.9610517,-0.0,3.655,neck_pitch,4078,5928,73.185185185,5458,1287,5928,,,,
+derate,back,back_98,active,1,0,0,8100,0.9610517,0.9610517,9.956952143,neck_pitch,0.744120414,22.572280536,neck_pitch,0.9610517,-0.0,3.655,neck_pitch,4078,5928,73.185185185,5458,1287,5928,,,,
+derate,back,back_98,last,1,0,0,1000,0.9610517,0.247625023,0.247625023,neck_pitch,0.247623602,74.234101893,neck_pitch,0.247623602,74.234101893,17.5,left_hip_yaw,0,0,0.0,0,0,0,,,,

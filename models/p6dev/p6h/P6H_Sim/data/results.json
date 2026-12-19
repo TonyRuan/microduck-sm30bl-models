@@ -1,0 +1,381 @@
+{
+ "nominal_new": {
+  "stand": 8,
+  "retry": 0,
+  "abort": 0,
+  "clear": 8,
+  "pass125": 8,
+  "both": 8,
+  "strict": 0,
+  "count": 8,
+  "saved": 0,
+  "cases": {
+   "ff": 1,
+   "fb": 1,
+   "prone": 1,
+   "back": 1,
+   "fl": 1,
+   "fr": 1,
+   "left": 1,
+   "right": 1
+  },
+  "stats": {
+   "head_fall_N": [
+    128.2428,
+    177.9456,
+    202.2191
+   ],
+   "head_rise_N": [
+    71.489,
+    82.3808,
+    93.1285
+   ],
+   "head_full_N": [
+    128.2428,
+    177.9456,
+    202.2191
+   ],
+   "ground_fall_N": [
+    269.112,
+    381.3268,
+    534.4583
+   ],
+   "ground_rise_N": [
+    156.2559,
+    170.8689,
+    175.3874
+   ],
+   "stop_fall_Nm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stop_rise_Nm": [
+    4.4837,
+    4.7143,
+    4.8226
+   ],
+   "max_deg": [
+    0.5579,
+    0.5979,
+    0.6045
+   ],
+   "sat_ms": [
+    5766.0,
+    5981.1,
+    6021.0
+   ],
+   "all_rad_s": [
+    8.0588,
+    11.9782,
+    12.2464
+   ],
+   "drive_rad_s": [
+    7.6296,
+    7.6408,
+    7.6435
+   ]
+  },
+  "bad": [],
+  "not_stable": []
+ },
+ "blind_new": {
+  "stand": 33,
+  "retry": 34,
+  "abort": 26,
+  "clear": 34,
+  "pass125": 28,
+  "both": 30,
+  "strict": 0,
+  "count": 64,
+  "saved": 2,
+  "cases": {
+   "ff": 4,
+   "fb": 3,
+   "prone": 2,
+   "back": 3,
+   "fl": 3,
+   "fr": 5,
+   "left": 3,
+   "right": 7
+  },
+  "stats": {
+   "head_fall_N": [
+    136.4024,
+    191.7736,
+    224.3451
+   ],
+   "head_rise_N": [
+    78.3903,
+    360.1143,
+    489.6111
+   ],
+   "head_full_N": [
+    147.1887,
+    360.1143,
+    489.6111
+   ],
+   "ground_fall_N": [
+    262.5185,
+    488.8764,
+    622.392
+   ],
+   "ground_rise_N": [
+    162.1216,
+    428.2367,
+    501.1333
+   ],
+   "stop_fall_Nm": [
+    0.0,
+    0.0,
+    0.6572
+   ],
+   "stop_rise_Nm": [
+    5.3081,
+    12.1261,
+    13.128
+   ],
+   "max_deg": [
+    0.7256,
+    1.549,
+    1.7693
+   ],
+   "sat_ms": [
+    6035.5,
+    9810.8,
+    12400.0
+   ],
+   "all_rad_s": [
+    11.6361,
+    15.2137,
+    17.9869
+   ],
+   "drive_rad_s": [
+    7.6356,
+    11.6246,
+    13.1927
+   ]
+  },
+  "bad": [
+   "ff2",
+   "ff4",
+   "ff5",
+   "ff6",
+   "fb1",
+   "fb2",
+   "fb4",
+   "fb5",
+   "fb7",
+   "prone0",
+   "prone1",
+   "prone2",
+   "prone5",
+   "prone6",
+   "prone7",
+   "back2",
+   "back5",
+   "back7",
+   "fl3",
+   "fl4",
+   "fl6",
+   "fl7",
+   "fr0",
+   "fr1",
+   "fr4",
+   "left1",
+   "left2",
+   "left4",
+   "left5",
+   "right2"
+  ],
+  "not_stable": [
+   "ff2",
+   "ff4",
+   "ff5",
+   "fb1",
+   "fb2",
+   "fb4",
+   "fb7",
+   "prone0",
+   "prone1",
+   "prone2",
+   "prone5",
+   "prone6",
+   "back1",
+   "back2",
+   "back5",
+   "back6",
+   "back7",
+   "fl1",
+   "fl3",
+   "fl4",
+   "fl6",
+   "fl7",
+   "fr0",
+   "fr1",
+   "fr4",
+   "left1",
+   "left2",
+   "left3",
+   "left4",
+   "left5",
+   "right2"
+  ]
+ },
+ "range_new": {
+  "stand": 8,
+  "retry": 44,
+  "abort": 39,
+  "clear": 14,
+  "pass125": 2,
+  "both": 4,
+  "strict": 0,
+  "count": 48,
+  "saved": 2,
+  "cases": {
+   "ff": 1,
+   "fb": 1,
+   "prone": 0,
+   "back": 1,
+   "fl": 0,
+   "fr": 0,
+   "left": 0,
+   "right": 1
+  },
+  "stats": {
+   "head_fall_N": [
+    135.3925,
+    197.8616,
+    295.5757
+   ],
+   "head_rise_N": [
+    86.8272,
+    372.9693,
+    489.6578
+   ],
+   "head_full_N": [
+    171.7551,
+    372.9693,
+    489.6578
+   ],
+   "ground_fall_N": [
+    261.0829,
+    490.2496,
+    690.4606
+   ],
+   "ground_rise_N": [
+    208.5228,
+    438.5853,
+    503.2776
+   ],
+   "stop_fall_Nm": [
+    0.0,
+    0.9931,
+    12.9132
+   ],
+   "stop_rise_Nm": [
+    7.8792,
+    13.5042,
+    17.8354
+   ],
+   "max_deg": [
+    0.8497,
+    1.6592,
+    1.7724
+   ],
+   "sat_ms": [
+    7172.5,
+    9697.4,
+    10852.0
+   ],
+   "all_rad_s": [
+    12.2796,
+    16.2065,
+    18.8072
+   ],
+   "drive_rad_s": [
+    7.6397,
+    12.7229,
+    13.17
+   ]
+  },
+  "bad": [
+   "ff1",
+   "ff2",
+   "ff3",
+   "ff5",
+   "fb0",
+   "fb3",
+   "fb4",
+   "prone0",
+   "prone1",
+   "prone4",
+   "prone5",
+   "back1",
+   "back2",
+   "back4",
+   "back5",
+   "fl0",
+   "fl1",
+   "fl2",
+   "fl3",
+   "fl4",
+   "fl5",
+   "fr0",
+   "fr1",
+   "fr4",
+   "fr5",
+   "left0",
+   "left1",
+   "left2",
+   "left3",
+   "left4",
+   "left5",
+   "right0",
+   "right2",
+   "right5"
+  ],
+  "not_stable": [
+   "ff1",
+   "ff2",
+   "ff3",
+   "ff4",
+   "ff5",
+   "fb0",
+   "fb2",
+   "fb3",
+   "fb4",
+   "fb5",
+   "prone0",
+   "prone1",
+   "prone2",
+   "prone3",
+   "prone4",
+   "prone5",
+   "back1",
+   "back2",
+   "back3",
+   "back5",
+   "fl1",
+   "fl2",
+   "fl3",
+   "fl4",
+   "fl5",
+   "fr0",
+   "fr1",
+   "fr2",
+   "fr3",
+   "fr5",
+   "left0",
+   "left1",
+   "left3",
+   "left4",
+   "left5",
+   "right0",
+   "right1",
+   "right2",
+   "right4",
+   "right5"
+  ]
+ }
+}

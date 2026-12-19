@@ -1,0 +1,65 @@
+{
+  "tag": "S0",
+  "size": 0.83,
+  "tets": 102421,
+  "nodes": 24815,
+  "fixed_nodes": 336,
+  "cases": {
+    "ears_x": {
+      "compliance_mm": 0.10725321248898186,
+      "max_disp_mm": 0.20419512501849757,
+      "body_p99_MPa": 2.1965828385734234,
+      "window_p99_MPa": 0.4156773326615207,
+      "window_peak_MPa": 1.0746327588740339
+    },
+    "ears_y": {
+      "compliance_mm": 0.4558455073269436,
+      "max_disp_mm": 1.0324129732894702,
+      "body_p99_MPa": 4.428500611225552,
+      "window_p99_MPa": 0.6490457302675794,
+      "window_peak_MPa": 1.2521038368757107
+    },
+    "ears_z": {
+      "compliance_mm": 0.4766211021091803,
+      "max_disp_mm": 0.8951264922668343,
+      "body_p99_MPa": 4.222394756370138,
+      "window_p99_MPa": 0.6831239465586798,
+      "window_peak_MPa": 1.2082181290744733
+    },
+    "bearing_x": {
+      "compliance_mm": 0.15627892211492334,
+      "max_disp_mm": 0.3465005591920867,
+      "body_p99_MPa": 2.8545366514874178,
+      "window_p99_MPa": 0.7863882888971604,
+      "window_peak_MPa": 1.6247572162788089
+    },
+    "bearing_y": {
+      "compliance_mm": 0.3474812575322859,
+      "max_disp_mm": 0.6600723740085425,
+      "body_p99_MPa": 3.63752012985356,
+      "window_p99_MPa": 0.8522753154913075,
+      "window_peak_MPa": 1.5329276492346418
+    },
+    "bearing_z": {
+      "compliance_mm": 0.3929014827940268,
+      "max_disp_mm": 0.6766068572018032,
+      "body_p99_MPa": 3.953319141021739,
+      "window_p99_MPa": 0.8108450186801961,
+      "window_peak_MPa": 1.59471609178129
+    },
+    "torque_x": {
+      "compliance_mm": 0.1584124667014846,
+      "max_disp_mm": 0.4287157671167454,
+      "body_p99_MPa": 2.8008775852037764,
+      "window_p99_MPa": 0.6038623721054336,
+      "window_peak_MPa": 1.4721583127627553
+    },
+    "torque_z": {
+      "compliance_mm": 0.3870636945449196,
+      "max_disp_mm": 0.7993633809574494,
+      "body_p99_MPa": 4.086355015423487,
+      "window_p99_MPa": 0.6530966688435482,
+      "window_peak_MPa": 1.1336420453397817
+    }
+  }
+}

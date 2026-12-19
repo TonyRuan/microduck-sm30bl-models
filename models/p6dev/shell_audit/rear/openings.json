@@ -1,0 +1,271 @@
+{
+  "L": {
+    "crown relief": {
+      "original_excess_mm3": 2585.3655980370513,
+      "bounds": [
+        9.0,
+        1.0,
+        400.03993613239345,
+        62.0,
+        30.0,
+        416.7826927084426
+      ],
+      "intersections": {
+        "head_yaw/F02_moving_fork": [
+          [
+            0.0,
+            11.0
+          ],
+          [
+            -10.0,
+            -8.0
+          ],
+          [
+            -10.0,
+            11.0
+          ],
+          [
+            8.0,
+            11.0
+          ]
+        ],
+        "head_yaw/F03_drive_cheek": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -8.0
+          ],
+          [
+            0.0,
+            11.0
+          ],
+          [
+            -10.0,
+            0.0
+          ],
+          [
+            -10.0,
+            -8.0
+          ],
+          [
+            -10.0,
+            11.0
+          ],
+          [
+            8.0,
+            0.0
+          ],
+          [
+            8.0,
+            -8.0
+          ],
+          [
+            8.0,
+            11.0
+          ]
+        ]
+      }
+    },
+    "ear relief": {
+      "original_excess_mm3": 4063.408607181425,
+      "bounds": [
+        10.0,
+        40.0,
+        348.69894142131494,
+        75.0,
+        68.92404247981786,
+        399.0
+      ],
+      "intersections": {
+        "mouth/F01_fixed_saddle": [
+          0.0
+        ],
+        "mouth/REF_SM30BL_case": [
+          0.0
+        ],
+        "head_carrier": [
+          0.0
+        ],
+        "mouth/F02_moving_fork": [
+          0.0,
+          15.0,
+          30.0
+        ],
+        "lower_bill": [
+          0.0
+        ],
+        "mouth/fixed_hardware": [
+          0.0
+        ],
+        "mouth/fixed_negative_port_heads": [
+          0.0
+        ],
+        "mouth/fixed_negative_port_shanks": [
+          0.0
+        ]
+      }
+    },
+    "rear service": {
+      "original_excess_mm3": 1999.3786268976828,
+      "bounds": [
+        -46.94388097281653,
+        1.0,
+        348.70822400000003,
+        -34.0,
+        37.0,
+        383.0
+      ],
+      "intersections": {
+        "head_roll/F02_moving_fork": [
+          0.0,
+          -8.0,
+          11.0
+        ],
+        "head_roll/REF_5x3p2x8_sleeve": [
+          0.0,
+          -8.0,
+          11.0
+        ],
+        "head_roll/F01_fixed_saddle": [
+          0.0
+        ],
+        "head_roll/F04_bearing_cover": [
+          0.0
+        ],
+        "head_roll/REF_MR105ZZ": [
+          0.0
+        ],
+        "head_roll/moving_hardware": [
+          0.0,
+          -8.0,
+          11.0
+        ]
+      }
+    }
+  },
+  "R": {
+    "crown relief": {
+      "original_excess_mm3": 2753.894999277192,
+      "bounds": [
+        9.0,
+        -30.0,
+        400.03993578689835,
+        62.0,
+        -1.0,
+        416.74562006697965
+      ],
+      "intersections": {
+        "head_yaw/F02_moving_fork": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -10.0,
+            0.0
+          ],
+          [
+            -10.0,
+            -8.0
+          ]
+        ],
+        "head_yaw/F03_drive_cheek": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -8.0
+          ],
+          [
+            0.0,
+            11.0
+          ],
+          [
+            -10.0,
+            0.0
+          ],
+          [
+            -10.0,
+            -8.0
+          ],
+          [
+            -10.0,
+            11.0
+          ],
+          [
+            8.0,
+            0.0
+          ],
+          [
+            8.0,
+            -8.0
+          ],
+          [
+            8.0,
+            11.0
+          ]
+        ]
+      }
+    },
+    "ear relief": {
+      "original_excess_mm3": 3179.262375358256,
+      "bounds": [
+        10.0,
+        -69.26543761274107,
+        348.7082239999995,
+        75.0,
+        -40.0,
+        399.0
+      ],
+      "intersections": {}
+    },
+    "rear service": {
+      "original_excess_mm3": 1578.925467322743,
+      "bounds": [
+        -46.94801996532896,
+        -37.0,
+        348.7082239999994,
+        -34.0,
+        -1.0,
+        383.0
+      ],
+      "intersections": {
+        "head_roll/F02_moving_fork": [
+          0.0,
+          -8.0,
+          11.0
+        ],
+        "head_roll/REF_5x3p2x8_sleeve": [
+          0.0,
+          -8.0,
+          11.0
+        ],
+        "head_roll/F01_fixed_saddle": [
+          0.0
+        ],
+        "head_roll/F04_bearing_cover": [
+          0.0
+        ],
+        "head_roll/REF_MR105ZZ": [
+          0.0
+        ],
+        "head_roll/REF_SM30BL_case": [
+          0.0
+        ],
+        "head_roll/moving_hardware": [
+          0.0,
+          -8.0,
+          11.0
+        ],
+        "head_roll/rear_plugs": [
+          0.0
+        ]
+      }
+    }
+  }
+}

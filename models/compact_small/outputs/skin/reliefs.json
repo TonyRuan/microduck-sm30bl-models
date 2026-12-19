@@ -1,0 +1,100 @@
+{
+  "sampled_contact_patch_count": {
+    "head_R / head_yaw:moving": 40,
+    "head_R / head_roll:fixed": 4,
+    "head_R / head_roll:moving": 58,
+    "head_R / head_roll:rear_plugs": 3,
+    "head_R / head_roll:moving_hardware": 29,
+    "head_R / head_carrier": 1,
+    "head_L / head_yaw:moving": 38,
+    "head_L / head_roll:fixed": 3,
+    "head_L / head_roll:moving": 94,
+    "head_L / head_roll:moving_hardware": 29,
+    "head_L / mouth:fixed": 3,
+    "head_L / mouth:moving": 17,
+    "head_L / mouth:fixed_hardware": 2,
+    "head_L / head_carrier": 1,
+    "body_L / left_hip_yaw:fixed": 5,
+    "body_L / left_hip_yaw:moving": 14,
+    "body_L / left_hip_yaw:rear_plugs": 2,
+    "body_L / left_hip_yaw:fixed_hardware": 3,
+    "body_L / left_hip_yaw:moving_hardware": 7,
+    "body_L / left_hip_yaw:fixed_negative_port_heads": 2,
+    "body_L / neck_pitch:moving": 1,
+    "body_L / neck_pitch:moving_hardware": 1,
+    "body_L / trunk": 1,
+    "body_L / left_yaw_roll": 8,
+    "body_L / rear_tray": 2,
+    "body_R / neck_pitch:fixed": 21,
+    "body_R / neck_pitch:moving": 1,
+    "body_R / neck_pitch:rear_plugs": 7,
+    "body_R / neck_pitch:fixed_hardware": 6,
+    "body_R / neck_pitch:moving_hardware": 2,
+    "body_R / right_hip_yaw:fixed": 5,
+    "body_R / right_hip_yaw:moving": 14,
+    "body_R / right_hip_yaw:rear_plugs": 2,
+    "body_R / right_hip_yaw:fixed_hardware": 3,
+    "body_R / right_hip_yaw:moving_hardware": 7,
+    "body_R / right_hip_yaw:fixed_positive_port_heads": 2,
+    "body_R / trunk": 1,
+    "body_R / right_yaw_roll": 7,
+    "body_R / rear_tray": 2,
+    "lower_bill / mouth:fixed": 23,
+    "lower_bill / mouth:moving": 2,
+    "lower_bill / mouth:rear_plugs": 10,
+    "lower_bill / mouth:fixed_hardware": 13,
+    "lower_bill / mouth:moving_hardware": 1,
+    "left_foot / left_ankle:moving": 4,
+    "right_foot / right_ankle:moving": 4,
+    "body_L / left_roll_pitch": 2,
+    "left_foot / left_ankle:fixed": 3,
+    "head_R / head_pitch:moving": 2,
+    "head_L / head_yaw_roll": 2,
+    "head_L / head_pitch:moving": 1,
+    "right_foot / right_ankle:fixed": 3
+  },
+  "material": {
+    "head_R": {
+      "before_cm3": 75.08,
+      "after_cm3": 71.467,
+      "cutout_islands": 161,
+      "discarded_cm3": 0.0
+    },
+    "head_L": {
+      "before_cm3": 73.717,
+      "after_cm3": 66.999,
+      "cutout_islands": 202,
+      "discarded_cm3": 0.184
+    },
+    "body_L": {
+      "before_cm3": 36.394,
+      "after_cm3": 29.022,
+      "cutout_islands": 48,
+      "discarded_cm3": 0.0
+    },
+    "body_R": {
+      "before_cm3": 37.955,
+      "after_cm3": 28.631,
+      "cutout_islands": 80,
+      "discarded_cm3": 0.107
+    },
+    "lower_bill": {
+      "before_cm3": 54.308,
+      "after_cm3": 51.934,
+      "cutout_islands": 49,
+      "discarded_cm3": 0.022
+    },
+    "left_foot": {
+      "before_cm3": 43.956,
+      "after_cm3": 42.827,
+      "cutout_islands": 7,
+      "discarded_cm3": 0.0
+    },
+    "right_foot": {
+      "before_cm3": 43.962,
+      "after_cm3": 42.833,
+      "cutout_islands": 7,
+      "discarded_cm3": 0.0
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "components": 242,
+  "tested": 400,
+  "groups": {
+    "2": {
+      "poses": 100,
+      "with_intersection": 0,
+      "pair_detections": 0
+    },
+    "4": {
+      "poses": 100,
+      "with_intersection": 0,
+      "pair_detections": 0
+    },
+    "8": {
+      "poses": 100,
+      "with_intersection": 14,
+      "pair_detections": 27
+    },
+    "12": {
+      "poses": 100,
+      "with_intersection": 33,
+      "pair_detections": 109
+    }
+  },
+  "disagreements": [],
+  "bvh_build_seconds": 2.9825847500469536,
+  "replay_seconds": 3.747682041954249,
+  "geometry_sha256": "d31c115e12887e09cd57467aa9772e7cf74ff87f902c03a89e47be94a5e09048"
+}

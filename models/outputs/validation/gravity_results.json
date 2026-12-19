@@ -1,0 +1,609 @@
+{
+  "inputs": {
+    "payload_g": 250,
+    "payload_xyz_mm": [
+      -50,
+      0,
+      350
+    ],
+    "print_density_g_cm3": 1.27
+  },
+  "A2": {
+    "pitch_sensitivity": [
+      {
+        "joint": "neck_pitch",
+        "angle_deg": -5,
+        "hold_Nm": 0.57153
+      },
+      {
+        "joint": "neck_pitch",
+        "angle_deg": 0,
+        "hold_Nm": 0.45385
+      },
+      {
+        "joint": "neck_pitch",
+        "angle_deg": 5,
+        "hold_Nm": 0.33272
+      },
+      {
+        "joint": "head_pitch",
+        "angle_deg": -5,
+        "hold_Nm": -0.39568
+      },
+      {
+        "joint": "head_pitch",
+        "angle_deg": 0,
+        "hold_Nm": -0.45385
+      },
+      {
+        "joint": "head_pitch",
+        "angle_deg": 5,
+        "hold_Nm": -0.50857
+      }
+    ],
+    "double": {
+      "max_virtual_work_error_Nm": 4.5237175116952244e-11,
+      "total_mass_g": 3431.5,
+      "com_mm": [
+        6.189,
+        -0.596,
+        319.98
+      ],
+      "support_margin_mm": 44.757,
+      "trunk_fixture_couple_Nm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "reaction": {
+        "left": {
+          "cop_mm": [
+            6.189,
+            59.16
+          ],
+          "vertical_N": 16.59048
+        },
+        "right": {
+          "cop_mm": [
+            6.189,
+            -58.704
+          ],
+          "vertical_N": 17.06125
+        }
+      },
+      "joints": {
+        "left_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "left_hip_roll": {
+          "hold_Nm": 0.01013,
+          "rated_fraction": 0.0103
+        },
+        "left_hip_pitch": {
+          "hold_Nm": 0.09601,
+          "rated_fraction": 0.0979
+        },
+        "left_knee": {
+          "hold_Nm": -0.09601,
+          "rated_fraction": 0.0979
+        },
+        "left_ankle": {
+          "hold_Nm": 0.09601,
+          "rated_fraction": 0.0979
+        },
+        "right_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "right_hip_roll": {
+          "hold_Nm": -0.01831,
+          "rated_fraction": 0.0187
+        },
+        "right_hip_pitch": {
+          "hold_Nm": -0.09892,
+          "rated_fraction": 0.1009
+        },
+        "right_knee": {
+          "hold_Nm": 0.09892,
+          "rated_fraction": 0.1009
+        },
+        "right_ankle": {
+          "hold_Nm": -0.09892,
+          "rated_fraction": 0.1009
+        },
+        "neck_pitch": {
+          "hold_Nm": 0.45385,
+          "rated_fraction": 0.4628
+        },
+        "head_pitch": {
+          "hold_Nm": -0.45385,
+          "rated_fraction": 0.4628
+        },
+        "head_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "head_roll": {
+          "hold_Nm": 0.00379,
+          "rated_fraction": 0.0039
+        },
+        "mouth": {
+          "hold_Nm": -0.01077,
+          "rated_fraction": 0.011
+        }
+      }
+    },
+    "assisted_left": {
+      "max_virtual_work_error_Nm": 8.837308662634769e-11,
+      "total_mass_g": 3431.5,
+      "com_mm": [
+        6.189,
+        -0.596,
+        319.98
+      ],
+      "support_margin_mm": -27.302,
+      "trunk_fixture_couple_Nm": [
+        -0.91877,
+        -0.00054,
+        -0.0
+      ],
+      "reaction": {
+        "left": {
+          "cop_mm": [
+            6.173,
+            26.706
+          ],
+          "vertical_N": 33.65173
+        }
+      },
+      "joints": {
+        "left_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "left_hip_roll": {
+          "hold_Nm": 1.11659,
+          "rated_fraction": 1.1386
+        },
+        "left_hip_pitch": {
+          "hold_Nm": 0.20105,
+          "rated_fraction": 0.205
+        },
+        "left_knee": {
+          "hold_Nm": -0.20105,
+          "rated_fraction": 0.205
+        },
+        "left_ankle": {
+          "hold_Nm": 0.20105,
+          "rated_fraction": 0.205
+        },
+        "right_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "right_hip_roll": {
+          "hold_Nm": 0.00381,
+          "rated_fraction": 0.0039
+        },
+        "right_hip_pitch": {
+          "hold_Nm": 0.00666,
+          "rated_fraction": 0.0068
+        },
+        "right_knee": {
+          "hold_Nm": -0.00666,
+          "rated_fraction": 0.0068
+        },
+        "right_ankle": {
+          "hold_Nm": 0.00666,
+          "rated_fraction": 0.0068
+        },
+        "neck_pitch": {
+          "hold_Nm": 0.45385,
+          "rated_fraction": 0.4628
+        },
+        "head_pitch": {
+          "hold_Nm": -0.45385,
+          "rated_fraction": 0.4628
+        },
+        "head_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "head_roll": {
+          "hold_Nm": 0.00379,
+          "rated_fraction": 0.0039
+        },
+        "mouth": {
+          "hold_Nm": -0.01077,
+          "rated_fraction": 0.011
+        }
+      }
+    },
+    "assisted_right": {
+      "max_virtual_work_error_Nm": 1.0380207804416841e-10,
+      "total_mass_g": 3431.5,
+      "com_mm": [
+        6.189,
+        -0.596,
+        319.98
+      ],
+      "support_margin_mm": -26.078,
+      "trunk_fixture_couple_Nm": [
+        0.87757,
+        -0.0005,
+        -0.0
+      ],
+      "reaction": {
+        "right": {
+          "cop_mm": [
+            6.174,
+            -26.674
+          ],
+          "vertical_N": 33.65173
+        }
+      },
+      "joints": {
+        "left_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "left_hip_roll": {
+          "hold_Nm": -0.00381,
+          "rated_fraction": 0.0039
+        },
+        "left_hip_pitch": {
+          "hold_Nm": -0.00667,
+          "rated_fraction": 0.0068
+        },
+        "left_knee": {
+          "hold_Nm": 0.00667,
+          "rated_fraction": 0.0068
+        },
+        "left_ankle": {
+          "hold_Nm": -0.00667,
+          "rated_fraction": 0.0068
+        },
+        "right_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "right_hip_roll": {
+          "hold_Nm": -1.11766,
+          "rated_fraction": 1.1397
+        },
+        "right_hip_pitch": {
+          "hold_Nm": -0.20109,
+          "rated_fraction": 0.2051
+        },
+        "right_knee": {
+          "hold_Nm": 0.20109,
+          "rated_fraction": 0.2051
+        },
+        "right_ankle": {
+          "hold_Nm": -0.20109,
+          "rated_fraction": 0.2051
+        },
+        "neck_pitch": {
+          "hold_Nm": 0.45385,
+          "rated_fraction": 0.4628
+        },
+        "head_pitch": {
+          "hold_Nm": -0.45385,
+          "rated_fraction": 0.4628
+        },
+        "head_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "head_roll": {
+          "hold_Nm": 0.00379,
+          "rated_fraction": 0.0039
+        },
+        "mouth": {
+          "hold_Nm": -0.01077,
+          "rated_fraction": 0.011
+        }
+      }
+    }
+  },
+  "A1_limited": {
+    "pitch_sensitivity": [
+      {
+        "joint": "neck_pitch",
+        "angle_deg": -5,
+        "hold_Nm": 0.55734
+      },
+      {
+        "joint": "neck_pitch",
+        "angle_deg": 0,
+        "hold_Nm": 0.44255
+      },
+      {
+        "joint": "neck_pitch",
+        "angle_deg": 5,
+        "hold_Nm": 0.32439
+      },
+      {
+        "joint": "head_pitch",
+        "angle_deg": -5,
+        "hold_Nm": -0.38563
+      },
+      {
+        "joint": "head_pitch",
+        "angle_deg": 0,
+        "hold_Nm": -0.44255
+      },
+      {
+        "joint": "head_pitch",
+        "angle_deg": 5,
+        "hold_Nm": -0.4961
+      }
+    ],
+    "double": {
+      "max_virtual_work_error_Nm": 4.4033318657987763e-11,
+      "total_mass_g": 3341.5,
+      "com_mm": [
+        6.027,
+        -0.592,
+        320.236
+      ],
+      "support_margin_mm": 44.595,
+      "trunk_fixture_couple_Nm": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "reaction": {
+        "left": {
+          "cop_mm": [
+            6.027,
+            59.16
+          ],
+          "vertical_N": 16.15643
+        },
+        "right": {
+          "cop_mm": [
+            6.027,
+            -58.704
+          ],
+          "vertical_N": 16.6127
+        }
+      },
+      "joints": {
+        "left_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "left_hip_roll": {
+          "hold_Nm": 0.00983,
+          "rated_fraction": 0.0125
+        },
+        "left_hip_pitch": {
+          "hold_Nm": 0.09071,
+          "rated_fraction": 0.1156
+        },
+        "left_knee": {
+          "hold_Nm": -0.09071,
+          "rated_fraction": 0.1156
+        },
+        "left_ankle": {
+          "hold_Nm": 0.09071,
+          "rated_fraction": 0.1156
+        },
+        "right_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "right_hip_roll": {
+          "hold_Nm": -0.01779,
+          "rated_fraction": 0.0227
+        },
+        "right_hip_pitch": {
+          "hold_Nm": -0.09346,
+          "rated_fraction": 0.1191
+        },
+        "right_knee": {
+          "hold_Nm": 0.09346,
+          "rated_fraction": 0.1191
+        },
+        "right_ankle": {
+          "hold_Nm": -0.09346,
+          "rated_fraction": 0.1191
+        },
+        "neck_pitch": {
+          "hold_Nm": 0.44255,
+          "rated_fraction": 0.5641
+        },
+        "head_pitch": {
+          "hold_Nm": -0.44255,
+          "rated_fraction": 0.5641
+        },
+        "head_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "head_roll": {
+          "hold_Nm": 0.00373,
+          "rated_fraction": 0.0048
+        },
+        "mouth": {
+          "hold_Nm": -0.01077,
+          "rated_fraction": 0.0137
+        }
+      }
+    },
+    "assisted_left": {
+      "max_virtual_work_error_Nm": 7.46138706375632e-11,
+      "total_mass_g": 3341.5,
+      "com_mm": [
+        6.027,
+        -0.592,
+        320.236
+      ],
+      "support_margin_mm": -27.298,
+      "trunk_fixture_couple_Nm": [
+        -0.89455,
+        -0.00053,
+        -0.0
+      ],
+      "reaction": {
+        "left": {
+          "cop_mm": [
+            6.011,
+            26.706
+          ],
+          "vertical_N": 32.76913
+        }
+      },
+      "joints": {
+        "left_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "left_hip_roll": {
+          "hold_Nm": 1.08727,
+          "rated_fraction": 1.3859
+        },
+        "left_hip_pitch": {
+          "hold_Nm": 0.1903,
+          "rated_fraction": 0.2426
+        },
+        "left_knee": {
+          "hold_Nm": -0.1903,
+          "rated_fraction": 0.2426
+        },
+        "left_ankle": {
+          "hold_Nm": 0.1903,
+          "rated_fraction": 0.2426
+        },
+        "right_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "right_hip_roll": {
+          "hold_Nm": 0.00375,
+          "rated_fraction": 0.0048
+        },
+        "right_hip_pitch": {
+          "hold_Nm": 0.00666,
+          "rated_fraction": 0.0085
+        },
+        "right_knee": {
+          "hold_Nm": -0.00666,
+          "rated_fraction": 0.0085
+        },
+        "right_ankle": {
+          "hold_Nm": 0.00666,
+          "rated_fraction": 0.0085
+        },
+        "neck_pitch": {
+          "hold_Nm": 0.44255,
+          "rated_fraction": 0.5641
+        },
+        "head_pitch": {
+          "hold_Nm": -0.44255,
+          "rated_fraction": 0.5641
+        },
+        "head_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "head_roll": {
+          "hold_Nm": 0.00373,
+          "rated_fraction": 0.0048
+        },
+        "mouth": {
+          "hold_Nm": -0.01077,
+          "rated_fraction": 0.0137
+        }
+      }
+    },
+    "assisted_right": {
+      "max_virtual_work_error_Nm": 3.737493647903989e-11,
+      "total_mass_g": 3341.5,
+      "com_mm": [
+        6.027,
+        -0.592,
+        320.236
+      ],
+      "support_margin_mm": -26.082,
+      "trunk_fixture_couple_Nm": [
+        0.85468,
+        -0.00049,
+        -0.0
+      ],
+      "reaction": {
+        "right": {
+          "cop_mm": [
+            6.012,
+            -26.674
+          ],
+          "vertical_N": 32.76913
+        }
+      },
+      "joints": {
+        "left_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "left_hip_roll": {
+          "hold_Nm": -0.00374,
+          "rated_fraction": 0.0048
+        },
+        "left_hip_pitch": {
+          "hold_Nm": -0.00667,
+          "rated_fraction": 0.0085
+        },
+        "left_knee": {
+          "hold_Nm": 0.00667,
+          "rated_fraction": 0.0085
+        },
+        "left_ankle": {
+          "hold_Nm": -0.00667,
+          "rated_fraction": 0.0085
+        },
+        "right_hip_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "right_hip_roll": {
+          "hold_Nm": -1.08831,
+          "rated_fraction": 1.3872
+        },
+        "right_hip_pitch": {
+          "hold_Nm": -0.19034,
+          "rated_fraction": 0.2426
+        },
+        "right_knee": {
+          "hold_Nm": 0.19034,
+          "rated_fraction": 0.2426
+        },
+        "right_ankle": {
+          "hold_Nm": -0.19034,
+          "rated_fraction": 0.2426
+        },
+        "neck_pitch": {
+          "hold_Nm": 0.44255,
+          "rated_fraction": 0.5641
+        },
+        "head_pitch": {
+          "hold_Nm": -0.44255,
+          "rated_fraction": 0.5641
+        },
+        "head_yaw": {
+          "hold_Nm": -0.0,
+          "rated_fraction": 0.0
+        },
+        "head_roll": {
+          "hold_Nm": 0.00373,
+          "rated_fraction": 0.0048
+        },
+        "mouth": {
+          "hold_Nm": -0.01077,
+          "rated_fraction": 0.0137
+        }
+      }
+    }
+  }
+}

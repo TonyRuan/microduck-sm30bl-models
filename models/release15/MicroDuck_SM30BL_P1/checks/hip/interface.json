@@ -1,0 +1,252 @@
+{
+  "normalization_mm": 5.351910903251796e-06,
+  "orientation_det": 1.000000009992109,
+  "cad_print": [
+    {
+      "watertight": true,
+      "positive": true,
+      "count": 1,
+      "euler": -72,
+      "degenerate": 0,
+      "area_min": 6.818787917680038e-07
+    },
+    {
+      "watertight": true,
+      "positive": true,
+      "count": 1,
+      "euler": -72,
+      "degenerate": 0,
+      "area_min": 6.764218358952114e-07
+    }
+  ],
+  "delta_plus_mm3": 0.00011039601072286031,
+  "delta_minus_mm3": 74.04012502785369,
+  "ports": [
+    {
+      "joint": "left_hip_yaw",
+      "number": 1,
+      "center": [
+        -14.641052,
+        47.5,
+        214.44795200000002
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "left_hip_yaw",
+      "number": 2,
+      "center": [
+        -14.641052,
+        47.5,
+        202.44795200000002
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "left_hip_yaw",
+      "number": 3,
+      "center": [
+        -14.641052,
+        35.5,
+        214.44795200000002
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "left_hip_yaw",
+      "number": 4,
+      "center": [
+        -14.641052,
+        35.5,
+        202.44795200000002
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "right_hip_yaw",
+      "number": 1,
+      "center": [
+        -14.641052,
+        -47.5,
+        214.44795200000002
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "right_hip_yaw",
+      "number": 2,
+      "center": [
+        -14.641052,
+        -47.5,
+        202.44795200000002
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "right_hip_yaw",
+      "number": 3,
+      "center": [
+        -14.641052,
+        -35.5,
+        214.44795200000002
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "right_hip_yaw",
+      "number": 4,
+      "center": [
+        -14.641052,
+        -35.5,
+        202.44795200000002
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "neck_pitch",
+      "number": 1,
+      "center": [
+        47.85902,
+        -9.0,
+        194.24795199999997
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "neck_pitch",
+      "number": 2,
+      "center": [
+        47.85902,
+        3.0,
+        194.24795199999997
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "neck_pitch",
+      "number": 3,
+      "center": [
+        57.85902,
+        -9.0,
+        194.24795199999997
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    },
+    {
+      "joint": "neck_pitch",
+      "number": 4,
+      "center": [
+        57.85902,
+        3.0,
+        194.24795199999997
+      ],
+      "loss_mm3": 0.0,
+      "entry_obstruction_mm3": 0.0
+    }
+  ],
+  "old_sample": [
+    {
+      "side": "left",
+      "input_deg": [
+        5.98562842,
+        -8.55119808
+      ],
+      "comparison": {
+        "old": {
+          "matches": 0,
+          "near_mm": 0.21126121413136206,
+          "position": [
+            [
+              40.04459666085232,
+              16.289056890434942,
+              145.27547618146488
+            ],
+            [
+              40.253432987619114,
+              16.257337825283614,
+              145.27902443804143
+            ]
+          ]
+        },
+        "new": {
+          "matches": 0,
+          "near_mm": 1.564768794320955,
+          "position": [
+            [
+              40.20834830018288,
+              17.850817885712935,
+              148.2998493707958
+            ],
+            [
+              40.20372393089225,
+              16.57791798713007,
+              149.2099075244745
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "side": "right",
+      "input_deg": [
+        -5.98562842,
+        8.55119808
+      ],
+      "comparison": {
+        "old": {
+          "matches": 4,
+          "near_mm": 0.0,
+          "position": [
+            [
+              36.58006208714286,
+              -16.810287718156857,
+              145.70802648200782
+            ],
+            [
+              40.088296808798084,
+              -16.705841643421792,
+              146.3218887124083
+            ],
+            [
+              40.074374930573754,
+              -16.584718979621705,
+              146.06346344651155
+            ],
+            [
+              40.074374930573754,
+              -16.584718979621705,
+              146.06346344651155
+            ]
+          ]
+        },
+        "new": {
+          "matches": 0,
+          "near_mm": 1.564876704385408,
+          "position": [
+            [
+              40.20807578296876,
+              -17.848218786508298,
+              148.29621262151682
+            ],
+            [
+              40.203062316793485,
+              -16.575245864971542,
+              149.20635211968138
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

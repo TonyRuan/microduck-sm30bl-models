@@ -1,0 +1,115 @@
+{
+ "check": 3,
+ "skips": [],
+ "first": {
+  "WALL-INNER": 116.37383,
+  "WALL-OUTER": 37.428979999999996,
+  "SKIN": 317.76135
+ },
+ "total_g": 13.525130019824307,
+ "profile": "flat25",
+ "settings": {
+  "layer_height": 0.2,
+  "layer_height_0": 0.2,
+  "machine_width": 220,
+  "machine_depth": 220,
+  "machine_height": 250,
+  "machine_nozzle_size": 0.4,
+  "line_width": 0.4,
+  "wall_line_width": 0.4,
+  "wall_line_count": 4,
+  "material_diameter": 1.75,
+  "infill_line_distance": 3.2,
+  "top_layers": 4,
+  "bottom_layers": 4,
+  "machine_center_is_zero": false,
+  "center_object": true,
+  "support_type": "everywhere",
+  "support_angle": 50,
+  "brim_line_count": 10,
+  "infill_pattern": "grid",
+  "infill_sparse_density": 25,
+  "infill_line_width": 0.4,
+  "support_enable": false,
+  "adhesion_type": "none"
+ },
+ "name": "face",
+ "sha256": "4c0214fa9dd3dd8d0d374cfe287eebbdd0500bc87f9f1283db0e121ba8cdc609",
+ "layers": 18,
+ "lengths": {
+  "WALL-INNER": 1299.6057799999974,
+  "WALL-OUTER": 558.2955699999993,
+  "SKIN": 2561.4933999999994,
+  "FILL": 8.23960999999963
+ },
+ "mass": 13.525130019824307,
+ "g1_moves_with_e": 60720,
+ "bounds_xy": [
+  [
+   40.223,
+   75.86
+  ],
+  [
+   179.774,
+   144.163
+  ]
+ ],
+ "supports_enabled": false,
+ "adhesion": "none",
+ "support_paths": 0,
+ "moments": {
+  "centroid_mm": [
+   69.35574230008443,
+   33.7022794280612,
+   1.0180183406110974
+  ],
+  "unit_inertia_m2": [
+   [
+    0.0003336867135623702,
+    5.516817108029045e-06,
+    9.560740225156222e-07
+   ],
+   [
+    5.516817108029045e-06,
+    0.0012706407963931957,
+    3.2257676435001766e-07
+   ],
+   [
+    9.560740225156222e-07,
+    3.2257676435001766e-07,
+    0.001603365961832618
+   ]
+  ],
+  "segments": 60617,
+  "box": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    139.97918701171875,
+    68.73361206054688,
+    3.5999999046325684
+   ]
+  ],
+  "depositionBounds": [
+   [
+    0.21259350585937398,
+    0.22680603027343693,
+    0.1
+   ],
+   [
+    139.76359350585938,
+    68.52980603027345,
+    3.5
+   ]
+  ],
+  "boundErr": [
+   -0.001,
+   0.012,
+   0
+  ],
+  "filament_mm": 4427.634360000078
+ }
+}

@@ -1,0 +1,209 @@
+{
+  "parts": {
+    "head_yaw_roll": {
+      "reference_volume_cm3": 7.7539,
+      "final_volume_cm3": 44.278,
+      "neutral_bounds_mm": [
+        [
+          -36.909,
+          -8.538,
+          328.981
+        ],
+        [
+          82.91,
+          45.827,
+          398.922
+        ]
+      ],
+      "watertight": true,
+      "sha256": "3df5c028e9a15b9686ddea3c5f7f208ba2c89843828f83ad3376ce41e25ff390"
+    },
+    "head_carrier": {
+      "reference_volume_cm3": 6.3441,
+      "final_volume_cm3": 57.7492,
+      "neutral_bounds_mm": [
+        [
+          -42.8,
+          -25.014,
+          328.816
+        ],
+        [
+          44.967,
+          63.018,
+          365.981
+        ]
+      ],
+      "watertight": true,
+      "sha256": "44f8ab73b3e9c987cde3fa91681c3f6f4c7eaf63c771b78fc5c6a14a614070fa"
+    },
+    "head_pitch_yaw": {
+      "reference_volume_cm3": 5.7115,
+      "final_volume_cm3": 16.9384,
+      "neutral_bounds_mm": [
+        [
+          5.128,
+          -20.809,
+          321.058
+        ],
+        [
+          59.005,
+          26.904,
+          398.861
+        ]
+      ],
+      "watertight": true,
+      "sha256": "e8e5d522b1cbefac8722e3b1fb20744cac3753938aa42ceffc130ccf500d8e9c"
+    }
+  },
+  "head_roll_case_to_head_carrier_neutral_gap_mm": 0.55799,
+  "appearance": "Neutral print assembly projected against all torso and head shell parts plus original unstiffened carrier footprints. Area counts any additional filled visible silhouette or visible through-hole at 0.30 mm/pixel. Common internal mechanisms, perspective and visibility through translucent material are excluded.",
+  "orthographic_projection": {
+    "side": {
+      "sample_mm": 0.3,
+      "extra_projected_mm2": 65.43,
+      "reference_mask_area_mm2": 21496.95
+    },
+    "front": {
+      "sample_mm": 0.3,
+      "extra_projected_mm2": 97.38,
+      "reference_mask_area_mm2": 17970.12
+    },
+    "top": {
+      "sample_mm": 0.3,
+      "extra_projected_mm2": 331.74,
+      "reference_mask_area_mm2": 27501.03
+    }
+  },
+  "roll_link_to_carrier": {
+    "samples": 82,
+    "angle_step_deg": 0.25,
+    "range_deg": [
+      -8.25,
+      12.0
+    ],
+    "minimum_gap_mm": 0.50061,
+    "at_deg": 12.0
+  },
+  "compliance_context": {
+    "force_samples_N": {
+      "vertical": 5,
+      "lateral": 2.5
+    },
+    "independent_link_peak_displacements_mm": {
+      "head_pitch_yaw": {
+        "vertical": 0.1989,
+        "lateral": 0.5515
+      },
+      "head_yaw_roll": {
+        "vertical": 0.4952,
+        "lateral": 0.3991
+      },
+      "head_carrier": {
+        "vertical": 0.4208,
+        "lateral": 0.1074
+      }
+    },
+    "note_zh": "头部横滚扫过 −8.25° 至 +12° 时，两支架在无载刚体模型中的最小间隙为 0.501 mm。分别对两件施加 5 N 竖向力，偏航至横滚连杆和末端头架的最大变形为 0.495 和 0.421 mm。两项变形来自独立夹持工况，位置和方向也可能不同。实际受载的相对间隙需用整机接触模型或装配样机测量。",
+    "note": "The nominal roll-link-to-carrier spacing is unloaded. Separate vertical 5 N peak responses of the yaw-to-roll and last carrier links are comparable to the geometric gap. These are independent force cases at their distal ports; their peak magnitudes alone do not give relative surface displacement or its sign. Loaded clearance requires an assembled/contact deformation model or measurement including printed material, fit and joint play."
+  },
+  "standing_action_gap": {
+    "actions_configuration_sha256": "711d4833fa7b3ddb6d0ff735efbeef62658be292d805a69e96cb0288bab0e92d",
+    "standing_ankle_deg": 14.0,
+    "axis": "Actual mesh-to-mesh distance. The carrier is held in its local frame, and upstream whole-head and planted-ankle transformations cancel. The moving link rotates about the actual head-roll shaft.",
+    "sampled_nearest_per_action": {
+      "张嘴": {
+        "deg": 0.0,
+        "gap_mm": 0.623095,
+        "xyz_on_carrier_in_neutral_file": [
+          -14.958,
+          29.559,
+          340.504
+        ],
+        "xyz_on_yawroll_in_neutral_file": [
+          -15.581,
+          29.559,
+          340.5
+        ]
+      },
+      "左右转头": {
+        "deg": 0.0,
+        "gap_mm": 0.623095,
+        "xyz_on_carrier_in_neutral_file": [
+          -14.958,
+          29.559,
+          340.504
+        ],
+        "xyz_on_yawroll_in_neutral_file": [
+          -15.581,
+          29.559,
+          340.5
+        ]
+      },
+      "点头": {
+        "deg": 0.0,
+        "gap_mm": 0.623095,
+        "xyz_on_carrier_in_neutral_file": [
+          -14.958,
+          29.559,
+          340.504
+        ],
+        "xyz_on_yawroll_in_neutral_file": [
+          -15.581,
+          29.559,
+          340.5
+        ]
+      },
+      "歪头": {
+        "deg": -4.0,
+        "gap_mm": 0.619691,
+        "xyz_on_carrier_in_neutral_file": [
+          -14.962,
+          31.505,
+          338.231
+        ],
+        "xyz_on_yawroll_in_neutral_file": [
+          -15.581,
+          33.031,
+          340.5
+        ]
+      },
+      "双腿屈伸": {
+        "deg": 0.0,
+        "gap_mm": 0.623095,
+        "xyz_on_carrier_in_neutral_file": [
+          -14.958,
+          29.559,
+          340.504
+        ],
+        "xyz_on_yawroll_in_neutral_file": [
+          -15.581,
+          29.559,
+          340.5
+        ]
+      }
+    },
+    "roll_range_deg": [
+      -4.0,
+      4.0
+    ],
+    "step_deg": 0.05,
+    "interval_samples": 161,
+    "minimum_sample": {
+      "deg": -1.9,
+      "gap_mm": 0.617319,
+      "xyz_on_carrier_in_neutral_file": [
+        17.739,
+        41.299,
+        338.863
+      ],
+      "xyz_on_yawroll_in_neutral_file": [
+        17.5,
+        41.506,
+        340.5
+      ]
+    },
+    "continuous_unloaded_lower_bound_mm": 0.5951,
+    "max_moving_radius_mm": 50.903,
+    "note_zh": "五个双脚支撑动作内，头部仅横滚 ±4°。横滚盒和嘴部盒通过头壳及末端头架形成并联支撑；两条路径的分载、舵机与轴承游隙尚未实测。单件端口刚度不能给出最近点的受载相对位移。装齐上壳、螺钉、嘴部和额定配重后，双脚平放，踝角 14°，依次执行五个动作并在姿态保持时测量。用标定内窥镜从侧面测量支架间距，或在停驻时用薄塞尺从侧面测量；跟踪各动作给出的两个局部坐标附近和邻接边。比较抬托头部去载与自然承重的间隙，正反向接近以计入回差；运行中的摩擦痕和间隙另行观察。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "note": "Donor-based refitted component before detailed hardware corner cuts, then final exported body. Tiny volume differences also include mesh simplification. Units cm\u00b3.",
+  "parts": {
+    "head_R": {
+      "before_clearance_cm3": 103.9845,
+      "final_printed_solid_cm3": 103.5279
+    },
+    "head_L": {
+      "before_clearance_cm3": 102.7227,
+      "final_printed_solid_cm3": 100.6325
+    },
+    "face": {
+      "before_clearance_cm3": 35.6291,
+      "final_printed_solid_cm3": 35.628
+    },
+    "eye_ring": {
+      "before_clearance_cm3": 20.1004,
+      "final_printed_solid_cm3": 20.1013
+    },
+    "camera_blank": {
+      "before_clearance_cm3": 6.3018,
+      "final_printed_solid_cm3": 6.3018
+    },
+    "lamp_blank": {
+      "before_clearance_cm3": 1.1312,
+      "final_printed_solid_cm3": 1.1313
+    },
+    "body_L": {
+      "before_clearance_cm3": 49.5916,
+      "final_printed_solid_cm3": 41.984
+    },
+    "body_R": {
+      "before_clearance_cm3": 51.7588,
+      "final_printed_solid_cm3": 42.5184
+    },
+    "lower_bill": {
+      "before_clearance_cm3": 73.0515,
+      "final_printed_solid_cm3": 70.0328
+    },
+    "left_foot": {
+      "before_clearance_cm3": 57.9719,
+      "final_printed_solid_cm3": 56.9618
+    },
+    "right_foot": {
+      "before_clearance_cm3": 57.9835,
+      "final_printed_solid_cm3": 56.9744
+    }
+  }
+}

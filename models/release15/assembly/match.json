@@ -1,0 +1,164 @@
+{
+  "F01_fixed_saddle": {
+    "installed_mm3": 9451.103277250491,
+    "printed_mm3": 9451.10861589088,
+    "sha256": "3f9b1586d73ec6fb205b9df5a72fdca07464b77b5161ffc475f19ed3b59b1db2",
+    "rel_pct": 5.648695429718069e-05
+  },
+  "F02_moving_fork": {
+    "installed_mm3": 7235.395102041965,
+    "printed_mm3": 7235.397662757331,
+    "sha256": "2db120b81949d249a7b11229926370f993d64d907802b1b8120a1654d32bd2f0",
+    "rel_pct": 3.539150702311427e-05
+  },
+  "F03_drive_cheek": {
+    "installed_mm3": 2246.5548025085727,
+    "printed_mm3": 2246.557437927729,
+    "sha256": "b2259eba95ae9af5e703a09b894bfe52658e49adb653e08171607191d16a98b0",
+    "rel_pct": 0.00011730936425116775
+  },
+  "F04_bearing_cover": {
+    "installed_mm3": 301.8380732354449,
+    "printed_mm3": 301.83602772289106,
+    "sha256": "2f13a30cdcdc52a74fb0b6224af3af8c9d21d5ef0fbff22cbd480353b09dadab",
+    "rel_pct": -0.000677685399954497
+  },
+  "neck_rear": {
+    "installed_mm3": 4663.425795430194,
+    "printed_mm3": 4663.426121580024,
+    "sha256": "e7bba85bec7fe20bbf8c55b95cca8ee9fe076d724c116b4e20107bdfb641f478",
+    "rel_pct": 6.993781927238337e-06
+  },
+  "neck_front": {
+    "installed_mm3": 4663.426445449782,
+    "printed_mm3": 4663.4267715996575,
+    "sha256": "4ed128b53b3f516758fdffe0b62752781a4feb2cf585c0fbb015d7484f011eea",
+    "rel_pct": 6.993781927533885e-06
+  },
+  "trunk": {
+    "installed_mm3": 102843.02476620938,
+    "printed_mm3": 102843.02535406985,
+    "sha256": "7ce66355ff6ba98fc4743ee6f796c6437f7d4489ab42b6e8c440fa1bb6a17630",
+    "rel_pct": 5.716094726943038e-07
+  },
+  "head_pitch_yaw": {
+    "installed_mm3": 14048.43496335075,
+    "printed_mm3": 14048.434964926922,
+    "sha256": "67bf2af0b92a0c263b716b0ff9cce67f45395e3d519e49494dc84c3be09e02a5",
+    "rel_pct": 1.1219559418386492e-08
+  },
+  "head_yaw_roll": {
+    "installed_mm3": 38249.53772026534,
+    "printed_mm3": 38249.537886173515,
+    "sha256": "33214fb180153d20c3cc0a78f5151343731ee30ce68e503fa7db1b5d66862ae2",
+    "rel_pct": 4.337521060190022e-07
+  },
+  "head_carrier": {
+    "installed_mm3": 46063.54537481359,
+    "printed_mm3": 46063.545271211544,
+    "sha256": "916d6415b6d2df129d54e983a219c67c05419435ebcca447a3a96c776cc31eb8",
+    "rel_pct": -2.2491114559068967e-07
+  },
+  "left_yaw_roll": {
+    "installed_mm3": 55339.47206538103,
+    "printed_mm3": 55339.473759889835,
+    "sha256": "bacd4ba4e16a9f6dcb5162da41ca43c55e791792e16fa2c092da748a45405f92",
+    "rel_pct": 3.0620256087605875e-06
+  },
+  "right_yaw_roll": {
+    "installed_mm3": 56674.9603685545,
+    "printed_mm3": 56674.96024032558,
+    "sha256": "a084ec3532cb16b5a47f2965555e78fde02155396e5547e1ead3c4496bdeef76",
+    "rel_pct": -2.262532206416726e-07
+  },
+  "left_roll_pitch": {
+    "installed_mm3": 27325.427765355464,
+    "printed_mm3": 27325.427917161036,
+    "sha256": "f3040bf604ca145f51c718e6702df91c9770755f4375c5403f3de712b81dedc8",
+    "rel_pct": 5.555469202163124e-07
+  },
+  "right_roll_pitch": {
+    "installed_mm3": 29471.923302547497,
+    "printed_mm3": 29471.923145338867,
+    "sha256": "2f075c35015602817a03b614f3be126ac79173376e096cbd6a73e050ae89de6a",
+    "rel_pct": -5.334182902663561e-07
+  },
+  "left_shin": {
+    "installed_mm3": 20215.10098104431,
+    "printed_mm3": 20215.101368811593,
+    "sha256": "a0a938cf7045f8dbb7ee9ee7792970cca0f56dbb48eb43ee6111b9ac481eafb0",
+    "rel_pct": 1.9182060128313708e-06
+  },
+  "right_shin": {
+    "installed_mm3": 20211.30232382356,
+    "printed_mm3": 20211.302163212607,
+    "sha256": "ada6415a72b047cb3ce4a35c0ba4efc9921f1202249e865c59b414c71b8a3806",
+    "rel_pct": -7.946590886112733e-07
+  },
+  "left_thigh": {
+    "installed_mm3": 19388.159842223442,
+    "printed_mm3": 19388.161678472392,
+    "sha256": "ce92fe64b9a7908a23c37585ff650319a850184da152a1a47f40fcee1eb355cb",
+    "rel_pct": 9.470981077771215e-06
+  },
+  "right_thigh": {
+    "installed_mm3": 19388.162783472195,
+    "printed_mm3": 19388.16461941953,
+    "sha256": "16442299a575613b4cd177a496145bea98dee365a63b46757558e9a61c41d27d",
+    "rel_pct": 9.469423980910395e-06
+  },
+  "head_R": {
+    "installed_mm3": 57034.97138557231,
+    "printed_mm3": 57034.9723597091,
+    "sha256": "60be8a307e9f33831e626e68a484417c8367225061ff86c4fa1cfc8f032db922",
+    "rel_pct": 1.7079640204137982e-06
+  },
+  "head_L": {
+    "installed_mm3": 52084.9648691711,
+    "printed_mm3": 52084.966759179195,
+    "sha256": "a279b1b3528aacc932e9f7867e5ad7cbe976e1916257333c7bfe3c869972f0f5",
+    "rel_pct": 3.6287018767057327e-06
+  },
+  "face": {
+    "installed_mm3": 14196.834457417115,
+    "printed_mm3": 14196.792288168765,
+    "sha256": "af9af392650b4cdc7fd47bdf9a06a3d1a7a67e0866bfc179696e4b11766760f8",
+    "rel_pct": -0.00029703275386517897
+  },
+  "body_L": {
+    "installed_mm3": 27779.085227325853,
+    "printed_mm3": 27779.08493099088,
+    "sha256": "85729526b1d793376d6ed4a99eae44ba6014848c3b227c73a2890d49c16ac64c",
+    "rel_pct": -1.066755690811221e-06
+  },
+  "body_R": {
+    "installed_mm3": 27420.647360558047,
+    "printed_mm3": 27420.644867463037,
+    "sha256": "6955f418cddc8e930d812a070d7317c804ae2e335b16ad14bb59823fa18f3ef7",
+    "rel_pct": -9.092035562220747e-06
+  },
+  "lower_bill": {
+    "installed_mm3": 36682.13997868508,
+    "printed_mm3": 36682.13855723098,
+    "sha256": "58cef72d4ef61268daf7bb0f7b8d670df85d4c9e4d2f172edea4c93415c8cacd",
+    "rel_pct": -3.875057729627363e-06
+  },
+  "left_foot": {
+    "installed_mm3": 42630.96975310489,
+    "printed_mm3": 42630.968125688494,
+    "sha256": "955984756376fbee0b3440d7e7f1ca71d2323cb92960df90ab97cb8579aeb4db",
+    "rel_pct": -3.817451029212562e-06
+  },
+  "right_foot": {
+    "installed_mm3": 42636.92672991124,
+    "printed_mm3": 42636.926158224305,
+    "sha256": "b6f928eb0b2c7fe36d839635786b7756120dca6a8077c6b761e228576f4005ed",
+    "rel_pct": -1.34082584841246e-06
+  },
+  "rear_tray": {
+    "installed_mm3": 28747.699265776828,
+    "printed_mm3": 28747.698205425928,
+    "sha256": "9037346959bfe1d8d648ba5678300e093f23d6f1b09b482827cb2dbacd4bf5df",
+    "rel_pct": -3.688472215222279e-06
+  }
+}

@@ -1,0 +1,567 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="SM30BL_biped_10">
+  <compiler angle="radian" meshdir="assets" inertiafromgeom="false" autolimits="true" />
+  <option timestep=".001" integrator="implicitfast" gravity="0 0 -9.80665" cone="elliptic" iterations="35" />
+  <statistic center="0 0 .21" extent=".50" />
+  <default>
+    <default class="art">
+      <geom type="mesh" group="2" contype="0" conaffinity="0" density="0" />
+    </default>
+    <default class="proxy">
+      <geom group="3" contype="2" conaffinity="1" condim="4" friction=".75 .0015 .0001" solref=".012 1" solimp=".90 .97 .001" rgba=".1 .55 .8 .35" />
+    </default>
+    <default class="sole_contact">
+      <geom type="sphere" group="3" contype="2" conaffinity="1" condim="4" friction=".75 .0015 .0001" solref="0.002 1" solimp=".97 .995 .001" rgba=".2 .8 .35 .8" priority="1" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="F01_fixed_saddle" file="F01_fixed_saddle.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="F02_moving_fork" file="F02_moving_fork.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="F03_drive_cheek" file="F03_drive_cheek.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="F04_bearing_cover" file="F04_bearing_cover.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_5x3p2x8_sleeve" file="REF_5x3p2x8_sleeve.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_MR105ZZ" file="REF_MR105ZZ.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_SM30BL_case" file="REF_SM30BL_case.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_SM30BL_shaft" file="REF_SM30BL_shaft.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="REF_SM30BL_horn" file="REF_SM30BL_horn.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="trunk" file="trunk.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_trunk" file="col_trunk.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="left_yaw_roll" file="left_yaw_roll.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_left_yaw_roll" file="col_left_yaw_roll.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="right_yaw_roll" file="right_yaw_roll.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_right_yaw_roll" file="col_right_yaw_roll.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="left_roll_pitch" file="left_roll_pitch.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_left_roll_pitch" file="col_left_roll_pitch.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="right_roll_pitch" file="right_roll_pitch.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_right_roll_pitch" file="col_right_roll_pitch.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="left_shin" file="left_shin.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_left_shin" file="col_left_shin.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="right_shin" file="right_shin.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_right_shin" file="col_right_shin.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="left_thigh" file="left_thigh.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_left_thigh" file="col_left_thigh.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="right_thigh" file="right_thigh.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_right_thigh" file="col_right_thigh.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="rear_tray" file="rear_tray.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_rear_tray" file="col_rear_tray.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="body_L" file="body_L.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="body_R" file="body_R.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="left_foot" file="left_foot.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="left_foot_shell" file="left_foot_shell.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="right_foot" file="right_foot.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="right_foot_shell" file="right_foot_shell.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <mesh name="col_torso_shell" file="col_torso_shell.stl" scale=".001 .001 .001" maxhullvert="96" />
+    <texture type="2d" name="tiles" builtin="checker" rgb1=".23 .29 .30" rgb2=".35 .40 .38" width="256" height="256" />
+    <material name="floor_mat" texture="tiles" texrepeat="8 8" texuniform="true" reflectance=".05" />
+  </asset>
+  <worldbody>
+    <body name="torso" pos="0 0 0.18">
+      <freejoint name="root" />
+      <body name="left_hip_yaw_link" pos="0.004858948 0.0315 -0.016252048">
+        <joint name="left_hip_yaw" type="hinge" pos="0 0 0" axis="0 0 -1" range="-0.38397243544 0.3490658504" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+        <body name="left_hip_roll_link" pos="0.03588 0 -0.0225">
+          <joint name="left_hip_roll" type="hinge" pos="0 0 0" axis="1 0 0" range="-0.24434609528 0.38397243544" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+          <body name="left_hip_pitch_link" pos="-0.0333 0.0308 0">
+            <joint name="left_hip_pitch" type="hinge" pos="0 0 0" axis="0 1 0" range="-0.94247779608 1.5009831567" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+            <body name="left_knee_link" pos="-0.06539878 0 -0.0306">
+              <joint name="left_knee" type="hinge" pos="0 0 0" axis="0 -1 0" range="-1.5009831567 0.872664626" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+              <body name="left_ankle_link" pos="0.009 0.0457 -0.0706">
+                <joint name="left_ankle" type="hinge" pos="0 0 0" axis="0 1 0" range="-0.9599310886 1.3264502315" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+                <inertial mass="0.064279133122" pos="0.0068221349423 -0.026092094414 -0.024097730649" fullinertia="3.5396826272e-05 4.1404844285e-05 5.7449422187e-05 8.3319599313e-07 3.0361476644e-06 -3.2910572266e-06" />
+                <geom name="vis_left_ankle__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="0 -0.0461 0" quat="-0.70710678119 0.70710678119 0 0" />
+                <geom name="vis_left_ankle__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="0 -0.0461 0" quat="-0.70710678119 0.70710678119 0 0" />
+                <geom name="vis_left_ankle__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="0 -0.0461 0" quat="-0.70710678119 0.70710678119 0 0" />
+                <geom name="vis_left_ankle__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="0 -0.0461 0" quat="-0.70710678119 0.70710678119 0 0" />
+                <geom name="vis_left_ankle__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="0 -0.0461 0" quat="-0.70710678119 0.70710678119 0 0" />
+                <geom name="vis_left_foot" mesh="left_foot" class="art" rgba="0.96 0.62 0.105 1" pos="0.048959832 -0.108 -0.040047952" quat="1 0 0 0" />
+                <geom name="left_foot_shell" type="mesh" class="proxy" mesh="left_foot_shell" />
+                <site name="left_sole" type="box" size=".001 .001 .001" group="4" pos="0.011630985228 -0.029796118582 -0.040047952" />
+                <geom class="sole_contact" name="left_sole_00" size="0.00025000" pos="-0.0285327180023 -0.04760041 -0.0397979519959" />
+                <geom class="sole_contact" name="left_sole_01" size="0.00025000" pos="-0.0284963780023 -0.04907179 -0.0397979519959" />
+                <geom class="sole_contact" name="left_sole_02" size="0.00025000" pos="-0.0282523580023 -0.05053104 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_03" size="0.00025000" pos="-0.0271694480023 -0.05314957 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_04" size="0.00025000" pos="-0.0265880380023 -0.0540437 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_05" size="0.00025000" pos="-0.0252433680023 -0.05547053 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_06" size="0.00025000" pos="-0.0233270880023 -0.05671719 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_07" size="0.00025000" pos="-0.0206621080023 -0.05745501 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_08" size="0.00025000" pos="-0.00987888800226 -0.05806764 -0.0397979519961" />
+                <geom class="sole_contact" name="left_sole_09" size="0.00025000" pos="0.000106651997741 -0.05831766 -0.0397979519962" />
+                <geom class="sole_contact" name="left_sole_10" size="0.00025000" pos="0.00905823199774 -0.05827397 -0.0397979519963" />
+                <geom class="sole_contact" name="left_sole_11" size="0.00025000" pos="0.0183770119977 -0.05799807 -0.0397979519964" />
+                <geom class="sole_contact" name="left_sole_12" size="0.00025000" pos="0.0396335219977 -0.05679027 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_13" size="0.00025000" pos="0.0421988619977 -0.056481 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_14" size="0.00025000" pos="0.0446087319977 -0.05559588 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_15" size="0.00025000" pos="0.0457943419977 -0.05493176 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_16" size="0.00025000" pos="0.0478166019977 -0.05328265 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_17" size="0.00025000" pos="0.0486776319977 -0.05228514 -0.0397979519967" />
+                <geom class="sole_contact" name="left_sole_18" size="0.00025000" pos="0.0494192819977 -0.05120433 -0.0397979519967" />
+                <geom class="sole_contact" name="left_sole_19" size="0.00025000" pos="0.0502924919977 -0.04947173 -0.0397979519967" />
+                <geom class="sole_contact" name="left_sole_20" size="0.00025000" pos="0.0509776019977 -0.04704456 -0.0397979519967" />
+                <geom class="sole_contact" name="left_sole_21" size="0.00025000" pos="0.0511400119977 -0.04505257 -0.0397979519967" />
+                <geom class="sole_contact" name="left_sole_22" size="0.00025000" pos="0.0508509419977 -0.03442776 -0.0397979519967" />
+                <geom class="sole_contact" name="left_sole_23" size="0.00025000" pos="0.0503297819977 -0.02653948 -0.0397979519967" />
+                <geom class="sole_contact" name="left_sole_24" size="0.00025000" pos="0.0495210919977 -0.01934733 -0.0397979519967" />
+                <geom class="sole_contact" name="left_sole_25" size="0.00025000" pos="0.0488930719977 -0.01576704 -0.0397979519967" />
+                <geom class="sole_contact" name="left_sole_26" size="0.00025000" pos="0.0478427519977 -0.01132798 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_27" size="0.00025000" pos="0.0469227319977 -0.00929533 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_28" size="0.00025000" pos="0.0455297219977 -0.0075145 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_29" size="0.00025000" pos="0.0436232719977 -0.0059124 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_30" size="0.00025000" pos="0.0413907519977 -0.00462762 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_31" size="0.00025000" pos="0.0389556619977 -0.00362366 -0.0397979519966" />
+                <geom class="sole_contact" name="left_sole_32" size="0.00025000" pos="0.0363569319977 -0.00299641 -0.0397979519965" />
+                <geom class="sole_contact" name="left_sole_33" size="0.00025000" pos="0.0137709819977 -0.00100514 -0.0397979519963" />
+                <geom class="sole_contact" name="left_sole_34" size="0.00025000" pos="0.00637662199774 -0.00059524 -0.0397979519963" />
+                <geom class="sole_contact" name="left_sole_35" size="0.00025000" pos="-0.00397346800226 -0.00078844 -0.0397979519962" />
+                <geom class="sole_contact" name="left_sole_36" size="0.00025000" pos="-0.00919536800226 -0.00125463 -0.0397979519961" />
+                <geom class="sole_contact" name="left_sole_37" size="0.00025000" pos="-0.0164640680023 -0.00216633 -0.0397979519961" />
+                <geom class="sole_contact" name="left_sole_38" size="0.00025000" pos="-0.0188619280023 -0.00301254 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_39" size="0.00025000" pos="-0.0204173480023 -0.00391756 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_40" size="0.00025000" pos="-0.0225020480023 -0.00564272 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_41" size="0.00025000" pos="-0.0235473880023 -0.00697472 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_42" size="0.00025000" pos="-0.0243034080023 -0.00840832 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_43" size="0.00025000" pos="-0.0256175680023 -0.01305367 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_44" size="0.00025000" pos="-0.0266777580023 -0.01806438 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_45" size="0.00025000" pos="-0.0271527080023 -0.02119245 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_46" size="0.00025000" pos="-0.0277050080023 -0.02640773 -0.039797951996" />
+                <geom class="sole_contact" name="left_sole_47" size="0.00025000" pos="-0.0281272980023 -0.03252676 -0.039797951996" />
+              </body>
+              <inertial mass="0.17324950609" pos="0.010227975636 0.018754754185 -0.051694962769" fullinertia="0.00010215505175 9.2835246496e-05 5.2093456478e-05 -1.6425531509e-07 7.370873332e-06 -6.9352647529e-06" />
+              <geom name="vis_left_knee__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="0 0.0467 0" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="vis_left_knee__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="0 0.0467 0" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="vis_left_knee__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="0 0.0467 0" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="vis_left_knee__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="0 0.0467 0" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="vis_left_knee__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="0 0.0467 0" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="vis_left_ankle__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="0.009 -0.0004 -0.0706" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="vis_left_ankle__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="0.009 -0.0004 -0.0706" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="vis_left_ankle__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="0.009 -0.0004 -0.0706" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="vis_left_ankle__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="0.009 -0.0004 -0.0706" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="case_left_ankle" type="box" class="proxy" size="0.014 0.0205 0.019" pos="0.009 0.0186 -0.0606" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="vis_left_shin" mesh="left_shin" class="art" rgba="0.33 0.48 0.49 1" pos="0.057959832 -0.0623 -0.110647952" quat="1 0 0 0" />
+              <geom name="col_left_shin" type="mesh" class="proxy" mesh="col_left_shin" />
+            </body>
+            <inertial mass="0.27838664595" pos="-0.036898651099 0.031074352718 -0.010990594469" fullinertia="0.00011417446374 0.00029045676751 0.0002863060488 -1.76212696e-06 -7.1627360501e-05 4.6798471233e-07" />
+            <geom name="vis_left_hip_pitch__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="0 0.0467 0" quat="0.5 0.5 0.5 -0.5" />
+            <geom name="vis_left_hip_pitch__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="0 0.0467 0" quat="0.5 0.5 0.5 -0.5" />
+            <geom name="vis_left_hip_pitch__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="0 0.0467 0" quat="0.5 0.5 0.5 -0.5" />
+            <geom name="vis_left_hip_pitch__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="0 0.0467 0" quat="0.5 0.5 0.5 -0.5" />
+            <geom name="case_left_hip_pitch" type="box" class="proxy" size="0.014 0.0205 0.019" pos="-0.01 0.0277 0" quat="0.5 0.5 0.5 -0.5" />
+            <geom name="vis_left_knee__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="-0.06539878 0.0467 -0.0306" quat="-0 0 0.70710678119 -0.70710678119" />
+            <geom name="vis_left_knee__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="-0.06539878 0.0467 -0.0306" quat="-0 0 0.70710678119 -0.70710678119" />
+            <geom name="vis_left_knee__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="-0.06539878 0.0467 -0.0306" quat="-0 0 0.70710678119 -0.70710678119" />
+            <geom name="vis_left_knee__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="-0.06539878 0.0467 -0.0306" quat="-0 0 0.70710678119 -0.70710678119" />
+            <geom name="case_left_knee" type="box" class="proxy" size="0.014 0.0205 0.019" pos="-0.06539878 0.0277 -0.0206" quat="-0 0 0.70710678119 -0.70710678119" />
+            <geom name="vis_left_thigh" mesh="left_thigh" class="art" rgba="0.37 0.52 0.51 1" pos="-0.007438948 -0.0623 -0.141247952" quat="1 0 0 0" />
+            <geom name="col_left_thigh" type="mesh" class="proxy" mesh="col_left_thigh" />
+          </body>
+          <inertial mass="0.075607066243" pos="-0.01894573792 0.032226607786 0.0095028817674" fullinertia="5.6813922047e-05 2.5798950957e-05 6.7351312007e-05 -9.1111260065e-06 1.1088504936e-06 7.2737651082e-06" />
+          <geom name="vis_left_hip_roll__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="-0.0497 0 0" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+          <geom name="vis_left_hip_roll__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="-0.0497 0 0" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+          <geom name="vis_left_hip_roll__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="-0.0497 0 0" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+          <geom name="vis_left_hip_roll__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="-0.0497 0 0" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+          <geom name="vis_left_hip_roll__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="-0.0497 0 0" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+          <geom name="vis_left_hip_pitch__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="-0.0333 0.0775 0" quat="0.5 0.5 0.5 -0.5" />
+          <geom name="vis_left_hip_pitch__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="-0.0333 0.0775 0" quat="0.5 0.5 0.5 -0.5" />
+          <geom name="vis_left_hip_pitch__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="-0.0333 0.0775 0" quat="0.5 0.5 0.5 -0.5" />
+          <geom name="vis_left_hip_pitch__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="-0.0333 0.0775 0" quat="0.5 0.5 0.5 -0.5" />
+          <geom name="vis_left_hip_pitch__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="-0.0333 0.0775 0" quat="0.5 0.5 0.5 -0.5" />
+          <geom name="vis_left_roll_pitch" mesh="left_roll_pitch" class="art" rgba="0.33 0.48 0.49 1" pos="-0.040738948 -0.0315 -0.141247952" quat="1 0 0 0" />
+          <geom name="col_left_roll_pitch" type="mesh" class="proxy" mesh="col_left_roll_pitch" />
+        </body>
+        <inertial mass="0.21141270609" pos="-0.00055387850298 -0.0035282867015 -0.013626646122" fullinertia="0.00021468371269 0.00023304455852 7.4462558946e-05 3.3323509348e-06 1.3478769272e-05 3.1688681182e-05" />
+        <geom name="vis_left_hip_yaw__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="0 0 0.0617" quat="0 1 0 -0" />
+        <geom name="vis_left_hip_yaw__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="0 0 0.0617" quat="0 1 0 -0" />
+        <geom name="vis_left_hip_yaw__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="0 0 0.0617" quat="0 1 0 -0" />
+        <geom name="vis_left_hip_yaw__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="0 0 0.0617" quat="0 1 0 -0" />
+        <geom name="vis_left_hip_yaw__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="0 0 0.0617" quat="0 1 0 -0" />
+        <geom name="vis_left_hip_roll__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="-0.01382 0 -0.0225" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+        <geom name="vis_left_hip_roll__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="-0.01382 0 -0.0225" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+        <geom name="vis_left_hip_roll__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="-0.01382 0 -0.0225" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+        <geom name="vis_left_hip_roll__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="-0.01382 0 -0.0225" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+        <geom name="case_left_hip_roll" type="box" class="proxy" size="0.014 0.0205 0.019" pos="0.00518 -0.0020278729536 -0.032292228106" quat="0.54835829878 0.44643384298 0.54835829878 0.44643384298" />
+        <geom name="vis_left_yaw_roll" mesh="left_yaw_roll" class="art" rgba="0.33 0.48 0.49 1" pos="-0.004858948 -0.0315 -0.163747952" quat="1 0 0 0" />
+        <geom name="col_left_yaw_roll" type="mesh" class="proxy" mesh="col_left_yaw_roll" />
+      </body>
+      <body name="right_hip_yaw_link" pos="0.004858948 -0.0315 -0.016252048">
+        <joint name="right_hip_yaw" type="hinge" pos="0 0 0" axis="0 0 -1" range="-0.3490658504 0.38397243544" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+        <body name="right_hip_roll_link" pos="0.03588 0 -0.0225">
+          <joint name="right_hip_roll" type="hinge" pos="0 0 0" axis="1 0 0" range="-0.22689280276 0.19198621772" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+          <body name="right_hip_pitch_link" pos="-0.0333 -0.0308 0">
+            <joint name="right_hip_pitch" type="hinge" pos="0 0 0" axis="0 -1 0" range="-1.5009831567 0.94247779608" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+            <body name="right_knee_link" pos="-0.06539878 0 -0.0306">
+              <joint name="right_knee" type="hinge" pos="0 0 0" axis="0 1 0" range="-0.872664626 1.5009831567" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+              <body name="right_ankle_link" pos="0.009 -0.0457 -0.0706">
+                <joint name="right_ankle" type="hinge" pos="0 0 0" axis="0 -1 0" range="-1.3264502315 0.9599310886" damping="0.026" armature="0.00032" frictionloss="0.004" solreflimit=".008 1" />
+                <inertial mass="0.064291233122" pos="0.0068185814776 0.026093005975 -0.024097172994" fullinertia="3.5402848898e-05 4.1416105473e-05 5.7464283143e-05 -8.3347548474e-07 3.0381873373e-06 3.2915300572e-06" />
+                <geom name="vis_right_ankle__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="0 0.0461 0" quat="-0 0 0.70710678119 -0.70710678119" />
+                <geom name="vis_right_ankle__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="0 0.0461 0" quat="-0 0 0.70710678119 -0.70710678119" />
+                <geom name="vis_right_ankle__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="0 0.0461 0" quat="-0 0 0.70710678119 -0.70710678119" />
+                <geom name="vis_right_ankle__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="0 0.0461 0" quat="-0 0 0.70710678119 -0.70710678119" />
+                <geom name="vis_right_ankle__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="0 0.0461 0" quat="-0 0 0.70710678119 -0.70710678119" />
+                <geom name="vis_right_foot" mesh="right_foot" class="art" rgba="0.96 0.62 0.105 1" pos="0.048959832 0.108 -0.040047952" quat="1 0 0 0" />
+                <geom name="right_foot_shell" type="mesh" class="proxy" mesh="right_foot_shell" />
+                <site name="right_sole" type="box" size=".001 .001 .001" group="4" pos="0.011131832361 0.028614378033 -0.040047952" />
+                <geom class="sole_contact" name="right_sole_00" size="0.00025000" pos="-0.0285077980023 0.04642693 -0.0397979519959" />
+                <geom class="sole_contact" name="right_sole_01" size="0.00025000" pos="-0.0281215180023 0.03238834 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_02" size="0.00025000" pos="-0.0277043280023 0.02643345 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_03" size="0.00025000" pos="-0.0271242980023 0.02097591 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_04" size="0.00025000" pos="-0.0266980180023 0.01818041 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_05" size="0.00025000" pos="-0.0256412780023 0.01314896 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_06" size="0.00025000" pos="-0.0242970880023 0.00839234 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_07" size="0.00025000" pos="-0.0235179180023 0.0069293 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_08" size="0.00025000" pos="-0.0224961480023 0.00563677 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_09" size="0.00025000" pos="-0.0207166880023 0.004115 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_10" size="0.00025000" pos="-0.0188573080023 0.00300957 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_11" size="0.00025000" pos="-0.0164571880023 0.00216458 -0.0397979519961" />
+                <geom class="sole_contact" name="right_sole_12" size="0.00025000" pos="-0.00898149800226 0.00123062 -0.0397979519961" />
+                <geom class="sole_contact" name="right_sole_13" size="0.00025000" pos="-0.00407144800226 0.00079413 -0.0397979519962" />
+                <geom class="sole_contact" name="right_sole_14" size="0.00025000" pos="0.00640010199774 0.00059599 -0.0397979519963" />
+                <geom class="sole_contact" name="right_sole_15" size="0.00025000" pos="0.0137709819977 0.00100514 -0.0397979519963" />
+                <geom class="sole_contact" name="right_sole_16" size="0.00025000" pos="0.0363564919977 0.00299633 -0.0397979519965" />
+                <geom class="sole_contact" name="right_sole_17" size="0.00025000" pos="0.0389483819977 0.00362117 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_18" size="0.00025000" pos="0.0414068919977 0.00463594 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_19" size="0.00025000" pos="0.0436647819977 0.00594183 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_20" size="0.00025000" pos="0.0455313319977 0.00751629 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_21" size="0.00025000" pos="0.0469269719977 0.00930282 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_22" size="0.00025000" pos="0.0477897519977 0.01116036 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_23" size="0.00025000" pos="0.0489051919977 0.01582567 -0.0397979519967" />
+                <geom class="sole_contact" name="right_sole_24" size="0.00025000" pos="0.0495199219977 0.01933983 -0.0397979519967" />
+                <geom class="sole_contact" name="right_sole_25" size="0.00025000" pos="0.0503472519977 0.02677122 -0.0397979519967" />
+                <geom class="sole_contact" name="right_sole_26" size="0.00025000" pos="0.0508547219977 0.03452225 -0.0397979519967" />
+                <geom class="sole_contact" name="right_sole_27" size="0.00025000" pos="0.0511191519977 0.04379731 -0.0397979519967" />
+                <geom class="sole_contact" name="right_sole_28" size="0.00025000" pos="0.0508712219977 0.04759041 -0.0397979519967" />
+                <geom class="sole_contact" name="right_sole_29" size="0.00025000" pos="0.0502884019977 0.04948118 -0.0397979519967" />
+                <geom class="sole_contact" name="right_sole_30" size="0.00025000" pos="0.0494459819977 0.05115952 -0.0397979519967" />
+                <geom class="sole_contact" name="right_sole_31" size="0.00025000" pos="0.0478173219977 0.05328187 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_32" size="0.00025000" pos="0.0468328919977 0.0541749 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_33" size="0.00025000" pos="0.0446585619977 0.05559309 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_34" size="0.00025000" pos="0.0428188519977 0.05627992 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_35" size="0.00025000" pos="0.0409000719977 0.05670487 -0.0397979519966" />
+                <geom class="sole_contact" name="right_sole_36" size="0.00025000" pos="0.0187125119977 0.05798358 -0.0397979519964" />
+                <geom class="sole_contact" name="right_sole_37" size="0.00025000" pos="0.00911603199774 0.05827321 -0.0397979519963" />
+                <geom class="sole_contact" name="right_sole_38" size="0.00025000" pos="0.000108581997741 0.05831801 -0.0397979519962" />
+                <geom class="sole_contact" name="right_sole_39" size="0.00025000" pos="-0.0131415680023 0.05791217 -0.0397979519961" />
+                <geom class="sole_contact" name="right_sole_40" size="0.00025000" pos="-0.0202208680023 0.05748629 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_41" size="0.00025000" pos="-0.0224565380023 0.05706523 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_42" size="0.00025000" pos="-0.0245447280023 0.05601084 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_43" size="0.00025000" pos="-0.0252657680023 0.055421 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_44" size="0.00025000" pos="-0.0265430180023 0.05410371 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_45" size="0.00025000" pos="-0.0271313880023 0.05323964 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_46" size="0.00025000" pos="-0.0276506380023 0.05224869 -0.039797951996" />
+                <geom class="sole_contact" name="right_sole_47" size="0.00025000" pos="-0.0283594880023 0.05005033 -0.0397979519959" />
+              </body>
+              <inertial mass="0.17323490609" pos="0.010227060964 -0.018754270647 -0.051696009687" fullinertia="0.00010214904152 9.28263026e-05 5.2086753703e-05 1.6453961192e-07 7.3711492067e-06 6.9332910334e-06" />
+              <geom name="vis_right_knee__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="0 -0.0467 0" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="vis_right_knee__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="0 -0.0467 0" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="vis_right_knee__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="0 -0.0467 0" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="vis_right_knee__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="0 -0.0467 0" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="vis_right_knee__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="0 -0.0467 0" quat="-0.70710678119 0.70710678119 0 0" />
+              <geom name="vis_right_ankle__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="0.009 0.0004 -0.0706" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="vis_right_ankle__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="0.009 0.0004 -0.0706" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="vis_right_ankle__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="0.009 0.0004 -0.0706" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="vis_right_ankle__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="0.009 0.0004 -0.0706" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="case_right_ankle" type="box" class="proxy" size="0.014 0.0205 0.019" pos="0.009 -0.0186 -0.0606" quat="-0 0 0.70710678119 -0.70710678119" />
+              <geom name="vis_right_shin" mesh="right_shin" class="art" rgba="0.33 0.48 0.49 1" pos="0.057959832 0.0623 -0.110647952" quat="1 0 0 0" />
+              <geom name="col_right_shin" type="mesh" class="proxy" mesh="col_right_shin" />
+            </body>
+            <inertial mass="0.27838474595" pos="-0.036898685875 -0.031074199219 -0.010990568169" fullinertia="0.00011417256716 0.0002904554087 0.00028630374208 1.7619995285e-06 -7.1627296831e-05 -4.679600975e-07" />
+            <geom name="vis_right_hip_pitch__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="0 -0.0467 0" quat="-0.5 0.5 0.5 0.5" />
+            <geom name="vis_right_hip_pitch__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="0 -0.0467 0" quat="-0.5 0.5 0.5 0.5" />
+            <geom name="vis_right_hip_pitch__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="0 -0.0467 0" quat="-0.5 0.5 0.5 0.5" />
+            <geom name="vis_right_hip_pitch__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="0 -0.0467 0" quat="-0.5 0.5 0.5 0.5" />
+            <geom name="case_right_hip_pitch" type="box" class="proxy" size="0.014 0.0205 0.019" pos="-0.01 -0.0277 0" quat="-0.5 0.5 0.5 0.5" />
+            <geom name="vis_right_knee__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="-0.06539878 -0.0467 -0.0306" quat="-0.70710678119 0.70710678119 0 0" />
+            <geom name="vis_right_knee__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="-0.06539878 -0.0467 -0.0306" quat="-0.70710678119 0.70710678119 0 0" />
+            <geom name="vis_right_knee__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="-0.06539878 -0.0467 -0.0306" quat="-0.70710678119 0.70710678119 0 0" />
+            <geom name="vis_right_knee__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="-0.06539878 -0.0467 -0.0306" quat="-0.70710678119 0.70710678119 0 0" />
+            <geom name="case_right_knee" type="box" class="proxy" size="0.014 0.0205 0.019" pos="-0.06539878 -0.0277 -0.0206" quat="-0.70710678119 0.70710678119 0 0" />
+            <geom name="vis_right_thigh" mesh="right_thigh" class="art" rgba="0.37 0.52 0.51 1" pos="-0.007438948 0.0623 -0.141247952" quat="1 0 0 0" />
+            <geom name="col_right_thigh" type="mesh" class="proxy" mesh="col_right_thigh" />
+          </body>
+          <inertial mass="0.077385366243" pos="-0.019120070432 -0.032011133835 0.0099054217637" fullinertia="5.7237100231e-05 2.6457829904e-05 6.7471231699e-05 9.0844930722e-06 1.2600622796e-06 -7.4344165757e-06" />
+          <geom name="vis_right_hip_roll__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="-0.0497 0 0" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+          <geom name="vis_right_hip_roll__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="-0.0497 0 0" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+          <geom name="vis_right_hip_roll__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="-0.0497 0 0" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+          <geom name="vis_right_hip_roll__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="-0.0497 0 0" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+          <geom name="vis_right_hip_roll__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="-0.0497 0 0" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+          <geom name="vis_right_hip_pitch__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="-0.0333 -0.0775 0" quat="-0.5 0.5 0.5 0.5" />
+          <geom name="vis_right_hip_pitch__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="-0.0333 -0.0775 0" quat="-0.5 0.5 0.5 0.5" />
+          <geom name="vis_right_hip_pitch__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="-0.0333 -0.0775 0" quat="-0.5 0.5 0.5 0.5" />
+          <geom name="vis_right_hip_pitch__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="-0.0333 -0.0775 0" quat="-0.5 0.5 0.5 0.5" />
+          <geom name="vis_right_hip_pitch__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="-0.0333 -0.0775 0" quat="-0.5 0.5 0.5 0.5" />
+          <geom name="vis_right_roll_pitch" mesh="right_roll_pitch" class="art" rgba="0.33 0.48 0.49 1" pos="-0.040738948 0.0315 -0.141247952" quat="1 0 0 0" />
+          <geom name="col_right_roll_pitch" type="mesh" class="proxy" mesh="col_right_roll_pitch" />
+        </body>
+        <inertial mass="0.21296630609" pos="-0.00066886755338 0.003524123466 -0.013819414004" fullinertia="0.00021169921055 0.00023005460987 7.4784500451e-05 -3.1244769713e-06 1.3997075818e-05 -3.0970175486e-05" />
+        <geom name="vis_right_hip_yaw__F02_moving_fork" mesh="F02_moving_fork" class="art" rgba="0.33 0.44 0.44 1" pos="0 0 0.0617" quat="-0 0 1 0" />
+        <geom name="vis_right_hip_yaw__F03_drive_cheek" mesh="F03_drive_cheek" class="art" rgba="0.36 0.47 0.47 1" pos="0 0 0.0617" quat="-0 0 1 0" />
+        <geom name="vis_right_hip_yaw__REF_5x3p2x8_sleeve" mesh="REF_5x3p2x8_sleeve" class="art" rgba="0.65 0.69 0.71 1" pos="0 0 0.0617" quat="-0 0 1 0" />
+        <geom name="vis_right_hip_yaw__REF_SM30BL_shaft" mesh="REF_SM30BL_shaft" class="art" rgba="0.31 0.34 0.36 1" pos="0 0 0.0617" quat="-0 0 1 0" />
+        <geom name="vis_right_hip_yaw__REF_SM30BL_horn" mesh="REF_SM30BL_horn" class="art" rgba="0.68 0.74 0.75 1" pos="0 0 0.0617" quat="-0 0 1 0" />
+        <geom name="vis_right_hip_roll__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="-0.01382 0 -0.0225" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+        <geom name="vis_right_hip_roll__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="-0.01382 0 -0.0225" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+        <geom name="vis_right_hip_roll__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="-0.01382 0 -0.0225" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+        <geom name="vis_right_hip_roll__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="-0.01382 0 -0.0225" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+        <geom name="case_right_hip_roll" type="box" class="proxy" size="0.014 0.0205 0.019" pos="0.00518 0.0020278729536 -0.032292228106" quat="0.44643384298 0.54835829878 0.44643384298 0.54835829878" />
+        <geom name="vis_right_yaw_roll" mesh="right_yaw_roll" class="art" rgba="0.33 0.48 0.49 1" pos="-0.004858948 0.0315 -0.163747952" quat="1 0 0 0" />
+        <geom name="col_right_yaw_roll" type="mesh" class="proxy" mesh="col_right_yaw_roll" />
+      </body>
+      <inertial mass="0.7317084157246738" pos="-0.022744540231680852 -6.975012632848894e-05 0.00021150790792553997" fullinertia="0.0015899743777923335 0.0017777434560862907 0.0016011343028927364 1.8510997030834545e-07 -0.0004252866913147649 2.5866556430668096e-07" />
+      <site name="imu" pos="0 0 .015" size=".003" group="4" />
+      <geom name="vis_left_hip_yaw__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="0.004858948 0.0315 0.045447952" quat="0 1 0 -0" />
+      <geom name="vis_left_hip_yaw__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="0.004858948 0.0315 0.045447952" quat="0 1 0 -0" />
+      <geom name="vis_left_hip_yaw__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="0.004858948 0.0315 0.045447952" quat="0 1 0 -0" />
+      <geom name="vis_left_hip_yaw__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="0.004858948 0.0315 0.045447952" quat="0 1 0 -0" />
+      <geom name="case_left_hip_yaw" type="box" class="proxy" size="0.014 0.0205 0.019" pos="0.004858948 0.0415 0.026447952" quat="0 1 0 -0" />
+      <geom name="vis_right_hip_yaw__F01_fixed_saddle" mesh="F01_fixed_saddle" class="art" rgba="0.24 0.3 0.31 1" pos="0.004858948 -0.0315 0.045447952" quat="-0 0 1 0" />
+      <geom name="vis_right_hip_yaw__F04_bearing_cover" mesh="F04_bearing_cover" class="art" rgba="0.44 0.53 0.52 1" pos="0.004858948 -0.0315 0.045447952" quat="-0 0 1 0" />
+      <geom name="vis_right_hip_yaw__REF_MR105ZZ" mesh="REF_MR105ZZ" class="art" rgba="0.36 0.4 0.43 1" pos="0.004858948 -0.0315 0.045447952" quat="-0 0 1 0" />
+      <geom name="vis_right_hip_yaw__REF_SM30BL_case" mesh="REF_SM30BL_case" class="art" rgba="0.15 0.17 0.18 1" pos="0.004858948 -0.0315 0.045447952" quat="-0 0 1 0" />
+      <geom name="case_right_hip_yaw" type="box" class="proxy" size="0.014 0.0205 0.019" pos="0.004858948 -0.0415 0.026447952" quat="-0 0 1 0" />
+      <geom name="vis_trunk" mesh="trunk" class="art" rgba="0.33 0.48 0.49 1" pos="0 0 -0.18" quat="1 0 0 0" />
+      <geom name="col_trunk" type="mesh" class="proxy" mesh="col_trunk" />
+      <geom name="vis_rear_tray" mesh="rear_tray" class="art" rgba="0.33 0.4 0.39 1" pos="0 0 -0.18" quat="1 0 0 0" />
+      <geom name="col_rear_tray" type="mesh" class="proxy" mesh="col_rear_tray" />
+      <geom name="vis_body_L" mesh="body_L" class="art" rgba="0.86 0.84 0.78 1" pos="0 0 -0.18" quat="1 0 0 0" />
+      <geom name="vis_body_R" mesh="body_R" class="art" rgba="0.86 0.84 0.78 1" pos="0 0 -0.18" quat="1 0 0 0" />
+      <geom name="col_torso_shell" type="mesh" class="proxy" mesh="col_torso_shell" />
+    </body>
+    <geom name="ground" type="plane" size="0 0 .02" material="floor_mat" contype="1" conaffinity="2" condim="4" friction=".75 .0015 .0001" solref=".008 1" solimp=".92 .98 .001" />
+    <light name="key_light" pos=".45 -.65 1.6" dir="-.25 .30 -1" diffuse=".9 .9 .9" />
+    <light name="fill_light" pos="-.4 .6 .8" dir=".2 -.4 -.8" diffuse=".45 .45 .45" castshadow="false" />
+    <camera name="overview" mode="targetbody" target="torso" pos=".60 -.69 .42" fovy="38" />
+  </worldbody>
+  <contact>
+    <pair geom1="case_left_hip_roll" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_left_hip_pitch" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_left_hip_pitch" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_left_knee" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_left_knee" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_left_ankle" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_left_ankle" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_left_ankle" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_left_ankle" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_yaw" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_yaw" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_yaw" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_yaw" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_roll" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_roll" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_roll" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_roll" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_roll" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_roll" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_pitch" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_pitch" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_pitch" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_pitch" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_pitch" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_pitch" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_hip_pitch" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_knee" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_knee" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_knee" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_knee" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_knee" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_knee" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_knee" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_ankle" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_ankle" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_ankle" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_ankle" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_ankle" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_ankle" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_ankle" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_ankle" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="case_right_ankle" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_trunk" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_trunk" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_trunk" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_trunk" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_trunk" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_trunk" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_yaw_roll" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_yaw_roll" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_yaw_roll" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_yaw_roll" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_yaw_roll" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_yaw_roll" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_yaw_roll" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_yaw_roll" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_yaw_roll" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_yaw_roll" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_yaw_roll" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_yaw_roll" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_yaw_roll" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_yaw_roll" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_yaw_roll" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_yaw_roll" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_yaw_roll" geom2="col_left_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_roll_pitch" geom2="col_right_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="col_left_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_roll_pitch" geom2="col_left_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="col_trunk" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="col_left_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="col_right_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="col_left_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_shin" geom2="col_right_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="col_trunk" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="col_left_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="col_right_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="col_left_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="col_right_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_shin" geom2="col_left_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="col_trunk" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="col_left_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="col_right_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="col_left_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="col_right_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="col_left_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_left_thigh" geom2="col_right_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="col_trunk" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="col_left_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="col_right_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="col_left_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="col_right_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="col_left_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="col_right_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_right_thigh" geom2="col_left_thigh" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="col_left_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="col_right_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="col_left_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="col_right_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="col_left_thigh" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_rear_tray" geom2="col_right_thigh" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="col_trunk" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="col_left_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="col_right_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="col_left_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="col_right_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="col_right_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="col_left_thigh" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="col_right_thigh" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="left_foot_shell" geom2="col_rear_tray" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="case_left_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="case_right_hip_yaw" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="col_trunk" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="col_left_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="col_right_yaw_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="col_left_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="col_right_roll_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="col_left_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="col_left_thigh" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="col_right_thigh" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="col_rear_tray" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="right_foot_shell" geom2="left_foot_shell" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="case_left_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="case_left_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="case_left_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="case_left_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="case_right_hip_roll" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="case_right_hip_pitch" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="case_right_knee" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="case_right_ankle" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="col_left_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="col_right_shin" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="col_left_thigh" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="col_right_thigh" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="left_foot_shell" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+    <pair geom1="col_torso_shell" geom2="right_foot_shell" condim="3" friction=".5 .5 .001 .0001 .0001" solref=".012 1" solimp=".9 .97 .001" />
+  </contact>
+  <sensor>
+    <framequat name="imu_quat" objtype="site" objname="imu" />
+    <gyro name="imu_gyro" site="imu" />
+    <accelerometer name="imu_accel" site="imu" />
+    <velocimeter name="imu_vel" site="imu" />
+  </sensor>
+  <actuator>
+    <position name="left_hip_yaw" joint="left_hip_yaw" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.46569451877 0.43078793373" />
+    <position name="left_hip_roll" joint="left_hip_roll" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.32606817861 0.46569451877" />
+    <position name="left_hip_pitch" joint="left_hip_pitch" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-1.0241998794 1.58270524" />
+    <position name="left_knee" joint="left_knee" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-1.58270524 0.95438670933" />
+    <position name="left_ankle" joint="left_ankle" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-1.0416531719 1.4081723148" />
+    <position name="right_hip_yaw" joint="right_hip_yaw" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.43078793373 0.46569451877" />
+    <position name="right_hip_roll" joint="right_hip_roll" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.30861488609 0.27370830105" />
+    <position name="right_hip_pitch" joint="right_hip_pitch" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-1.58270524 1.0241998794" />
+    <position name="right_knee" joint="right_knee" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-0.95438670933 1.58270524" />
+    <position name="right_ankle" joint="right_ankle" kp="12.0" kv="0.22" forcerange="-0.980665 0.980665" ctrlrange="-1.4081723148 1.0416531719" />
+  </actuator>
+  <keyframe>
+    <key name="stand" qpos="-0.035311780996 1.3877787808e-17 0.18768728142 0.99254615164 0 -0.12186934341 0 0 0 0 0 0.24434609528 0 0 0 0 -0.24434609528" ctrl="-0.0048 -0.018659166666666668 -0.011925 -0.023616666666666664 0.24764526194666667 0.004925 0.019156666666666666 0.011597499999999998 0.02325083333333333 -0.24759859528" />
+  </keyframe>
+</mujoco>

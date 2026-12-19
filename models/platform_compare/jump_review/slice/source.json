@@ -1,0 +1,895 @@
+{
+  "left_roll_pitch": {
+    "file": "STL/frame/left_roll_pitch.stl",
+    "volume_mm3": 27356.231,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 2.85,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "left_roll_pitch",
+    "sha256": "36c8a5f4e72f1555d94fa2838396e99cd9b38a2db7db67f71eca4e583350b56c",
+    "layers": 198,
+    "lengths": {
+      "SKIRT": 50.83718,
+      "SUPPORT": 812.634600000001,
+      "WALL-INNER": 1469.997900000038,
+      "WALL-OUTER": 447.4479199999981,
+      "SKIN": 141.60140000000027,
+      "FILL": 1510.9542700000095
+    },
+    "mass": 28.923558235749944,
+    "g1_moves_with_e": 250776,
+    "bounds_xy": [
+      [
+        85.402,
+        67.746
+      ],
+      [
+        136.643,
+        156.315
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 192
+  },
+  "left_shin": {
+    "file": "STL/frame/left_shin.stl",
+    "volume_mm3": 20218.483,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 2.85,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "left_shin",
+    "sha256": "93f7509ca908187c37ac61e33b8179691d3e5d1be434c1f60ee031bae4da80fa",
+    "layers": 231,
+    "lengths": {
+      "SKIRT": 36.88024,
+      "SUPPORT": 331.836349999998,
+      "WALL-INNER": 1251.6292700000072,
+      "WALL-OUTER": 379.74322999999896,
+      "SKIN": 149.62873000000036,
+      "FILL": 955.7753100000026
+    },
+    "mass": 22.17290828999723,
+    "g1_moves_with_e": 131185,
+    "bounds_xy": [
+      [
+        78.098,
+        87.408
+      ],
+      [
+        140.12,
+        131.362
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 201
+  },
+  "left_yaw_roll": {
+    "file": "STL/frame/left_yaw_roll.stl",
+    "volume_mm3": 55339.473,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 2.85,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "left_yaw_roll",
+    "sha256": "b8b78e3c58ea6efc4db6ffc545734792e1b6cf4e00f9b0dd034056828060170a",
+    "layers": 192,
+    "lengths": {
+      "SKIRT": 68.37604,
+      "SUPPORT": 3090.837470000066,
+      "WALL-INNER": 3385.7701700000334,
+      "WALL-OUTER": 1005.9496099999976,
+      "SKIN": 414.42311999999873,
+      "FILL": 2641.072480000027
+    },
+    "mass": 60.33610023440118,
+    "g1_moves_with_e": 485744,
+    "bounds_xy": [
+      [
+        49.949,
+        61.521
+      ],
+      [
+        169.774,
+        156.839
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 190
+  },
+  "right_roll_pitch": {
+    "file": "STL/frame/right_roll_pitch.stl",
+    "volume_mm3": 29503.461,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 2.85,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "right_roll_pitch",
+    "sha256": "768f3f8302763243c4e4933d27de56cf24689fa2db603720e91798f8733adaab",
+    "layers": 197,
+    "lengths": {
+      "SKIRT": 50.82602,
+      "SUPPORT": 796.5524099999984,
+      "WALL-INNER": 1458.531790000016,
+      "WALL-OUTER": 443.76345999999995,
+      "SKIN": 142.99914999999987,
+      "FILL": 1744.2102700000075
+    },
+    "mass": 30.701936487816603,
+    "g1_moves_with_e": 249701,
+    "bounds_xy": [
+      [
+        84.927,
+        63.486
+      ],
+      [
+        136.651,
+        152.728
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 185
+  },
+  "right_shin": {
+    "file": "STL/frame/right_shin.stl",
+    "volume_mm3": 20214.684,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 2.85,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "right_shin",
+    "sha256": "8a0705f3e51426f5b47ae66d924c13d76968e9a3c8079a6f909e226760c79773",
+    "layers": 231,
+    "lengths": {
+      "SKIRT": 36.88332,
+      "SUPPORT": 319.23510999999974,
+      "WALL-INNER": 1251.8571100000008,
+      "WALL-OUTER": 379.52914999999894,
+      "SKIN": 148.74232000000018,
+      "FILL": 954.8405300000023
+    },
+    "mass": 22.158264792786188,
+    "g1_moves_with_e": 130830,
+    "bounds_xy": [
+      [
+        78.097,
+        88.621
+      ],
+      [
+        140.127,
+        132.644
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 202
+  },
+  "right_yaw_roll": {
+    "file": "STL/frame/right_yaw_roll.stl",
+    "volume_mm3": 56674.96,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 2.85,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "right_yaw_roll",
+    "sha256": "e8db03c708b753500bcf2e947ead8515406427f1f6c5e090fcbbcc927be6f360",
+    "layers": 191,
+    "lengths": {
+      "SKIRT": 88.9207,
+      "SUPPORT": 3382.9732200000753,
+      "WALL-INNER": 3438.1373900001417,
+      "WALL-OUTER": 1024.9500700000012,
+      "SKIN": 488.40753000000075,
+      "FILL": 2687.4830700000057
+    },
+    "mass": 61.88972956984048,
+    "g1_moves_with_e": 527245,
+    "bounds_xy": [
+      [
+        50.647,
+        72.316
+      ],
+      [
+        169.014,
+        150.182
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 182
+  },
+  "trunk": {
+    "file": "STL/frame/trunk.stl",
+    "volume_mm3": 102917.065,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 2.85,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "trunk",
+    "sha256": "47c3f179bc700b1e53d86aaffbb7cf73e945feb805e755811a38aa8d45b66077",
+    "layers": 465,
+    "lengths": {
+      "SKIRT": 91.65048,
+      "SUPPORT": 8124.81821000005,
+      "WALL-INNER": 6654.143960000151,
+      "WALL-OUTER": 2055.5079600000013,
+      "SKIN": 707.7772300000008,
+      "FILL": 4592.247320000026
+    },
+    "mass": 113.50406838179238,
+    "g1_moves_with_e": 899085,
+    "bounds_xy": [
+      [
+        52.069,
+        53.701
+      ],
+      [
+        164.335,
+        166.302
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 450
+  },
+  "body_L": {
+    "file": "STL/skin/body_L.stl",
+    "volume_mm3": 27779.084,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 4,
+      "material_diameter": 1.75,
+      "infill_line_distance": 3.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "body_L",
+    "sha256": "f760b858ebf47d122597f1521831ef956b56e755f80707589ac4633fd924f255",
+    "layers": 260,
+    "lengths": {
+      "SKIRT": 252.3058,
+      "SUPPORT": 18760.550909999107,
+      "WALL-INNER": 6481.5575699998335,
+      "WALL-OUTER": 2593.5671399999883,
+      "SKIN": 1354.0276100000015,
+      "FILL": 321.93539999999473
+    },
+    "mass": 32.84143347092783,
+    "g1_moves_with_e": 399764,
+    "bounds_xy": [
+      [
+        41.534,
+        71.45
+      ],
+      [
+        178.559,
+        149.599
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 252
+  },
+  "body_R": {
+    "file": "STL/skin/body_R.stl",
+    "volume_mm3": 27420.645,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 4,
+      "material_diameter": 1.75,
+      "infill_line_distance": 3.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "body_R",
+    "sha256": "85d93d746c531d5ef115fea7dd72a47947ba76e0499c6ecb52393c85561a75cd",
+    "layers": 260,
+    "lengths": {
+      "SKIRT": 246.12459,
+      "SUPPORT": 18044.66853999954,
+      "WALL-INNER": 6434.723729999974,
+      "WALL-OUTER": 2674.425659999983,
+      "FILL": 277.5357299999996,
+      "SKIN": 1272.1934100000012
+    },
+    "mass": 32.559761322243276,
+    "g1_moves_with_e": 378439,
+    "bounds_xy": [
+      [
+        47.509,
+        70.412
+      ],
+      [
+        172.481,
+        148.121
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 252
+  },
+  "left_foot": {
+    "file": "STL/skin/left_foot.stl",
+    "volume_mm3": 42658.992,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 4,
+      "material_diameter": 1.75,
+      "infill_line_distance": 3.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "left_foot",
+    "sha256": "4336ebe06c992da9fd86cbf24c8fab7755761e68ad25b41124583d7270d534e6",
+    "layers": 211,
+    "lengths": {
+      "WALL-INNER": 5778.398210000004,
+      "WALL-OUTER": 2704.288419999998,
+      "SKIN": 3374.237509999999,
+      "FILL": 1544.4790099999987
+    },
+    "mass": 40.93737316914155,
+    "g1_moves_with_e": 143979,
+    "bounds_xy": [
+      [
+        0,
+        0
+      ],
+      [
+        153,
+        143.025
+      ]
+    ],
+    "supports_enabled": false,
+    "adhesion": "none",
+    "support_paths": 0
+  },
+  "right_foot": {
+    "file": "STL/skin/right_foot.stl",
+    "volume_mm3": 42664.949,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 4,
+      "material_diameter": 1.75,
+      "infill_line_distance": 3.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "right_foot",
+    "sha256": "f1f3957b9cb663499cc5feae2b4f78401564c1455de13fb84733bcbbcaf076e0",
+    "layers": 211,
+    "lengths": {
+      "WALL-INNER": 5780.292479999889,
+      "WALL-OUTER": 2704.455839999996,
+      "SKIN": 3374.0257999999894,
+      "FILL": 1546.605510000002
+    },
+    "mass": 40.9495201543365,
+    "g1_moves_with_e": 144679,
+    "bounds_xy": [
+      [
+        0,
+        0
+      ],
+      [
+        153,
+        142.904
+      ]
+    ],
+    "supports_enabled": false,
+    "adhesion": "none",
+    "support_paths": 0
+  },
+  "left_thigh": {
+    "file": "STL/thigh/left_thigh.stl",
+    "volume_mm3": 19388.162,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 1.75,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "left_thigh",
+    "sha256": "ce92fe64b9a7908a23c37585ff650319a850184da152a1a47f40fcee1eb355cb",
+    "layers": 233,
+    "lengths": {
+      "SKIRT": 99.70033,
+      "WALL-INNER": 2807.5182800001194,
+      "WALL-OUTER": 931.0207299999989,
+      "SKIN": 2537.0315000000037,
+      "SUPPORT": 2504.4493199999843,
+      "FILL": 1226.5918899999986
+    },
+    "mass": 22.916915363769764,
+    "g1_moves_with_e": 119851,
+    "bounds_xy": [
+      [
+        60.45,
+        71.071
+      ],
+      [
+        159.551,
+        148.896
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 220
+  },
+  "right_thigh": {
+    "file": "STL/thigh/right_thigh.stl",
+    "volume_mm3": 19388.165,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 1.75,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "right_thigh",
+    "sha256": "16442299a575613b4cd177a496145bea98dee365a63b46757558e9a61c41d27d",
+    "layers": 233,
+    "lengths": {
+      "SKIRT": 99.63665,
+      "WALL-INNER": 2808.110970000078,
+      "WALL-OUTER": 930.9766900000027,
+      "SKIN": 2536.938479999998,
+      "SUPPORT": 2484.9267200000495,
+      "FILL": 1225.519619999996
+    },
+    "mass": 22.91503170863975,
+    "g1_moves_with_e": 118976,
+    "bounds_xy": [
+      [
+        60.45,
+        71.107
+      ],
+      [
+        159.506,
+        148.892
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 220
+  },
+  "F01_fixed_saddle": {
+    "file": "STL/joint/F01_fixed_saddle.stl",
+    "volume_mm3": 9905.754,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 1.75,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "F01_fixed_saddle",
+    "sha256": "6c4ba20e2f07e7a30db9aa3e86c95cbc91e1d892c6f0fd7ed2463ddf121b7140",
+    "layers": 181,
+    "lengths": {
+      "SKIRT": 93.91062,
+      "SUPPORT": 1721.1853800000101,
+      "WALL-INNER": 2656.538660000034,
+      "WALL-OUTER": 872.6553000000005,
+      "SKIN": 185.48045999999928,
+      "FILL": 308.69812999999954
+    },
+    "mass": 12.290228242095079,
+    "g1_moves_with_e": 98283,
+    "bounds_xy": [
+      [
+        86.7,
+        78.2
+      ],
+      [
+        133.3,
+        141.8
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 166
+  },
+  "F02_moving_fork": {
+    "file": "STL/joint/F02_moving_fork.stl",
+    "volume_mm3": 7519.939,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 1.75,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "F02_moving_fork",
+    "sha256": "c9910be01f417429b0178e90b29836da1a8acbab0aee53188328301958ae8794",
+    "layers": 159,
+    "lengths": {
+      "SKIRT": 61.61049,
+      "WALL-INNER": 1528.6377500000003,
+      "WALL-OUTER": 460.8100999999991,
+      "SKIN": 464.7561199999998,
+      "SUPPORT": 174.3306600000001,
+      "FILL": 470.4672100000006
+    },
+    "mass": 8.934016397580992,
+    "g1_moves_with_e": 37657,
+    "bounds_xy": [
+      [
+        93.3,
+        75.05
+      ],
+      [
+        126.7,
+        144.95
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 133
+  },
+  "F03_drive_cheek": {
+    "file": "STL/joint/F03_drive_cheek.stl",
+    "volume_mm3": 2246.557,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 1.75,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "F03_drive_cheek",
+    "sha256": "b2259eba95ae9af5e703a09b894bfe52658e49adb653e08171607191d16a98b0",
+    "layers": 21,
+    "lengths": {
+      "SKIRT": 40.25753,
+      "WALL-INNER": 507.82132999999993,
+      "WALL-OUTER": 131.61994999999985,
+      "SKIN": 150.42673000000008,
+      "FILL": 88.2929000000002
+    },
+    "mass": 2.6825251410500943,
+    "g1_moves_with_e": 29204,
+    "bounds_xy": [
+      [
+        94.053,
+        88.125
+      ],
+      [
+        125.947,
+        131.875
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 0
+  },
+  "F04_bearing_cover": {
+    "file": "STL/joint/F04_bearing_cover.stl",
+    "volume_mm3": 301.836,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 1.75,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "F04_bearing_cover",
+    "sha256": "2f13a30cdcdc52a74fb0b6224af3af8c9d21d5ef0fbff22cbd480353b09dadab",
+    "layers": 8,
+    "lengths": {
+      "SKIRT": 27.01052,
+      "WALL-INNER": 88.32127999999997,
+      "WALL-OUTER": 30.596750000000007,
+      "SKIN": 0.3158600000000078
+    },
+    "mass": 0.3642247154797648,
+    "g1_moves_with_e": 5145,
+    "bounds_xy": [
+      [
+        93.8,
+        98.903
+      ],
+      [
+        126.2,
+        121.1
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 0
+  },
+  "rear_tray": {
+    "file": "STL/tray/rear_tray.stl",
+    "volume_mm3": 28747.698,
+    "settings": {
+      "layer_height": 0.2,
+      "layer_height_0": 0.2,
+      "machine_width": 220,
+      "machine_depth": 220,
+      "machine_height": 250,
+      "machine_nozzle_size": 0.4,
+      "line_width": 0.4,
+      "wall_line_width": 0.4,
+      "wall_line_count": 5,
+      "material_diameter": 1.75,
+      "infill_line_distance": 1.2,
+      "top_layers": 4,
+      "bottom_layers": 4,
+      "machine_center_is_zero": false,
+      "center_object": true,
+      "support_type": "everywhere",
+      "support_angle": 50,
+      "brim_line_count": 10
+    },
+    "name": "rear_tray",
+    "sha256": "9037346959bfe1d8d648ba5678300e093f23d6f1b09b482827cb2dbacd4bf5df",
+    "layers": 227,
+    "lengths": {
+      "SKIRT": 227.19552,
+      "SUPPORT": 4164.019499999984,
+      "WALL-INNER": 6059.7054900003095,
+      "WALL-OUTER": 2241.8196399999997,
+      "SKIN": 2433.081020000008,
+      "FILL": 843.0221299999987
+    },
+    "mass": 35.366273516813,
+    "g1_moves_with_e": 119148,
+    "bounds_xy": [
+      [
+        48.082,
+        62.51
+      ],
+      [
+        171.867,
+        157.49
+      ]
+    ],
+    "supports_enabled": true,
+    "adhesion": "brim",
+    "support_paths": 201
+  }
+}

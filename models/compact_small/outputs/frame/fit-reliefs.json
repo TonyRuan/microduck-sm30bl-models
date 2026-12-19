@@ -1,0 +1,140 @@
+{
+  "neck_rear": [],
+  "neck_front": [],
+  "trunk": [],
+  "head_pitch_yaw": [],
+  "head_yaw_roll": [],
+  "head_carrier": [],
+  "left_yaw_roll": [
+    [
+      "neutral",
+      "left_hip_pitch/F03_drive_cheek",
+      104.573,
+      158.766
+    ],
+    [
+      "neutral",
+      "left_hip_pitch/moving_hardware",
+      0.446,
+      2.899
+    ],
+    [
+      "left_hip_roll -8",
+      "left_hip_pitch/F03_drive_cheek",
+      150.937,
+      218.479
+    ],
+    [
+      "left_hip_roll -8",
+      "left_hip_pitch/REF_SM30BL_horn",
+      17.594,
+      20.662
+    ],
+    [
+      "left_hip_roll -8",
+      "left_hip_pitch/moving_hardware",
+      0.099,
+      0.765
+    ],
+    [
+      "left_hip_roll -4",
+      "left_hip_pitch/F03_drive_cheek",
+      10.96,
+      20.52
+    ],
+    [
+      "left_hip_roll 4",
+      "left_hip_pitch/F03_drive_cheek",
+      7.504,
+      20.507
+    ],
+    [
+      "left_hip_roll 8",
+      "left_hip_pitch/F03_drive_cheek",
+      4.614,
+      13.99
+    ]
+  ],
+  "right_yaw_roll": [
+    [
+      "neutral",
+      "right_hip_pitch/F03_drive_cheek",
+      58.338,
+      97.281
+    ],
+    [
+      "right_hip_roll -8",
+      "right_hip_pitch/F03_drive_cheek",
+      0.334,
+      6.509
+    ],
+    [
+      "right_hip_roll -4",
+      "right_hip_pitch/F03_drive_cheek",
+      3.482,
+      9.961
+    ],
+    [
+      "right_hip_roll 4",
+      "right_hip_pitch/F03_drive_cheek",
+      57.608,
+      94.436
+    ],
+    [
+      "right_hip_roll 8",
+      "right_hip_pitch/F03_drive_cheek",
+      77.983,
+      123.028
+    ],
+    [
+      "right_hip_roll 8",
+      "right_hip_pitch/REF_SM30BL_horn",
+      3.646,
+      4.802
+    ]
+  ],
+  "left_roll_pitch": [
+    [
+      "neutral",
+      "left_hip_roll/F02_moving_fork",
+      0.886,
+      5.281
+    ]
+  ],
+  "right_roll_pitch": [
+    [
+      "neutral",
+      "right_hip_roll/F02_moving_fork",
+      0.537,
+      4.896
+    ]
+  ],
+  "left_shin": [
+    [
+      "neutral",
+      "left_knee/F02_moving_fork",
+      2.296,
+      6.843
+    ],
+    [
+      "neutral",
+      "left_ankle/F01_fixed_saddle",
+      1.234,
+      5.173
+    ]
+  ],
+  "right_shin": [
+    [
+      "neutral",
+      "right_knee/F02_moving_fork",
+      2.569,
+      7.145
+    ],
+    [
+      "neutral",
+      "right_ankle/F01_fixed_saddle",
+      1.068,
+      5.032
+    ]
+  ]
+}

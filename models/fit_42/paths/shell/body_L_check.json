@@ -1,0 +1,29 @@
+{
+  "seq": 32,
+  "pitch_lateral_mm": 0.1,
+  "range_lateral_mm": [
+    0.025,
+    179.925
+  ],
+  "candidates": [
+    "left_hip_yaw/F01_fixed_saddle",
+    "left_hip_yaw/F02_moving_fork",
+    "left_hip_yaw/F03_drive_cheek",
+    "left_hip_yaw/F04_bearing_cover",
+    "left_hip_yaw/REF_5x3p2x8_sleeve",
+    "left_hip_yaw/REF_MR105ZZ",
+    "left_hip_yaw/REF_SM30BL_case",
+    "left_hip_yaw/REF_SM30BL_shaft",
+    "left_hip_yaw/REF_SM30BL_horn",
+    "left_hip_yaw/fixed_hardware",
+    "left_hip_yaw/moving_hardware",
+    "left_hip_yaw/rear_plugs",
+    "left_hip_yaw/fixed_negative_port_heads",
+    "left_hip_yaw/moving_port_heads",
+    "left_hip_roll/moving_port_heads",
+    "trunk",
+    "left_yaw_roll",
+    "left_roll_pitch"
+  ],
+  "contacts": {}
+}

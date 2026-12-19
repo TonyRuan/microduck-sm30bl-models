@@ -1,0 +1,53 @@
+﻿分类,物料 / 零件名,规格 / 文件,每组数量及计算,整机数量,单位,用途与采购注意
+关节打印件,F01_fixed_saddle,outputs/joint/print/F01_fixed_saddle.stl,每轴 1,15,件,PETG 或适宜的 PA
+关节打印件,F02_moving_fork,outputs/joint/print/F02_moving_fork.stl,每轴 1,15,件,PETG 或适宜的 PA
+关节打印件,F03_drive_cheek,outputs/joint/print/F03_drive_cheek.stl,每轴 1,15,件,PETG 或适宜的 PA
+关节打印件,F04_bearing_cover,outputs/joint/print/F04_bearing_cover.stl,每轴 1,15,件,PETG 或适宜的 PA
+机架打印件,neck_rear,outputs/frame/print/neck_rear.stl,每个文件 1,1,件,PETG
+机架打印件,neck_front,outputs/frame/print/neck_front.stl,每个文件 1,1,件,PETG
+机架打印件,trunk,outputs/frame/print/trunk.stl,每个文件 1,1,件,PETG
+机架打印件,head_pitch_yaw,outputs/frame/print/head_pitch_yaw.stl,每个文件 1,1,件,PETG
+机架打印件,head_yaw_roll,outputs/frame/print/head_yaw_roll.stl,每个文件 1,1,件,PETG
+机架打印件,head_carrier,outputs/frame/print/head_carrier.stl,每个文件 1,1,件,PETG
+机架打印件,left_yaw_roll,outputs/frame/print/left_yaw_roll.stl,每个文件 1,1,件,PETG
+机架打印件,right_yaw_roll,outputs/frame/print/right_yaw_roll.stl,每个文件 1,1,件,PETG
+机架打印件,left_roll_pitch,outputs/frame/print/left_roll_pitch.stl,每个文件 1,1,件,PETG
+机架打印件,right_roll_pitch,outputs/frame/print/right_roll_pitch.stl,每个文件 1,1,件,PETG
+机架打印件,left_shin,outputs/frame/print/left_shin.stl,每个文件 1,1,件,PETG
+机架打印件,right_shin,outputs/frame/print/right_shin.stl,每个文件 1,1,件,PETG
+大腿打印件,left_thigh,outputs/thigh/print/left_thigh.stl,每侧 1,1,件,PETG；左右件按名识别
+大腿打印件,right_thigh,outputs/thigh/print/right_thigh.stl,每侧 1,1,件,PETG；左右件按名识别
+外壳及脚打印件,head_R,outputs/skin/print/head_R.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,head_L,outputs/skin/print/head_L.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,face,outputs/skin/print/face.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,eye_ring,outputs/skin/print/eye_ring.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,camera_blank,outputs/skin/print/camera_blank.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,lamp_blank,outputs/skin/print/lamp_blank.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,body_L,outputs/skin/print/body_L.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,body_R,outputs/skin/print/body_R.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,lower_bill,outputs/skin/print/lower_bill.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,left_foot,outputs/skin/print/left_foot.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+外壳及脚打印件,right_foot,outputs/skin/print/right_foot.stl,每个文件 1,1,件,含左右脚、活动下喙与装饰嵌件
+托架打印件,rear_tray,outputs/tray/print/rear_tray.stl,每机 1,1,件,PETG；固定在躯壳的后部四孔
+试配件,FIT_coupon,outputs/joint/print/FIT_coupon.stl,首件一次,1,件,正式材料数之外；孔径、热熔和六角槽试片
+可选量规,G1_ear_spacing / G2_horn_PCD,outputs/joint/fit/ 两文件,核对舵机附件时各 1,2,件,可选；不装机
+成品件,Feetech SM30BL,按 SM-30BL-C001 A/2 图纸,每轴 1,15,颗,A/1 特别限流版的舵盘孔需额外核对，额定扭力亦不同
+成品件,金属圆舵盘,6T 六角/Ø23圆盘/Ø16.5 节圆 4-M3,每轴 1,15,个,先确认舵机随附件
+成品件,原配中心螺钉,M3×6,每轴 1,15,颗,飞特附件；与下面四颗外围沉头分开使用
+成品件,微型轴承,MR105ZZ，5×10×4 mm,每轴 1,15,个,直外圈、两面防尘盖
+成品件,无螺纹金属圆隔套,标称外径5 / 孔3.1–3.3 / 长8 mm,每轴 1,15,个,如 Harwin R30-6200814；和实际轴承配对检查滑配与晃动
+紧固件,M3 小平垫,Ø3.2 × Ø6 × 0.5,每轴 1,15,个,从动螺栓头下，外径和厚度影响轴承端面间隙
+紧固件,M3×14 低圆头,头径 ≤5.7、头高 ≤1.65,轴套每轴 1 + 后托架 4,19,颗,套筒内 15，托架 4
+紧固件,M3×8 低圆头,ISO 7380-1，头径 ≤5.7、头高 ≤1.65,36 个模组接口每处 4 + 可拆面板 4,148,颗,模组 144，面板 4。模组外接片厚 3.5 mm
+紧固件,M3×12 沉头,DIN 7991 或等效90°,每轴 4,60,颗,舵机耳
+紧固件,M3×6 沉头,DIN 7991 或等效90°,每轴 4,60,颗,驱动臂到原厂舵盘外圈
+紧固件,M3×8 沉头,DIN 7991 或等效90°,每轴 2,30,颗,F03 到 F02 的顶部嵌件
+紧固件,M2×8 沉头,90°，配对 M2 普通螺母,每轴 2,30,颗,轴承压盖
+紧固件,M3 普通六角螺母,对边 5.5、高 2.4 mm,耳部每轴 4 + 轴套每轴 1 + 接口 144 + 托架 4,223,枚,使用普通薄尺寸六角，按已用接口装入防转槽
+紧固件,M2 普通六角螺母,对边 4、高 1.6 mm,压盖每轴 2,30,枚,从舵机腔侧放入后横梁
+紧固件,M3 热熔铜螺母,RX-M3×5.7；外径 4.6 mm,每轴 2,30,枚,F02 顶部，Ø4.0 / 6.8 深导孔
+紧固件,M3 短热熔铜螺母,长度 4 mm，厂家适配 Ø4.0 导孔,面板每机 4,4,枚,灰色面板的壳体连接。盲孔深 5.4 mm
+布线及固定,可拆束带,宽 10–12 mm，带厚 <4.8 mm,后托架 2,2,条,长短按电池或等效配重选；上下两排 4.8×13 槽
+布线及固定,可移除胶点,适用于打印材料,按需要,按需,份,固定可拆装饰眼圈、摄像头和灯盖占位片
+电控及线束,RS-485 主控、适配器、供电及实际线束,按飞特 SM30BL 接线与所选实物,电控配置与安装走线决定,按需,套,线长、插头、供电预算用实物核对；静载估算用集中质量，不含已指定电控产品
+打印耗材,PETG 或经实物验证的材料,0.4 mm 喷嘴基准,按自己的材料、壁数、支撑与余量切片,按需,卷,结构件要求首件测试；线材卷数未估

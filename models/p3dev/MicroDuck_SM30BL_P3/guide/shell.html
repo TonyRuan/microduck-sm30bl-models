@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>躯壳、后托架和头壳的装法</title><style>*{box-sizing:border-box}body{font:16px/1.8 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;background:#f3f5f1;color:#122f32;margin:0}main{max-width:1040px;padding:32px clamp(15px,4vw,58px) 52px;background:#fff;margin:auto}h1{font-size:clamp(25px,4vw,41px);line-height:1.26;margin:15px 0 21px}h2{margin:42px 0 14px;line-height:1.45;border-top:1px solid #dbe7df;padding-top:20px;font-size:24px}a{color:#006d63;text-decoration-thickness:1px;text-underline-offset:4px}img,video{width:100%;display:block;border-radius:10px}figure{margin:18px 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px;border-bottom:1px solid #e2eae5}th{color:white;background:#174344;text-align:left}tr:nth-child(even){background:#f1f7f5}li{margin-bottom:12px}section{display:grid;grid-template-columns:1fr 1fr;gap:12px}pre{overflow:auto;background:#edf3f2;padding:14px;font-size:14px}nav{font:600 13px/1.6 system-ui;color:#467471;letter-spacing:1px}strong{color:#094c47}figure{overflow:auto}main>p:first-of-type{font-size:18px} @media(max-width:650px){section{grid-template-columns:1fr}table{min-width:480px}svg{min-width:560px}} img{max-height:950px;object-fit:contain} video{background:#183e42} td{vertical-align:top} </style><main><nav><a href="../index.html">← P3 整机</a></nav><h1>躯壳、后托架和头壳的装法</h1>
+<p>先看三件事。<strong>空托架或带模拟载荷的托架都在第 31 步之后、第 32 步之前就位。两块头壳装入时下喙张开 20°。前面板最后从正面装。</strong> 这份工序按整机零位的刚性几何检查，未做实物验证。</p>
+<p>下文左右均按鸭子自身方向。X 朝喙，Y 朝鸭子左侧，Z 朝上。零件先保持最终姿态，按表中的起始偏移摆放，再沿直线移向对应的安装面。表中数值是毫米，<strong>是偏移量，不用转动壳体</strong>。先手托住零件确认能贴合，再起螺纹。碰到硬阻力先退回，不用螺钉拉拢。仅使用本次修订后的同名件。</p>
+<p><a href="index.html">总装</a> · <a href="assembly.mp4">装配演示</a></p>
+<h2>先清理内侧</h2>
+<p><img src="shell_fit.png" alt="四片外壳最需要清理的内缘及间距" /></p>
+<p>上图按内侧观察。先辨认安装孔和开口的朝向。标出的位置来自装入过程，数值为采样间隙，<strong>不是需要削去的厚度</strong>。装入时舵机、支架和壳体之间会逐渐靠近再分开，最后看起来有缝也可能在途中卡住。</p>
+<ul>
+<li>两片躯壳重点看腰梁旁的后开口直边、前支耳后面的插头切口和底部靠髋桥的内唇。先清理支撑接触点、首层外扩和丝头。插头须落到底，线不能垫在壳与螺钉座之间。</li>
+<li>头壳重点看侧面下喙让位缺口、承架旁下缘和后侧插头旁的窄边。按 20° 开喙试合，在接近就位时放慢。必要时在疑似擦碰的一侧贴一小片薄纸查看是否被夹，取下纸再复试。用细锉只修打印凸点，保留设计轮廓。</li>
+<li>两片躯壳对腰梁装入时最小约 0.16 mm，右头壳对下喙约 0.16 mm。这个量级下，材料收缩、翘曲和支撑疤都可能造成刮蹭。清理后仍卡住就退回检查尺寸和装入角度，尤其不要磨薄髋桥、叉架、上喙连接条或螺钉座。</li>
+</ul>
+<h2>31A　先放后托架</h2>
+<ol>
+<li>把 <a href="../print/rear_tray.stl">rear_tray</a> 放在桌上，短挡边朝前，高背板朝后，底板朝下。检查左右内折筋已清净支撑。四个耳孔中心距沿 X 方向约 20.8，沿 Z 方向约 35.5。每侧靠后的孔较高，靠前的孔较低。</li>
+<li>先在四个三角耳孔内侧各放一枚对边 5.5、厚 2.4 的普通 M3 六角螺母，螺纹与孔轴对正。原件为圆通孔，必要时用少量可移除胶点临时定位，避开螺纹。锁紧时需从内侧扶住螺母。暂不从外侧穿螺钉。</li>
+<li>仅验证机械装配可以保持空托。若同时验证配重，先把两条宽 10–12 的束带穿过背板上下两排 4.8 × 13 槽，再从上面放入模拟载荷。数字验证使用 <strong>28 × 58 × 90</strong> 的长方体，依次为前后、左右和上下方向。载荷靠后板居中，左右与内折筋名义各约 0.45。此空间不适合再夹进粗线或厚带扣。先用等尺寸轻质样块试装，检查螺母还能扶住。实际电池、保护板、插头、束带及线束外廓另验。装上躯壳后，样块竖直向上抽约 20.8 就会被挡住。</li>
+<li>让双腿和腰梁保持零位并有外部承托。把后托架从整机正后方移入，沿 +X 平推到位。托架还未固定，临时托住，等左右躯壳齐备后再交叉轻锁。托架在两侧壳内，先把两片壳锁死再从背后塞入会撞壳。无需翻转。</li>
+</ol>
+<h2>32 至 34　合躯壳再接颈部</h2>
+<figure><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>零件</th>
+<th>离最终位置的起始偏移</th>
+<th>装入动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>32</td>
+<td><a href="../print/body_L.stl">body_L</a></td>
+<td>左 100、前 1、上 10</td>
+<td>向右内收，同时向后 1、向下 10</td>
+</tr>
+<tr>
+<td>33</td>
+<td><a href="../print/body_R.stl">body_R</a></td>
+<td>右 100、前 1、上 10</td>
+<td>向左内收，同时向后 1、向下 10</td>
+</tr>
+</tbody>
+</table></figure>
+<p>两片壳各用 4 颗 M3×8 低圆头对准髋偏航 F01 的预置螺母，左 fixed+、右 fixed−。按对角顺序先松装。注意壳体上沿从后出插头外侧滑过，避开卡扣和线圈。每侧躯壳另外两孔与托架耳孔对正后，从壳外向内各穿 2 颗 M3×14 低圆头，手动起扣。检查壳体和托架没有扭曲，交替锁紧左右两侧。螺杆穿过 6 + 3.5 的夹层及 2.4 的螺母后，名义露出约 2.1。确认尾端不挤压配重和布线。</p>
+<p>第 34 步按颈部工序连接。将已装托架的躯干和两腿视为一个整体，从后向前移向颈部，或固定躯干，将颈部从前向后移入。不要沿竖直方向硬压。</p>
+<h2>35、36　开喙合头壳</h2>
+<p>先把两半壳正面接面板的 4 个盲孔装好 M3 短铜嵌件，每半壳 2 枚，长 4，齐平，不使用 F02 的长嵌件。颈和头保持装配零位。下喙带动嘴部活动叉、舵盘和随动五金一起打开 20°，喙尖向下。保持开度，按下列方向装壳。头壳位置是以 <strong>100 mm 的侧向行程</strong>给出的起始值，远处可以按相同比例延长。</p>
+<figure><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>零件</th>
+<th>离最终位置的起始偏移</th>
+<th>装入动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>35</td>
+<td><a href="../print/head_R.stl">head_R</a></td>
+<td>右 100、前 10、上 5</td>
+<td>向左内收，同时向后 10、向下 5</td>
+</tr>
+<tr>
+<td>36</td>
+<td><a href="../print/head_L.stl">head_L</a></td>
+<td>左 100、前 5、上 3</td>
+<td>向右内收，同时向后 5、向下 3</td>
+</tr>
+</tbody>
+</table></figure>
+<p>右头壳接 head_roll 的 fixed−，左头壳接 mouth 的 fixed−，每处 4 颗 M3×8 低圆头。检查内侧窄连接条、上喙边缘、舵机后出插头与线束，再回到闭喙位置。本版上喙已并入两半头壳。清理支撑时留意内侧窄条与接缝，避免掰动喙尖。</p>
+<p><img src="step_35.png" alt="保持下喙张开，先合右头壳" /></p>
+<h2>37　前面板</h2>
+<p>闭喙后从正面沿 −X 推入 <a href="../print/face.stl">face</a>。对准左右头壳的四个短嵌件，用四颗 M3×8 低圆头锁入，头径不超过 5.7，头高不超过 1.65。面板厚度在螺钉处约 3.36，螺钉名义进入 4.64。头壳盲孔深约 5.4，插入件长度 4。先试右上孔，核实无顶底、孔缘未开裂，再让四个孔都起扣，最后对角轻锁。复查开合、走线与面板接缝。</p>
+<p><img src="step_37.png" alt="面板从前方合入" /></p>
+</main></html>

@@ -1,0 +1,64 @@
+{
+  "check": 3,
+  "skips": [],
+  "first": {
+    "SKIRT": 229.79284,
+    "SUPPORT": 60.97972999999996,
+    "WALL-INNER": 21.22084000000001,
+    "WALL-OUTER": 5.577330000000018,
+    "SKIN": 57.048130000000015
+  },
+  "total_g": 150.8346134308851,
+  "profile": "grid35",
+  "settings": {
+    "layer_height": 0.2,
+    "layer_height_0": 0.2,
+    "machine_width": 220,
+    "machine_depth": 220,
+    "machine_height": 250,
+    "machine_nozzle_size": 0.4,
+    "line_width": 0.4,
+    "wall_line_width": 0.4,
+    "wall_line_count": 5,
+    "material_diameter": 1.75,
+    "infill_line_distance": 2.2857142857142856,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "machine_center_is_zero": false,
+    "center_object": true,
+    "support_type": "everywhere",
+    "support_angle": 50,
+    "brim_line_count": 10,
+    "infill_pattern": "grid",
+    "infill_sparse_density": 35,
+    "infill_line_width": 0.4,
+    "support_enable": true,
+    "adhesion_type": "brim"
+  },
+  "name": "trunk",
+  "sha256": "d574e4dc3f214944af415cf9d6120a5f311ff4a8aba1c08a9e6c81cc7d275089",
+  "layers": 465,
+  "lengths": {
+    "SKIRT": 229.79284,
+    "SUPPORT": 20146.46148999992,
+    "WALL-INNER": 15954.829140000273,
+    "WALL-OUTER": 4788.176069999929,
+    "SKIN": 1859.156900000004,
+    "FILL": 6399.335650000048
+  },
+  "mass": 88.59110669058211,
+  "g1_moves_with_e": 861759,
+  "bounds_xy": [
+    [
+      52.268,
+      53.702
+    ],
+    [
+      164.256,
+      166.301
+    ]
+  ],
+  "supports_enabled": true,
+  "adhesion": "brim",
+  "support_paths": 450
+}

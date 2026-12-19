@@ -1,0 +1,82 @@
+{
+ "battery/gauges/mock_battery_40x43x79.stl": {
+  "audit": "电池占位空样，1.2 mm 壁厚。顶部开口，侧壁菱形孔供抽取绳穿过。底部 19 × 14 mm 窗口用于模拟出线。",
+  "note": "核对外形、装入与抽取，不计入装机质量，不能代替真实配重。",
+  "decision": "保留校准几何，不装机，不做减重优化",
+  "size_mm": [
+   40.0,
+   43.0,
+   79.0
+  ],
+  "single_watertight": true,
+  "consistent_winding": true,
+  "solid_volume_mm3": 16758.137,
+  "through_genus": 2,
+  "source": "p4dev/battery/dummy.py",
+  "sha256": "703e5a77f1b224f203afcba6bb94bd5f2525038cf8b4d4dec4320608b01d06c5"
+ },
+ "battery/gauges/mock_controller_18x42x75.stl": {
+  "audit": "电控占位空样，1.2 mm 壁厚。顶部开口，侧壁菱形孔供抽取绳穿过。底板无孔。",
+  "note": "核对外形、装入与抽取，不计入装机质量，不能代替真实配重。",
+  "decision": "保留校准几何，不装机，不做减重优化",
+  "size_mm": [
+   18.0,
+   42.0,
+   75.0
+  ],
+  "single_watertight": true,
+  "consistent_winding": true,
+  "solid_volume_mm3": 11073.015,
+  "through_genus": 1,
+  "source": "p4dev/battery/dummy.py",
+  "sha256": "c13844ed1b5002da70b053c6eb3f62cd9bb17d0532d11eafe0077a52ef12ee5d"
+ },
+ "gauges/FIT_coupon.stl": {
+  "audit": "Ø10.00、10.15、10.30 轴承试孔，边缘缺口标序。M3/M2 六角槽和通孔试配，Ø4 盲孔试热熔嵌件。",
+  "note": "按同材料、喷嘴与摆向校准，孔周保留原壁厚。",
+  "decision": "保留校准几何，不装机，不做减重优化",
+  "size_mm": [
+   82.0,
+   18.0,
+   7.0
+  ],
+  "single_watertight": true,
+  "consistent_winding": true,
+  "solid_volume_mm3": 8337.815,
+  "through_genus": 5,
+  "source": "compact_small/joint/print_parts.py",
+  "sha256": "f5b9b19ffa0c03946b06c19c2d0d4bfbcbd193ba323c178fedf1aaf49ef171d7"
+ },
+ "gauges/G1_ear_spacing.stl": {
+  "audit": "四个 Ø3.5 孔核对 SM30BL 耳孔中心距 9.8 × 48.4 mm，中窗 29 × 41.5 mm 避让机壳。",
+  "note": "保持四孔的相对位置、量规平面和边框刚度。",
+  "decision": "保留校准几何，不装机，不做减重优化",
+  "size_mm": [
+   35.6,
+   55.6,
+   2.5
+  ],
+  "single_watertight": true,
+  "consistent_winding": true,
+  "solid_volume_mm3": 1843.478,
+  "through_genus": 5,
+  "source": "compact_small/joint/fit_gauges.py",
+  "sha256": "5b2aa529ae9181b35670af11e612d660af6c38a8fae554d1fb8feef9c34cedd0"
+ },
+ "gauges/G2_horn_PCD.stl": {
+  "audit": "舵盘量规。中心 Ø6.9 孔让位，四个 Ø3.3 孔核对 Ø16.5 mm 节圆。",
+  "note": "保留节圆、中心与端面，以实物舵盘试配。",
+  "decision": "保留校准几何，不装机，不做减重优化",
+  "size_mm": [
+   23.6,
+   23.593,
+   2.0
+  ],
+  "single_watertight": true,
+  "consistent_winding": true,
+  "solid_volume_mm3": 731.358,
+  "through_genus": 5,
+  "source": "compact_small/joint/fit_gauges.py",
+  "sha256": "fc399c4ba01bfc1c10dac0d2983eb203ac4c5ced6e045bac323368545d14e286"
+ }
+}

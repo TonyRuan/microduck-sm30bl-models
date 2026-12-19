@@ -1,0 +1,24 @@
+{
+  "left": {
+    "interval_deg": [
+      -6,
+      6
+    ],
+    "min_sampled_gap_mm": 2.7736560900034752,
+    "radius_mm": 44.37574786451874,
+    "min_conservative_gap_mm": 2.7349309445899403,
+    "zero_mm": 2.8423721011966356,
+    "step_deg": 0.1
+  },
+  "right": {
+    "interval_deg": [
+      -6,
+      8
+    ],
+    "min_sampled_gap_mm": 2.774196711069958,
+    "radius_mm": 44.375747831559785,
+    "min_conservative_gap_mm": 2.7354715656851853,
+    "zero_mm": 2.8412345338834557,
+    "step_deg": 0.1
+  }
+}

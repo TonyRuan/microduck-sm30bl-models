@@ -1,0 +1,76 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>无护弧仰卧起身候选</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="../index.html">MICRODUCK　/　P5</a><span>SM30BL　·　仿真验证</span></header><main><h1>无护弧仰卧起身候选</h1>
+<p><strong>该动作只作仿真诊断。</strong> 在 235 g 电池的指定初态可以回到双脚站立。动作仍依赖头部接地和髋部机械止挡，实体 CAD 有相交，不能下发至实物。下列数据只对应 <code>back_params.json</code> 的基准序列，外层加入反馈或改用其他波形后应重新测量。</p>
+<h2>启动条件和时序</h2>
+<p>从裸机 <code>balance.xml</code> 的站姿关节角开始，把躯干俯仰设为 −90°，最低点离地 2 mm。保持站姿预载，在重力和实际地面接触下前进 2,000 个 1 ms 物理步。此时躯干俯仰约 −100.3°、躯干基点高约 114.7 mm，头部和背部接地。以下时间均从此刻开始，未重置位姿、速度或接触，也没有施加外力。侧向翻滚后即使姿态角接近，角速度、触点及关节残差也会改变结果。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>恢复时间</th>
+<th>动作和受力</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 到 0.30 s</td>
+<td>屈膝收脚，脚端接地，背部离地。转动头颈，后脑接力。</td>
+</tr>
+<tr>
+<td>0.30 到 0.74 s</td>
+<td>利用脚端与头部构成桥式支撑。躯干基点升到约 174 mm。双髋轻微内收，为较大的髋俯仰让出空间。</td>
+</tr>
+<tr>
+<td>0.74 到 1.06 s</td>
+<td>配合髋、膝、踝移动足底接触点。最后一次头部法向力大于 1 N 的时刻约为 1.057 s。</td>
+</tr>
+<tr>
+<td>1.06 到 1.50 s</td>
+<td>双脚承力，躯干向前翻转并进入深蹲。髋俯仰在此阶段压到止挡，造成主要干涉。</td>
+</tr>
+<tr>
+<td>1.50 到 1.84 s</td>
+<td>伸腿，回收头颈，收敛到站姿目标。</td>
+</tr>
+<tr>
+<td>1.84 s 以后</td>
+<td>固定站姿预载，继续积分并检查双足承重与余振。约 2.0 s 时躯干基点高 203.5 mm，俯仰 −14.6°。</td>
+</tr>
+</tbody>
+</table></div>
+<h2>搜索和验算</h2>
+<p>用早期仰卧动作作为种子，按 50 Hz 离散为分段角度目标。先搜索髋内收、偏航、膝踝伸缩和头颈动作的时序，再从历史仿真节点分支，按躯干高度、俯仰、角速度、关节超程、碰撞峰值及姿态多样性筛选。随后逐段扰动目标，优化前半段支撑、重心转移和末段站稳。最终序列包含 92 帧绝对关节目标，顺序与 XML 一致，单位 rad。基准控制器在每个控制周期读取一帧，之后使用模型的站姿预载。前向搜索只用于离线选模，名义结果从初态一路连续重放。</p>
+<p>每个物理步更新正反向驱动力矩，绝对上限为 0.980665 N·m，按 73 rpm 空载转速限制同向输出。全动作最高正功速度 7.643 rad/s，最高绝对速度 9.415 rad/s 出现在反驱或制动状态。按实际动态限幅统计，恢复中至少一个舵机触限的累计时间约 1.80 s。恢复后约 0.083 s 总法向力瞬时峰值约 551 N，0.253 s 头颈组约 203 N。接触力随地面刚度及积分参数变化。</p>
+<h2>未解决的限制</h2>
+<p>按恢复开始后的连续 4,320 帧逐毫秒检查，右髋 <code>right_roll_pitch</code> 与舵机壳体出现 156 帧相交，集中在 1.142 至 1.302 s。左髋 <code>left_roll_pitch</code> 与固定座出现 47 帧相交。两者有时间重叠。左右髋俯仰的绝对峰值分别为 86.100°、86.078°，均越过 XML 的 86° 端点。颈俯仰的瞬时过冲约 0.205°。这里使用原模型的软限位，未缩小接触壳体，也未裁剪关节实测角度。压在软限位时约束会传递额外的反力矩，不能将起身成功解释为电机仍有足够余量。释放后的前 2 秒与本段分开检查。</p>
+<p>用 <code>python verify_back_stops.py</code> 可从 MuJoCo 的 <code>mjCNSTR_LIMIT_JOINT</code> 约束行重算各关节的止挡载荷。对本模型的单自由度旋转关节，以下数值为约束反力矩的绝对值。统计从进入起身控制器开始，固定复核 4,320 个物理步。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>关节</th>
+<th style="text-align:right">瞬时峰值</th>
+<th style="text-align:right">5 ms 滑动均值峰值</th>
+<th style="text-align:right">止挡受力累计时长</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>左髋俯仰</td>
+<td style="text-align:right">3.251 N·m</td>
+<td style="text-align:right">1.628 N·m</td>
+<td style="text-align:right">160 ms</td>
+</tr>
+<tr>
+<td>右髋俯仰</td>
+<td style="text-align:right">2.791 N·m</td>
+<td style="text-align:right">1.369 N·m</td>
+<td style="text-align:right">148 ms</td>
+</tr>
+<tr>
+<td>颈俯仰</td>
+<td style="text-align:right">1.655 N·m</td>
+<td style="text-align:right">1.523 N·m</td>
+<td style="text-align:right">254 ms</td>
+</tr>
+</tbody>
+</table></div>
+<p>表中数值来自仿真限位约束，与舵机输出扭矩分开统计。它们取决于求解器和软限位参数，不能据此确认打印件能承受相应载荷。低于 1° 的角度超程也可能对应很大的反力矩。</p>
+</main></html>

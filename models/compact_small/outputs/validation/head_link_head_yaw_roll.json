@@ -1,0 +1,199 @@
+{
+  "fixed_pose_subtree_mass_upper_bound_kg": 0.6420544478866788,
+  "subtree": "head_roll",
+  "reference_force_N": 5.0,
+  "lateral_N": 2.5,
+  "report": "For 5 N vertical or 2.5 N transverse divide the tabulated linear FE displacement by four. Solids E=1500 MPa, nu=0.34. Loaded last port uniformly, first port clamped at bolt lands. Isolated components and static force only.",
+  "trials": [
+    {
+      "name": "head_yaw_roll",
+      "edition": "compact_small",
+      "pitch_mm": 1.4,
+      "file_sha256": "3df5c028e9a15b9686ddea3c5f7f208ba2c89843828f83ad3376ce41e25ff390",
+      "clamped_ports": [
+        "head_yaw"
+      ],
+      "loaded_port": "head_roll",
+      "occupied_cells": 15961,
+      "detached_voxel_cells": 60,
+      "omitted_detached_mm3": 164.64,
+      "tetrahedra": 95766,
+      "computed_volume_mm3": 43797.0,
+      "solid_volume_mm3": 44278.0,
+      "clamped_nodes": 143,
+      "loaded_nodes": 208,
+      "cases": [
+        {
+          "case": "vertical",
+          "force_xyz_N": [
+            0.0,
+            0.0,
+            20.0
+          ],
+          "force_direction_port_displacement_mm": 1.6183,
+          "peak_displacement_mm": 2.0975
+        },
+        {
+          "case": "lateral",
+          "force_xyz_N": [
+            0.0,
+            10.0,
+            0.0
+          ],
+          "force_direction_port_displacement_mm": 1.3279,
+          "peak_displacement_mm": 1.6623
+        }
+      ],
+      "rigid_patch_origin_neutral_xyz_mm": [
+        -19.0772524,
+        23.82,
+        361.21675200000004
+      ],
+      "common_carriage_stiffness_N_mm_rad": [
+        [
+          275.7810157427448,
+          -88.15154294306922,
+          17.916016957969987,
+          -1208.0530224735812,
+          -4477.628844417035,
+          -3833.990384935634
+        ],
+        [
+          -88.15154294182503,
+          66.24656648968812,
+          -7.361188294755266,
+          819.5462571189346,
+          1531.2803486916996,
+          3461.5820468889924
+        ],
+        [
+          17.916016958428372,
+          -7.361188294788008,
+          70.9484645971097,
+          -281.03991293461877,
+          -4349.013262619192,
+          -319.3117879767997
+        ],
+        [
+          -1208.0530224587274,
+          819.5462571176467,
+          -281.0399129369762,
+          41018.3379531391,
+          39338.14417808375,
+          42320.02146024187
+        ],
+        [
+          -4477.628844428022,
+          1531.2803486968414,
+          -4349.013262613342,
+          39338.14417822694,
+          361261.00924313813,
+          63985.42712132388
+        ],
+        [
+          -3833.9903849191614,
+          3461.582046892001,
+          -319.3117879767524,
+          42320.02146033279,
+          63985.427121129935,
+          218727.52082248405
+        ]
+      ]
+    },
+    {
+      "name": "head_yaw_roll",
+      "edition": "compact_small",
+      "pitch_mm": 1.0,
+      "file_sha256": "3df5c028e9a15b9686ddea3c5f7f208ba2c89843828f83ad3376ce41e25ff390",
+      "clamped_ports": [
+        "head_yaw"
+      ],
+      "loaded_port": "head_roll",
+      "occupied_cells": 44538,
+      "detached_voxel_cells": 1,
+      "omitted_detached_mm3": 1.0,
+      "tetrahedra": 267228,
+      "computed_volume_mm3": 44538.0,
+      "solid_volume_mm3": 44278.0,
+      "clamped_nodes": 268,
+      "loaded_nodes": 194,
+      "cases": [
+        {
+          "case": "vertical",
+          "force_xyz_N": [
+            0.0,
+            0.0,
+            20.0
+          ],
+          "force_direction_port_displacement_mm": 1.5208,
+          "peak_displacement_mm": 1.9809
+        },
+        {
+          "case": "lateral",
+          "force_xyz_N": [
+            0.0,
+            10.0,
+            0.0
+          ],
+          "force_direction_port_displacement_mm": 1.2668,
+          "peak_displacement_mm": 1.5965
+        }
+      ],
+      "rigid_patch_origin_neutral_xyz_mm": [
+        -19.0772524,
+        23.82,
+        361.21675200000004
+      ],
+      "common_carriage_stiffness_N_mm_rad": [
+        [
+          275.8299385049613,
+          -86.14084981527776,
+          11.200879908532443,
+          -1159.7701144515222,
+          -4062.6749204372827,
+          -3740.184751871202
+        ],
+        [
+          -86.14084981409542,
+          64.63922632747563,
+          -3.9330025075905723,
+          809.3189565063658,
+          1292.379231672453,
+          3330.053696957184
+        ],
+        [
+          11.200879908366915,
+          -3.9330025087729155,
+          66.9841843926115,
+          -181.64154575113935,
+          -3918.3003482157,
+          -155.74849903335826
+        ],
+        [
+          -1159.7701144426978,
+          809.3189564947243,
+          -181.64154574478016,
+          41254.94364048354,
+          32541.672214210557,
+          41078.41171152283
+        ],
+        [
+          -4062.6749204388834,
+          1292.3792316909048,
+          -3918.300348218203,
+          32541.672214452585,
+          324902.77363787964,
+          52346.42351398058
+        ],
+        [
+          -3740.1847518551367,
+          3330.053696965726,
+          -155.74849902240976,
+          41078.41171171304,
+          52346.42351351841,
+          208837.49028016813
+        ]
+      ]
+    }
+  ]
+}

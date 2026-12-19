@@ -1,0 +1,94 @@
+{
+  "before_sha256": "5fc6ea2e7dc5c32d4cdfe1b0f3b425165cc88eb4a4de3be08ff76d2061c2ccfa",
+  "after_sha256": "759ff4391f63d7c6f7276dcec0d0c28c6ebb78fbde569239805d7939cb60f09c",
+  "method": "Entire CAD sections through trunk in three orientations, 0.25 mm stations from mid-cell. Moments are centroidal principal area moments; the material within a plane can be disconnected. Geometric diagnostics only.",
+  "samples": {
+    "x": {
+      "samples": 420,
+      "extrema": {
+        "area_loss_pct": {
+          "station_mm": 57.875,
+          "area_before_mm2": 1109.3433972462774,
+          "area_after_mm2": 694.445896377553,
+          "area_loss_pct": 37.40027676719618,
+          "weak_I_loss_pct": 30.1434872824102,
+          "strong_I_loss_pct": 24.30994934468147
+        },
+        "weak_I_loss_pct": {
+          "station_mm": 57.625,
+          "area_before_mm2": 1091.7987379932692,
+          "area_after_mm2": 684.5340608625976,
+          "area_loss_pct": 37.302175113265456,
+          "weak_I_loss_pct": 30.149713191470273,
+          "strong_I_loss_pct": 23.73304682858367
+        },
+        "strong_I_loss_pct": {
+          "station_mm": 47.625,
+          "area_before_mm2": 932.8908930584338,
+          "area_after_mm2": 646.686692731768,
+          "area_loss_pct": 30.679279051418373,
+          "weak_I_loss_pct": 25.01653721935666,
+          "strong_I_loss_pct": 26.95041457424515
+        }
+      }
+    },
+    "y": {
+      "samples": 412,
+      "extrema": {
+        "area_loss_pct": {
+          "station_mm": -9.875,
+          "area_before_mm2": 2130.0972383444646,
+          "area_after_mm2": 1804.2895228340597,
+          "area_loss_pct": 15.2954386140431,
+          "weak_I_loss_pct": 4.603878236471203,
+          "strong_I_loss_pct": 19.91455414594189
+        },
+        "weak_I_loss_pct": {
+          "station_mm": 2.875,
+          "area_before_mm2": 3819.7600123867755,
+          "area_after_mm2": 3480.358559976655,
+          "area_loss_pct": 8.885412992164543,
+          "weak_I_loss_pct": 5.074598868533132,
+          "strong_I_loss_pct": 19.759457717378982
+        },
+        "strong_I_loss_pct": {
+          "station_mm": -9.125,
+          "area_before_mm2": 2279.711781406945,
+          "area_after_mm2": 1940.3114204749422,
+          "area_loss_pct": 14.8878627421287,
+          "weak_I_loss_pct": 4.36412849850123,
+          "strong_I_loss_pct": 21.064585483556108
+        }
+      }
+    },
+    "z": {
+      "samples": 372,
+      "extrema": {
+        "area_loss_pct": {
+          "station_mm": 140.36508178710938,
+          "area_before_mm2": 1116.9197064368273,
+          "area_after_mm2": 1000.2087544649265,
+          "area_loss_pct": 10.44935918842631,
+          "weak_I_loss_pct": 9.314888819183675,
+          "strong_I_loss_pct": 11.674097043783693
+        },
+        "weak_I_loss_pct": {
+          "station_mm": 140.11508178710938,
+          "area_before_mm2": 1117.448903456755,
+          "area_after_mm2": 1000.7379515333562,
+          "area_loss_pct": 10.444410618003308,
+          "weak_I_loss_pct": 9.32081387680579,
+          "strong_I_loss_pct": 11.690356520639556
+        },
+        "strong_I_loss_pct": {
+          "station_mm": 138.86508178710938,
+          "area_before_mm2": 1161.4467819238002,
+          "area_after_mm2": 1044.735830220572,
+          "area_loss_pct": 10.048755872387893,
+          "weak_I_loss_pct": 8.865159432684532,
+          "strong_I_loss_pct": 11.87073174696237
+        }
+      }
+    }
+  }
+}

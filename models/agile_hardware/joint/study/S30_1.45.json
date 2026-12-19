@@ -1,0 +1,41 @@
+{
+  "tag": "S30",
+  "size": 1.45,
+  "tets": 28166,
+  "nodes": 8147,
+  "fixed_nodes": 201,
+  "cases": {
+    "ears_x": {
+      "compliance_mm": 0.0976817856038826,
+      "max_disp_mm": 0.18368094897219905
+    },
+    "ears_y": {
+      "compliance_mm": 0.3927370692016877,
+      "max_disp_mm": 0.8768629297888605
+    },
+    "ears_z": {
+      "compliance_mm": 0.406627442967357,
+      "max_disp_mm": 0.7550765599900908
+    },
+    "bearing_x": {
+      "compliance_mm": 0.1371658702607207,
+      "max_disp_mm": 0.29922303812705026
+    },
+    "bearing_y": {
+      "compliance_mm": 0.30592035483902924,
+      "max_disp_mm": 0.575819440413768
+    },
+    "bearing_z": {
+      "compliance_mm": 0.3370372345720184,
+      "max_disp_mm": 0.5782086094726204
+    },
+    "torque_x": {
+      "compliance_mm": 0.14485403110236902,
+      "max_disp_mm": 0.3817274315753113
+    },
+    "torque_z": {
+      "compliance_mm": 0.33288024201813643,
+      "max_disp_mm": 0.6725193075169764
+    }
+  }
+}

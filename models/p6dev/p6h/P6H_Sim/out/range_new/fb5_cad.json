@@ -1,0 +1,178 @@
+{
+  "count": 18500,
+  "clashes": 0,
+  "hits": {},
+  "geometry_sha256": "84d297b89e7e3e5a95d50598b465aa5479e8224aeb0ac82f79e652419de0b1f8",
+  "interval_cache": true,
+  "joint_order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "mouth",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "range_observed_deg": [
+    [
+      -11.258045554588021,
+      9.770766355211
+    ],
+    [
+      -7.572861158845186,
+      15.101283607860648
+    ],
+    [
+      -47.61613777880595,
+      46.642166347721286
+    ],
+    [
+      -85.51872703811122,
+      2.1472502483764973
+    ],
+    [
+      -53.439777470333446,
+      40.293875956253494
+    ],
+    [
+      -50.37832866968599,
+      11.8378181949273
+    ],
+    [
+      -48.87703008100482,
+      41.680525272295135
+    ],
+    [
+      -6.002512603557663,
+      5.405719575073791
+    ],
+    [
+      -4.672216246659283,
+      7.455241604512567
+    ],
+    [
+      0.43844562170542334,
+      4.86850770829715
+    ],
+    [
+      -7.893795563189235,
+      4.4784545086719785
+    ],
+    [
+      -12.036041555570774,
+      9.85708163356468
+    ],
+    [
+      -34.36207936355396,
+      51.91423366973286
+    ],
+    [
+      -11.38097404908734,
+      81.84289998336178
+    ],
+    [
+      -21.700949005574135,
+      51.121106260442694
+    ]
+  ],
+  "over_limit_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "outside_xml": 0,
+  "max_joint_step_deg": 0.6527634358179135,
+  "contacts": [],
+  "seat_hits": {},
+  "nonseat_hits": {},
+  "early_hits": {},
+  "secondary_hits": {},
+  "other_hits": {},
+  "other": 0,
+  "other_frames": [],
+  "nonseat_count": 0,
+  "early_count": 0,
+  "secondary_count": 0,
+  "seat_count": 0,
+  "summary_py_other": 0,
+  "confirmed_secondary_hits": {},
+  "confirmed_secondary_count": 0,
+  "crosschecked_seat_pairs": 0,
+  "stock_sha256": {
+    "neck_front": "185d0026ca26048b02c500469264cb1443f46900ee95a591af92ea5883326385",
+    "left_thigh": "b55548879cc8f05e713370369f548bb57b5ec117c65c2ddf3407826c54af5ffc",
+    "right_thigh": "6694dee15bde0a07887471644f1172ebf4020282ac74907ef90d65a470dc3c30"
+  },
+  "confirmed_secondary_ms": [],
+  "schema": "p6b-seat-v2",
+  "sha256": "964749504fa3ffa72920e77cfb2619cd5c313df81ff5c45854a3eb7e75d9575d",
+  "source_sha256": "964749504fa3ffa72920e77cfb2619cd5c313df81ff5c45854a3eb7e75d9575d",
+  "step_ms": 1.0,
+  "stride": 1,
+  "source_step_ms": 1.0,
+  "source_count": 18500,
+  "ground_checked": false,
+  "index_convention": "hits and ground_near.frame use sampled indices. source_ms = index * stride",
+  "start_recovery_ms": 2000,
+  "start_recovery_source": "P6 default",
+  "fall_overlap": 0,
+  "recovery_overlap": 0,
+  "all_overlaps": 0,
+  "ground": null,
+  "other_ms": [],
+  "angle_screen_all_frames": {
+    "neck_pitch/F02_moving_fork <> neck_front": {
+      "axis": 5,
+      "sign": -1,
+      "on_deg": 55.0249,
+      "threshold_deg": 56.948,
+      "max_angle_deg": 50.37832866968599,
+      "max_ms": 234,
+      "remaining_deg": 6.569671330314009,
+      "at_or_beyond_ms": []
+    },
+    "left_hip_pitch/F02_moving_fork <> left_thigh": {
+      "axis": 2,
+      "sign": -1,
+      "on_deg": 54.0249,
+      "threshold_deg": 54.578,
+      "max_angle_deg": 47.61613777880595,
+      "max_ms": 456,
+      "remaining_deg": 6.961862221194053,
+      "at_or_beyond_ms": []
+    },
+    "right_hip_pitch/F02_moving_fork <> right_thigh": {
+      "axis": 12,
+      "sign": 1,
+      "on_deg": 54.0249,
+      "threshold_deg": 54.578,
+      "max_angle_deg": 51.91423366973286,
+      "max_ms": 11402,
+      "remaining_deg": 2.663766330267144,
+      "at_or_beyond_ms": []
+    }
+  },
+  "seat_tolerance_deg": 0.002,
+  "nominal_arm_mm": 21.65,
+  "secondary_risk_ms": []
+}

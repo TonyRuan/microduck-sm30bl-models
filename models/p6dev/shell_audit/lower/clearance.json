@@ -1,0 +1,606 @@
+{
+  "L": {
+    "head_yaw/F01_fixed_saddle": {
+      "min_gap_mm": 23.522449019904094,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/F04_bearing_cover": {
+      "min_gap_mm": 30.1780458057264,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/REF_MR105ZZ": {
+      "min_gap_mm": 35.16499949345757,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/REF_SM30BL_case": {
+      "min_gap_mm": 17.735114689814697,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/F02_moving_fork": {
+      "min_gap_mm": 73.0772524,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/F03_drive_cheek": {
+      "min_gap_mm": 68.77725316293943,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/REF_5x3p2x8_sleeve": {
+      "min_gap_mm": 123.16222650644059,
+      "at": 4.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/REF_SM30BL_horn": {
+      "min_gap_mm": 73.08943479860307,
+      "at": 4.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw_roll": {
+      "min_gap_mm": 10.847738245321507,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/F01_fixed_saddle": {
+      "min_gap_mm": 90.92725468881835,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/F04_bearing_cover": {
+      "min_gap_mm": 127.12799119703345,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/REF_MR105ZZ": {
+      "min_gap_mm": 123.17671299712336,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/REF_SM30BL_case": {
+      "min_gap_mm": 80.13211196888956,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/F01_fixed_saddle": {
+      "min_gap_mm": 24.489615246310265,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/F04_bearing_cover": {
+      "min_gap_mm": 44.410644139937276,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/REF_MR105ZZ": {
+      "min_gap_mm": 44.05855502647699,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/REF_SM30BL_case": {
+      "min_gap_mm": 25.289614483370816,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_carrier": {
+      "min_gap_mm": 42.00004409569136,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_R": {
+      "min_gap_mm": 0.37499701467144186,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "face": {
+      "min_gap_mm": 30.159450664091526,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/F02_moving_fork": {
+      "min_gap_mm": 17.11476291763921,
+      "at": 30.0,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/F03_drive_cheek": {
+      "min_gap_mm": 17.438380369574144,
+      "at": 30.0,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/REF_5x3p2x8_sleeve": {
+      "min_gap_mm": 46.15673629101144,
+      "at": 12.75,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/REF_SM30BL_horn": {
+      "min_gap_mm": 31.73012833279736,
+      "at": 6.5,
+      "node": 10,
+      "n": 121
+    },
+    "lower_bill": {
+      "min_gap_mm": 4.038735287115889,
+      "at": 0.0,
+      "node": 10,
+      "n": 121
+    },
+    "head_yaw/fixed_hardware": {
+      "min_gap_mm": 27.797595559074708,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/rear_plugs": {
+      "min_gap_mm": 12.213123508060333,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/fixed_positive_port_heads": {
+      "min_gap_mm": 25.2423605994327,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/REF_SM30BL_shaft": {
+      "min_gap_mm": 74.78855397995008,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/fixed_hardware": {
+      "min_gap_mm": 83.37656908032389,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/moving_hardware": {
+      "min_gap_mm": 72.12171523741482,
+      "at": -2.25,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/rear_plugs": {
+      "min_gap_mm": 120.45744765556475,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/fixed_positive_port_heads": {
+      "min_gap_mm": 94.54058867538363,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/moving_port_heads": {
+      "min_gap_mm": 94.20332405317397,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/fixed_negative_port_heads": {
+      "min_gap_mm": 100.8021293027318,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/REF_SM30BL_shaft": {
+      "min_gap_mm": 40.48771497297234,
+      "at": 12.0,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/fixed_hardware": {
+      "min_gap_mm": 25.460754935814887,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/moving_hardware": {
+      "min_gap_mm": 19.919656475040338,
+      "at": 30.0,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/rear_plugs": {
+      "min_gap_mm": 56.134904064094364,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/fixed_positive_port_heads": {
+      "min_gap_mm": 45.5294436829751,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/fixed_negative_port_heads": {
+      "min_gap_mm": 53.93521590279249,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/moving_port_heads": {
+      "min_gap_mm": 13.041751209127751,
+      "at": 27.0,
+      "node": 10,
+      "n": 121
+    },
+    "head_yaw/fixed_positive_port_shanks": {
+      "min_gap_mm": 27.08098107790083,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/fixed_positive_port_shanks": {
+      "min_gap_mm": 95.5693676786257,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/moving_port_shanks": {
+      "min_gap_mm": 95.56329701778544,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/fixed_negative_port_shanks": {
+      "min_gap_mm": 99.53982602357107,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/fixed_positive_port_shanks": {
+      "min_gap_mm": 45.193909585454904,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/fixed_negative_port_shanks": {
+      "min_gap_mm": 50.79954479991408,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/moving_port_shanks": {
+      "min_gap_mm": 14.972388834602931,
+      "at": 25.25,
+      "node": 10,
+      "n": 121
+    },
+    "panel_bolts": {
+      "min_gap_mm": 32.35905839454888,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    }
+  },
+  "R": {
+    "head_yaw/F01_fixed_saddle": {
+      "min_gap_mm": 23.374954954959712,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/F04_bearing_cover": {
+      "min_gap_mm": 30.196793560187945,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/REF_MR105ZZ": {
+      "min_gap_mm": 34.6664651308389,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/REF_SM30BL_case": {
+      "min_gap_mm": 14.211491810394264,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/F02_moving_fork": {
+      "min_gap_mm": 74.4578058533894,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/F03_drive_cheek": {
+      "min_gap_mm": 69.58061763994718,
+      "at": 1.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/REF_5x3p2x8_sleeve": {
+      "min_gap_mm": 123.16221881969318,
+      "at": -4.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/REF_SM30BL_horn": {
+      "min_gap_mm": 73.08943312735362,
+      "at": -4.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw_roll": {
+      "min_gap_mm": 10.900000781458955,
+      "at": -3.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/F01_fixed_saddle": {
+      "min_gap_mm": 90.92725468881835,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/F04_bearing_cover": {
+      "min_gap_mm": 127.12799088528472,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/REF_MR105ZZ": {
+      "min_gap_mm": 123.17670717522633,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/REF_SM30BL_case": {
+      "min_gap_mm": 80.13210467565632,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/F01_fixed_saddle": {
+      "min_gap_mm": 46.24219818470743,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/F04_bearing_cover": {
+      "min_gap_mm": 83.54653274569937,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/REF_MR105ZZ": {
+      "min_gap_mm": 80.83652590296595,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/REF_SM30BL_case": {
+      "min_gap_mm": 43.52578836527631,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_carrier": {
+      "min_gap_mm": 60.65061187501874,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_L": {
+      "min_gap_mm": 0.37500011522346344,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "face": {
+      "min_gap_mm": 30.15945139790848,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/F02_moving_fork": {
+      "min_gap_mm": 27.58597400888639,
+      "at": 30.0,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/F03_drive_cheek": {
+      "min_gap_mm": 24.40596241076951,
+      "at": 30.0,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/REF_5x3p2x8_sleeve": {
+      "min_gap_mm": 81.87857934122319,
+      "at": 12.75,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/REF_SM30BL_horn": {
+      "min_gap_mm": 38.25819004000088,
+      "at": 6.5,
+      "node": 10,
+      "n": 121
+    },
+    "lower_bill": {
+      "min_gap_mm": 4.043559567437569,
+      "at": 0.0,
+      "node": 10,
+      "n": 121
+    },
+    "head_yaw/fixed_hardware": {
+      "min_gap_mm": 27.561651489832464,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/rear_plugs": {
+      "min_gap_mm": 11.024239996721406,
+      "at": -5.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_yaw/fixed_positive_port_heads": {
+      "min_gap_mm": 26.212950002120067,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/REF_SM30BL_shaft": {
+      "min_gap_mm": 74.78163977553233,
+      "at": 11.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/fixed_hardware": {
+      "min_gap_mm": 83.37656200562662,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/moving_hardware": {
+      "min_gap_mm": 72.12170255704112,
+      "at": -4.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/rear_plugs": {
+      "min_gap_mm": 119.9772547258789,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/fixed_positive_port_heads": {
+      "min_gap_mm": 94.4498131703985,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/moving_port_heads": {
+      "min_gap_mm": 97.9249873806326,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/fixed_negative_port_heads": {
+      "min_gap_mm": 100.71828401218032,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/REF_SM30BL_shaft": {
+      "min_gap_mm": 46.258971509852984,
+      "at": 12.0,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/fixed_hardware": {
+      "min_gap_mm": 41.361201042724,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/moving_hardware": {
+      "min_gap_mm": 44.94026415781139,
+      "at": 12.75,
+      "node": 10,
+      "n": 121
+    },
+    "mouth/rear_plugs": {
+      "min_gap_mm": 86.33364598165129,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/fixed_positive_port_heads": {
+      "min_gap_mm": 63.391699042147145,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/fixed_negative_port_heads": {
+      "min_gap_mm": 69.66776826469881,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/moving_port_heads": {
+      "min_gap_mm": 44.564078390568845,
+      "at": 22.0,
+      "node": 10,
+      "n": 121
+    },
+    "head_yaw/fixed_positive_port_shanks": {
+      "min_gap_mm": 27.76081005871046,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/fixed_positive_port_shanks": {
+      "min_gap_mm": 95.4772539138794,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "head_roll/moving_port_shanks": {
+      "min_gap_mm": 97.4450049278514,
+      "at": -8.0,
+      "node": 8,
+      "n": 77
+    },
+    "head_roll/fixed_negative_port_shanks": {
+      "min_gap_mm": 99.45136421834275,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/fixed_positive_port_shanks": {
+      "min_gap_mm": 63.53696246042598,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/fixed_negative_port_shanks": {
+      "min_gap_mm": 67.63907855257614,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    },
+    "mouth/moving_port_shanks": {
+      "min_gap_mm": 46.362979042957406,
+      "at": 22.5,
+      "node": 10,
+      "n": 121
+    },
+    "panel_bolts": {
+      "min_gap_mm": 32.354441373029694,
+      "at": 0.0,
+      "node": 9,
+      "n": 1
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "left_hip_pitch": {
+    "stationary_overlaps_mm3": {},
+    "head_overlap_mm3": 0.0,
+    "driver_inside_cheek_mm3": 0.0,
+    "relative_cheek_fork_sweep": {
+      "-1": {
+        "clear_until_deg": -54,
+        "first_hit_deg": -55,
+        "hit_components_mm3": {
+          "F02_moving_fork": 0.0458
+        }
+      },
+      "1": {
+        "clear_until_deg": 90
+      }
+    }
+  },
+  "left_knee": {
+    "stationary_overlaps_mm3": {},
+    "head_overlap_mm3": 0.0,
+    "driver_inside_cheek_mm3": 0.0,
+    "relative_cheek_fork_sweep": {
+      "-1": {
+        "clear_until_deg": -90
+      },
+      "1": {
+        "clear_until_deg": 54,
+        "first_hit_deg": 55,
+        "hit_components_mm3": {
+          "F02_moving_fork": 0.0458
+        }
+      }
+    }
+  },
+  "right_hip_pitch": {
+    "stationary_overlaps_mm3": {},
+    "head_overlap_mm3": 0.0,
+    "driver_inside_cheek_mm3": 0.0,
+    "relative_cheek_fork_sweep": {
+      "-1": {
+        "clear_until_deg": -90
+      },
+      "1": {
+        "clear_until_deg": 54,
+        "first_hit_deg": 55,
+        "hit_components_mm3": {
+          "F02_moving_fork": 0.0458
+        }
+      }
+    }
+  },
+  "right_knee": {
+    "stationary_overlaps_mm3": {},
+    "head_overlap_mm3": -0.0,
+    "driver_inside_cheek_mm3": 0.0,
+    "relative_cheek_fork_sweep": {
+      "-1": {
+        "clear_until_deg": -54,
+        "first_hit_deg": -55,
+        "hit_components_mm3": {
+          "F02_moving_fork": 0.0458
+        }
+      },
+      "1": {
+        "clear_until_deg": 90
+      }
+    }
+  }
+}

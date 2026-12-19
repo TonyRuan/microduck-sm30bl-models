@@ -1,0 +1,34 @@
+{
+  "name": "blade",
+  "sha256": "1bb771f24400918b89c90c07611d2d2f3048b4648c8bfda16f9002169a95140c",
+  "stock_sha256": "58cef72d4ef61268daf7bb0f7b8d670df85d4c9e4d2f172edea4c93415c8cacd",
+  "parameters": [
+    31,
+    34,
+    32,
+    4.0
+  ],
+  "volume_before_mm3": 36682.13855723098,
+  "volume_after_mm3": 31137.274336212053,
+  "removed_ml": 5.544864221398149,
+  "area_before_mm2": 35814.45382115719,
+  "area_after_mm2": 31696.843668083802,
+  "area_windows_mm2": 2610.575851879357,
+  "percent_volume_removed": 15.115978619259415,
+  "closed_solid": true,
+  "solid_count": 1,
+  "removed_aabb_mm": [
+    [
+      97.94999999999997,
+      -56.0,
+      328.16869033956664
+    ],
+    [
+      128.95,
+      56.00000000000003,
+      330.64999405323664
+    ]
+  ],
+  "checked_samples": 148000,
+  "removed_zone_min_ground_gap_lower_bound_mm": 9.424123863975012
+}

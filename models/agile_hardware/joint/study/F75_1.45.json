@@ -1,0 +1,29 @@
+{
+  "tag": "F75",
+  "size": 1.45,
+  "tets": 20096,
+  "nodes": 5610,
+  "fixed_nodes": 98,
+  "cases": {
+    "port_x": {
+      "compliance_mm": 0.06001722543167176,
+      "max_disp_mm": 0.06576456863771683
+    },
+    "port_y": {
+      "compliance_mm": 0.1352311756141228,
+      "max_disp_mm": 0.15105505748962555
+    },
+    "port_z": {
+      "compliance_mm": 0.014712221692936126,
+      "max_disp_mm": 0.024306513518168437
+    },
+    "torsion_y": {
+      "compliance_mm": 0.07843905069789893,
+      "max_disp_mm": 0.0852211185593497
+    },
+    "torsion_z": {
+      "compliance_mm": 0.0075115919922281674,
+      "max_disp_mm": 0.012467505806506856
+    }
+  }
+}

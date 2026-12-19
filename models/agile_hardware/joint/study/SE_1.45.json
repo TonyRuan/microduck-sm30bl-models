@@ -1,0 +1,41 @@
+{
+  "tag": "SE",
+  "size": 1.45,
+  "tets": 31074,
+  "nodes": 8935,
+  "fixed_nodes": 220,
+  "cases": {
+    "ears_x": {
+      "compliance_mm": 0.09952563786007061,
+      "max_disp_mm": 0.1866329878461474
+    },
+    "ears_y": {
+      "compliance_mm": 0.3961404478854932,
+      "max_disp_mm": 0.8845023535217454
+    },
+    "ears_z": {
+      "compliance_mm": 0.4077609210289575,
+      "max_disp_mm": 0.758132105949626
+    },
+    "bearing_x": {
+      "compliance_mm": 0.13784781585345185,
+      "max_disp_mm": 0.30046011758875923
+    },
+    "bearing_y": {
+      "compliance_mm": 0.3082247304134486,
+      "max_disp_mm": 0.5811916493048657
+    },
+    "bearing_z": {
+      "compliance_mm": 0.3373477394377943,
+      "max_disp_mm": 0.5784396595421086
+    },
+    "torque_x": {
+      "compliance_mm": 0.1481098274717113,
+      "max_disp_mm": 0.38928201950884284
+    },
+    "torque_z": {
+      "compliance_mm": 0.3340332746243068,
+      "max_disp_mm": 0.6756410959845637
+    }
+  }
+}

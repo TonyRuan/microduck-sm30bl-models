@@ -1,0 +1,74 @@
+{
+  "method": "Separate rigid manifold overlap checks of filled tray, 28x58x90 reference cargo and four M3x14 low head/shaft/nut/tail envelopes relative to moving physical joint/connector, bridge, thigh and exterior geometry. Inertia, loose straps and cable loops are not represented. Threshold 0.025 mm\u00b3.",
+  "poses": 1661,
+  "ranges_deg": {
+    "left_hip_yaw": [
+      -22,
+      20
+    ],
+    "left_hip_roll": [
+      -13,
+      22
+    ],
+    "left_hip_pitch": [
+      -54,
+      86
+    ],
+    "left_knee": [
+      -86,
+      50
+    ],
+    "left_ankle": [
+      -55,
+      74
+    ],
+    "neck_pitch": [
+      -18,
+      17
+    ],
+    "head_pitch": [
+      -55,
+      55
+    ],
+    "head_yaw": [
+      -10,
+      8
+    ],
+    "head_roll": [
+      -8,
+      11
+    ],
+    "mouth": [
+      0,
+      30
+    ],
+    "right_hip_yaw": [
+      -20,
+      22
+    ],
+    "right_hip_roll": [
+      -13,
+      9
+    ],
+    "right_hip_pitch": [
+      -86,
+      54
+    ],
+    "right_knee": [
+      -50,
+      86
+    ],
+    "right_ankle": [
+      -74,
+      55
+    ]
+  },
+  "isolated_scope": "Union of the previously validated larger assembly limits and the current isolated limits. Other assembly pairs may reach contact first.",
+  "body_relative_transforms": 9099,
+  "counts": {
+    "sample_cargo": 0,
+    "tray_screws": 0,
+    "tray": 0
+  },
+  "first_hits": []
+}

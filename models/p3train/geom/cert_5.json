@@ -1,0 +1,35 @@
+{
+  "axis": "neck_pitch",
+  "covered_rad": [
+    -0.986111027379915,
+    0.3228859116199149
+  ],
+  "uncertain": [
+    [
+      [
+        "body_R",
+        "neck_pitch/F01_fixed_saddle"
+      ],
+      [
+        [
+          0.3113810557107367,
+          0.3228859116199149
+        ]
+      ]
+    ],
+    [
+      [
+        "body_R",
+        "neck_pitch/rear_plugs"
+      ],
+      [
+        [
+          0.30115451712480057,
+          0.3228859116199149
+        ]
+      ]
+    ]
+  ],
+  "axial_separated": 464,
+  "distance_probes": 1017
+}

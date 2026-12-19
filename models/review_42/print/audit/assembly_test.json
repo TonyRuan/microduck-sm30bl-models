@@ -1,0 +1,149 @@
+{
+  "fittings": [
+    {
+      "name": "face",
+      "center": [
+        130.0,
+        49.6,
+        369.642624
+      ],
+      "contacts_mm3": {},
+      "head_entry_mm3": {}
+    },
+    {
+      "name": "face",
+      "center": [
+        130.0,
+        49.6,
+        392.842624
+      ],
+      "contacts_mm3": {},
+      "head_entry_mm3": {}
+    },
+    {
+      "name": "rear_tray",
+      "center": [
+        -57.333333333333336,
+        40.88888888888889,
+        211.55555555555557
+      ],
+      "contacts_mm3": {},
+      "head_entry_mm3": {}
+    },
+    {
+      "name": "rear_tray",
+      "center": [
+        -36.53333333333334,
+        40.88888888888889,
+        176.0888888888889
+      ],
+      "contacts_mm3": {},
+      "head_entry_mm3": {}
+    },
+    {
+      "name": "face",
+      "center": [
+        130.0,
+        -49.6,
+        369.642624
+      ],
+      "contacts_mm3": {},
+      "head_entry_mm3": {}
+    },
+    {
+      "name": "face",
+      "center": [
+        130.0,
+        -49.6,
+        392.842624
+      ],
+      "contacts_mm3": {},
+      "head_entry_mm3": {}
+    },
+    {
+      "name": "rear_tray",
+      "center": [
+        -57.333333333333336,
+        -40.88888888888889,
+        211.55555555555557
+      ],
+      "contacts_mm3": {},
+      "head_entry_mm3": {}
+    },
+    {
+      "name": "rear_tray",
+      "center": [
+        -36.53333333333334,
+        -40.88888888888889,
+        176.0888888888889
+      ],
+      "contacts_mm3": {},
+      "head_entry_mm3": {}
+    }
+  ],
+  "nominal_port_head_hits": [],
+  "ankles": [
+    {
+      "seq": 13,
+      "delta_per_z_mm": [
+        0.01,
+        0.0,
+        1.0
+      ],
+      "peak_contacts": {}
+    },
+    {
+      "seq": 20,
+      "delta_per_z_mm": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "peak_contacts": {
+        "skin/left_foot \u2192 left_ankle/F03_drive_cheek": {
+          "z_mm": 2.1,
+          "volume_mm3": 0.0006961164086733132,
+          "bounds_mm": [
+            -61.10677719116211,
+            110.22222137451172,
+            39.73085451935163,
+            -36.81408706156591,
+            110.27014434166739,
+            40.11575164794922
+          ]
+        }
+      }
+    },
+    {
+      "seq": 22,
+      "delta_per_z_mm": [
+        0.01,
+        0.0,
+        1.0
+      ],
+      "peak_contacts": {}
+    },
+    {
+      "seq": 29,
+      "delta_per_z_mm": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "peak_contacts": {
+        "skin/right_foot \u2192 right_ankle/F03_drive_cheek": {
+          "z_mm": 2.1,
+          "volume_mm3": 0.0005719822338154171,
+          "bounds_mm": [
+            -61.10677719116211,
+            -110.27014434166739,
+            39.73085451935163,
+            -36.81408706156591,
+            -110.22222137451172,
+            40.11575164794922
+          ]
+        }
+      }
+    }
+  ]
+}

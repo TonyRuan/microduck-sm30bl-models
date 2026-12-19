@@ -1,0 +1,72 @@
+{
+  "tests": 2022,
+  "hits": {},
+  "margins": {
+    "left_hip_pitch/F01_fixed_saddle": [
+      0.9484918209221559,
+      50.0
+    ],
+    "left_hip_pitch/REF_SM30BL_case": [
+      2.97506492873761,
+      50.0
+    ],
+    "left_hip_pitch/fixed_hardware": [
+      4.555062016307749,
+      50.0
+    ],
+    "left_hip_pitch/fixed_positive_port_heads": [
+      2.0911489964636583,
+      50.0
+    ],
+    "left_knee/F01_fixed_saddle": [
+      3.569864945311109,
+      -54.0
+    ],
+    "left_knee/fixed_hardware": [
+      6.6194975731540575,
+      -28.5
+    ],
+    "left_ankle/F02_moving_fork": [
+      0.7808915871298581,
+      -55.0
+    ],
+    "left_ankle/REF_SM30BL_shaft": [
+      17.348457749359042,
+      4.0
+    ],
+    "left_ankle/REF_SM30BL_horn": [
+      14.495448454948093,
+      30.0
+    ],
+    "left_ankle/moving_hardware": [
+      5.343669535592426,
+      -55.0
+    ],
+    "left_thigh": [
+      0.9499990182709664,
+      50.0
+    ],
+    "skin/left_foot": [
+      1.1132133425291306,
+      -55.0
+    ],
+    "left_hip_pitch/fixed_positive_port_shanks": [
+      3.4499969482421875,
+      49.0
+    ],
+    "left_ankle/moving_port_shanks": [
+      31.142788412772347,
+      76.0
+    ]
+  },
+  "tool_mm3": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

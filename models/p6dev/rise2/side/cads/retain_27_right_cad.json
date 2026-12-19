@@ -1,0 +1,263 @@
+{
+  "count": 1060,
+  "clashes": 1,
+  "hits": {
+    "head_pitch_yaw <> head_roll/F03_drive_cheek": [
+      313
+    ]
+  },
+  "geometry_sha256": "34e35c92d1dfdafd41ce09894f32a03bbeaaf7a99345f62eaeec2d73d3421c37",
+  "interval_cache": true,
+  "joint_order": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "mouth",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "range_observed_deg": [
+    [
+      -2.4750183970128314,
+      3.061986602668825
+    ],
+    [
+      -2.5047419901395918,
+      9.154920425573584
+    ],
+    [
+      -44.60832614968304,
+      33.258291836961796
+    ],
+    [
+      -57.362061978774115,
+      -13.789736204983642
+    ],
+    [
+      3.0688986171857175,
+      34.01607787746096
+    ],
+    [
+      -24.27817031723946,
+      13.320684727753788
+    ],
+    [
+      -22.13357907070627,
+      10.345200362573339
+    ],
+    [
+      -10.053130832735697,
+      3.980333154209999
+    ],
+    [
+      -5.067031491411625,
+      4.6238682451359
+    ],
+    [
+      0.31078845788186177,
+      0.9843750125503873
+    ],
+    [
+      -5.50542456077625,
+      4.2799739264711025
+    ],
+    [
+      -7.90562496801311,
+      5.254014293635989
+    ],
+    [
+      -36.938639256905915,
+      29.65548594346082
+    ],
+    [
+      -4.185942539848724,
+      41.51136344540032
+    ],
+    [
+      -16.93814840481469,
+      5.812442188523505
+    ]
+  ],
+  "over_limit_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.05313083270320676,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "outside_xml": 3,
+  "max_joint_step_deg": 1.665084763972203,
+  "min_ground_mm": -0.9364038552456861,
+  "ground_near": {
+    "rear_tray": {
+      "min_z_mm": -0.302162336274705,
+      "frame": 161,
+      "below": 744,
+      "below_2mm": 0
+    },
+    "left_foot": {
+      "min_z_mm": 0.05667075807883748,
+      "frame": 611,
+      "below": 0,
+      "below_2mm": 0
+    },
+    "head_roll/F02_moving_fork": {
+      "min_z_mm": 0.9753269878347055,
+      "frame": 657,
+      "below": 0,
+      "below_2mm": 0
+    },
+    "head_R": {
+      "min_z_mm": -0.9364038552456861,
+      "frame": 38,
+      "below": 55,
+      "below_2mm": 0
+    },
+    "lower_bill": {
+      "min_z_mm": -0.24275319560007347,
+      "frame": 45,
+      "below": 46,
+      "below_2mm": 0
+    },
+    "right_knee/F01_fixed_saddle": {
+      "min_z_mm": -0.05110516777619978,
+      "frame": 560,
+      "below": 1,
+      "below_2mm": 0
+    },
+    "right_thigh": {
+      "min_z_mm": -0.26576463650812343,
+      "frame": 5,
+      "below": 459,
+      "below_2mm": 0
+    },
+    "right_knee/F02_moving_fork": {
+      "min_z_mm": 1.2277986584171003,
+      "frame": 561,
+      "below": 0,
+      "below_2mm": 0
+    },
+    "right_foot": {
+      "min_z_mm": 0.07283013802647531,
+      "frame": 561,
+      "below": 0,
+      "below_2mm": 0
+    },
+    "head_roll/rear_plugs": {
+      "min_z_mm": -0.27506629970633867,
+      "frame": 279,
+      "below": 695,
+      "below_2mm": 0
+    },
+    "right_knee/rear_plugs": {
+      "min_z_mm": -0.0351496297482754,
+      "frame": 546,
+      "below": 3,
+      "below_2mm": 0
+    }
+  },
+  "contacts": [],
+  "seat_hits": {},
+  "nonseat_hits": {
+    "head_pitch_yaw <> head_roll/F03_drive_cheek": [
+      313
+    ]
+  },
+  "early_hits": {},
+  "secondary_hits": {},
+  "other_hits": {
+    "head_pitch_yaw <> head_roll/F03_drive_cheek": [
+      313
+    ]
+  },
+  "other": 1,
+  "other_frames": [
+    313
+  ],
+  "nonseat_count": 1,
+  "early_count": 0,
+  "secondary_count": 0,
+  "seat_count": 0,
+  "summary_py_other": 1,
+  "confirmed_secondary_hits": {},
+  "confirmed_secondary_count": 0,
+  "crosschecked_seat_pairs": 0,
+  "stock_sha256": {
+    "neck_front": "185d0026ca26048b02c500469264cb1443f46900ee95a591af92ea5883326385",
+    "left_thigh": "b55548879cc8f05e713370369f548bb57b5ec117c65c2ddf3407826c54af5ffc",
+    "right_thigh": "6694dee15bde0a07887471644f1172ebf4020282ac74907ef90d65a470dc3c30"
+  },
+  "confirmed_secondary_ms": [],
+  "schema": "p6b-seat-v2",
+  "sha256": "c6ce10511458b1f969aa034f20761ad8b57c7f0ec92b3b2cceb61161610c0b73",
+  "source_sha256": "c6ce10511458b1f969aa034f20761ad8b57c7f0ec92b3b2cceb61161610c0b73",
+  "step_ms": 4.0,
+  "stride": 4,
+  "source_step_ms": 1.0,
+  "source_count": 4240,
+  "ground_checked": true,
+  "index_convention": "hits and ground_near.frame use sampled indices. source_ms = index * stride",
+  "start_recovery_ms": 2000,
+  "start_recovery_source": "cli",
+  "fall_overlap": 1,
+  "recovery_overlap": 0,
+  "all_overlaps": 1,
+  "ground": -0.9364038552456861,
+  "other_ms": [
+    1252
+  ],
+  "angle_screen_all_frames": {
+    "neck_pitch/F02_moving_fork <> neck_front": {
+      "axis": 5,
+      "sign": -1,
+      "on_deg": 55.0249,
+      "threshold_deg": 56.948,
+      "max_angle_deg": 24.278916914608413,
+      "max_ms": 95,
+      "remaining_deg": 32.66908308539159,
+      "at_or_beyond_ms": []
+    },
+    "left_hip_pitch/F02_moving_fork <> left_thigh": {
+      "axis": 2,
+      "sign": -1,
+      "on_deg": 54.0249,
+      "threshold_deg": 54.578,
+      "max_angle_deg": 44.60832614968304,
+      "max_ms": 332,
+      "remaining_deg": 9.969673850316966,
+      "at_or_beyond_ms": []
+    },
+    "right_hip_pitch/F02_moving_fork <> right_thigh": {
+      "axis": 12,
+      "sign": 1,
+      "on_deg": 54.0249,
+      "threshold_deg": 54.578,
+      "max_angle_deg": 29.655485943460818,
+      "max_ms": 1236,
+      "remaining_deg": 24.922514056539185,
+      "at_or_beyond_ms": []
+    }
+  },
+  "seat_tolerance_deg": 0.002,
+  "nominal_arm_mm": 21.65,
+  "secondary_risk_ms": []
+}

@@ -1,0 +1,104 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P6B 机械止挡试件</title><style>*{box-sizing:border-box}body{font:16px/1.84 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1080px;padding:30px 5vw 60px;margin:0 auto;color:#13353a;background:#f8faf7}h1,h2{line-height:1.35}h1{font-size:clamp(26px,4vw,36px);border-top:6px solid #166f68;padding-top:22px}h2{margin-top:32px}a{color:#00746a;text-underline-offset:4px}strong{color:#994918}img{max-width:100%;height:auto}table{display:block;max-width:100%;width:fit-content;overflow:auto;border-collapse:collapse;font-size:15px}th,td{border:1px solid #d4dfd9;padding:.48em .78em}th{background:#133d41;color:white}tr:nth-child(even){background:#edf3f1}pre{background:#e5f2ed;padding:16px;overflow:auto}code{overflow-wrap:anywhere}</style><body><h1>P6B 机械止挡试件</h1>
+<p><strong>版本说明</strong>　以下沿用早期试装方法。历史图片与局部试验记录只对应当时的原件。当前几何、切片重量和适用范围以<a href="../review.html">本轮复核</a>和<a href="../%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">装机清单</a>为准。</p>
+<p><strong>建议只做低载试装。</strong> 这三个改件给双髋和颈根提供了可识别的机械接触面，可用于核对真实制动位置。仿真中的止挡刚度还要靠实测标定。2.4 N·m 偏载时，髋部可能发生第二处接触，不能据此认定已具备两倍载荷裕量。</p>
+<p><img src="stop.png" alt="接触位置、局部剖面和载荷估算" /></p>
+<h2>选件和打印</h2>
+<p>试验时使用上一级 print 目录内的同名试件替换 P6 原件，各一件。研究包中的 cad 目录是装配坐标。采用本包 F01、F02、螺钉与孔位。不要把止挡试件和独立的 TPU 回正弹片一起装。本次的 P6B 试制包已将改件编入第 07、08 盘。原 P6 研究基线的同号盘没有这些改动。</p>
+<p>三处承力面几何已保留。P6G 左右大腿止挡接触角为约 54.025°，颈前杆为约 55.025°。三者在装配坐标系内重新核验过，切片用量见<a href="../%E6%89%93%E5%8D%B0%E4%BB%B6%E6%B8%85%E5%8D%95.csv">清单</a>。下列支撑可达性记录是先前版本的检查数据，打印前须重新检查支撑路径。</p>
+<p>新增几何离底板的最低高度为颈 8.64 mm、髋 28.60 mm。保留支撑。按原单件坐标，在止挡投影下抽取支撑挤出段中点，颈部 147 点、左髋 350 点、右髋 414 点，沿打印坐标 +X 或向下均有直通空间。<a href="supports.json">几何检查</a>只能说明存在可达方向，实际拆除要留意支撑焊连和接触面起毛。清除支撑后不可随意削低橙色标出的止挡面。</p>
+<h2>接触位置与装配</h2>
+<p>原件在越过名义角度后，F02 的外肩窄棱会先碰到负载端板。试件在端板上直接长出楔台，以 F02 中段原有的平面承力。设计面为 14 × 2.70 mm，实体投影重合面积约 37.8 mm²。实际承压面积会受打印平整度及受力方向影响。</p>
+<table>
+<thead>
+<tr>
+<th>部位</th>
+<th style="text-align:right">名义角</th>
+<th style="text-align:right">原件在名义角的间隙</th>
+<th style="text-align:right">原件首次接触</th>
+<th style="text-align:right">新件首次接触</th>
+<th style="text-align:right">新面先接触的角度差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>左右髋</td>
+<td style="text-align:right">−54°</td>
+<td style="text-align:right">0.232 mm</td>
+<td style="text-align:right">−54.578°</td>
+<td style="text-align:right">−54.025°</td>
+<td style="text-align:right">0.553°</td>
+</tr>
+<tr>
+<td>颈部</td>
+<td style="text-align:right">−55°</td>
+<td style="text-align:right">0.781 mm</td>
+<td style="text-align:right">−56.948°</td>
+<td style="text-align:right">−55.025°</td>
+<td style="text-align:right">1.923°</td>
+</tr>
+</tbody>
+</table>
+<p>双髋按同一物理方向表示，右侧 XML 关节角取反。新面在名义角度预留 0.010 mm 数值间隙，不能把它当作家用打印公差。沿法向偏差 0.10 mm 即可使接触角移动约 0.26°。首次接触角由原件和试件的三角网格二分求得，数值小数位只用于对比。</p>
+<ul>
+<li>活动范围按颈 −55° 至 +17°、髋 −54° 至 +86° 每 0.1° 比较新增楔台与相邻刚体。除设计的 F02 接触外，到相对运动件最小 1.361 mm，到同组 F01 为 0.650 mm，到固定螺钉头最小为颈 0.453 mm、髋 1.401 mm。没有发现新楔台在另一端抢先限位。<a href="gaps/left_thigh_gap.json">左髋</a> · <a href="gaps/right_thigh_gap.json">右髋</a> · <a href="gaps/neck_front_gap.json">颈部</a></li>
+<li>对照装配表中受影响的直线合拢路径，按每段起点与终点的凸包扫掠新增楔台。21 项检查中净距最小为颈 0.450 mm、两髋 0.650 mm。12 处近端螺孔的直径 3.6 mm 杆部及 5.7 mm 头部检具与新增材料无体积交集。此项不覆盖柔性线缆、实际工具外形及整机所有姿态。<a href="insert.json">合拢检查</a> · <a href="contact.json">压力面和螺孔</a></li>
+<li>试装先测零位，再托住负载、缓慢接近名义角度，用薄转印纸检查接触印迹。先确认楔台接触 F02 平面，再看原肩棱有无碰痕。若只有边角接触、出现双重碰痕、安装面张口、层间发白或零位漂移，应停止加载。不要用舵机带速撞止挡来找零。实测接触角、回差和受力挠度后再调整控制器。</li>
+</ul>
+<h2>静态载荷和两倍敏感性</h2>
+<p>压力按力矩除以压力中心力臂再除以名义面积。满面受力时力臂 21.65 mm。外半面偏载只取离轴较远的半条面，力臂 22.325 mm。下表采用 0.40 mm 网格，转角指接触后的局部弹性变形，未含初始数值间隙。</p>
+<table>
+<thead>
+<tr>
+<th>力矩</th>
+<th>接触假设</th>
+<th style="text-align:right">法向力 N</th>
+<th style="text-align:right">均压 MPa</th>
+<th style="text-align:right">髋局部转角</th>
+<th style="text-align:right">颈局部转角</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.2 N·m</td>
+<td>满面</td>
+<td style="text-align:right">55.4</td>
+<td style="text-align:right">1.47</td>
+<td style="text-align:right">0.257°</td>
+<td style="text-align:right">0.274°</td>
+</tr>
+<tr>
+<td>1.2 N·m</td>
+<td>外半面</td>
+<td style="text-align:right">53.8</td>
+<td style="text-align:right">2.84</td>
+<td style="text-align:right">0.324°</td>
+<td style="text-align:right">0.337°</td>
+</tr>
+<tr>
+<td>2.4 N·m</td>
+<td>满面</td>
+<td style="text-align:right">110.9</td>
+<td style="text-align:right">2.93</td>
+<td style="text-align:right">0.514°</td>
+<td style="text-align:right">0.547°</td>
+</tr>
+<tr>
+<td>2.4 N·m</td>
+<td>外半面</td>
+<td style="text-align:right">107.5</td>
+<td style="text-align:right">5.69</td>
+<td style="text-align:right">0.649°*</td>
+<td style="text-align:right">0.674°</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>线性外推已超过双髋原肩棱 0.553° 的接触余量，之后载荷重新分配。即使按满面估计，2.4 N·m 的髋部余量也只剩约 0.04°。较粗的 0.65 mm 网格在满面两倍载荷下同样会超过该界限。表中 2.4 N·m 仅作敏感性分析。</li>
+</ul>
+<p>局部模型分别截取楔台所在端板的四孔区与 F02 横梁。每个零件固紧四处螺孔环面，切边自由。将面压力均布采样后传给最近的体素节点。用 8 节点六面体、2 × 2 × 2 高斯积分、均匀线弹性假设，E = 1500 MPa，泊松比 0.34。由两个零件的受力方向平均位移分别换算转角后相加。左右大腿镜像独立复算。网格代表连续材料，未建真实填充路径、接头滑移、螺钉预紧或层间各向异性。</p>
+<ul>
+<li>0.65、0.50、0.40 mm 三档网格在 1.2 N·m 满面时，髋部转角依次 0.296°、0.257°、0.257°，颈部依次 0.304°、0.268°、0.274°。细网格估计的满面局部转动刚度约为髋 268、颈 251 N·m/rad，外半面时约为髋 212、颈 204 N·m/rad。整机的接头、壳体和打印柔度还会影响实际刚度。</li>
+<li>细网格在 1.2 N·m 外半面时，髋、颈体素中心的等效应力峰值约 18.5、23.9 MPa，99 分位约 6.50、7.64 MPa。2.4 N·m 线性外推峰值约 36.9、47.8 MPa。峰值集中在楔台根部附近，对网格敏感，不能由这些数字推断安全系数、撞击承载或寿命。<a href="loads.csv">完整载荷表</a> · <a href="fea/">逐网格结果</a></li>
+</ul>
+<p>复算程序在 P6 研究包的 probe/report/src 目录中。</p>
+</body></html>

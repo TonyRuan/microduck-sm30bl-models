@@ -1,0 +1,35 @@
+{
+  "fps": 50,
+  "frames": 500,
+  "speed": 0.1,
+  "frame_spacing_ms": 2,
+  "first_relative_ms": -420,
+  "last_relative_ms": 578,
+  "still_relative_ms": 34,
+  "data": {
+    "biped": {
+      "xml_sha256": "87e80702585bed4892d14b92d3ddb01dfa6d01d67dbcb9c6f46428518e8024c6",
+      "npz_sha256": "d75f02e5fa0615a1a65be9fe59906ad3a7fee3c984b4a46eb3aa810608dbd6e4",
+      "json_sha256": "f0739fbf3d034be5d8f800d00ec641303050d41c3e54ac62c8ab82d7ff90ed8e",
+      "takeoff_ms": 761,
+      "touchdown_ms": 817,
+      "flight_ms": 56,
+      "peak_clearance_mm": 3.026190921360139,
+      "peak_com_rise_mm": 2.117741507983384,
+      "peak_clearance_offset_ms": 32,
+      "peak_com_offset_ms": 21
+    },
+    "quad": {
+      "xml_sha256": "4cc48d3153bb239a66108e7d66303ca937c18510068a19723d076c47262bb5d0",
+      "npz_sha256": "d4a8de4e6395a7de19a368cf091167187eecd06890a037a0fa2f80c88c86f386",
+      "json_sha256": "6701180f6b662753d6dc1d6cba26b8cbee686b2ae9639224674ab932616471d9",
+      "takeoff_ms": 781,
+      "touchdown_ms": 846,
+      "flight_ms": 65,
+      "peak_clearance_mm": 4.5088623794883995,
+      "peak_com_rise_mm": 3.020041874392143,
+      "peak_clearance_offset_ms": 39,
+      "peak_com_offset_ms": 25
+    }
+  }
+}

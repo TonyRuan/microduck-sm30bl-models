@@ -1,0 +1,165 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MicroDuck P6R · 跌倒起身训练</title><style>*{box-sizing:border-box}html{background:#f0f3ee;color:#183535}body{max-width:1060px;padding:0 5vw 60px;margin:auto;font:16px/1.85 system-ui,-apple-system,PingFang SC,sans-serif}main{background:#fff;padding:3vw 4vw;border-radius:15px}header{font-weight:700;letter-spacing:1.4px;display:flex;justify-content:space-between;padding:24px 0;font-size:13px}h1{font-size:clamp(24px,4.3vw,42px);line-height:1.27;margin:.25em 0 1em}h1+p{background:#fdf2df;padding:18px 22px;border-left:4px solid #bd691e}h2,h3{line-height:1.42;margin:2em 0 .65em}h2{font-size:24px;border-top:1px solid #cfdad8;padding-top:1em}strong{color:#813d19}p,li{overflow-wrap:anywhere}li{margin-bottom:.75em}a{color:#006a60;text-underline-offset:4px}img,video{display:block;max-width:100%;margin:22px auto;border-radius:10px}video{width:100%}.table,pre{overflow:auto;margin:20px 0}table{min-width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #dfe7e4;padding:9px 12px;text-align:left;min-width:105px}th,pre{background:#113d3e;color:white}tr:nth-child(even),code{background:#f2f6f4}pre{padding:16px}pre code{background:none}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.numbers div{padding:12px;background:#edf6f3;border-radius:10px;font-size:13px}.numbers b{display:block;font-size:clamp(16px,3vw,28px)}@media(max-width:620px){body{padding:0 10px;font-size:15px}main{padding:15px}header{font-size:11px}.numbers div{font-size:11px;padding:8px}}</style><header><a href="index.html">MICRODUCK　/　P6R</a><span>SM30BL　·　起身训练</span></header><main><h1>MicroDuck P6R · 跌倒起身训练</h1>
+<p><strong>新旧控制器用同一套 P6B 结构和同一批 64 个新扰动测试。站稳且未发现额外干涉的次数，从 14 次增至 46 次。</strong> 全部 15 轴可用，没有护架，没有新增助力件。此次仅修改仿真动作与训练代码，不需要替换打印件。仍不建议将动作直接发给舵机或据此整机试摔。</p>
+<div class="numbers"><div>旧版站稳且无额外干涉<b>14 / 64</b></div><div>新版站稳且无额外干涉<b>46 / 64</b></div><div>标准姿势站稳<b>8 / 8</b></div></div><h2>同一姿势，新旧动作并排看</h2>
+<video preload="metadata" poster="video/fr0_pair.png" controls playsinline src="video/comparison.mp4"></video>
+<p><a href="video/comparison.mp4">并排对比，约 38 秒</a>　·　<a href="video/getup.mp4">八个标准入口，约 71 秒</a>　·　<a href="data/results.csv">逐次指标 CSV</a>　·　<a href="RUN.html">运行与训练</a></p>
+<p>对比视频选用三组实录。右侧倾倒 fr0 与仰卧 back5 展示新版站稳、旧版失败。前跌 ff0 保留两版都失败的过程。两侧采用相同的初始姿态、地面摩擦、电池质量、力矩比例和延迟，同步释放，以 1 倍速度播放。三个样本的两版均未检出额外自交。视频示例经过选择，整体表现以下表为准。</p>
+<h2>新的 64 组扰动</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>初始姿势</th>
+<th style="text-align:right">旧版站稳</th>
+<th style="text-align:right">新版站稳</th>
+<th style="text-align:right">旧版站稳且无额外干涉</th>
+<th style="text-align:right">新版站稳且无额外干涉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前跌</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">7</td>
+</tr>
+<tr>
+<td>后跌</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">4</td>
+</tr>
+<tr>
+<td>左倾倒</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">4</td>
+</tr>
+<tr>
+<td>右倾倒</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">7</td>
+</tr>
+<tr>
+<td>俯卧</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">7</td>
+</tr>
+<tr>
+<td>左侧卧</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td>右侧卧</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td style="text-align:right"><strong>19/64</strong></td>
+<td style="text-align:right"><strong>48/64</strong></td>
+<td style="text-align:right"><strong>14/64</strong></td>
+<td style="text-align:right"><strong>46/64</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>每行 8 次。新版有 33 组原先未同时达到两个条件、现在达到，另有 1 组退步。新测试种子为 61720317。电池 230–240 g、地面摩擦系数 0.66–0.84、力矩上限比例 95%–100%、延迟 1–4 ms、初始俯仰与横滚偏差分别在 ±2° 和 ±1.5° 以内。这是有限范围的仿真抽样，不能推算真机成功率。旧版此前的 40 组留出数据已用于本轮开发，同批回归从 11 次增至 36 次站稳，不纳入新测试。</p>
+<ul>
+<li><strong>站稳</strong>要求跌倒后最后 1 秒的 50 个控制周期均达到姿态、高度、速度、双脚支撑及非足部卸载要求。每次共 12.5 秒，开头 2 秒为释放和落地过程。没有扶正、重置基座或使用外力。控制器能在初始倾倒时开始调整，任意四肢姿态及行走途中绊倒未涵盖。</li>
+<li><strong>几何复核</strong>在 128 段新旧仿真中每 1 ms 检查一次，共 1,600,000 个采样点。保留颈根和左右髋三个设计接触对，核对接触角和原窄棱再次接触的风险。其他跨连杆三角面相交均计为异常。动力学采用对地接触代理，实体自交是事后检查，首次意外相交之后的结果只供诊断。地面压入、线束碰撞和实物误差另需验证。</li>
+<li><strong>新版的 18 个未通过样本</strong>中，8 次未满足姿态交接条件并回退站姿目标，另 8 次未能持续站稳。2 次虽能站稳，但后跌 fb1 出现左髋邻近件相交 113 ms，左倾倒 fl3 出现头部连接桥与下喙舵机壳相交 10 ms。回退仍在输出目标，不等于切断驱动。</li>
+</ul>
+<h2>训练改变了什么</h2>
+<ol>
+<li>调整右侧落地和转向仰卧的髋部动作。仰卧起始时根据实时重力方向，从五组翻身节拍中选取一组。侧倒转仰卧使用专门训练的摆腿动作，髋偏航提前让开后托与左小腿插头。</li>
+<li>用跨多种扰动的轨迹搜索调整双腿错峰时机和摆动幅度，再单独优化翻到俯卧时的收颈、放腿与头部触地冲击。</li>
+<li>把俯卧撑起后容易出现的后仰纳入优化目标，微调髋、膝、踝和头颈配合。实际策略是按姿态分段选择的 50 Hz 位置指令，段内仍主要靠事先训练的轨迹。交接不合格则退出后续段。</li>
+</ol>
+<p>训练使用 CMA-ES 与候选动作筛选。Gymnasium 环境已同步，PPO 仅验证 256 步采样、更新与推理，未交付收敛的神经网络。<a href="data/control.npz">动作库</a> · <a href="recovery.py">控制器</a> · <a href="rl/index.html">训练环境</a> · <a href="rl/selftest.json">检查结果</a></p>
+<h2>标准条件下的动作</h2>
+<video preload="metadata" poster="video/fr.png" controls playsinline src="video/getup.mp4"></video>
+<p>每个标准姿势在 235 g 电池、摩擦 0.75、无额外延迟和默认力矩上限下分别运行一次。8 次均持续站稳，100,000 个采样点未发现三处设计接触之外的跨连杆相交。计时自落地缓冲结束开始，力为头颈在起身阶段的 5 ms 移动平均峰值。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>姿势</th>
+<th style="text-align:right">新版站稳时间 s</th>
+<th style="text-align:right">旧版头颈力 N</th>
+<th style="text-align:right">新版头颈力 N</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>右倾倒</td>
+<td style="text-align:right">6.88</td>
+<td style="text-align:right">95.5</td>
+<td style="text-align:right">69.9</td>
+</tr>
+<tr>
+<td>仰卧</td>
+<td style="text-align:right">4.66</td>
+<td style="text-align:right">97.0</td>
+<td style="text-align:right">107.9</td>
+</tr>
+<tr>
+<td>右侧卧</td>
+<td style="text-align:right">6.88</td>
+<td style="text-align:right">91.7</td>
+<td style="text-align:right">80.3</td>
+</tr>
+<tr>
+<td>左侧卧</td>
+<td style="text-align:right">7.14</td>
+<td style="text-align:right">89.3</td>
+<td style="text-align:right">87.7</td>
+</tr>
+<tr>
+<td>前跌</td>
+<td style="text-align:right">2.04</td>
+<td style="text-align:right">78.2</td>
+<td style="text-align:right">78.2</td>
+</tr>
+<tr>
+<td>后跌</td>
+<td style="text-align:right">7.34</td>
+<td style="text-align:right">100.3</td>
+<td style="text-align:right">75.5</td>
+</tr>
+<tr>
+<td>左倾倒</td>
+<td style="text-align:right">7.14</td>
+<td style="text-align:right">78.4</td>
+<td style="text-align:right">74.1</td>
+</tr>
+<tr>
+<td>俯卧</td>
+<td style="text-align:right">1.84</td>
+<td style="text-align:right">67.1</td>
+<td style="text-align:right">67.1</td>
+</tr>
+</tbody>
+</table></div>
+<h2>仍需解决的载荷问题</h2>
+<p><strong>这轮主要提升了站稳率，最不利情况下仍有明显冲击。</strong> 64 组起身阶段头颈触地峰值的中位数从 91.3 降到 89.0 N，90 分位从 304.3 升到 331.0 N。标准仰卧的起身冲击也增加了。初始落地和主动起身分别统计，初始落地最大头颈力由 346.6 升到 365.1 N。包含失败样本的止挡反力矩峰值中位数由 2.13 降至 1.12 N·m，最大值仍达 5.77 N·m。这是结构约束力矩，与舵机驱动扭矩分开计算。</p>
+<p>三个承力面使用单向弹性阻尼计算，刚度 355 N·m/rad，阻尼 0.43 N·m·s/rad。另把刚度改为 255，重复相同 64 组，站稳仍为 48 次，未重复几何检查。<a href="data/K255.json">刚度对照</a></p>
+<p>名义轨迹仍有约 0.17°–0.19° 的弹性超程。旧版严格的 XML 越程与主动速度联合判据，新版标准为 0/8、扰动为 0/64。被动回驱和单轴饱和仍存在，不能据此推断实物能耐受或有充足的连续输出余量。下一步应优先处理前跌失稳、左髋和头部间隙、回驱冲击及动作中断后的卸载。</p>
+<p>底层模型来自 <a href="https://github.com/pollen-robotics/microduck_rl">Pollen Robotics MicroDuck</a> 的 SM30BL 改制版。<a href="P6/licenses/UPSTREAM_MODELS.md">模型许可</a> · <a href="P6/licenses/UPSTREAM_APACHE_2_0.txt">软件许可</a></p>
+</main></html>

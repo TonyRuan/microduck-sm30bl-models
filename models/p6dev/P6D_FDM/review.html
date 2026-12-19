@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P6D 开窗、试装和仿真复核</title><style>*{box-sizing:border-box}body{font:16px/1.8 system-ui,-apple-system,"PingFang SC",sans-serif;max-width:1060px;margin:0 auto;padding:30px 4vw 60px;color:#173538;background:#fbfcf9}h1,h2,h3{line-height:1.36;color:#073f40}h1{font-size:clamp(25px,4vw,36px);border-top:5px solid #006b62;padding-top:18px}h2{margin-top:36px}p{margin:14px 0}a{color:#007267;text-underline-offset:.17em}img{max-width:100%;height:auto;border-radius:9px}table{border-collapse:collapse;display:block;overflow:auto;max-width:100%;font-size:15px}th,td{border:1px solid #d0dfd9;padding:.52em .8em}th{color:#fff;background:#104949;text-align:left}tr:nth-child(even){background:#edf3f1}pre{padding:1em;background:#edf3f1;overflow:auto}h1+p strong{color:#ad4618}code{overflow-wrap:anywhere}</style><body><h1>P6D 开窗、试装和仿真复核</h1>
+<p><a href="index.html">返回总览</a></p>
+<p>本次以固定外形和接口下的净重最小化为目标。比较圆角开窗的有无、大小和位置，并在候选间检查刚度、装配和接地。材料仅在选定区域移除，没有做整机连续密度全局寻优。重量是同一 CuraEngine 基准下的逐件估计，材料密度取 1.27 g/cm³，<strong>未做实物测量</strong>。</p>
+<h2>哪些孔被保留下来</h2>
+<table>
+<thead>
+<tr>
+<th>对象</th>
+<th>选择方法</th>
+<th>边界与限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>左右头壳</td>
+<td>先保护原来 8 条标准轨迹的近地位置。根据两档体素模型的应变能，在左 140、右 183 个单孔选项中用整数规划选组合，再直接重算组合刚度</td>
+<td>单独固定每半壳的四个安装座，喙边、前额、前角、前侧、后侧和顶部六片区域分别加载。1.0 和 0.8 mm 网格，最低相对刚度约 85.2%。原轨迹中 799 个近地顶点均保留。首层截面比原件小</td>
+</tr>
+<tr>
+<td>面板</td>
+<td>81 种筋宽、外围厚度和连接方向组合，保留凸台和前脸特征</td>
+<td>四孔约束，圆环中央和顶边两个位置分别沿平面两个方向加载。0.68 mm 细网格下最低面内刚度约 54%。未评估面外冲击，不要按压面板提机器</td>
+</tr>
+<tr>
+<td>左右躯壳</td>
+<td>按应变能分布布置圆角窗，筛掉能从新增窗口正对电池的较大方案</td>
+<td>两档网格合计 15 种独立工况，后托和附件耳载荷下最低相对刚度约 97.3%。只检查了开窗轴向遮挡，斜向异物和软线仍可进入</td>
+</tr>
+<tr>
+<td>下喙</td>
+<td>从 18 个肋和开窗组合中选三处 R7 窗。左右 23 × 26 mm，中间 23 × 24 mm</td>
+<td>前缘中间与两侧加载，三档体素模型最低竖向刚度约 95%，前后向约 80%。向前推压和兜小物能力有取舍</td>
+</tr>
+</tbody>
+</table>
+<p>这些数值均相对各自原件，简化模型只用于方案排序。体素模型按均匀各向同性实心材料，面板按平面应力近似。未建模层间结合、局部缺陷、实际填充、疲劳、螺钉预紧、接触滑移或开孔边缘的动态破坏。粗于薄壁的头壳网格出现数值断层，未用来评定最终刚度。百分数不能换算成可承受的跌落高度。</p>
+<h2>实际减轻了什么</h2>
+<ul>
+<li>六件从 221.80 g 到 200.08 g，降低 9.79%。其中头壳、面板、下喙合计减 16.06 g。整机以 235 g 电池估算，从 3,393.94 g 到 3,372.21 g，降低约 0.64%。<a href="checks/change.json">质量和对位</a>中的 outside_old_mm3 为布尔运算有符号残差，绝对值小于 0.05 mm³，受 STL 浮点舍入影响。</li>
+<li>在站立关键帧、其余关节角度固定时，颈根俯仰轴的等效惯量约降 2.26%。重心也发生变化，站立颈根重力矩绝对值由 0.252 小幅升至 0.255 N·m。按同一组起身姿态每 20 ms 复算，6,600 个采样的重力项差值绝对值最大约 0.0255 N·m。未据此推算舵机峰值裕量。<a href="checks/neck_inertia.json">计算数据</a></li>
+<li>全部六件均为单体封闭网格，外包、打印方向及装配基准保留。37 段装配路径共 44,830 个采样姿态未检出移动组与固定组可视三角面相交。检查不涉及终点贴合、同组零件、额外螺钉、工具及软线。3MF 逐件比对了原 STL 的三角面和摆位，变更件及对应整盘均重新切片，未发现缺层或越过基准热床的路径。</li>
+</ul>
+<h2>电池托架</h2>
+<p>原版和本版的简化自由下挠计算在 1.1 与 1.2 mm 网格下都出现约 3–4.5 mm 的估计值。两版差值约 0.01 mm，远小于网格间差异。原 9 mm 宽绑带可能在自由下挠前触碰腰梁，一旦接触，计算假设就不再成立。该结果提示要核对实物间隙，不能当作实际下沉量。未改绑带规格和电池支架。</p>
+<p><strong>先断电试配。</strong> 原版和开窗版都存在后托下沉时绑带碰腰梁的可能。先装后托，用惰性配重模拟电池 235 g、电控 100 g 和绑带软垫 10 g，装载合计约 345 g，已装的绑带和软垫计入该数。观察托架下沉、夹带、髋部间隙和插头走线。如有夹压、卡滞或明显变形就停止。暂不建议整机批打、带电翻滚或实机跌落。</p>
+<h2>用新模型复跑闭环起身</h2>
+<p>使用 P6C 原反馈控制器，并更新打印网格、分件质量、重心、惯量和站姿预载。沿用原碰撞代理和止挡，未收缩碰撞体。以下均复用已有场景和种子做回归，没有重新训练策略。每组连续 18.5 秒，前 2 秒为落地，后 16.5 秒为起身与保持。判定要求最后 1 秒持续站立、双脚承重，并且每 1 ms 的 CAD 复核无额外跨连杆相交或二次止挡风险。</p>
+<table>
+<thead>
+<tr>
+<th>场景</th>
+<th style="text-align:right">仅站稳</th>
+<th style="text-align:right">站稳且几何通过</th>
+<th style="text-align:right">原 P6C 同口径</th>
+<th style="text-align:right">本版起身头颈力最高</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>八种标准姿势</td>
+<td style="text-align:right">8/8</td>
+<td style="text-align:right">8/8</td>
+<td style="text-align:right">8/8</td>
+<td style="text-align:right">69.2 N</td>
+</tr>
+<tr>
+<td>常规扰动</td>
+<td style="text-align:right">64/64</td>
+<td style="text-align:right">64/64</td>
+<td style="text-align:right">64/64</td>
+<td style="text-align:right">120.1 N</td>
+</tr>
+<tr>
+<td>扩展压力</td>
+<td style="text-align:right">42/48</td>
+<td style="text-align:right">39/48</td>
+<td style="text-align:right">38/48</td>
+<td style="text-align:right">302.0 N</td>
+</tr>
+</tbody>
+</table>
+<p>标准姿势包括前跌、后跌、左右倾倒、俯卧、仰卧和两侧卧。常规组电池 230–240 g，摩擦系数 0.66–0.84，力矩比例 95%–100%，延迟 1–4 ms。扩展组电池 200–300 g，摩擦系数 0.55–0.90，力矩比例 90%–100%，延迟 0–7 ms。</p>
+<p>所有 120 组轨迹上另比较原壳和新壳的最低点，未见明显支点丢失。新切边顶点最接近地面约 0.73 mm。这个数包含代理模型压入的影响，不能作为可用制造公差。刚体模型无法模拟窗边弯曲或卡住地面凸起。</p>
+<p>常规组起身阶段头颈法向接触力的 90 分位由 100.3 降至 97.8 N，最坏值由 107.8 增至 120.1 N。扩展组最坏值由 221.7 增至 302.0 N，发生在 right1，未站稳。力值按 5 ms 滑动平均取峰，指头颈相关刚体的合计接触力。扩展组 6 次未站稳、7 次几何复核失败，二者有重叠。故障涉及后托与左踝插头、左髋附近和头部内支架等。首次相交后的力值只供诊断。原始关节行程和主动速度联合判据仍未通过。不能将仿真动作直接下发到实机。</p>
+</body></html>

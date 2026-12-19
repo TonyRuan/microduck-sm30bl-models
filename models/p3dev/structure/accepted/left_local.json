@@ -1,0 +1,316 @@
+{
+  "foot_cad": "df82b5e0866034407104438e46c6493f942a3c27ca61837f55d93afc60ddd1e5",
+  "shin_cad": "ea2d143a2981fbe810a397a5c563de95586bc6f78339814591a5a231441f5bbf",
+  "foot_print": "f0ac3b63868938d235d2b07d0845e9b627591faa85e2ab5be6ae25629b4b1bda",
+  "shin_print": "625dd23781c9c070c5a8e7ee0ff4ed10761e75b346b5f0ba858dd78adfc09576",
+  "masses_g": [
+    20.37577845080304,
+    30.87660112598054
+  ],
+  "shin": [
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0
+    }
+  ],
+  "plate": [
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0,
+      "ligament_mm": 19.782564367708787
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0,
+      "ligament_mm": 18.831892716846486
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0,
+      "ligament_mm": 19.893500776023366
+    },
+    {
+      "land_deficit_mm3": 0,
+      "hole_intrusion_mm3": 0,
+      "driver_mm3": 0,
+      "ligament_mm": 19.175148018384228
+    }
+  ],
+  "shin_min": [
+    {
+      "name": "hip_pitch/F01_fixed_saddle",
+      "link": "hip_pitch",
+      "min_gap_mm": 38.36753482478527,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/F04_bearing_cover",
+      "link": "hip_pitch",
+      "min_gap_mm": 63.47025204774296,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/REF_MR105ZZ",
+      "link": "hip_pitch",
+      "min_gap_mm": 68.74846963356536,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/REF_SM30BL_case",
+      "link": "hip_pitch",
+      "min_gap_mm": 44.6835340377796,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/fixed_hardware",
+      "link": "hip_pitch",
+      "min_gap_mm": 43.458100484400696,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/rear_plugs",
+      "link": "hip_pitch",
+      "min_gap_mm": 49.71302912565526,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/fixed_positive_port_heads",
+      "link": "hip_pitch",
+      "min_gap_mm": 36.75737743250787,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "knee/F01_fixed_saddle",
+      "link": "hip_pitch",
+      "min_gap_mm": 3.5700000336751714,
+      "at_left_equivalent_deg": -29.5
+    },
+    {
+      "name": "knee/F02_moving_fork",
+      "link": "knee",
+      "min_gap_mm": 0.015238682128909886
+    },
+    {
+      "name": "knee/F03_drive_cheek",
+      "link": "knee",
+      "min_gap_mm": 0.7515314635091597
+    },
+    {
+      "name": "knee/F04_bearing_cover",
+      "link": "hip_pitch",
+      "min_gap_mm": 16.839621669457266,
+      "at_left_equivalent_deg": -53.0
+    },
+    {
+      "name": "knee/REF_5x3p2x8_sleeve",
+      "link": "knee",
+      "min_gap_mm": 22.371233047364562
+    },
+    {
+      "name": "knee/REF_MR105ZZ",
+      "link": "hip_pitch",
+      "min_gap_mm": 20.004166391163032,
+      "at_left_equivalent_deg": -9.0
+    },
+    {
+      "name": "knee/REF_SM30BL_case",
+      "link": "hip_pitch",
+      "min_gap_mm": 4.2991318576888835,
+      "at_left_equivalent_deg": -30.5
+    },
+    {
+      "name": "knee/REF_SM30BL_shaft",
+      "link": "knee",
+      "min_gap_mm": 21.305540040888715
+    },
+    {
+      "name": "knee/REF_SM30BL_horn",
+      "link": "knee",
+      "min_gap_mm": 12.549026409484867
+    },
+    {
+      "name": "knee/fixed_hardware",
+      "link": "hip_pitch",
+      "min_gap_mm": 5.879203873162723,
+      "at_left_equivalent_deg": -21.0
+    },
+    {
+      "name": "knee/moving_hardware",
+      "link": "knee",
+      "min_gap_mm": 2.016421618222216
+    },
+    {
+      "name": "knee/rear_plugs",
+      "link": "hip_pitch",
+      "min_gap_mm": 22.24139168814758,
+      "at_left_equivalent_deg": -53.0
+    },
+    {
+      "name": "knee/moving_port_heads",
+      "link": "knee",
+      "min_gap_mm": 0.012997789531226545
+    },
+    {
+      "name": "knee/fixed_negative_port_heads",
+      "link": "hip_pitch",
+      "min_gap_mm": 27.992693871276842,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "ankle/F01_fixed_saddle",
+      "link": "knee",
+      "min_gap_mm": 0.019999312622069
+    },
+    {
+      "name": "ankle/F02_moving_fork",
+      "link": "ankle",
+      "min_gap_mm": 16.88338520865543,
+      "at_left_equivalent_deg": -10.0
+    },
+    {
+      "name": "ankle/F03_drive_cheek",
+      "link": "ankle",
+      "min_gap_mm": 6.7480623417171754,
+      "at_left_equivalent_deg": 11.0
+    },
+    {
+      "name": "ankle/F04_bearing_cover",
+      "link": "knee",
+      "min_gap_mm": 12.08669859656014
+    },
+    {
+      "name": "ankle/REF_5x3p2x8_sleeve",
+      "link": "ankle",
+      "min_gap_mm": 18.483420107594075,
+      "at_left_equivalent_deg": 15.0
+    },
+    {
+      "name": "ankle/REF_MR105ZZ",
+      "link": "knee",
+      "min_gap_mm": 16.139139538213545
+    },
+    {
+      "name": "ankle/REF_SM30BL_case",
+      "link": "knee",
+      "min_gap_mm": 0.5427061198461929
+    },
+    {
+      "name": "ankle/REF_SM30BL_shaft",
+      "link": "ankle",
+      "min_gap_mm": 13.670276594110556,
+      "at_left_equivalent_deg": 16.0
+    },
+    {
+      "name": "ankle/REF_SM30BL_horn",
+      "link": "ankle",
+      "min_gap_mm": 6.064173121500299,
+      "at_left_equivalent_deg": -4.0
+    },
+    {
+      "name": "ankle/fixed_hardware",
+      "link": "knee",
+      "min_gap_mm": 0.4489745782058356
+    },
+    {
+      "name": "ankle/moving_hardware",
+      "link": "ankle",
+      "min_gap_mm": 14.945798616561069,
+      "at_left_equivalent_deg": 15.0
+    },
+    {
+      "name": "ankle/rear_plugs",
+      "link": "knee",
+      "min_gap_mm": 7.002154509179167
+    },
+    {
+      "name": "ankle/fixed_positive_port_heads",
+      "link": "knee",
+      "min_gap_mm": 0.012999808574200244
+    },
+    {
+      "name": "ankle/moving_port_heads",
+      "link": "ankle",
+      "min_gap_mm": 27.092859868542597,
+      "at_left_equivalent_deg": -10.0
+    },
+    {
+      "name": "thigh",
+      "link": "hip_pitch",
+      "min_gap_mm": 19.29540298225592,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "hip_pitch/fixed_positive_port_shanks",
+      "link": "hip_pitch",
+      "min_gap_mm": 38.77443881637584,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "knee/moving_port_shanks",
+      "link": "knee",
+      "min_gap_mm": 0.20134618641666682
+    },
+    {
+      "name": "knee/fixed_negative_port_shanks",
+      "link": "hip_pitch",
+      "min_gap_mm": 28.338900148420905,
+      "at_left_equivalent_deg": -7.0
+    },
+    {
+      "name": "ankle/fixed_positive_port_shanks",
+      "link": "knee",
+      "min_gap_mm": 0.20134671269293758
+    },
+    {
+      "name": "ankle/moving_port_shanks",
+      "link": "ankle",
+      "min_gap_mm": 20.926076110985438,
+      "at_left_equivalent_deg": -10.0
+    },
+    {
+      "name": "foot",
+      "link": "ankle",
+      "min_gap_mm": 20.162738521020543,
+      "at_left_equivalent_deg": -10.0
+    }
+  ]
+}

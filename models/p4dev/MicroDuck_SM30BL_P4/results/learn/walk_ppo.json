@@ -1,0 +1,173 @@
+{
+ "steps": 8192,
+ "tests": [
+  {
+   "battery_g": 235,
+   "case": "stand",
+   "friction": 0.75,
+   "lag_ms": 0,
+   "ratio": 1.0,
+   "seed": 0,
+   "controller": "base",
+   "steps": 600,
+   "return_sum": 630.9298295738909,
+   "limit_ms": 0,
+   "max_over_deg": 0.00455103168987388,
+   "dx": 0.7185791203026297,
+   "terminated": false,
+   "final_height": 0.21754199596566595,
+   "last_support_N": [
+    9.765938891747865,
+    35.88092647877687,
+    0.0
+   ]
+  },
+  {
+   "battery_g": 235,
+   "case": "stand",
+   "friction": 0.75,
+   "lag_ms": 0,
+   "ratio": 1.0,
+   "seed": 0,
+   "controller": "residual",
+   "steps": 600,
+   "return_sum": 629.8598675213218,
+   "limit_ms": 1,
+   "max_over_deg": 0.01017736815975152,
+   "dx": 0.7213768795568072,
+   "terminated": false,
+   "final_height": 0.21751765969052755,
+   "last_support_N": [
+    10.646269762135004,
+    35.65581366294395,
+    0.0
+   ]
+  },
+  {
+   "battery_g": 235,
+   "case": "stand",
+   "friction": 0.6004558644518718,
+   "lag_ms": 3,
+   "ratio": 0.9940556435591122,
+   "seed": 1,
+   "controller": "base",
+   "steps": 600,
+   "return_sum": 630.8752314248972,
+   "limit_ms": 1,
+   "max_over_deg": 0.004448304786608278,
+   "dx": 0.72094642231435,
+   "terminated": false,
+   "final_height": 0.2175444990179556,
+   "last_support_N": [
+    17.18878953701824,
+    40.092238156456716,
+    0.0
+   ]
+  },
+  {
+   "battery_g": 235,
+   "case": "stand",
+   "friction": 0.6004558644518718,
+   "lag_ms": 3,
+   "ratio": 0.9940556435591122,
+   "seed": 1,
+   "controller": "residual",
+   "steps": 600,
+   "return_sum": 630.018164566147,
+   "limit_ms": 4,
+   "max_over_deg": 0.011299434453295145,
+   "dx": 0.7255021595885507,
+   "terminated": false,
+   "final_height": 0.21755912920311898,
+   "last_support_N": [
+    16.838783944682493,
+    38.28638393465778,
+    0.0
+   ]
+  },
+  {
+   "battery_g": 300,
+   "case": "stand",
+   "friction": 0.8349790092079982,
+   "lag_ms": 1,
+   "ratio": 0.9158189372096948,
+   "seed": 2,
+   "controller": "base",
+   "steps": 600,
+   "return_sum": 630.3485863486322,
+   "limit_ms": 47,
+   "max_over_deg": 0.0040948847952677935,
+   "dx": 0.6899300834731186,
+   "terminated": false,
+   "final_height": 0.2170191813103246,
+   "last_support_N": [
+    8.283131040402587,
+    36.60896903815862,
+    0.0
+   ]
+  },
+  {
+   "battery_g": 300,
+   "case": "stand",
+   "friction": 0.8349790092079982,
+   "lag_ms": 1,
+   "ratio": 0.9158189372096948,
+   "seed": 2,
+   "controller": "residual",
+   "steps": 600,
+   "return_sum": 631.2383128845086,
+   "limit_ms": 38,
+   "max_over_deg": 0.009373987590112667,
+   "dx": 0.6909161262580807,
+   "terminated": false,
+   "final_height": 0.21701687352931737,
+   "last_support_N": [
+    8.192030024739635,
+    34.61614850156285,
+    0.0
+   ]
+  },
+  {
+   "battery_g": 300,
+   "case": "stand",
+   "friction": 0.830446062822239,
+   "lag_ms": 0,
+   "ratio": 0.908417260791532,
+   "seed": 3,
+   "controller": "base",
+   "steps": 600,
+   "return_sum": 630.692448600985,
+   "limit_ms": 43,
+   "max_over_deg": 0.00406290089033302,
+   "dx": 0.6896282704901759,
+   "terminated": false,
+   "final_height": 0.2169829764905978,
+   "last_support_N": [
+    7.919898018030174,
+    35.08667677685808,
+    0.0
+   ]
+  },
+  {
+   "battery_g": 300,
+   "case": "stand",
+   "friction": 0.830446062822239,
+   "lag_ms": 0,
+   "ratio": 0.908417260791532,
+   "seed": 3,
+   "controller": "residual",
+   "steps": 600,
+   "return_sum": 631.1191375401486,
+   "limit_ms": 54,
+   "max_over_deg": 0.00945481557960451,
+   "dx": 0.6903455175339756,
+   "terminated": false,
+   "final_height": 0.21699158466423982,
+   "last_support_N": [
+    9.253898702227293,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

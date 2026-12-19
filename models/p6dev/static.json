@@ -1,0 +1,50 @@
+[
+ {
+  "case": "prone",
+  "pose": "recorded",
+  "touch_count": 0,
+  "ms": 315,
+  "neck_gravity_min_Nm": 0.9330537273496831,
+  "neck_gravity_max_Nm": 1.0830898942202787,
+  "head_gravity_max_Nm": 0.4589351459469665,
+  "over_ms": 299,
+  "actual_head_force_N_max": 0.0,
+  "actual_stop_Nm_peak": 1.2044175911349384
+ },
+ {
+  "case": "prone",
+  "pose": "tucked",
+  "touch_count": 0,
+  "ms": 315,
+  "neck_gravity_min_Nm": 0.06487360955272248,
+  "neck_gravity_max_Nm": 0.7756500840533627,
+  "head_gravity_max_Nm": 0.23459614525462613,
+  "over_ms": 0,
+  "actual_head_force_N_max": null,
+  "actual_stop_Nm_peak": null
+ },
+ {
+  "case": "ff",
+  "pose": "recorded",
+  "touch_count": 0,
+  "ms": 373,
+  "neck_gravity_min_Nm": 1.0100562051385802,
+  "neck_gravity_max_Nm": 1.142874613420438,
+  "head_gravity_max_Nm": 0.4597875573334924,
+  "over_ms": 373,
+  "actual_head_force_N_max": 0.0,
+  "actual_stop_Nm_peak": 0.6841134433903374
+ },
+ {
+  "case": "ff",
+  "pose": "tucked",
+  "touch_count": 0,
+  "ms": 373,
+  "neck_gravity_min_Nm": 0.22672529898886845,
+  "neck_gravity_max_Nm": 0.839847344941064,
+  "head_gravity_max_Nm": 0.26481796696782844,
+  "over_ms": 0,
+  "actual_head_force_N_max": null,
+  "actual_stop_Nm_peak": null
+ }
+]

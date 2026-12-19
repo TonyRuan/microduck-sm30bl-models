@@ -1,0 +1,29 @@
+{
+  "name": "F01_fixed_saddle",
+  "sha256": "6c4ba20e2f07e7a30db9aa3e86c95cbc91e1d892c6f0fd7ed2463ddf121b7140",
+  "layers": 181,
+  "lengths": {
+    "SKIRT": 93.91062,
+    "SUPPORT": 1721.1853800000101,
+    "WALL-INNER": 2656.538660000034,
+    "WALL-OUTER": 872.6553000000005,
+    "SKIN": 185.48045999999928,
+    "FILL": 308.69812999999954
+  },
+  "mass": 12.290228242095079,
+  "g1_moves_with_e": 98283,
+  "bounds_xy": [
+    [
+      86.7,
+      78.2
+    ],
+    [
+      133.3,
+      141.8
+    ]
+  ],
+  "supports_enabled": true,
+  "adhesion": "brim",
+  "support_paths": 166,
+  "support_g": 5.257718718381448
+}

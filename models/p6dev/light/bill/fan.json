@@ -1,0 +1,34 @@
+{
+  "name": "fan",
+  "sha256": "8454b51002f31a64b5151e81fd8e96e90b92152b2cf6dad2976567104655da6e",
+  "stock_sha256": "58cef72d4ef61268daf7bb0f7b8d670df85d4c9e4d2f172edea4c93415c8cacd",
+  "parameters": [
+    31,
+    31,
+    31,
+    4
+  ],
+  "volume_before_mm3": 36682.13855723098,
+  "volume_after_mm3": 31815.30893583941,
+  "removed_ml": 4.866829474083187,
+  "area_before_mm2": 35814.45382115719,
+  "area_after_mm2": 32287.054284163933,
+  "area_windows_mm2": 2271.351848858769,
+  "percent_volume_removed": 13.267572899246385,
+  "closed_solid": true,
+  "solid_count": 1,
+  "removed_aabb_mm": [
+    [
+      97.94999999999997,
+      -54.49999999999999,
+      328.16869033956664
+    ],
+    [
+      128.95,
+      54.50000000000003,
+      330.6499940496382
+    ]
+  ],
+  "checked_samples": 148000,
+  "removed_zone_min_ground_gap_lower_bound_mm": 9.424409094083273
+}
