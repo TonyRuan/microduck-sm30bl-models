@@ -1,5 +1,7 @@
 # MicroDuck · SM30BL 模型工作区
 
+GitHub 仓库：<https://github.com/TonyRuan/microduck-sm30bl-models>（私有仓库）
+
 本目录把 MicroDuck（Pollen Robotics 开源外形的 SM30BL 十五轴改版）的多轮迭代模型、验证数据、打印包与说明集中管理。
 
 - **全部模型与原始资料**：收纳在 [`models/`](models/)，目录之间的相对链接和原始工程结构保持不变。
